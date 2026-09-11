@@ -1,0 +1,828 @@
+{
+ "slug": "canada",
+ "code": "CA",
+ "name_vi": "Canada",
+ "name_en": "Canada",
+ "continent": "Bắc Mỹ",
+ "subregion": "Bắc Mỹ",
+ "capital": "Ottawa",
+ "lat": 62.0,
+ "lng": -96.0,
+ "bbox": [41.7, -141.0, 83.1, -52.6],
+ "location_vi": "Chiếm gần hết nửa phía bắc Bắc Mỹ, giáp Mỹ ở phía nam (và bang Alaska ở phía tây bắc), Đại Tây Dương ở phía đông, Thái Bình Dương ở phía tây, Bắc Băng Dương ở phía bắc.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin không dấu (tiếng Anh); có dấu phụ tiếng Pháp (é, è, ç…) ở Québec"],
+  "languages": ["tiếng Anh", "tiếng Pháp"],
+  "tld": ".ca",
+  "phone": "+1",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển ngắn, mỗi tỉnh một kiểu riêng, không có dải xanh châu Âu",
+  "road_lines": "Vạch giữa thường là vàng đơn; vạch đôi vàng cũng khá phổ biến",
+  "coverage": "Có cả camera thế hệ 2, 3 và 4; thế hệ 2 phổ biến hơn Mỹ nhiều, nhất là vùng nông thôn, hẻo lánh"
+ },
+ "summary": "Canada rất giống Mỹ nên cần dựa vào các dấu hiệu tinh tế: biển tốc độ ghi **'maximum'** thay vì 'speed limit', biển báo ít chữ hơn, chính tả tiếng Anh kiểu Anh (centre, colour), đo bằng hệ mét, và biển ngã ba hình thoi ca-rô **chỉ nước này có**. ++Camera thế hệ 2 phổ biến hơn hẳn so với Mỹ++, nên gặp thế hệ 2 gần biên giới gần như chắc chắn là Canada. Mỗi tỉnh lại có biển số xe, cột tiêu, cột điện và cách đánh số quốc lộ riêng, học kỹ theo tỉnh sẽ giúp đoán vùng chính xác hơn nhiều.",
+ "summary_images": ["https://www.plonkit.net/images/canada/Canada_summary_image.png"],
+ "toolkit": ["biển báo", "chữ viết & ngôn ngữ", "vạch kẻ đường", "cột điện", "biển số xe", "cột tiêu"],
+ "confusions": [
+  { "with": "US", "how_to_tell": "Mỹ ghi 'speed limit' thay vì 'maximum', biển báo nhiều chữ hơn, dùng đơn vị dặm, chính tả kiểu Mỹ, và camera thế hệ 2 rất hiếm" }
+ ],
+ "cards": [
+  {
+   "id": "CA-001", "src": ["DqvA"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển tốc độ ghi 'maximum'",
+   "text": "Canada dùng chữ **'maximum'** trên biển giới hạn tốc độ. Vì đo bằng km/h, số thường **lớn hơn** so với Mỹ, dễ nhận từ xa. !!Mỹ ghi 'speed limit' hai dòng, và số tận cùng bằng 5 phổ biến hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_maximum_sign.png", "maps": "https://goo.gl/maps/WwEGx9N7k8BdQnPZ6" }]
+  },
+  {
+   "id": "CA-002", "src": ["uDWd"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển báo ít chữ hơn Mỹ",
+   "text": "Biển báo Canada thường **ít chữ hơn** Mỹ; ví dụ biển đường sắt cắt ngang và biển nhường đường thường để **trống chữ**, trong khi Mỹ hay viết hẳn chữ lên biển.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_less_wordy_signs.png", "maps": "https://goo.gl/maps/XdXHcSNMQ9w5RbT46" }]
+  },
+  {
+   "id": "CA-003", "src": ["LqkP"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chính tả kiểu Anh, đo hệ mét",
+   "text": "Vùng nói tiếng Anh ở Canada dùng chính tả **kiểu Anh** ('centre', 'colour'), và đo tốc độ bằng **km/h**. !!Mỹ dùng chính tả kiểu Mỹ và đo bằng dặm!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_British_English_and_metric_v2.png", "maps": "https://goo.gl/maps/q7ywiDLdbkdXtsTo6" }]
+  },
+  {
+   "id": "CA-004", "src": ["zycw"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển ngã ba hình thoi ca-rô",
+   "text": "Canada dùng biển báo ngã ba chữ T hình **thoi**, có hoạ tiết **ca-rô**. !!Đây là nước duy nhất trên thế giới dùng kiểu biển này; Mỹ dùng biển hình chữ nhật!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 2, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Checkerboard.png", "maps": "https://goo.gl/maps/SfzhCCHYaRWimPki8" }]
+  },
+  {
+   "id": "CA-005", "src": ["MiOa"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng đơn là chính",
+   "text": "Đường Canada thường có **vạch giữa vàng đơn**, nhưng vạch đôi vàng vẫn khá phổ biến. !!Vạch đôi vàng phổ biến hơn ở Mỹ; đây không phải dấu hiệu chắc chắn 100%!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Road_lines.png", "maps": "https://goo.gl/maps/VJ4FADNo9DNiUNi27" }]
+  },
+  {
+   "id": "CA-006", "src": ["jkB6"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera thế hệ 2 khá phổ biến",
+   "text": "Canada có khá nhiều ảnh **camera thế hệ 2**, nhất là vùng nông thôn hoặc hẻo lánh, nhận ra qua vệt mờ tròn lớn và **quầng màu** trên bầu trời. ++Thế hệ 2 rất hiếm ở Mỹ, nên gặp nó gần như chắc chắn là Canada++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_gen_2.png", "maps": "https://goo.gl/maps/ExAbC66LpzqW8TEU7" }]
+  },
+  {
+   "id": "CA-007", "src": ["RMBK"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Gương xe thế hệ 3 mờ thành 2 đỉnh",
+   "text": "Camera thế hệ 3 (Gen 3) phổ biến hơn hẳn ở Canada so với Mỹ. Vệt mờ gương xe cũng khác: Canada thường có **hai đỉnh nhô**, Mỹ thường chỉ **một đỉnh**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/gen3_blurs.png", "maps": "https://maps.app.goo.gl/ikUsTgj7pMRAnE936" }]
+  },
+  {
+   "id": "CA-008", "src": ["b7hs"], "section": "nhận diện", "topic": "khác",
+   "title": "Hộp thư chung, logo bưu điện đỏ",
+   "text": "Đôi khi thấy **hộp thư chung** dù hộp thư cá nhân vẫn phổ biến. Canada Post có **logo đỏ**, đôi khi in trên hộp thư. !!Hộp thư chung rất hiếm ở Mỹ; bưu điện Mỹ dùng logo xanh dương!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["US"],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_communal_mailbox.png", "maps": "https://goo.gl/maps/82vTzqHb7tVvhMRS9" }]
+  },
+  {
+   "id": "CA-009", "src": ["6tmz"], "section": "nhận diện", "topic": "khác",
+   "title": "Hộp thư trên cọc, có cờ nhỏ",
+   "text": "Kiểu hộp thư đặt trên cọc, có **cờ nhỏ** bên hông, là đặc trưng chung của Bắc Mỹ.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/mailbox_4.png", "maps": "https://maps.app.goo.gl/Mya7pSnSmwnGVek9A" }]
+  },
+  {
+   "id": "CA-010", "src": ["MwL1"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ, biến áp hình trụ lớn",
+   "text": "Bắc Mỹ chủ yếu dùng **cột điện bằng gỗ**. Máy biến áp là khối **trụ kim loại lớn**, không bao giờ thấy ở châu Âu. !!Vài nước châu Âu cũng dùng cột gỗ, nhưng cột bê tông gần như chỉ có ở châu Âu!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/canadian_pole_2.png", "maps": "https://maps.app.goo.gl/Mm8S7R2ppwTeeqMN9" }]
+  },
+  {
+   "id": "CA-011", "src": ["FxqV"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Sứ cách điện nhô cao trên cột",
+   "text": "Kiểu sứ cách điện gắn **nhô cao hẳn** trên đỉnh cột là dấu hiệu tốt cho Bắc Mỹ, không thường thấy ở châu Âu; rõ nhất trên cột đơn giản chỉ có một sứ.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/single_insulator_2.png", "maps": "https://maps.app.goo.gl/UFeQ4k5r2QVt7bzn8" }]
+  },
+  {
+   "id": "CA-012", "src": ["4Kbc"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số ngắn, mỗi tỉnh một kiểu",
+   "text": "Mỹ và Canada thường dùng **biển số ngắn**; châu Âu dùng biển dài kèm dải xanh bên cạnh. Mỗi tỉnh Canada có mẫu biển số riêng.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/License_plates.png", "maps": "https://maps.app.goo.gl/TVQiYqznxFejXkat7" }]
+  },
+  {
+   "id": "CA-013", "src": ["ThNh"], "section": "nhận diện", "topic": "khác",
+   "title": "Đèn giao thông treo trên xà ngang",
+   "text": "Ở giao lộ lớn, **đèn giao thông** treo trên **thanh kim loại dài** bắc ngang đường; thanh này còn hay gắn thêm biển tên đường, biển quốc lộ.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Traffic_light.png", "maps": "https://maps.app.goo.gl/1kSMegvBHoHZwSpC9" }]
+  },
+  {
+   "id": "CA-014", "src": ["KYOQ"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển báo mảnh, nhiều lỗ",
+   "text": "**Cột biển báo mảnh bằng kim loại** phổ biến, thường có nhiều lỗ nhỏ hoặc tiết diện hình **chữ U**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canadian_signposts.png", "maps": "https://maps.app.goo.gl/uGgSSoXXy4bm64oM8" }]
+  },
+  {
+   "id": "CA-015", "src": ["2bbX"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Tháp nước cao, ghi tên thị trấn",
+   "text": "**Tháp nước** ở các thị trấn Bắc Mỹ thường rất cao, đôi khi ghi cả **tên thị trấn** lên đó.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Watertower_2.png", "maps": "https://maps.app.goo.gl/BroraewFwhNrggAF8" }]
+  },
+  {
+   "id": "CA-016", "src": ["lSxm"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera thế hệ 4 kiểu nhỏ, gắn thấp",
+   "text": "Bắc Mỹ còn có camera thế hệ 4 kiểu 'nhỏ' gắn **thấp hơn bình thường**, vệt mờ tròn lớn với chỗ lồi nhỏ phía trước, đôi khi gần như **trong suốt**. Khi xe không bị che kỹ, thường thấy **gương lồi ra bên phải**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Smallcam_NA_.png", "maps": "https://maps.app.goo.gl/Nwiwy3fjNi2xBJX97" }]
+  },
+  {
+   "id": "CA-017", "src": ["Xmvk"], "section": "vùng", "topic": "biển số xe",
+   "title": "Biển số riêng từng tỉnh, có tỉnh bỏ biển trước",
+   "text": "Mỗi tỉnh có **mẫu biển số riêng**, vài kiểu nhận ra được từ xa dù bị mờ. Nhiều tỉnh **không bắt buộc biển số trước**, giúp thu hẹp giữa các tỉnh. !!New Brunswick bỏ yêu cầu biển trước từ 2019 nhưng ảnh cũ vẫn còn; xe thương mại ở Newfoundland và Labrador vẫn phải gắn biển trước!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_license_plates_updated.png.png", "maps": "/images/canada/ca_license_plates_updated.png.png" }]
+  },
+  {
+   "id": "CA-018", "src": ["hHgh"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Pháp chiếm đa số ở Québec",
+   "text": "Tiếng Pháp là ngôn ngữ đa số ở tỉnh Québec và một phần New Brunswick. !!Ở cấp liên bang, tiếng Pháp có vị thế ngang tiếng Anh nên vẫn có biển song ngữ nơi khác; cũng được nói ở vài cộng đồng tại Nova Scotia, Ontario và Manitoba!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 4, "confusable": [],
+   "region": "tỉnh Québec và phần bắc/đông New Brunswick", "region_lat": 50.0, "region_lng": -70.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/French_In_Canada_4.png", "maps": "https://goo.gl/maps/k7JrK13cZ7EuzcD58" }]
+  },
+  {
+   "id": "CA-019", "src": ["iAnh"], "section": "vùng", "topic": "biển báo",
+   "title": "Mỗi tỉnh một kiểu biển hiệu quốc lộ",
+   "text": "Mỗi tỉnh có **biển hiệu xa lộ** thiết kế riêng. Biển **xa lộ xuyên Canada màu xanh lá** thì giống nhau ở cả 10 tỉnh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Highway_shield_map_of_Canada_2.png", "maps": "/images/canada/Highway_shield_map_of_Canada_2.png" }]
+  },
+  {
+   "id": "CA-020", "src": ["a1P6"], "section": "vùng", "topic": "địa danh",
+   "title": "Mốc km riêng từng tỉnh, Ontario có ô vuông",
+   "text": "Mỗi tỉnh có kiểu **mốc cây số** hơi khác nhau. Ontario có **ô vuông trắng** ở đáy mốc, chỉ tỉnh này mới có.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canadian_KM_markers_map_w_numbers2.png", "maps": "/images/canada/Canadian_KM_markers_map_w_numbers2.png" }]
+  },
+  {
+   "id": "CA-021", "src": ["wU9H"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển tốc độ khác nhau theo tỉnh",
+   "text": "Vài tỉnh có biển tốc độ kiểu riêng: Ontario có dải **đen ở đáy** ghi 'km/h' hoặc 'begins' chữ trắng; British Columbia cũng ghi 'km/h' nhưng **không có dải đen**; Québec đôi khi ghi bằng **tiếng Pháp**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Speed_limit_map_Canada4_darkmode.webp", "maps": "/images/canada/Speed_limit_map_Canada4.png" }]
+  },
+  {
+   "id": "CA-022", "src": ["GAxI"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Cột tiêu đen trắng hình trụ ở Alberta",
+   "text": "Alberta có cột tiêu **đen trắng hình trụ**, hai vòng đen quanh thân, rất hay gặp ở giao lộ — một trong những cột tiêu hữu ích nhất Canada vì xuất hiện nhiều. !!Đôi khi dải giữa hai vòng đen là màu vàng thay vì trắng; hiếm hơn có dải xanh dương quanh Calgary hoặc xanh lá quanh Edmonton!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 4, "confusable": [],
+   "region": "tỉnh Alberta", "region_lat": 53.5, "region_lng": -114.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Alberta_bollard.png", "maps": "https://goo.gl/maps/zJvQD5NkWEGNeSNM7" }]
+  },
+  {
+   "id": "CA-023", "src": ["GjWG"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Cột tiêu đen xám, sọc cam ở Manitoba",
+   "text": "Manitoba dùng cột tiêu sơn **đen và xám**, thường có **sọc cam** ngay dưới phần xám. Cột tiêu gỗ hình chữ nhật kiểu này thường ở phía bắc tỉnh hơn. !!Cột tiêu chỉ có phần đỉnh đen cũng gặp ở cả Manitoba và Saskatchewan!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Manitoba", "region_lat": 54.0, "region_lng": -97.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map16.png", "maps": "https://goo.gl/maps/qauAQr8ukvtSu4nd6" }]
+  },
+  {
+   "id": "CA-024", "src": ["8sEO"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Cột tiêu đen trắng mảnh, cong ở BC",
+   "text": "British Columbia có cột tiêu đen trắng **mảnh và hơi cong**, nhiều nhất ở đảo Vancouver nhưng gặp khắp tỉnh. !!Trông hơi giống cột tiêu Alberta, nhưng thân mảnh hơn và hai vòng đen cách xa nhau hơn!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh British Columbia", "region_lat": 53.0, "region_lng": -122.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map18.png", "maps": "https://goo.gl/maps/UXzamM3W2mQLwHpR8" }]
+  },
+  {
+   "id": "CA-025", "src": ["X21k"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Cột tiêu trắng gắn trên hộ lan ở Québec",
+   "text": "Québec có cột tiêu riêng, luôn **gắn trên hộ lan**: cột trắng mảnh, đầu có **phản quang đỏ hoặc xanh lá**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 52.0, "region_lng": -72.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Quebec_bollard_v2.png", "maps": "https://goo.gl/maps/WJUefvuZq9Qip71K7" }]
+  },
+  {
+   "id": "CA-026", "src": ["dCuR"], "section": "vùng", "topic": "khác",
+   "title": "Mốc vòi cứu hỏa vàng trên cột biển ở Québec",
+   "text": "Hay gặp **mốc vòi cứu hỏa màu vàng** gắn trên đỉnh cột biển báo ở Québec. Ở Thành phố Québec mốc thường có thêm **hình chữ nhật xanh dương**; ở Trois-Rivières mốc nhỏ hơn hẳn. !!Đôi khi mốc có màu khác; thị trấn Edmundston ở New Brunswick cũng dùng kiểu mốc này!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 50.0, "region_lng": -71.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Quebec_Hydrant_markers.png", "maps": "https://maps.app.goo.gl/xrUWsm7QdwAUxQvf6" }]
+  },
+  {
+   "id": "CA-027", "src": ["7Oi3"], "section": "vùng", "topic": "khác",
+   "title": "Mốc chữ nhật ven đường ở Québec",
+   "text": "Có thể thấy **mốc hình chữ nhật** ven đường ở Québec, màu sắc thay đổi tuỳ nơi. !!Cũng hiếm khi gặp trên cao tốc chia làn đô thị ở New Brunswick!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 51.0, "region_lng": -70.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Untitled_design_1.png", "maps": "https://goo.gl/maps/MP44kxVf6Cte55up9" }]
+  },
+  {
+   "id": "CA-028", "src": ["s9c4"], "section": "vùng", "topic": "khác",
+   "title": "Mốc hình thoi ven đường ở Ontario",
+   "text": "Có thể thấy **mốc hình thoi** ven đường ở Ontario, màu sắc thay đổi tuỳ nơi.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Ontario", "region_lat": 48.0, "region_lng": -84.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Untitled_2200_1080_px_1.png", "maps": "https://goo.gl/maps/jT4pyYSJozL57a2M9" }]
+  },
+  {
+   "id": "CA-029", "src": ["BSBp"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Cột tiêu vòng dày ở Lãnh thổ Tây Bắc",
+   "text": "Lãnh thổ Tây Bắc có cột tiêu đen trắng hình trụ với hai vòng đen **dày**. !!Trông khá giống cột tiêu Alberta, nhưng vòng đen của Alberta mảnh hơn!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "Lãnh thổ Tây Bắc", "region_lat": 64.0, "region_lng": -119.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/NWT_bollard.png", "maps": "https://goo.gl/maps/5y7fz48BkHzvjfSo9" }]
+  },
+  {
+   "id": "CA-030", "src": ["pK0p"], "section": "vùng", "topic": "cột điện",
+   "title": "Biến áp quay mặt ra đường ở BC",
+   "text": "Máy biến áp trên cột **quay mặt ra phía đường** ở British Columbia (giống New Brunswick); ở các tỉnh khác nó thường **song song với dây điện**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh British Columbia", "region_lat": 54.0, "region_lng": -125.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_transformers.png", "maps": "https://www.google.com/maps/@46.5538938,-66.1368733,3a,15y,54.62h,104.68t/data=!3m6!1e1!3m4!1sqdk7xkxwyOexmNqYALSGMA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "CA-031", "src": ["pK0p"], "section": "vùng", "topic": "cột điện",
+   "title": "Biến áp quay mặt ra đường ở New Brunswick",
+   "text": "Máy biến áp trên cột **quay mặt ra phía đường** ở New Brunswick (giống British Columbia); ở các tỉnh khác nó thường **song song với dây điện**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh New Brunswick", "region_lat": 46.5, "region_lng": -66.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_transformers.png", "maps": "https://www.google.com/maps/@46.5538938,-66.1368733,3a,15y,54.62h,104.68t/data=!3m6!1e1!3m4!1sqdk7xkxwyOexmNqYALSGMA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "CA-032", "src": ["W97X"], "section": "vùng", "topic": "cột điện",
+   "title": "Biến áp nghiêng 45 độ ở PEI",
+   "text": "Máy biến áp trên cột lắp nghiêng **45 độ** so với hướng đường ở Đảo Hoàng tử Edward (PEI) và Nova Scotia. Ở PEI thường có thêm **số màu đỏ** ghi bên hông.",
+   "scope": "cũng gặp ở tỉnh Nova Scotia", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "Đảo Hoàng tử Edward", "region_lat": 46.4, "region_lng": -63.2,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/45_angle_transformers.png", "maps": "https://maps.app.goo.gl/TmdZVGRQZvndf3gC8" }]
+  },
+  {
+   "id": "CA-033", "src": ["by9f"], "section": "vùng", "topic": "cột điện",
+   "title": "Sứ quay ngang đường ở Québec",
+   "text": "Sứ cách điện quay **vuông góc hoặc ngược hướng đường** chủ yếu gặp ở Québec, Nova Scotia và Đảo Hoàng tử Edward; các tỉnh khác thường có sứ quay **cùng hướng đường**. !!Đáng tin nhất khi cột không nằm ở giao lộ hay lối vào nhà!!.",
+   "scope": "cũng gặp ở Nova Scotia và Đảo Hoàng tử Edward", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 52.0, "region_lng": -70.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Perpendicular_Insulators.png", "maps": "https://maps.app.goo.gl/rWvpD9mtxFp4VE9f7" }]
+  },
+  {
+   "id": "CA-034", "src": ["z3w1"], "section": "vùng", "topic": "cột điện",
+   "title": "Đầu cột 2 sứ hông, 1 sứ đỉnh ở Ontario",
+   "text": "Kiểu đầu cột với **hai sứ gắn hai bên** và **một sứ trên đỉnh**, sứ hông gắn bằng khớp nối đặc trưng, phổ biến nhất ở Ontario; đôi khi thấy xếp chồng nhiều tầng. !!Cũng có thể gặp hiếm hơn ở British Columbia, Nova Scotia hoặc tỉnh khác!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Ontario", "region_lat": 48.0, "region_lng": -84.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map20.png", "maps": "https://goo.gl/maps/gwX7jhgyotL11Qcc6" }]
+  },
+  {
+   "id": "CA-035", "src": ["wU0C"], "section": "vùng", "topic": "cột điện",
+   "title": "Đầu cột Québec, sứ chếch lên",
+   "text": "Vài cột điện ở Québec có đầu cột đặc trưng, thanh gắn sứ **hơi chếch lên trên**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 51.0, "region_lng": -71.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Quebec_poletop.png", "maps": "https://goo.gl/maps/28ssaXrNpLopwPZ27" }]
+  },
+  {
+   "id": "CA-036", "src": ["L8XW"], "section": "vùng", "topic": "cột điện",
+   "title": "Sứ đầu cột xen kẽ trái phải ở Saskatchewan",
+   "text": "Đầu cột ở Saskatchewan có sứ **xen kẽ**: cột này một sứ trái - hai sứ phải, cột kế tiếp lại hai sứ trái - một sứ phải. !!Hiếm khi cũng gặp ở Manitoba!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Saskatchewan", "region_lat": 54.0, "region_lng": -106.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Infrastructure_-_SK_Alternating_Pole_Tops.png", "maps": "https://goo.gl/maps/kKqRt212wfWJZ8uq8" }]
+  },
+  {
+   "id": "CA-037", "src": ["UjZq"], "section": "vùng", "topic": "cột điện",
+   "title": "Cột hai sứ treo lủng lẳng ở Manitoba",
+   "text": "Cột có **hai sứ treo lủng lẳng** khá phổ biến ở Manitoba.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Manitoba", "region_lat": 54.5, "region_lng": -98.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Manitoba_pole.png", "maps": "https://maps.app.goo.gl/4VF3Q4RFRqDt6Guw7" }]
+  },
+  {
+   "id": "CA-038", "src": ["vONr"], "section": "vùng", "topic": "cột điện",
+   "title": "Nhãn đen vàng, chữ 'Q' ở Québec",
+   "text": "Cột điện Québec đôi khi có nhãn dọc **đen và vàng**, với chữ **'Q'** nhỏ trong phần đen.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 50.0, "region_lng": -70.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Quebec_yellow_sticker.png", "maps": "https://goo.gl/maps/XYicDcsdNxVkjxKA8" }]
+  },
+  {
+   "id": "CA-039", "src": ["l2KH"], "section": "vùng", "topic": "cột điện",
+   "title": "Nhãn trắng nhỏ trên cột ở PEI",
+   "text": "Cột điện ở Đảo Hoàng tử Edward thường có **nhãn dán trắng nhỏ**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Đảo Hoàng tử Edward", "region_lat": 46.4, "region_lng": -63.2,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/PEI_Sticker_Hint.png", "maps": "https://maps.app.goo.gl/eqv7caavB9Kw7MCEA" }]
+  },
+  {
+   "id": "CA-040", "src": ["iRPW"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển ngã ba Québec không có ca-rô",
+   "text": "Biển báo ngã ba chữ T ở Québec **không có hoạ tiết ca-rô** như phần còn lại của Canada.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 51.5, "region_lng": -71.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Checkerboard_T_Junction_Signs_QC_Guide_Map.png", "maps": "https://goo.gl/maps/fMdGxBdA4jgPydsVA" }]
+  },
+  {
+   "id": "CA-041", "src": ["yepj"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển ngã ba Newfoundland viền vàng",
+   "text": "Biển báo ngã ba chữ T ở Newfoundland có thêm **viền vàng hình chữ nhật** bao quanh hình thoi.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Newfoundland và Labrador", "region_lat": 48.9, "region_lng": -56.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Checkerboard_T_Junction_Signs_NL_Guide_Map.png", "maps": "https://goo.gl/maps/YxHcTXed3XxBdyLY8" }]
+  },
+  {
+   "id": "CA-042", "src": ["J4W5"], "section": "vùng", "topic": "biển báo",
+   "title": "Mặt sau biển báo xanh lá ở BC",
+   "text": "Biển báo ở British Columbia đôi khi có **mặt sau màu xanh lá**. !!Cũng khá thường gặp ở Đảo Hoàng tử Edward!!.",
+   "scope": "cũng gặp ở Đảo Hoàng tử Edward", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh British Columbia", "region_lat": 53.5, "region_lng": -123.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Green-backed_signs_map.png", "maps": "https://goo.gl/maps/iAUqjp5JyxD2CHDk8" }]
+  },
+  {
+   "id": "CA-043", "src": ["DPnH"], "section": "vùng", "topic": "biển báo",
+   "title": "Cột biển treo kiểu riêng ở BC",
+   "text": "Biển báo ở British Columbia đôi khi treo xuống từ một kiểu **cột biển báo riêng biệt**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh British Columbia", "region_lat": 53.5, "region_lng": -123.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/BC_hanging_signs.png", "maps": "https://goo.gl/maps/JcPUmhxXQGv4Sbp28" }]
+  },
+  {
+   "id": "CA-044", "src": ["Xhjx"], "section": "vùng", "topic": "biển báo",
+   "title": "Nhãn sọc xanh trắng trên cột biển ở Manitoba",
+   "text": "Đôi khi thấy **nhãn sọc xanh lá và trắng** trên cột biển báo ở Manitoba.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Manitoba", "region_lat": 54.5, "region_lng": -98.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map13.png", "maps": "https://goo.gl/maps/qUuBdriqRdTfbVjSA" }]
+  },
+  {
+   "id": "CA-045", "src": ["JWTI"], "section": "vùng", "topic": "biển báo",
+   "title": "Tam giác trắng trên cột biển ở Saskatchewan",
+   "text": "Cột biển báo ở Saskatchewan có thể có các **hình tam giác trắng**, số lượng thay đổi tuỳ nơi.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Saskatchewan", "region_lat": 53.5, "region_lng": -106.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Sask_Spikes.png", "maps": "https://goo.gl/maps/5izjD5ximWD3M6An8" }]
+  },
+  {
+   "id": "CA-046", "src": ["bfXS"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển dừng ghi 'Arrêt' chỉ ở Québec",
+   "text": "Biển dừng ghi chữ **'Arrêt'** (tiếng Pháp) chỉ có ở Québec.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 50.5, "region_lng": -71.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map16__281_29.png", "maps": "https://goo.gl/maps/Ynppiw6iadzeuBiJ6" }]
+  },
+  {
+   "id": "CA-047", "src": ["C7EA"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển dừng song ngữ 'Stop'/'Arrêt' ở New Brunswick",
+   "text": "Biển dừng ghi cả **'Stop' và 'Arrêt'** phổ biến nhất ở New Brunswick. !!Hiếm khi cũng gặp ở tỉnh khác!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 4, "confusable": [],
+   "region": "tỉnh New Brunswick", "region_lat": 46.5, "region_lng": -66.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map1.png", "maps": "https://goo.gl/maps/toJLK5QQc3pxxbneA" }]
+  },
+  {
+   "id": "CA-048", "src": ["Qvdu"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển tên đường song ngữ ở New Brunswick",
+   "text": "Giống biển dừng, biển tên đường ở New Brunswick cũng **song ngữ**. Khác biển dừng, biển tên đường song ngữ còn gặp ở vài khu thiểu số nói tiếng Pháp khác của Canada.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh New Brunswick", "region_lat": 46.7, "region_lng": -65.8,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Bilingual Street Signs.png", "maps": "https://maps.app.goo.gl/Ps7SWk3NFaRFNHPL9" }]
+  },
+  {
+   "id": "CA-049", "src": ["f2ba"], "section": "vùng", "topic": "địa danh",
+   "title": "Đường nông thôn Alberta đánh số theo lưới",
+   "text": "Đường nông thôn Alberta đánh số theo lưới toạ độ: 'Township Road' chạy đông-tây, số tăng dần **về phía bắc**; 'Range Road' chạy bắc-nam, số tăng dần **về phía tây** (lặp lại vài lần). Nhờ vậy có thể suy ra vị trí khá chính xác chỉ từ một biển đường. !!Cách đặt tên tương tự hiếm khi cũng gặp ở Saskatchewan!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "tỉnh Alberta", "region_lat": 53.0, "region_lng": -113.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Alberta_road_system.png", "maps": "https://goo.gl/maps/AwFsWzEEYAu5jPYy9" }]
+  },
+  {
+   "id": "CA-050", "src": ["mVCj"], "section": "vùng", "topic": "địa danh",
+   "title": "Đường nông thôn Manitoba đánh số theo hướng",
+   "text": "Đường nông thôn Manitoba xếp theo lưới, gọi tên bằng **số và hướng**: đường tận cùng **N** chạy đông-tây, số tăng mỗi dặm về phía bắc kể từ biên giới Mỹ; đường tận cùng **E/W** chạy bắc-nam, tính từ kinh tuyến gốc ngay phía tây Winnipeg.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "tỉnh Manitoba", "region_lat": 51.5, "region_lng": -99.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/manitoba_roads.png", "maps": "https://maps.app.goo.gl/WYRsCgBkUQFGKe2p7" }]
+  },
+  {
+   "id": "CA-051", "src": ["DXYT"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Rào chắn bê tông thay hộ lan ở BC",
+   "text": "British Columbia chủ yếu dùng **rào chắn bê tông** thay vì hộ lan kim loại thông thường.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh British Columbia", "region_lat": 52.0, "region_lng": -122.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map9.png", "maps": "https://goo.gl/maps/DVWWpgiFjy5ojb3R9" }]
+  },
+  {
+   "id": "CA-052", "src": ["OoKB"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan cọc nhỏ, 3-4 dây thép ở Alberta",
+   "text": "Loại hộ lan với **cọc nhỏ** nối bằng **ba hoặc bốn dây thép**, hiếm khi gặp trên quốc lộ lớn ở Alberta.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Alberta", "region_lat": 52.5, "region_lng": -114.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_albertaguardrail.png", "maps": "https://goo.gl/maps/tc6Q52VojroozNdY8" }]
+  },
+  {
+   "id": "CA-053", "src": ["xFTb"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan cọc gỗ tròn, 3 dây thép ở Ontario",
+   "text": "Ontario hay dùng hộ lan với **cọc gỗ hình trụ**, giữ chặt bởi đúng **ba dây thép**. Vài cọc có thêm dải phản quang trắng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Ontario", "region_lat": 46.0, "region_lng": -80.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map19.png", "maps": "https://goo.gl/maps/MGSgdtWdcdATx8xJA" }]
+  },
+  {
+   "id": "CA-054", "src": ["gj69"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Cọc gỗ đầu hình chóp ở Newfoundland",
+   "text": "Ở Newfoundland và Labrador, phần lớn cọc gỗ trên hộ lan có **đầu hình chóp**. Thỉnh thoảng kiểu đầu này cũng thấy trên cọc đứng riêng lẻ hoặc cột biển báo.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Newfoundland và Labrador", "region_lat": 51.0, "region_lng": -58.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Newfounland_and_Labrador_pyramids.png", "maps": "https://goo.gl/maps/KbeMZZHAHQSSjs5g8" }]
+  },
+  {
+   "id": "CA-055", "src": ["D1Vh"], "section": "vùng", "topic": "khác",
+   "title": "Mốc hình thoi cạnh vòi cứu hỏa ở Newfoundland",
+   "text": "Vòi cứu hỏa ở Newfoundland thường có thêm **mốc hình thoi** đặt bên cạnh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Newfoundland và Labrador", "region_lat": 48.9, "region_lng": -56.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/NL-fire-hydrant-marker.png", "maps": "https://goo.gl/maps/aSzXPx7w6H56WXbS6" }]
+  },
+  {
+   "id": "CA-056", "src": ["Izqw"], "section": "vùng", "topic": "khác",
+   "title": "Hộp gỗ đỡ biển báo ở Newfoundland",
+   "text": "Có thể thấy **hộp gỗ** dùng để đỡ biển báo ở Newfoundland và Labrador.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Newfoundland và Labrador", "region_lat": 49.0, "region_lng": -57.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Newfounland_and_Labrador_boxes.png", "maps": "https://goo.gl/maps/Zf7ZoRko5o4K8bfe9" }]
+  },
+  {
+   "id": "CA-057", "src": ["KwMJ"], "section": "vùng", "topic": "vạch kẻ đường",
+   "title": "Vạch đôi vàng phổ biến nhất ở Nova Scotia",
+   "text": "Trong miền Đông Canada, **vạch đôi vàng** phổ biến nhất ở Nova Scotia, sau đó tới Québec và Đảo Hoàng tử Edward. Ontario thường dùng vạch đơn hơn, dù thỉnh thoảng vẫn có vạch đôi.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Nova Scotia", "region_lat": 45.0, "region_lng": -63.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/canada_double_road_lines.png", "maps": "https://maps.app.goo.gl/V9xVQ24xsnu3adYM8" }]
+  },
+  {
+   "id": "CA-058", "src": ["3TFG"], "section": "vùng", "topic": "vạch kẻ đường",
+   "title": "Vạch trắng đứt xen vạch vàng ở Saskatchewan",
+   "text": "Đôi khi thấy **vạch trắng đứt đoạn xen giữa hai vạch vàng** giữa đường ở Saskatchewan.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Saskatchewan", "region_lat": 52.0, "region_lng": -106.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/SK-RoadLines_Guide_map.png", "maps": "https://maps.app.goo.gl/RtPNG9nr3VhsS9D99" }]
+  },
+  {
+   "id": "CA-059", "src": ["kxon"], "section": "vùng", "topic": "vạch kẻ đường",
+   "title": "Dải rung giữa đường ở Alberta, BC",
+   "text": "Dải rung mép đường đặt **ngay giữa đường** (thường đè lên vạch kẻ) phổ biến nhất ở Alberta và British Columbia.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Alberta và British Columbia", "region_lat": 54.0, "region_lng": -118.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Alberta_Strip.png", "maps": "https://maps.app.goo.gl/M5FprVTAN4bM2omZA" }]
+  },
+  {
+   "id": "CA-060", "src": ["stpJ"], "section": "vùng", "topic": "khác",
+   "title": "Chóp nón giao thông cam-đen ở Ontario",
+   "text": "Ontario dùng chóp nón giao thông sọc **cam và đen**, khác màu với chóp nón ở Québec.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Ontario", "region_lat": 47.0, "region_lng": -82.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/traffic-cones2_extra_whitespace.png", "maps": "/images/canada/traffic-cones2_extra_whitespace.png" }]
+  },
+  {
+   "id": "CA-061", "src": ["stpJ"], "section": "vùng", "topic": "khác",
+   "title": "Chóp nón giao thông cam-trắng ở Québec",
+   "text": "Québec dùng chóp nón giao thông sọc **cam và trắng**, khác màu với chóp nón cam-đen ở Ontario.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 51.0, "region_lng": -71.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/traffic-cones2_extra_whitespace.png", "maps": "/images/canada/traffic-cones2_extra_whitespace.png" }]
+  },
+  {
+   "id": "CA-062", "src": ["tfjm"], "section": "vùng", "topic": "khác",
+   "title": "Biển mũi tên cua đỏ trắng chỉ ở Québec",
+   "text": "Québec là tỉnh duy nhất dùng **biển mũi tên chỉ khúc cua màu đỏ và trắng**. !!Phần còn lại của Canada dùng kiểu vàng đen quen thuộc!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 4, "confusable": [],
+   "region": "tỉnh Québec", "region_lat": 49.0, "region_lng": -70.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/PEI11.png", "maps": "https://goo.gl/maps/MxZmCewskFQKkA9J7" }]
+  },
+  {
+   "id": "CA-063", "src": ["Qpy3"], "section": "vùng", "topic": "cột điện",
+   "title": "Đèn cột hình chữ nhật ở New Brunswick",
+   "text": "New Brunswick và Nova Scotia hay dùng đèn cột đầu **hình chữ nhật**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh New Brunswick và Nova Scotia", "region_lat": 45.7, "region_lng": -64.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/New_Brunswick_Square_lamps.png", "maps": "https://maps.app.goo.gl/bXwQS4PY96mH1EKt7" }]
+  },
+  {
+   "id": "CA-064", "src": ["JHUC"], "section": "vùng", "topic": "cột điện",
+   "title": "Cánh tay đèn cong, ngắn ở Nova Scotia",
+   "text": "Cánh tay giữ đèn trên cột điện ở Nova Scotia thường **cong và ngắn hơn hẳn** phần còn lại Canada. !!Cánh tay đèn ngắn đôi khi cũng gặp ở nơi khác!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Nova Scotia", "region_lat": 45.2, "region_lng": -63.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/nova_scotia_lamp.png", "maps": "https://maps.app.goo.gl/eRpDGTg1v3fnrSsb9" }]
+  },
+  {
+   "id": "CA-065", "src": ["ATJW"], "section": "vùng", "topic": "khác",
+   "title": "Thùng gỗ bát giác trước nhà ở Newfoundland",
+   "text": "Có thể thấy **thùng làm từ ván gỗ**, thường hình **bát giác**, đặt ở lối vào nhà tại Newfoundland. !!Cũng đôi khi gặp ở tỉnh khác, như New Brunswick!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Newfoundland và Labrador", "region_lat": 48.5, "region_lng": -55.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Newfoundland-bins.png", "maps": "https://goo.gl/maps/xny42EauXnttnYY16" }]
+  },
+  {
+   "id": "CA-066", "src": ["nQn9"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Miền Tây nhiều núi cao",
+   "text": "Miền Tây Canada rất **nhiều núi**. Núi cao nhất nằm ở British Columbia, tây Alberta và một phần Yukon. !!Ngoài các vùng này, núi lớn gần như không có ở Canada!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "region": "British Columbia, tây Alberta và Yukon", "region_lat": 57.0, "region_lng": -125.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_mountains2.png", "maps": "https://goo.gl/maps/rPYM4LWUyfyAM5HK8" }]
+  },
+  {
+   "id": "CA-067", "src": ["8xOs"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Yukon: cảnh cực bắc, cây thưa dần",
+   "text": "Yukon có cảnh quan **cực bắc, chủ yếu đồi**, đôi khi có núi lớn ở xa. Cây lá kim mọc dọc đường, càng lên bắc cây càng **thưa và thấp**. Camera thế hệ 2 cũ khá phổ biến ở vùng này.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "lãnh thổ Yukon", "region_lat": 63.0, "region_lng": -135.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Yukon_landscape.png", "maps": "https://goo.gl/maps/gpKVLHs3Y1fFmJ5b7" }]
+  },
+  {
+   "id": "CA-068", "src": ["Rqw0"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Nội địa nam BC: đồi khô quanh Kamloops",
+   "text": "Vùng nội địa phía nam British Columbia, quanh **Kamloops và Kelowna**, có cảnh quan riêng: đồi, khô hơn phần còn lại của BC, đồng cỏ nâu trải rộng và rừng thông trên sườn đồi.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "quanh Kamloops và Kelowna, British Columbia", "region_lat": 50.2, "region_lng": -119.8,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/BC_interior.png", "maps": "https://goo.gl/maps/NRceyf33sq1Xb8iV6" }]
+  },
+  {
+   "id": "CA-069", "src": ["B83g"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đại Bình Nguyên bằng phẳng, khô dần về nam",
+   "text": "**Đại Bình Nguyên** chủ yếu bằng phẳng, hơi gợn đồi, nhiều nông nghiệp, ít cây, dân cư rất thưa. Càng đi về phía nam-tây nam càng khô, khô nhất là gần biên giới bang Montana (Mỹ).",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["US"],
+   "region": "Đại Bình Nguyên (Alberta, Saskatchewan, Manitoba)", "region_lat": 51.0, "region_lng": -108.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_great_plains.png", "maps": "https://goo.gl/maps/hnbzoiDyCZp88BPq9" }]
+  },
+  {
+   "id": "CA-070", "src": ["c5Ap"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cải dầu vàng ở thảo nguyên trung-nam",
+   "text": "Cây **cải dầu (canola)** trồng ở vùng thảo nguyên trung-nam, gần như không thấy nơi khác ở Canada; nhìn giống cánh đồng **hoa vàng rực**. !!Cải dầu cũng rất phổ biến ở bang North Dakota, Mỹ!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": ["US"],
+   "region": "thảo nguyên trung-nam (Alberta, Saskatchewan, Manitoba)", "region_lat": 51.5, "region_lng": -105.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_canola.png", "maps": "https://goo.gl/maps/3jGW9ygtXqFBPD2c8" }]
+  },
+  {
+   "id": "CA-071", "src": ["ZXpA"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Rouyn-Noranda: lưới bắc-nam, bạch dương",
+   "text": "Khu vực quanh Rouyn-Noranda, tây bắc Québec, có **lưới đường theo hướng bắc-nam**, địa hình hơi đồi, ruộng nông nghiệp xen giữa rừng nhiều cây thấp và **bạch dương thân mảnh**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "quanh Rouyn-Noranda, tây bắc Québec", "region_lat": 48.24, "region_lng": -79.02,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Quebec_North.png", "maps": "https://maps.app.goo.gl/BgXcKNipu1sBpN8SA" }]
+  },
+  {
+   "id": "CA-072", "src": ["6BuB"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Nam Saskatchewan: thung lũng sông, đồi cằn",
+   "text": "Nam Saskatchewan có nhiều **thung lũng sông**, nên địa hình **đồi cằn cỗi** hơn hẳn phần còn lại của Đại Bình Nguyên vốn rất bằng phẳng. !!Địa hình đồi này lan một phần sang nam Alberta và Manitoba!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "nam tỉnh Saskatchewan", "region_lat": 49.5, "region_lng": -105.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Saskatchewan_hills.png", "maps": "https://goo.gl/maps/LiZyQHKFuSxCpPa77" }]
+  },
+  {
+   "id": "CA-073", "src": ["lWyG"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Dương lá rung, thân trắng như bạch dương",
+   "text": "**Cây dương lá rung (aspen)** phổ biến trong rừng ở Manitoba, Saskatchewan và Alberta, nhận ra qua thân **trắng giống bạch dương**. Lá thường xanh, nhưng vào ảnh mùa thu chuyển **vàng rực đặc trưng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Manitoba, Saskatchewan và Alberta", "region_lat": 53.0, "region_lng": -104.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Aspens.png", "maps": "https://goo.gl/maps/DZKGrsXf7oPhSXif6" }]
+  },
+  {
+   "id": "CA-074", "src": ["lFnl"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đá lộ thiên vùng Khiên Canada",
+   "text": "**Khiên Canada** trải dài qua phần phía đông đất nước; trong vùng này thường thấy **đá lộ ra trên mặt đất** ngay bên đường.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng Khiên Canada (phía đông)", "region_lat": 50.0, "region_lng": -80.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map32.png", "maps": "https://goo.gl/maps/kCnFbrXrTvnk9rhW8" }]
+  },
+  {
+   "id": "CA-075", "src": ["W3WH"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Hành lang Québec City - Windsor đông dân",
+   "text": "**Hành lang Québec City - Windsor** là vùng đông dân nhất Canada, chủ yếu bằng phẳng và xanh, đan xen nông nghiệp với rừng rải rác. !!Vùng này trông khá giống khu vực Ngũ Đại Hồ bên phía Mỹ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": ["US"],
+   "region": "hành lang Québec City - Windsor", "region_lat": 44.5, "region_lng": -78.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Quebec_City-Windsor_corridor_v2.png", "maps": "https://goo.gl/maps/rDcYL9ph57Pf3Z8g8" }]
+  },
+  {
+   "id": "CA-076", "src": ["Npc7"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đất đỏ, ruộng khoai tây ở PEI",
+   "text": "Đất ở Đảo Hoàng tử Edward có **màu đỏ đặc trưng**; trồng khoai tây cũng rất phổ biến ở đây. !!Đất kiểu này đôi khi cũng gặp ở vài nơi tại New Brunswick và Nova Scotia!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Đảo Hoàng tử Edward", "region_lat": 46.4, "region_lng": -63.2,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/PEI_Hint.png", "maps": "https://maps.app.goo.gl/cRPJwgS7fLc4af636" }]
+  },
+  {
+   "id": "CA-077", "src": ["L5qh"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Linh sam Balsam ở Newfoundland",
+   "text": "**Linh sam Balsam** là loài cây rất phổ biến ở Newfoundland, dáng giống cây thông Noel. !!Cũng mọc ở nơi khác thuộc miền Đông Canada và Mỹ!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": ["US"],
+   "region": "tỉnh Newfoundland và Labrador", "region_lat": 48.5, "region_lng": -56.5,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Newfoundland_trees.png", "maps": "https://goo.gl/maps/oudCph4n3bNhGott5" }]
+  },
+  {
+   "id": "CA-078", "src": ["wJ1d"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại 3 chữ số",
+   "text": "Số điện thoại Canada bắt đầu bằng **mã vùng 3 chữ số**, dùng chung cho cả cố định và di động. !!Số viết dạng XXX XXX XXXX; khá phổ biến khi chỉ ghi 7 số cuối, bỏ mã vùng!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_area_codes2.png", "maps": "/images/canada/Canada_area_codes2.png" }]
+  },
+  {
+   "id": "CA-079", "src": ["NqxH"], "section": "vùng", "topic": "địa danh",
+   "title": "Cờ tỉnh, đặc biệt cờ Québec rất phổ biến",
+   "text": "**Cờ tỉnh** khá hay xuất hiện. Lá cờ hoa huệ (Fleurdelisé) của Québec đặc biệt phổ biến.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_flags2.png", "maps": "/images/canada/ca_flags2.png" }]
+  },
+  {
+   "id": "CA-080", "src": ["eMcz"], "section": "vùng", "topic": "địa danh",
+   "title": "Vùng văn hoá Acadia, cờ sao vàng",
+   "text": "**Acadia** là vùng văn hoá nói tiếng Pháp ở miền Duyên hải, không có ranh giới rõ ràng, chủ yếu gồm phía bắc và đông New Brunswick, cùng vài cộng đồng ở Nova Scotia và Đảo Hoàng tử Edward. Cờ Acadia là cờ tam tài kiểu Pháp với **ngôi sao vàng** trên dải xanh dương, có thể thấy treo hoặc sơn trên cột điện.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng Acadia (bắc và đông New Brunswick)", "region_lat": 47.3, "region_lng": -65.0,
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Acadian-flag-2.png", "maps": "https://goo.gl/maps/q49B5D3ugAdEW2Ke6" }]
+  },
+  {
+   "id": "CA-081", "src": ["3vxs"], "section": "điểm nổi bật", "topic": "cột tiêu",
+   "title": "Cột tiêu vàng dẹt trên cao tốc New Brunswick",
+   "text": "Cột tiêu **dẹt màu vàng** xuất hiện trên xa lộ Xuyên Canada đoạn qua New Brunswick.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_nbtchwybollard.png", "maps": "https://goo.gl/maps/GeEmTGxJMywsjnm87" }]
+  },
+  {
+   "id": "CA-082", "src": ["hVpY"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Đường Dempster: đất nâu sẫm, lãnh nguyên",
+   "text": "**Đường Dempster** (số hiệu 5 và 8) nối xa lộ Klondike ở Yukon với thị trấn hẻo lánh Inuvik ở Lãnh thổ Tây Bắc. Rất dễ nhận: đường đất chưa trải nhựa, camera thế hệ 2, **đất màu nâu sẫm**, cảnh lãnh nguyên cây thấp. Đa phần đồi núi, riêng đoạn Fort McPherson - Inuvik bằng phẳng; càng gần Inuvik trời càng nhiều mây.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Dempster_Highway.png", "maps": "https://goo.gl/maps/WBFNUhxUP2gw1XwW6" }]
+  },
+  {
+   "id": "CA-083", "src": ["0G0L"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Đường Top of the World: cao trên núi, âm u",
+   "text": "Đường **Top of the World**, phía tây thị trấn Dawson City (Yukon), có ảnh camera thế hệ 2 trời âm u, nằm chủ yếu trên cao giữa núi, khá dễ nhận ra.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map21.png", "maps": "https://goo.gl/maps/sLDdoVfzeAY8pu1Z9" }]
+  },
+  {
+   "id": "CA-084", "src": ["7vrj"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Nhóm xe máy đi trước xe Google ở Yukon",
+   "text": "Có thể thấy một **nhóm người đi xe máy** ngay trước xe Google trên đoạn Xa lộ 1 gần Beaver Creek, Yukon.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map31.png", "maps": "https://goo.gl/maps/dwgZcfSrKJ6t5pDDA" }]
+  },
+  {
+   "id": "CA-085", "src": ["xlem"], "section": "phủ sóng đặc biệt", "topic": "địa hình & màu đất",
+   "title": "Đường AB-93 qua Banff, Jasper: núi nhọn hai bên",
+   "text": "Xa lộ AB-93 xuyên Vườn quốc gia Banff và Jasper có núi **nhọn, dốc đứng** ở cả hai bên đường, cùng những hàng cây khá **cao và mảnh**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_ab93.png", "maps": "https://goo.gl/maps/q9Yip49czaKUuamX6" }]
+  },
+  {
+   "id": "CA-086", "src": ["7Q8P"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Hẻm núi trơ trọi quanh Drumheller",
+   "text": "Khu vực quanh Drumheller, Alberta, có địa hình đá dạng **hẻm núi, trơ trụi không cây**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Drumheller_Gen4.png", "maps": "https://goo.gl/maps/2MwqJhq1PHT87jJ68" }]
+  },
+  {
+   "id": "CA-087", "src": ["FCIr"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Xa lộ Trans-Labrador: thông thưa, nắng thấp",
+   "text": "**Xa lộ Trans-Labrador** (số hiệu 500 và 510) có ảnh camera thế hệ 4, phần lớn trời nắng. Hai bên đường là **thông thân mảnh**, cảm giác hẻo lánh, lạnh, phương bắc; mặt trời thường ở vị trí thấp. Đoạn qua thành phố Happy Valley-Goose Bay hay thấy **tuyết đọng trên mặt đất**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/NL510_map.png", "maps": "https://goo.gl/maps/Hegora3pRzu3Saub9" }]
+  },
+  {
+   "id": "CA-088", "src": ["kj4w"], "section": "điểm nổi bật", "topic": "camera & xe Google",
+   "title": "QC-167, QC-113: ảnh thế hệ 3 mùa thu âm u",
+   "text": "Hai tuyến QC-167 và QC-113 có ảnh camera thế hệ 3, nhận ra qua trời **âm u kiểu mùa thu**, thường có **tuyết** trên mặt đất, kèm một vệt mờ ống kính đặc trưng trên tuyến đường.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/quebec_gen3_snow_autumn.png", "maps": "https://maps.app.goo.gl/UH2cBuaqy1YEnhXp7" }]
+  },
+  {
+   "id": "CA-089", "src": ["0Ohz"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Bán đảo Gaspé: núi rừng rậm, hay âm u",
+   "text": "Đường nội địa **bán đảo Gaspé** có địa hình núi non rừng rậm; khu vực này đặc biệt hay gặp trời **âm u**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Gaspe-peninsula.png", "maps": "https://goo.gl/maps/XJpMdqJmTgpQvghD6" }]
+  },
+  {
+   "id": "CA-090", "src": ["0rfu"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Cao nguyên Cape Breton: rừng cao bất thường",
+   "text": "**Cao nguyên Cape Breton**, đông bắc Nova Scotia, có độ cao bất thường so với chuẩn miền Đông Canada; rừng rậm, pha trộn cây lá rộng và cây lá kim.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Cape_Breton.png", "maps": "https://goo.gl/maps/8pxTkHKD52t5tSJA7" }]
+  },
+  {
+   "id": "CA-091", "src": ["oiV6"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Đường 430 Newfoundland: bờ biển tây, linh sam thấp",
+   "text": "Đường **430** ở Newfoundland chạy hướng nam-tây nam tới bắc-đông bắc, vạch kẻ khá mờ nhạt, nằm ở vùng hẻo lánh dân cư thưa. Nhiều đoạn thấy **biển ở phía tây**; phía đông thường là rừng **linh sam Balsam thấp**, thỉnh thoảng có dãy núi lớn ở rất xa.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/NL_430_v3.png", "maps": "https://maps.app.goo.gl/mJ3jVScP7942syNS6" }]
+  },
+  {
+   "id": "CA-092", "src": ["ivWy"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Iqaluit: biển đường ngọc lam song ngữ",
+   "text": "Iqaluit là thủ phủ Nunavut nên **đô thị hơn** các khu định cư khác trong vùng. Thành phố có **biển tên đường màu ngọc lam** song ngữ, biển tốc độ cũng song ngữ; ở ngoại ô còn có kiểu mốc đường riêng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Trekker_-_Iqaluit.png", "maps": "https://goo.gl/maps/XdypBYLBrDtFs8xD6" }]
+  },
+  {
+   "id": "CA-093", "src": ["9HIG"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Churchill: xe có ăng-ten mảnh phía trước",
+   "text": "Thị trấn hẻo lánh Churchill, bắc Manitoba, có ảnh với xe mang **ăng-ten mảnh** lộ ra phía trước bên phải. Thị trấn này cũng có biển tên đường kiểu riêng. !!Kiểu ảnh này cũng gặp ở vùng xung quanh thị trấn!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Trekker_-_Churchill.png", "maps": "https://goo.gl/maps/vGYxXztnsMDBt6jh8" }]
+  },
+  {
+   "id": "CA-094", "src": ["UJ8K"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Tulita: xe riêng, đất sẫm màu",
+   "text": "Thị trấn Tulita, Lãnh thổ Tây Bắc, có xe chụp ảnh kiểu riêng và **đất màu sẫm**. Xe thường hiện dạng này, nhưng cũng có thể bị che mờ hoàn toàn chỉ lộ **ăng-ten**, hoặc chỉ lộ ca-pô.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/ca_tutila.png", "maps": "https://www.google.com/maps/@64.9000521,-125.5774667,3a,50.3y,287.74h,75.24t/data=!3m7!1e1!3m5!1sfJ7GgV--URIYljkzqltfHA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DfJ7GgV--URIYljkzqltfHA%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D201.8783%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656" }]
+  },
+  {
+   "id": "CA-095", "src": ["TOm0"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Sanikiluaq: xe trượt tuyết, áo nâu",
+   "text": "Sanikiluaq là thị trấn hẻo lánh nằm trong vịnh Hudson. Thị trấn phủ tuyết này được chụp bằng **xe trượt tuyết**, người lái mặc áo khoác màu **nâu**. !!Ảnh xe trượt tuyết còn có bên ngoài thị trấn, trên biển băng, nhưng không thấy người lái!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Canada_Map7.png", "maps": "https://goo.gl/maps/gpv5tJAzJHQ8Pprr6" }]
+  },
+  {
+   "id": "CA-096", "src": ["gyfH"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Inukjuak: thấy xe trượt tuyết qua vệt mờ",
+   "text": "Inukjuak là thị trấn ở bắc Québec, nhận ra qua **xe trượt tuyết** thấy được qua lớp mờ. !!Ở Sanikiluaq, thị trấn còn lại có ảnh xe trượt tuyết, luôn thấy rõ người lái!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Unukjuak_map.png", "maps": "https://www.google.com/maps/@58.453758,-78.1061352,3a,90y,119h,67.49t/data=!3m6!1e1!3m4!1sajas7_86CDixsEk88KCxhw!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "CA-097", "src": ["nuXI"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Grise Fiord: núi riêng, băng trôi ven bờ",
+   "text": "Grise Fiord là thị trấn có ảnh Street View **cực bắc nhất Canada**, dễ nhận qua dãy **núi đặc trưng** và các tảng băng trôi ven bờ biển.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Grise_Fjord_Map.png", "maps": "https://goo.gl/maps/S7NFkoZHcjUYyKFs8" }]
+  },
+  {
+   "id": "CA-098", "src": ["a6DY"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Resolute: cảnh cằn cỗi, còn đọng tuyết",
+   "text": "Thị trấn phương bắc Resolute nhận ra qua cảnh quan **cằn cỗi**, còn thấy rõ **từng mảng tuyết đọng**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Resolute_Map.png", "maps": "https://goo.gl/maps/fu434dq5xJiyS2EC8" }]
+  },
+  {
+   "id": "CA-099", "src": ["avt6"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Cambridge Bay: nơi duy nhất có camera thế hệ 2",
+   "text": "Cambridge Bay là khu định cư **duy nhất ở Nunavut** có ảnh đi bộ camera thế hệ 2.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Cambride_bay_map.png", "maps": "https://goo.gl/maps/JzSx2ze7oVV1NR388" }]
+  },
+  {
+   "id": "CA-100", "src": ["IqjC"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Qikiqtarjuaq: núi và đất nhuốm đỏ",
+   "text": "Thị trấn Qikiqtarjuaq nhận ra qua **dãy núi đặc trưng** và **đất nhuốm màu đỏ**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Qikiqtarjuaq_map.png", "maps": "https://goo.gl/maps/2EhKMCELv6v9A7jEA" }]
+  },
+  {
+   "id": "CA-101", "src": ["U1I1"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Kangiqsualujjuaq: đồi đá phủ rêu xanh",
+   "text": "Kangiqsualujjuaq là thị trấn ở bắc Québec, bao quanh bởi **đồi đá phủ màu xanh lục**, có thể thấy cây ở phía xa.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Northern_Quebec_Town_map.png", "maps": "https://goo.gl/maps/5noxpYhpmFwnoVoT6" }]
+  },
+  {
+   "id": "CA-102", "src": ["jz1c"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Nain: nhà gỗ nhiều màu, đồi và vách đá",
+   "text": "Nain là thị trấn nhỏ ở bờ đông bắc Labrador, có **nhà gỗ sơn nhiều màu** cùng cây cối trong và quanh thị trấn. Phía bắc thường thấy một **ngọn đồi lớn**; phía nam, bên kia vịnh là **vách đá**. Thỉnh thoảng có trẻ em đi bộ cạnh xe chụp ảnh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/nainMap.png", "maps": "https://goo.gl/maps/PxuB4fm6qtJtWRUX7" }]
+  },
+  {
+   "id": "CA-103", "src": ["5pb9"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Red Bay: luôn thấy biển, đất hơi đỏ",
+   "text": "Red Bay nằm ở bờ nam Labrador nên **luôn thấy được bờ biển**. Đất có sắc **hơi đỏ**, phần lớn nhà sơn màu trắng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Red_bay_map.png", "maps": "https://goo.gl/maps/JvCFib2Pws6VoxxG6" }]
+  },
+  {
+   "id": "CA-104", "src": ["sOVD"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ảnh cực bắc thế giới, đảo Ellesmere",
+   "text": "Ảnh Street View **cực bắc nhất thế giới** là một đoạn đi bộ trên đảo Ellesmere, bắc Nunavut, cho thấy sông băng giữa cảnh đá hoang vu, hoàn toàn không có cây cối. !!Ảnh này đôi khi được dùng trong bản đồ thi đấu để chuẩn hoá thang điểm, nên có thể gặp dù không thể chốt được vị trí chính xác!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/canada/Northernmost_trekker.png", "maps": "https://goo.gl/maps/YSmDd6fWGp8AD2QW9" }]
+  }
+ ],
+ "skipped": [
+  { "src": "cV0E", "reason": "ảnh tổng hợp" },
+  { "src": "igjd", "reason": "tiêu đề mục con, không có nội dung" },
+  { "src": "OaSd", "reason": "tiêu đề mục con, không có nội dung" },
+  { "src": "Tcrt", "reason": "chỉ là lời dẫn, không có manh mối riêng" },
+  { "src": "pPyz", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "hriZ", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "mXx2", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "a43X", "reason": "dấu phân cách, không có nội dung" }
+ ]
+}

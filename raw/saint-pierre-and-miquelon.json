@@ -1,0 +1,209 @@
+{
+ "slug": "saint-pierre-and-miquelon",
+ "title": "Saint Pierre and Miquelon",
+ "code": "PM",
+ "cat": [
+  "North America"
+ ],
+ "updatedAt": "2025-04-08T00:00:00.000Z",
+ "source": "plonkit.net/saint-pierre-and-miquelon",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Saint Pierre and Miquelon",
+   "items": [
+    {
+     "id": "yFPX",
+     "kind": "centeredImage",
+     "section": "Identifying Saint Pierre and Miquelon",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/0_summary_stpm.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "o6jY",
+     "kind": "tip",
+     "section": "Identifying Saint Pierre and Miquelon",
+     "text": [
+      "Saint Pierre and Miquelon, officially the Territorial Collectivity of Saint-Pierre and Miquelon, is an overseas department and region of France, south of Newfoundland in Canada. As such, for country streaks purposes, it is **counted as France**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/Saint_Pierre_and_Miquelon_in_France.svg.png",
+       "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Saint_Pierre_and_Miquelon_in_France.svg/1920px-Saint_Pierre_and_Miquelon_in_France.svg.png"
+      }
+     ]
+    },
+    {
+     "id": "XNt7",
+     "kind": "tip",
+     "section": "Identifying Saint Pierre and Miquelon",
+     "text": [
+      "Licence plates can be either white or yellow and either short or long. They all have a blue EU strip however, and the white plates will also have a blue strip on the right, as is custom in France. Vehicles may or may not have front plates."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/pm_licenceplate.png",
+       "maps": "/images/saint-pierre-and-miquelon/pm_licenceplate.png"
+      }
+     ]
+    },
+    {
+     "id": "rkZW",
+     "kind": "tip",
+     "section": "Identifying Saint Pierre and Miquelon",
+     "text": [
+      "All coverage was taken with a **Generation 3 trekker camera**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/pm_trekker.png",
+       "maps": "https://maps.app.goo.gl/V2GRbCTfmTVgBk1V8"
+      }
+     ]
+    },
+    {
+     "id": "LYkQ",
+     "kind": "tip",
+     "section": "Identifying Saint Pierre and Miquelon",
+     "text": [
+      "Most houses are made of wooden panels with a **boxy look** and often **vivid colours**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/pm_architecture.png",
+       "maps": "https://maps.app.goo.gl/hiNLV117tvmdphZE6"
+      }
+     ]
+    },
+    {
+     "id": "sJ6B",
+     "kind": "tip",
+     "section": "Identifying Saint Pierre and Miquelon",
+     "text": [
+      "The landscape mainly consists of flat or rolling **grasslands**. The coast will be visible more often than not."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/pm_landscape.png",
+       "maps": "https://maps.app.goo.gl/ib3aZzykXYTwCXC48"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional clues",
+   "items": [
+    {
+     "id": "ZcfW",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Coverage is fairly limited, being only found in the eastern parts of Saint-Pierre as well as at the northern tip of Miquelon-Langlade."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/pm_coverage.png",
+       "maps": "/images/saint-pierre-and-miquelon/pm_coverage.png"
+      }
+     ]
+    },
+    {
+     "id": "sUYi",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Miquelon-Langlade is a small town in the north of St Pierre. It can be recognized by the houses with timber cladding painted in **bold, vivid colours**. [A shadow of the ATV](https://goo.gl/maps/QKtCCJyEA33ukUTw9) used to cover this town can also be seen."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/Miquelon_Langlade_Town.png",
+       "maps": "https://goo.gl/maps/JPErMrsLx9ukv7ms7"
+      }
+     ]
+    },
+    {
+     "id": "BqCt",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Saint-Pierre is the capital and largest town. The coverage in this town is made with a **sidewalk trekker**. Larger buildings and more cars can be seen, with a more populated feel compared to Miquelon-Langlade."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/St_Pierre_Town.png",
+       "maps": "https://goo.gl/maps/3iu4tyYcwYvSnnrS8"
+      }
+     ]
+    },
+    {
+     "id": "H9hF",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A slightly **hilly, grass**y landscape with boxy houses spaced apart can be seen on Île-aux-Marins."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/Ile_aux_Marins.png",
+       "maps": "https://goo.gl/maps/33dErMGJE2atHxj3A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "WBWG",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "This rural trekker in the far north can be recognized by the **rolling, grassy** landscape. The trekker can also be seen walking on a wooden path, with trees on either side."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/Rural_North.png",
+       "maps": "https://goo.gl/maps/aeiccedKCiSDMtiNA"
+      }
+     ]
+    },
+    {
+     "id": "iUMc",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The rural trekker on Saint Pierre island has a more **rocky** landscape. The trekker also walks on a path with trees on both sides."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/Saint_Pierre_Island_Rural.png",
+       "maps": "https://goo.gl/maps/HS4posLRKnSuLpe67"
+      }
+     ]
+    },
+    {
+     "id": "ua2E",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "This **boat** **trekker** between Saint Pierre Island and Île-aux-Marins can be recognized by this man wearing a grey and black sweater."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/saint-pierre-and-miquelon/Boat.png",
+       "maps": "https://goo.gl/maps/hXdyVUU1TEvrCY5D6"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

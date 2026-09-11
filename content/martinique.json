@@ -1,0 +1,113 @@
+{
+ "slug": "martinique",
+ "code": "MQ",
+ "name_vi": "Martinique",
+ "name_en": "Martinique",
+ "continent": "Trung Mỹ & Caribe",
+ "subregion": "Antilles Gió (Lesser Antilles)",
+ "capital": "Fort-de-France",
+ "lat": 14.6415,
+ "lng": -61.0242,
+ "bbox": [14.39, -61.23, 14.88, -60.81],
+ "location_vi": "Đảo nhỏ ở vùng Caribe thuộc Antilles Gió, nằm giữa Dominica ở phía bắc và Saint Lucia ở phía nam, là một tỉnh hải ngoại của Pháp.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin"],
+  "languages": ["tiếng Pháp", "tiếng Creole Martinique"],
+  "tld": ".mq",
+  "phone": "+596",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "cần kiểm chứng",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Vùng phủ rất hạn chế: chỉ có ba lô camera đi bộ thế hệ 3 (Gen 3) ở vài điểm, không phủ đường thường"
+ },
+ "summary": "Martinique là hòn đảo Caribe nhỏ, ++về luật chơi được tính là Pháp trong chế độ đoán chuỗi quốc gia++ chứ không phải một nước riêng. Vùng phủ Street View cực ít, chỉ gồm vài tuyến **ba lô camera** đi bộ tại các điểm cố định. Vì gần như không có dấu hiệu chung để học, cách hiệu quả nhất là nhớ mặt từng tuyến: nhà máy rượu rum, bờ biển phía nam và khu vườn nhiệt đới ẩm.",
+ "summary_images": ["https://www.plonkit.net/images/martinique/0_mq_summary_new.png"],
+ "toolkit": ["cách chơi", "camera & xe Google", "địa danh", "cảnh quan & thực vật"],
+ "confusions": [],
+ "cards": [
+  {
+   "id": "MQ-001",
+   "src": ["gRbW"],
+   "section": "nhận diện",
+   "topic": "cách chơi",
+   "title": "Tính điểm như nước Pháp",
+   "text": "Martinique là tỉnh hải ngoại của Pháp ở vùng Caribe. !!Trong chế độ đoán chuỗi quốc gia, Martinique **được tính là Pháp**!!, không tính là một nước riêng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 1,
+   "confusable": ["FR"],
+   "images": [
+    { "url": "https://www.plonkit.net/images/martinique/Martinique_in_France_2016.svg.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Martinique_in_France_2016.svg/1920px-Martinique_in_France_2016.svg.png" }
+   ]
+  },
+  {
+   "id": "MQ-002",
+   "src": ["gRbW"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Vùng phủ chỉ vài tuyến ba lô camera",
+   "text": "Vùng phủ Martinique rất ít, chỉ có **ba tuyến ba lô camera thế hệ 3 (Gen 3)**. Thay vì học từng dấu hiệu chung, cách hiệu quả hơn là ++nhớ mặt từng tuyến ba lô camera++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/martinique/Martinique_in_France_2016.svg.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Martinique_in_France_2016.svg/1920px-Martinique_in_France_2016.svg.png" }
+   ]
+  },
+  {
+   "id": "MQ-003",
+   "src": ["BEOL"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "địa danh",
+   "title": "Nhà máy rượu rum Habitation Clément",
+   "text": "Nhà máy rượu rum **Habitation Clément** có ba lô camera đi qua, chốt được vị trí chính xác nhờ nằm trên bản đồ đoán điểm ACW. Nhận ra qua nhà kho có xe tải và xe nâng, khung nhà **thép hình chữ H**, và nền đất đỏ có cây cọ xung quanh.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/martinique/Martinique_Habitation_Clement.png", "maps": "https://goo.gl/maps/zSrUUsk3JPYyyP8YA" }
+   ]
+  },
+  {
+   "id": "MQ-004",
+   "src": ["vcqO"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "địa danh",
+   "title": "Tuyến ba lô camera bờ biển phía nam",
+   "text": "Tuyến ba lô camera dọc **bờ biển phía nam** bắt đầu ở phía bắc trên đường mòn hơi gò đồi, đi qua khu nhà **mái ngói cam**, rồi ra đoạn đường bằng phẳng thấy biển thấp thoáng sau hàng cây, kết thúc ở bãi đỗ xe có vài quầy hàng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/martinique/Martinique_Coastal_Trekker.png", "maps": "https://goo.gl/maps/pApNFF5yFbPfWrry5" }
+   ]
+  },
+  {
+   "id": "MQ-005",
+   "src": ["4AF8"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vườn nhiệt đới ẩm Jardin de Balata",
+   "text": "Vườn **Jardin de Balata** là tuyến ẩm và nhiệt đới nhất Martinique: cây có **rễ bạnh vè**, dương xỉ và tre mọc dày, ánh sáng tối và không khí ẩm đặc trưng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/martinique/Martinique_Jardin.png", "maps": "https://goo.gl/maps/kmvFzPJvGuvtoBtj6" }
+   ]
+  }
+ ],
+ "skipped": [
+  { "src": "mn5c", "reason": "ảnh tổng hợp" }
+ ]
+}

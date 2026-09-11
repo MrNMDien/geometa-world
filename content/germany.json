@@ -1,0 +1,2222 @@
+{
+  "slug": "germany",
+  "code": "DE",
+  "name_vi": "Đức",
+  "name_en": "Germany",
+  "continent": "Châu Âu",
+  "subregion": "Trung Âu",
+  "capital": "Berlin",
+  "lat": 51,
+  "lng": 9.5,
+  "bbox": [
+    47.3,
+    5.9,
+    55.1,
+    15
+  ],
+  "location_vi": "Nằm ở trung tâm châu Âu, giáp Đan Mạch ở phía bắc, Ba Lan và Séc ở phía đông, Áo và Thụy Sĩ ở phía nam, Pháp, Luxembourg, Bỉ và Hà Lan ở phía tây; phía bắc giáp biển Bắc và biển Baltic.",
+  "facts": {
+    "drive_side": "phải",
+    "scripts": [
+      "Latin có dấu"
+    ],
+    "languages": [
+      "tiếng Đức"
+    ],
+    "tld": ".de",
+    "phone": "+49",
+    "hemisphere": "Bắc bán cầu",
+    "plate": "Nền trắng chữ đen, dải xanh châu Âu bên trái có chữ D; mã chữ cái đầu biển số cho biết hạt đăng ký",
+    "road_lines": "Vạch trắng theo chuẩn châu Âu, nét liền ở chỗ cấm vượt, nét đứt ở chỗ được vượt",
+    "coverage": "Chủ yếu camera thế hệ 4 (Gen 4); có thêm một số ảnh ba lô camera thế hệ 2, 3 và ảnh lấn biên ngày chụp cũ hơn"
+  },
+  "summary": "Đức là nước Trung Âu lái xe bên phải, nói **tiếng Đức** với các chữ đặc trưng Ä, Ö, Ü, ß. Gần như toàn bộ ảnh xe hơi là camera thế hệ 4 (Gen 4), đường sá rợp cột tiêu đen trắng đặt dày đặc, và biển báo hay có ++mặt sau màu đen hoặc xám đậm++ — khá hiếm ở châu Âu. Đức có rất nhiều dấu hiệu vùng miền rõ rệt, từ màu cột tiêu, đầu cột điện đến kiểu chung cư thời Đông Đức cũ, nên gần như luôn đoán được vùng cụ thể nếu quan sát kỹ.",
+  "summary_images": [
+    "https://www.plonkit.net/images/germany/0_summary_germany.png"
+  ],
+  "toolkit": [
+    "chữ viết & ngôn ngữ",
+    "cột tiêu",
+    "biển báo",
+    "cột điện",
+    "camera & xe Google",
+    "địa hình & màu đất"
+  ],
+  "confusions": [
+    {
+      "with": "LU",
+      "how_to_tell": "Luxembourg có cột tiêu và biển người đi bộ gần giống hệt Đức, phải nhìn chi tiết nhỏ như số bu-lông trên phản quang"
+    },
+    {
+      "with": "AT",
+      "how_to_tell": "Áo cũng nói tiếng Đức và dùng biển một chiều gần giống, chữ ghi 'EINBAHN' ngắn hơn thay vì 'Einbahnstraße'"
+    },
+    {
+      "with": "CH",
+      "how_to_tell": "Thụy Sĩ cũng nói tiếng Đức ở phần lớn lãnh thổ, cần nhìn biển số xe và cảnh quan núi để phân biệt"
+    },
+    {
+      "with": "IT",
+      "how_to_tell": "Vùng Nam Tyrol của Ý cũng nói tiếng Đức và có mặt sau biển báo màu đen giống Đức"
+    }
+  ],
+  "cards": [
+    {
+      "id": "DE-001",
+      "src": [
+        "7lT0"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Xe camera đều là thế hệ 4",
+      "text": "Toàn bộ ảnh xe hơi ở Đức là **camera thế hệ 4 (Gen 4)**. !!Vẫn có vài ảnh ba lô camera cũ và ảnh lấn biên!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_cars.png",
+          "maps": "https://goo.gl/maps/vjGrNRMPWzgiUQGt8"
+        }
+      ]
+    },
+    {
+      "id": "DE-002",
+      "src": [
+        "LIr8"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu đen trắng, phản quang cam gần giao lộ",
+      "text": "Cột tiêu Đức **đen trắng**, phản quang trắng/xám, chuyển **cam** gần giao lộ. !!Luxembourg dùng cột gần giống, nhưng 3 bu-lông thay vì 2!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "LU"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Bollard_v2.png",
+          "maps": "https://goo.gl/maps/pM4aUT6nYxs5sFtr6"
+        }
+      ]
+    },
+    {
+      "id": "DE-003",
+      "src": [
+        "1NkZ"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Tiếng Đức, chữ Ä Ö Ü ß",
+      "text": "Đức nói **tiếng Đức**, có chữ Ä, Ö, Ü, ß riêng. !!Thụy Sĩ, Áo, Liechtenstein cũng nói tiếng Đức; còn có cộng đồng nói tiếng Đức ở đông Bỉ và Nam Tyrol (Ý)!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 1,
+      "confusable": [
+        "CH",
+        "AT",
+        "LI",
+        "BE",
+        "IT"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German.png",
+          "maps": "/images/germany/German.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-004",
+      "src": [
+        "vbHB"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột gỗ dán nhãn trắng",
+      "text": "Cột điện gỗ ở Đức thường dán **nhãn trắng hình chữ nhật**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/White_sticker.png",
+          "maps": "https://goo.gl/maps/E1ardJppLVN2gp489"
+        }
+      ]
+    },
+    {
+      "id": "DE-005",
+      "src": [
+        "jrD6"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Nhiều kiểu đầu cột khác nhau",
+      "text": "Đức có nhiều kiểu đầu cột điện: thanh ngang treo sứ lệch, đầu tam giác, và nhiều kiểu đầu chữ T.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Some_german_Poletops.png",
+          "maps": "https://goo.gl/maps/Xx4mow8EHgbCNFux9"
+        }
+      ]
+    },
+    {
+      "id": "DE-006",
+      "src": [
+        "2QHh"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Mặt sau biển báo đen hoặc xám đậm",
+      "text": "Đức hay dùng **mặt sau biển báo màu đen hoặc xám đậm**, khá hiếm ở châu Âu, thường kèm nhãn tam giác đỏ ngược. !!Ý, Romania, Albania cũng có mặt sau đen!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "IT",
+        "RO",
+        "AL"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Signback.png",
+          "maps": "https://goo.gl/maps/pJaEmDmkXeZdodMW6"
+        }
+      ]
+    },
+    {
+      "id": "DE-007",
+      "src": [
+        "4rEl"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Trạm xe buýt chữ H vàng xanh",
+      "text": "Trạm xe buýt Đức có nhiều kiểu vùng miền, nhưng đều có ký hiệu **chữ H to, vàng xanh lá**. !!Áo cũng dùng ký hiệu này!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "AT"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Bus_Stops.png",
+          "maps": "https://goo.gl/maps/S7Nog51vjDD1TEG98"
+        }
+      ]
+    },
+    {
+      "id": "DE-008",
+      "src": [
+        "LVZN"
+      ],
+      "section": "nhận diện",
+      "topic": "thương hiệu & cửa hàng",
+      "title": "Hộp thư vàng, logo đen",
+      "text": "Hộp thư ở Đức màu **vàng tươi**, có logo đen của bưu điện.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/deutsche_post.png",
+          "maps": "https://goo.gl/maps/qREwcFu1JdUuRxRs7"
+        }
+      ]
+    },
+    {
+      "id": "DE-009",
+      "src": [
+        "dJN6"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu dày đặc mỗi 50m",
+      "text": "Đường Đức có rất nhiều cột tiêu, đặt khoảng **mỗi 50 mét**.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/ui_remover.png",
+          "maps": "https://goo.gl/maps/R293VDUL7ynJUPGD7"
+        }
+      ]
+    },
+    {
+      "id": "DE-010",
+      "src": [
+        "iiZK"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển vào thị trấn vàng, khung kim loại",
+      "text": "Biển vào thị trấn/thành phố ở Đức nền **vàng**, khung kim loại. Thường ghi 3 dòng: tên thị trấn, khu tự quản, ++tên hạt (Landkreis)++ — đọc được giúp chốt vùng khá chính xác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_town_entry_signs.png",
+          "maps": "https://maps.app.goo.gl/VcrL2r7HezectQ3u8"
+        }
+      ]
+    },
+    {
+      "id": "DE-011",
+      "src": [
+        "pJU0"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Mốc km theo màu, theo cấp đường",
+      "text": "Mốc km cao tốc (Autobahn) **xanh viền trắng**; quốc lộ và đường địa phương **trắng viền đen**. Đường nhỏ hơn dùng mốc hình tam giác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Add a heading.png",
+          "maps": "https://maps.app.goo.gl/BVEJ4Xyhciied5yv8"
+        }
+      ]
+    },
+    {
+      "id": "DE-012",
+      "src": [
+        "6qzp"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển người đi bộ 5 sọc, có thắt lưng",
+      "text": "Biển người đi bộ qua đường ở Đức có **5 sọc** và hình người có **thắt lưng**. !!Luxembourg dùng cùng mẫu!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "LU"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/de_pedestriansign.png",
+          "maps": "https://goo.gl/maps/nFgfZ28Z2ivDLzbg7"
+        }
+      ]
+    },
+    {
+      "id": "DE-013",
+      "src": [
+        "OO0W"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển một chiều ghi 'Einbahnstraße'",
+      "text": "Biển đường một chiều ở Đức ghi chữ 'Einbahnstraße', ++chỉ riêng Đức dùng từ này++. !!Áo ghi 'EINBAHN' ngắn hơn!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 2,
+      "confusable": [
+        "AT"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/de_einbahnstrasse.png",
+          "maps": "https://maps.app.goo.gl/cGeMLPGmRPP3ogc49"
+        }
+      ]
+    },
+    {
+      "id": "DE-014",
+      "src": [
+        "gWFG"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển cấm dừng có mũi tên trắng",
+      "text": "Biển cấm dừng và cấm đỗ ở Đức thường có thêm **mũi tên trắng** chỉ hướng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/de_nostoppingarrow.png",
+          "maps": "https://goo.gl/maps/Hcf42uhPJwYEXDbt8"
+        }
+      ]
+    },
+    {
+      "id": "DE-015",
+      "src": [
+        "T3Bx"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Nhãn tròn xanh trên kính chắn gió",
+      "text": "Xe ở Đức hay dán **nhãn tròn xanh lá** số 4 ở kính chắn gió; hiếm hơn là nhãn vàng (số 3) hoặc đỏ (số 2).",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German Windshield stickers.jpg",
+          "maps": "https://maps.app.goo.gl/SJtBQvFWThVCGcPJA"
+        }
+      ]
+    },
+    {
+      "id": "DE-016",
+      "src": [
+        "iPnK"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Tua bin gió dày đặc hơn châu Âu",
+      "text": "**Tua bin gió** ở Đức dày đặc hơn hẳn so với các nước châu Âu khác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Windmills_Hint.png",
+          "maps": "https://www.google.com/maps/@52.3421616,7.3982002,3a,90y,36.82h,98.38t/data=!3m6!1e1!3m4!1s4R-h_igyc-piebt-M7pSJQ!2e0!7i16384!8i8192?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "DE-017",
+      "src": [
+        "KfVL"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Địa hình: bắc phẳng, nam núi",
+      "text": "Địa hình Đức tăng dần từ bắc xuống nam:\n• Bắc, nhất là tây bắc: rất **bằng phẳng**\n• Miền trung: **đồi núi**\n• Miền cực nam: **núi lớn** (dãy Alps), dù vậy vẫn có nơi bằng phẳng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Improved_Terrain_Map_of_Germany.png",
+          "maps": "/images/germany/Improved_Terrain_Map_of_Germany.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-018",
+      "src": [
+        "CnFf"
+      ],
+      "section": "vùng",
+      "topic": "tên miền & điện thoại",
+      "title": "Mã vùng điện thoại theo số đầu",
+      "text": "**Mã vùng điện thoại** Đức được nhóm theo chữ số đầu tiên, giúp đoán vùng khá chính xác.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/800px-Karte_Telefonvorwahlen_Deutschland.png",
+          "maps": "/images/germany/800px-Karte_Telefonvorwahlen_Deutschland.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-019",
+      "src": [
+        "0QTU"
+      ],
+      "section": "vùng",
+      "topic": "địa danh",
+      "title": "Mã bưu chính xoay ngược kim đồng hồ",
+      "text": "**Mã bưu chính** Đức xoay ngược chiều kim đồng hồ: bắt đầu 0 quanh bang Saxony, kết thúc 9 ở bắc Bavaria và Thuringia.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/postleitzahlen_deutschland_cropped.png",
+          "maps": ""
+        }
+      ]
+    },
+    {
+      "id": "DE-020",
+      "src": [
+        "0fgb"
+      ],
+      "section": "vùng",
+      "topic": "địa danh",
+      "title": "Cờ riêng từng bang, hiếm gặp",
+      "text": "Mỗi bang Đức có **cờ riêng**, nhưng hiếm khi thấy trên đường.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_flags.jpg",
+          "maps": "/images/germany/German_flags.jpg"
+        }
+      ]
+    },
+    {
+      "id": "DE-021",
+      "src": [
+        "aFr3"
+      ],
+      "section": "vùng",
+      "topic": "biển số xe",
+      "title": "Huy hiệu bang trên biển số không mờ",
+      "text": "Mỗi bang có **huy hiệu riêng**, xuất hiện trên biển số xe không bị làm mờ và một số công trình chính thức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/b3579ba53fa81de27ea0f3a4bea4a72b--german-heraldry-german-symbols.jpg",
+          "maps": "/images/germany/b3579ba53fa81de27ea0f3a4bea4a72b--german-heraldry-german-symbols.jpg"
+        }
+      ]
+    },
+    {
+      "id": "DE-022",
+      "src": [
+        "8CJo"
+      ],
+      "section": "vùng",
+      "topic": "địa danh",
+      "title": "Tên địa danh theo đuôi vùng miền",
+      "text": "Tên đất có đuôi **-ow/-itz** (gốc Slav) ở miền đông; đuôi **-weiler/-ach** ở nửa nam nước Đức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Suffixes_Map.png",
+          "maps": "/images/germany/German_Suffixes_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-023",
+      "src": [
+        "O4bv"
+      ],
+      "section": "vùng",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hộ lan chữ A ở tây bắc nước Đức",
+      "text": "Đa số nước Đức dùng hộ lan **chữ B**. Hộ lan **chữ A** lại phổ biến ở tây bắc nước Đức; ngoài ra còn gặp ở bang Rhineland-Palatinate và một phần bang Bavaria. !!Luôn có ngoại lệ lẻ tẻ!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "tây bắc nước Đức",
+      "region_lat": 52.8,
+      "region_lng": 8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Guardrails_Map.png",
+          "maps": "/images/germany/German_Guardrails_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-024",
+      "src": [
+        "n3r2"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển xe đạp chữ đỏ ở North Rhine-Westphalia",
+      "text": "Biển chỉ đường xe đạp ở Đức thường nền trắng **chữ xanh lá**. Ở bang North Rhine-Westphalia (Nordrhein-Westfalen) và phần bang Lower Saxony giáp đó thì chữ chuyển sang **màu đỏ**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang North Rhine-Westphalia (Nordrhein-Westfalen)",
+      "region_lat": 51.4,
+      "region_lng": 7.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_bicycle_signs_map.png",
+          "maps": "/images/germany/Germany_bicycle_signs_map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-025",
+      "src": [
+        "FDU2"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Mặt sau biển tên đường khác nhau theo vùng",
+      "text": "Mặt sau biển tên đường ở Đức có kiểu **gấp lại** hoặc **phẳng**, khác nhau theo từng vùng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_SignBacks_Map_V2.png",
+          "maps": "/images/germany/Germany_SignBacks_Map_V2.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-026",
+      "src": [
+        "Yoh4"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Chốt nối mặt sau biển báo theo vùng",
+      "text": "Chốt nối ở mặt sau biển tam giác hoặc chữ T cũng khác nhau theo vùng ở Đức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 1,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_SignBacks_map_2_.png",
+          "maps": "/images/germany/Germany_SignBacks_map_2_.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-027",
+      "src": [
+        "6w4I"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Dãy Alps ở cực nam, giáp Áo",
+      "text": "Vùng núi cao nhất Đức là **dãy Alps**, tập trung dọc biên giới Áo.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "AT"
+      ],
+      "region": "dãy Alps (giáp Áo)",
+      "region_lat": 47.5,
+      "region_lng": 11,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Alps.png",
+          "maps": "https://goo.gl/maps/9BBCrFRmW1TFJp4z5"
+        }
+      ]
+    },
+    {
+      "id": "DE-028",
+      "src": [
+        "jGsh"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Thông Baltic thân cam ở đông bắc",
+      "text": "**Thông Baltic**, thân hơi ánh cam, tập trung nhiều ở đông bắc nước Đức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "đông bắc nước Đức",
+      "region_lat": 53.5,
+      "region_lng": 13.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/baltic_Pines.png",
+          "maps": "https://goo.gl/maps/YDCBp4bwdo9xtbBR9"
+        }
+      ]
+    },
+    {
+      "id": "DE-029",
+      "src": [
+        "sp9A"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Gốc cây sơn trắng ở đông bắc",
+      "text": "Một số cây ở đông bắc nước Đức có **gốc sơn trắng** gần mặt đất, hiếm gặp nơi khác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "đông bắc nước Đức",
+      "region_lat": 53.4,
+      "region_lng": 13.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Painted_Trees_Hint.png",
+          "maps": "https://goo.gl/maps/V4jouuraREA9hMXK9"
+        }
+      ]
+    },
+    {
+      "id": "DE-030",
+      "src": [
+        "dPiq"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đồng bằng nông nghiệp đông nam Regensburg",
+      "text": "Đông nam thành phố Regensburg là **đồng bằng nông nghiệp bằng phẳng**, thường có gờ đất nhẹ ở phía đông bắc.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "đông nam thành phố Regensburg",
+      "region_lat": 48.85,
+      "region_lng": 12.45,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/This_One_Area_Hint.png",
+          "maps": "https://goo.gl/maps/SwFNtsex2XeFieS69"
+        }
+      ]
+    },
+    {
+      "id": "DE-031",
+      "src": [
+        "gUz2"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Vườn nho tập trung tây nam",
+      "text": "**Vườn nho** tập trung ở tây nam nước Đức, dù cũng rải rác thêm vài vùng phía đông.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "tây nam nước Đức",
+      "region_lat": 49.2,
+      "region_lng": 8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/GermanVineyardsHint.png",
+          "maps": "https://maps.app.goo.gl/XQR9CjaFpbV6AVkN7"
+        }
+      ]
+    },
+    {
+      "id": "DE-032",
+      "src": [
+        "fnjg"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Ruộng hoa bia (hops) phía bắc Munich",
+      "text": "Có thể gặp **ruộng hoa bia (hops)** ở vài nơi, phổ biến nhất ngay phía bắc thành phố Munich.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "khu vực phía bắc thành phố Munich",
+      "region_lat": 48.35,
+      "region_lng": 11.6,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Hops_Hint_Germany.png",
+          "maps": "https://goo.gl/maps/34tJekGzhvxxgURt5"
+        }
+      ]
+    },
+    {
+      "id": "DE-033",
+      "src": [
+        "vfTH"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà gạch đỏ tập trung tây bắc",
+      "text": "**Nhà xây gạch đỏ** tập trung nhiều ở tây bắc nước Đức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "tây bắc nước Đức",
+      "region_lat": 52.8,
+      "region_lng": 8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Brick_Houses_Hint.png",
+          "maps": "https://goo.gl/maps/kdXtq7V2xMgxjRrm6"
+        }
+      ]
+    },
+    {
+      "id": "DE-034",
+      "src": [
+        "y24J"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Mái tranh, tường đá ở Bắc Frisia",
+      "text": "**Mái tranh** và **tường đá** phổ biến ở quần đảo Bắc Frisia và vùng đất liền bang Schleswig-Holstein, cũng gặp ở vài thị trấn ven biển Mecklenburg-Vorpommern.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "quần đảo Bắc Frisia và bang Schleswig-Holstein",
+      "region_lat": 54.6,
+      "region_lng": 8.8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Thatched_Roofs_And_rockwalls_Hint.png",
+          "maps": "https://goo.gl/maps/JBLtDr2uRSYaUVHW8"
+        }
+      ]
+    },
+    {
+      "id": "DE-035",
+      "src": [
+        "VVId"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Tường ốp đá đen như vảy cá",
+      "text": "Nhà có **tường ốp đá đen** như vảy cá gặp ở một vùng khá rộng thuộc miền trung nước Đức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "miền trung nước Đức",
+      "region_lat": 51,
+      "region_lng": 9.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Black_Tiled_Wall_Hint_v2.png",
+          "maps": "https://maps.app.goo.gl/sgchPsNw1pHdA56V7"
+        }
+      ]
+    },
+    {
+      "id": "DE-036",
+      "src": [
+        "o1vB"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Chung cư khối bê tông thời Đông Đức",
+      "text": "Các khu chung cư lớn kiểu **khối bê tông** thời xã hội chủ nghĩa phổ biến khắp ++Đông Đức cũ++.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Đông Đức cũ",
+      "region_lat": 51.5,
+      "region_lng": 13,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Commie_Blocks_Hint.png",
+          "maps": "https://goo.gl/maps/KDzf6sRvjk7F6bpP6"
+        }
+      ]
+    },
+    {
+      "id": "DE-037",
+      "src": [
+        "0ZC9"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu phản quang sẫm màu hơn",
+      "text": "Một số vùng của Đức dùng cột tiêu với **phản quang sẫm màu hơn** bình thường.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Gray_Bollards.png",
+          "maps": "https://goo.gl/maps/EP8sUCYx3X66yKUD8"
+        }
+      ]
+    },
+    {
+      "id": "DE-038",
+      "src": [
+        "evf5"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu đầu xanh ở North Rhine-Westphalia",
+      "text": "Một số cột tiêu ở bang North Rhine-Westphalia có **đầu màu xanh lá** (đôi khi màu khác).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang North Rhine-Westphalia (Nordrhein-Westfalen)",
+      "region_lat": 51.4,
+      "region_lng": 7.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/NRW_Green_Caps_Hint.png",
+          "maps": "https://goo.gl/maps/mdBfpi5ZBCF18AH39"
+        }
+      ]
+    },
+    {
+      "id": "DE-039",
+      "src": [
+        "EHw4"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu ghi 'LVR' ở nam NRW",
+      "text": "Cột tiêu đầu xanh ghi chữ 'LVR' và một huy hiệu nhỏ ++chỉ có ở nam bang North Rhine-Westphalia++.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "nam bang North Rhine-Westphalia (Nordrhein-Westfalen)",
+      "region_lat": 50.8,
+      "region_lng": 7.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/LVR_Bollard_Hint.png",
+          "maps": "https://maps.app.goo.gl/UyZZERYrcEW478zCA"
+        }
+      ]
+    },
+    {
+      "id": "DE-040",
+      "src": [
+        "443T"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu gỗ tròn, đầu sơn ở Bavaria",
+      "text": "**Cột tiêu gỗ hình tròn**, đầu có sơn màu, là kiểu đặc trưng của bang Bavaria (Bayern).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Bavaria (Bayern)",
+      "region_lat": 49,
+      "region_lng": 11.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Bavarian_Bollard_Hint.png",
+          "maps": "https://goo.gl/maps/xgFFxJ1xGmSFiYGU6"
+        }
+      ]
+    },
+    {
+      "id": "DE-041",
+      "src": [
+        "rNPD"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu lạ trên đường cấp K, Lower Saxony",
+      "text": "Một khu vực thuộc bang Lower Saxony dùng cột tiêu **không có vỏ trắng ở nửa dưới** trên các đường cấp K.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Lower Saxony (Niedersachsen)",
+      "region_lat": 52.6,
+      "region_lng": 9.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Odd_Bollard_Hint.png",
+          "maps": "https://goo.gl/maps/aUffPUcnE6mRidym9"
+        }
+      ]
+    },
+    {
+      "id": "DE-042",
+      "src": [
+        "agJb"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu cam đơn giản ở Bavaria",
+      "text": "**Cột tiêu cam đơn giản** phổ biến nhất ở bang Bavaria, cũng gặp ở vài bang lân cận.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Bavaria (Bayern)",
+      "region_lat": 49,
+      "region_lng": 11.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Orange_posts_hint.png",
+          "maps": "https://goo.gl/maps/XwRmqCBAZcvmA2Ap7"
+        }
+      ]
+    },
+    {
+      "id": "DE-043",
+      "src": [
+        "9QQL"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Chấm xanh nhỏ trên cây ở đông bắc",
+      "text": "Nhiều cây ở bang Brandenburg và Mecklenburg-Vorpommern có **chấm đánh dấu xanh lá nhỏ**. !!Rất hiếm gặp ở Lower Saxony!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Brandenburg",
+      "region_lat": 52.4,
+      "region_lng": 13.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Tree_markers_hint.png",
+          "maps": "https://goo.gl/maps/PK36pRNsUm8ddmnV8"
+        }
+      ]
+    },
+    {
+      "id": "DE-044",
+      "src": [
+        "Lhfc"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Mốc đường 3 ô trắng ở Bavaria",
+      "text": "Bang Bavaria dùng mốc đường **hình chữ nhật trắng, chia 3 ô** bởi vạch đen; ô bên trái ghi tên đường đang đi.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Bavaria (Bayern)",
+      "region_lat": 49,
+      "region_lng": 11.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Bavaria_Markers.png",
+          "maps": "https://goo.gl/maps/CNc2zqbqdW6yPGTN6"
+        }
+      ]
+    },
+    {
+      "id": "DE-045",
+      "src": [
+        "8sZa"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Mốc đường bo góc ở Lower Saxony",
+      "text": "Bang Lower Saxony dùng mốc đường **hình chữ nhật đơn giản, bo tròn góc**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Lower Saxony (Niedersachsen)",
+      "region_lat": 52.6,
+      "region_lng": 9.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Lower_Saxony_Markers_Hint_v2.png",
+          "maps": "https://goo.gl/maps/ZdNbc1ADhAhDzPBJ7"
+        }
+      ]
+    },
+    {
+      "id": "DE-046",
+      "src": [
+        "vzOg"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Mốc đường viền kim loại ở bắc Đức",
+      "text": "Mốc đường có **viền kim loại** quanh mặt mốc thấy ở bang Schleswig-Holstein và Lower Saxony. !!Số sau dấu phẩy thường nhỏ hơn ở mốc của Lower Saxony!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Schleswig-Holstein",
+      "region_lat": 54.3,
+      "region_lng": 9.8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Lower_Saxony_and_Schleswig-Holstein_markers_Hint.png",
+          "maps": "https://goo.gl/maps/xF9j3dfaLFc8N92K8"
+        }
+      ]
+    },
+    {
+      "id": "DE-047",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác trắng không bảng ở North Rhine-Westphalia",
+      "text": "Ở bang North Rhine-Westphalia (Nordrhein-Westfalen), cột tiêu tam giác sơn **trắng** và ++không gắn bảng trắng hai bên++; có loại cột kéo dài chạm đất. Mỗi bang Đức có kiểu cột tam giác riêng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang North Rhine-Westphalia (Nordrhein-Westfalen)",
+      "region_lat": 51.4,
+      "region_lng": 7.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-048",
+      "src": [
+        "xKwF"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Bảng trắng đơn giản trên cột tiêu",
+      "text": "Một số bang dùng cột tiêu có gắn thêm **bảng trắng đơn giản**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/White_Bollard_Plates.png",
+          "maps": "https://www.google.com/maps/@51.603439,12.0404523,3a,15y,97.51h,70.98t/data=!3m6!1e1!3m4!1s8kw4tqj8bAcKnhKbu_PN2w!2e0!7i16384!8i8192?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "DE-049",
+      "src": [
+        "njj7"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu đặt trên đế đen ở miền đông",
+      "text": "Cột tiêu đặt trên **đế tròn màu đen** khá phổ biến khắp Đông Đức cũ.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Đông Đức cũ",
+      "region_lat": 51.5,
+      "region_lng": 13,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Bollard_Disks_Hint.png",
+          "maps": "https://goo.gl/maps/v6QgJWtoaNF5kWfS8"
+        }
+      ]
+    },
+    {
+      "id": "DE-050",
+      "src": [
+        "uRqh"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Bảng cột tiêu màu cam chỉ ở Rhineland-Palatinate",
+      "text": "++Chỉ bang Rhineland-Palatinate có bảng trên cột tiêu màu cam++ thay vì trắng.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Rhineland-Palatinate (Rheinland-Pfalz)",
+      "region_lat": 49.9,
+      "region_lng": 7.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Rhineland_palatinate_Markers.png",
+          "maps": "https://goo.gl/maps/vaUYXBYNpLKb77m47"
+        }
+      ]
+    },
+    {
+      "id": "DE-051",
+      "src": [
+        "ucwE"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Bảng cột tiêu màu xám chỉ ở Baden-Württemberg",
+      "text": "Tương tự, ++chỉ bang Baden-Württemberg có bảng trên cột tiêu màu xám++ thay vì trắng.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Baden-Württemberg",
+      "region_lat": 48.5,
+      "region_lng": 9.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Baden_bollard.png",
+          "maps": "https://goo.gl/maps/ddQgD66VnpLNafXH6"
+        }
+      ]
+    },
+    {
+      "id": "DE-052",
+      "src": [
+        "e2UJ"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột trắng đầu đỏ khắp Đông Đức",
+      "text": "Cột màu trắng có **đầu đỏ** gặp khắp Đông Đức cũ, nhiều nhất ở bang Saxony-Anhalt.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Đông Đức cũ",
+      "region_lat": 51.5,
+      "region_lng": 13,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/RedTop.png",
+          "maps": "https://goo.gl/maps/gLnuikoQhR1AKWXC8"
+        }
+      ]
+    },
+    {
+      "id": "DE-053",
+      "src": [
+        "ONji"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột vàng toàn thân ở Brandenburg",
+      "text": "Cột **toàn thân màu vàng** đặc trưng cho bang Brandenburg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Brandenburg",
+      "region_lat": 52.4,
+      "region_lng": 13.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Yellow.png",
+          "maps": "https://goo.gl/maps/bADuMPg8xKgRCy2PA"
+        }
+      ]
+    },
+    {
+      "id": "DE-054",
+      "src": [
+        "KxEL"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột vàng có bảng trắng ở Saxony-Anhalt",
+      "text": "Bang Saxony-Anhalt dùng cột vàng gắn thêm **bảng trắng**. !!Khi chỉ có một bảng, dễ nhầm với cột toàn vàng của Brandenburg!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Saxony-Anhalt (Sachsen-Anhalt)",
+      "region_lat": 51.9,
+      "region_lng": 11.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Copy_of_Yellow_Tagged.png",
+          "maps": "https://goo.gl/maps/zdEnJhpDKL9em3u37"
+        }
+      ]
+    },
+    {
+      "id": "DE-055",
+      "src": [
+        "2hc8"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột điện bê tông tròn ở Đông Đức",
+      "text": "**Cột điện bê tông hình tròn** gần như chỉ thấy ở Đông Đức cũ.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "Đông Đức cũ",
+      "region_lat": 51.5,
+      "region_lng": 13,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/East_german_Pole.png",
+          "maps": "https://goo.gl/maps/v9VuMzM5PFH6KVQRA"
+        }
+      ]
+    },
+    {
+      "id": "DE-056",
+      "src": [
+        "ygrs"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Đầu cột hình chĩa ba",
+      "text": "Đầu cột điện hình **chĩa ba** thấy ở bang Bavaria, Saxony-Anhalt và Baden-Württemberg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Bavaria (Bayern)",
+      "region_lat": 49,
+      "region_lng": 11.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Trident_Pole_Hint_v2.png",
+          "maps": "https://maps.app.goo.gl/saSuyXUY7zqj6BR57"
+        }
+      ]
+    },
+    {
+      "id": "DE-057",
+      "src": [
+        "np9D"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Đầu cột tam giác kiểu Séc, Slovakia",
+      "text": "Đầu cột điện **hình tam giác**, giống kiểu thấy ở Séc và Slovakia, phổ biến ở miền tây nước Đức.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [
+        "CZ",
+        "SK"
+      ],
+      "region": "miền tây nước Đức",
+      "region_lat": 50.8,
+      "region_lng": 7,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Triangle_Pole_Hint.png",
+          "maps": "https://maps.app.goo.gl/rck65mXHXqQkgD4R8"
+        }
+      ]
+    },
+    {
+      "id": "DE-058",
+      "src": [
+        "FIDL"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Đầu cột thanh ngang dày giữa ở Đông Đức",
+      "text": "Đầu cột điện có **đoạn giữa thanh ngang dày hơn** hai đầu, thường gặp khắp Đông Đức cũ.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "Đông Đức cũ",
+      "region_lat": 51.5,
+      "region_lng": 13,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Thick_Middle_Bar_Pole_Hint.png",
+          "maps": "https://goo.gl/maps/QKezD2VQE8DCc59CA"
+        }
+      ]
+    },
+    {
+      "id": "DE-059",
+      "src": [
+        "Lxxs"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Đầu cột thanh ngang cong ở Bavaria",
+      "text": "Đầu cột điện có **thanh ngang cong**, khá hiếm, thấy ở bang Bavaria.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Bavaria (Bayern)",
+      "region_lat": 49,
+      "region_lng": 11.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Curved_Pole_Hint.png",
+          "maps": "https://maps.app.goo.gl/LcoHqczV4gSKRVHP7"
+        }
+      ]
+    },
+    {
+      "id": "DE-060",
+      "src": [
+        "fv7n"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe thế hệ 4 trắng đen ở Hamburg",
+      "text": "Có thể gặp xe camera thế hệ 4 (Gen 4) **trắng đen hiếm** ở Hamburg và khu vực quanh Frankfurt. !!Cùng loại xe này cũng gặp quanh London và ở Ireland!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [
+        "GB",
+        "IE"
+      ],
+      "region": "Hamburg",
+      "region_lat": 53.55,
+      "region_lng": 10,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/EV_Car_Map.png",
+          "maps": "https://www.google.com/maps/@53.5504424,9.9877419,3a,40.2y,235.31h,52.25t/data=!3m6!1e1!3m4!1st1K2SrmyyZ2K6G_QuqdW7A!2e0!7i16384!8i8192?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "DE-061",
+      "src": [
+        "B2L8"
+      ],
+      "section": "vùng",
+      "topic": "thương hiệu & cửa hàng",
+      "title": "Aldi Süd miền nam, Aldi Nord miền bắc",
+      "text": "Đức chia hai theo chuỗi siêu thị Aldi:\n• **Aldi Süd** hoạt động ở nửa nam\n• **Aldi Nord** hoạt động ở nửa bắc.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Aldi_Map_germany_copy.png",
+          "maps": "/images/germany/Aldi_Map_germany_copy.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-062",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Berlin",
+      "text": "Biển tên đường ở thành phố Berlin: nền **trắng, viền xám**, số nhà nằm ở một ô riêng dưới tên đường; chú ý cách viết chữ ß. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Berlin",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 52.52,
+      "region_lng": 13.4
+    },
+    {
+      "id": "DE-063",
+      "src": [
+        "ZowM"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Tiếng Sorbia gần biên giới Ba Lan, Séc",
+      "text": "**Tiếng Sorbia** (gốc Slav) xuất hiện trên biển báo ở vùng gần biên giới Ba Lan và Séc.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [
+        "PL",
+        "CZ"
+      ],
+      "region": "vùng biên giới đông nam giáp Ba Lan và Séc",
+      "region_lat": 51.3,
+      "region_lng": 14.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/de_sorbian_new.png",
+          "maps": "https://goo.gl/maps/jbPJ8pQQiEpkECWQ9"
+        }
+      ]
+    },
+    {
+      "id": "DE-064",
+      "src": [
+        "wnBA"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Trạm xe buýt riêng ở mỗi thành phố-bang",
+      "text": "Mỗi thành phố-bang có trạm xe buýt riêng:\n• Berlin: kiểu phân đoạn, cột báo vàng\n• Hamburg: cột báo đỏ, số tuyến trong hình lục giác\n• Bremen: tên trạm trong ô đỏ\n• Bremerhaven: ô xám, tên trạm đỏ trên nền vàng.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Stadsteen_Bus_Stops.png",
+          "maps": "/images/germany/Germany_Stadsteen_Bus_Stops.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-065",
+      "src": [
+        "sviz"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Thùng rác riêng ở mỗi thành phố-bang",
+      "text": "Mỗi thành phố-bang có thùng rác riêng:\n• Berlin: cam sáng, chữ trắng\n• Hamburg: đỏ tươi, bong bóng thoại trắng\n• Bremen: xanh lá và xám, bong bóng thoại cam\n• Bremerhaven: xanh lá, logo đen.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Stadtstaaten_Rubbish_Bins.png",
+          "maps": "/images/germany/Germany_Stadtstaaten_Rubbish_Bins.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-066",
+      "src": [
+        "fv9L"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Số vàng trên cột đèn ở Cologne",
+      "text": "Cột đèn đường ở Cologne hay dán **số màu vàng** trên miếng nhựa đen. !!Kiểu tương tự có thể gặp ở nơi khác!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "Cologne (Köln)",
+      "region_lat": 50.94,
+      "region_lng": 6.96,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Cologne_Sticker.png",
+          "maps": "https://goo.gl/maps/pEQddGA7ZTMgfNzg7"
+        }
+      ]
+    },
+    {
+      "id": "DE-067",
+      "src": [
+        "MPmF"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà khung gỗ có vòm ở Saxony",
+      "text": "Kiểu **nhà khung gỗ có vòm cong** ở tầng trệt khá phổ biến tại một vùng thuộc bang Saxony.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "một vùng thuộc bang Saxony (Sachsen)",
+      "region_lat": 50.9,
+      "region_lng": 12.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Arch_Houses_Hint.png",
+          "maps": "https://goo.gl/maps/KzoXtTmMaeGPP2Nq9"
+        }
+      ]
+    },
+    {
+      "id": "DE-068",
+      "src": [
+        "FfPz"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đồi cát phủ cây bụi chỉ có ở đảo Sylt",
+      "text": "++Đồi cát phủ cây bụi chỉ có ở đảo Sylt++, cùng với tường đá, nhà gạch và mái tranh chung của Bắc Frisia.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "đảo Sylt",
+      "region_lat": 54.9,
+      "region_lng": 8.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Sylt_Hint.png",
+          "maps": "https://goo.gl/maps/fxmn83orTqT55mdD6"
+        }
+      ]
+    },
+    {
+      "id": "DE-069",
+      "src": [
+        "H6Lb"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "camera & xe Google",
+      "title": "Camera thấp quanh Singen, giáp Thụy Sĩ",
+      "text": "Có vùng phủ **camera thấp** quanh thành phố Singen, gần biên giới Thụy Sĩ.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "khu vực Singen, giáp Thụy Sĩ",
+      "region_lat": 47.76,
+      "region_lng": 8.84,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Lowcam_map.png",
+          "maps": "https://goo.gl/maps/LWF2i3tSvVg9nNtC7"
+        }
+      ]
+    },
+    {
+      "id": "DE-070",
+      "src": [
+        "Eveq"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "camera & xe Google",
+      "title": "Xe thế hệ 3 đen độc nhất ở Bielefeld",
+      "text": "Một xe camera thế hệ 3 (Gen 3) màu đen ++chỉ xuất hiện ở công viên safari đông nam Bielefeld++, không nơi nào khác ở châu Âu. Trong công viên còn hay gặp xe 4 bánh sơn vằn ngựa vằn.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "công viên safari đông nam Bielefeld",
+      "region_lat": 51.9,
+      "region_lng": 8.75,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Black_car.png",
+          "maps": "https://goo.gl/maps/HwzqyrSMYkXYHNgb7"
+        }
+      ]
+    },
+    {
+      "id": "DE-071",
+      "src": [
+        "1pPN"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "camera & xe Google",
+      "title": "Xe thế hệ 3 có ăng-ten ở Hamburg",
+      "text": "Có thể gặp xe camera thế hệ 3 (Gen 3) hiếm với **ăng-ten** ở trung tâm Hamburg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "trung tâm Hamburg",
+      "region_lat": 53.55,
+      "region_lng": 10,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Short_Antenna_Hint.png",
+          "maps": "https://goo.gl/maps/2CpAdocFVwua84ju7"
+        }
+      ]
+    },
+    {
+      "id": "DE-072",
+      "src": [
+        "O4bv"
+      ],
+      "section": "vùng",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hộ lan chữ A ở bang Rhineland-Palatinate",
+      "text": "Ở bang Rhineland-Palatinate (Rheinland-Pfalz) hay gặp hộ lan **chữ A**, trong khi đa số nước Đức dùng hộ lan chữ B. Tây bắc nước Đức và một phần bang Bavaria cũng có hộ lan chữ A.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Rhineland-Palatinate (Rheinland-Pfalz)",
+      "region_lat": 49.9,
+      "region_lng": 7.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Guardrails_Map.png",
+          "maps": "/images/germany/German_Guardrails_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-073",
+      "src": [
+        "n3r2"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển xe đạp chữ đỏ ở Hamburg",
+      "text": "Biển chỉ đường xe đạp ở Đức thường nền trắng chữ xanh lá, nhưng ở thành phố Hamburg thì **chữ màu đỏ** (giống bang North Rhine-Westphalia).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Hamburg",
+      "region_lat": 53.55,
+      "region_lng": 10,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_bicycle_signs_map.png",
+          "maps": "/images/germany/Germany_bicycle_signs_map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-074",
+      "src": [
+        "n3r2"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển xe đạp nền xanh đậm ở Saarland",
+      "text": "Bang Saarland có mẫu biển chỉ đường xe đạp riêng: ++chữ trắng trên nền xanh lá đậm++, ngược với mẫu nền trắng chữ xanh lá ở phần lớn nước Đức.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Saarland",
+      "region_lat": 49.4,
+      "region_lng": 6.95,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_bicycle_signs_map.png",
+          "maps": "/images/germany/Germany_bicycle_signs_map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-075",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác đá thô ở Rhineland-Palatinate",
+      "text": "Ở bang Rhineland-Palatinate (Rheinland-Pfalz), cột tiêu tam giác **không sơn, trông như đá thô**, gắn bảng trắng hai bên. Bang Saxony dùng kiểu giống hệt.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Rhineland-Palatinate (Rheinland-Pfalz)",
+      "region_lat": 49.9,
+      "region_lng": 7.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-076",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác đá thô ở Saxony",
+      "text": "Ở bang Saxony (Sachsen), cột tiêu tam giác **không sơn, trông như đá thô**, gắn bảng trắng hai bên. Bang Rhineland-Palatinate dùng kiểu giống hệt.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Saxony (Sachsen)",
+      "region_lat": 51,
+      "region_lng": 13.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-077",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác trắng cao ở Saarland",
+      "text": "Ở bang Saarland, cột tiêu tam giác sơn **trắng**, gắn bảng trắng hai bên và **khá cao**. Bang Thuringia dùng kiểu tương tự.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Saarland",
+      "region_lat": 49.4,
+      "region_lng": 6.95,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-078",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác trắng cao ở Thuringia",
+      "text": "Ở bang Thuringia (Thüringen), cột tiêu tam giác sơn **trắng**, gắn bảng trắng hai bên và **khá cao**. Bang Saarland dùng kiểu tương tự.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Thuringia (Thüringen)",
+      "region_lat": 50.9,
+      "region_lng": 11,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-079",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác thấp ở Baden-Württemberg",
+      "text": "Ở bang Baden-Württemberg, cột tiêu tam giác trắng có bảng trắng nhưng **thấp hơn** các bang khác; bang này còn dùng cả **cột màu xám**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Baden-Württemberg",
+      "region_lat": 48.5,
+      "region_lng": 9.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-080",
+      "src": [
+        "8xMd"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tam giác hiếm gặp ở Hesse",
+      "text": "Bang Hesse (Hessen) !!gần như không dùng cột tiêu tam giác!!; khi có thì kiểu dáng rất thất thường, không theo mẫu nào.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Hesse (Hessen)",
+      "region_lat": 50.6,
+      "region_lng": 9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/Germany_Triangle_Posts_Map.png",
+          "maps": "/images/germany/Germany_Triangle_Posts_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "DE-081",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Munich",
+      "text": "Biển tên đường ở thành phố Munich (München): nền **xanh dương**, viền trắng trang trí không chạm tới góc, phông chữ riêng. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Munich (München)",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 48.14,
+      "region_lng": 11.58
+    },
+    {
+      "id": "DE-082",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Stuttgart",
+      "text": "Biển tên đường ở thành phố Stuttgart: nền **đen, không viền**. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Stuttgart",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 48.78,
+      "region_lng": 9.18
+    },
+    {
+      "id": "DE-083",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Düsseldorf",
+      "text": "Biển tên đường ở thành phố Düsseldorf: nền **đen, viền trắng** (giống kiểu Munich), có **khung kim loại**. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Düsseldorf",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 51.23,
+      "region_lng": 6.78
+    },
+    {
+      "id": "DE-084",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Dortmund",
+      "text": "Biển tên đường ở thành phố Dortmund: nền **xanh dương**, viền trắng, khung xám, số nhà ở ô riêng dưới tên đường. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Dortmund",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 51.51,
+      "region_lng": 7.47
+    },
+    {
+      "id": "DE-085",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Essen",
+      "text": "Biển tên đường ở thành phố Essen: nền **xanh dương**, **khung kim loại rất dày**. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Essen",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 51.46,
+      "region_lng": 7.01
+    },
+    {
+      "id": "DE-086",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Dresden",
+      "text": "Biển tên đường ở thành phố Dresden: nền **xanh dương**, phông chữ riêng. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Dresden",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 51.05,
+      "region_lng": 13.74
+    },
+    {
+      "id": "DE-087",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Hanover",
+      "text": "Biển tên đường ở thành phố Hanover (Hannover): nền **trắng**, khe hở giữa biển và khung kim loại **rộng hơn bình thường**. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Hanover (Hannover)",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 52.37,
+      "region_lng": 9.73
+    },
+    {
+      "id": "DE-088",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Nuremberg",
+      "text": "Biển tên đường ở thành phố Nuremberg (Nürnberg): nền **xanh dương**, phông chữ riêng, khung xám cách biển một khe nhỏ. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Nuremberg (Nürnberg)",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 49.45,
+      "region_lng": 11.08
+    },
+    {
+      "id": "DE-089",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Wuppertal",
+      "text": "Biển tên đường ở thành phố Wuppertal: nền **trắng**, phông chữ riêng, khung sơn trắng cách biển một khe nhỏ. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Wuppertal",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 51.26,
+      "region_lng": 7.15
+    },
+    {
+      "id": "DE-090",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Mainz",
+      "text": "Biển tên đường ở thành phố Mainz: đa số nền xanh dương, nhưng có ++một mẫu nền đỏ riêng++ chỉ thành phố này có. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Mainz",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 50,
+      "region_lng": 8.27
+    },
+    {
+      "id": "DE-091",
+      "src": [
+        "SDqs"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường ở Frankfurt",
+      "text": "Biển tên đường ở thành phố Frankfurt: nền **xanh dương**, viền kim loại quanh biển, số nhà ở ô riêng dưới tên đường. Mỗi thành phố lớn của Đức có mẫu biển tên đường riêng; !!vài thị trấn nhỏ đôi khi dùng mẫu giống!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Frankfurt",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/germany/German_Street_Signs_Map.png",
+          "maps": "/images/germany/German_Street_Signs_Map.png"
+        }
+      ],
+      "region_lat": 50.11,
+      "region_lng": 8.68
+    }
+  ],
+  "skipped": [
+    {
+      "src": "ApK2",
+      "reason": "ảnh tổng hợp"
+    },
+    {
+      "src": "M51F",
+      "reason": "chỉ là dấu phân cách, không có manh mối"
+    },
+    {
+      "src": "X1AR",
+      "reason": "chỉ là dấu phân cách, không có manh mối"
+    },
+    {
+      "src": "ENhW",
+      "reason": "chỉ là dấu phân cách, không có manh mối"
+    }
+  ]
+}

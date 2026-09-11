@@ -1,0 +1,541 @@
+{
+ "slug": "chile",
+ "code": "CL",
+ "name_vi": "Chile",
+ "name_en": "Chile",
+ "continent": "Nam Mỹ",
+ "subregion": "Nam Nam Mỹ (dải đất dài ven Thái Bình Dương)",
+ "capital": "Santiago",
+ "lat": -35.5,
+ "lng": -71.6,
+ "bbox": [-56.0, -75.7, -17.5, -66.0],
+ "location_vi": "Dải đất dài và hẹp chạy dọc bờ tây Nam Mỹ, kẹp giữa dãy Andes ở phía đông và Thái Bình Dương ở phía tây, giáp Peru ở cực bắc, Bolivia và Argentina ở phía đông. Đất nước trải hơn 4.000km từ sa mạc ở miền bắc tới vùng cận Nam Cực ở miền nam.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu"],
+  "languages": ["tiếng Tây Ban Nha"],
+  "tld": ".cl",
+  "phone": "+56",
+  "hemisphere": "Nam bán cầu",
+  "plate": "Nền trắng chữ đen cho xe thường; biển cam cho xe thương mại và taxi",
+  "road_lines": "Vạch kẻ toàn bộ trắng hoặc toàn bộ vàng, hiếm khi trộn hai màu trên cùng một đoạn",
+  "coverage": "Trải dài theo cả nước, nhiều đoạn chụp lúc hoàng hôn ở camera thế hệ 3-4; các khu bảo tồn thiên nhiên và vùng núi xa thường có ảnh ba lô camera (trekker)"
+ },
+ "summary": "Chile nhận diện tốt nhất qua **vạch kẻ đường**: toàn bộ trắng hoặc toàn bộ vàng, gần như không bao giờ trộn hai màu trên cùng đoạn đường. Xe Google thế hệ 3 màu trắng không ăng-ten, thế hệ 4 chuyển sang màu xanh dương. Vì đất nước trải dài hơn 4.000km, cảnh quan đổi rất mạnh theo vĩ độ: **sa mạc khô cằn ở miền bắc**, khí hậu ôn đới Địa Trung Hải quanh Santiago, và vùng ẩm ướt lạnh giá ở miền nam. ++Rất nhiều thành phố và vườn quốc gia của Chile có đèn đường, cột điện hoặc đoạn ảnh ba lô camera riêng biệt++, dùng để đoán vùng chính xác.",
+ "summary_images": [],
+ "toolkit": ["vạch kẻ đường", "camera & xe Google", "biển số xe", "cột điện", "địa hình & màu đất", "cảnh quan & thực vật"],
+ "confusions": [
+  { "with": "AR", "how_to_tell": "Argentina cũng có vạch trắng toàn bộ và cây araucaria (monkey puzzle) gần biên giới, nhưng biển mũi tên cua của Argentina nền trắng mũi tên đỏ, còn Chile nền vàng mũi tên đen" },
+  { "with": "PE", "how_to_tell": "Xe Google trắng không ăng-ten ở camera thế hệ 3 cũng gặp ở Peru, cần nhìn thêm biển số hoặc cột điện để chắc là Chile" },
+  { "with": "BO", "how_to_tell": "Xe Google trắng không ăng-ten ở camera thế hệ 3 cũng gặp ở Bolivia, cần dựa thêm vạch kẻ đường hoặc cột điện" },
+  { "with": "BR", "how_to_tell": "Cột điện bê tông có phần lõm hai bên giống cột Brazil, nhưng cột Chile có ít thanh ngang hơn trong phần lõm đó" }
+ ],
+ "cards": [
+  {
+   "id": "CL-001", "src": ["oPtv"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch kẻ toàn trắng hoặc toàn vàng",
+   "text": "Vạch kẻ đường Chile **toàn bộ trắng** (phổ biến nhất) hoặc toàn bộ vàng (ở vườn quốc gia, vùng nhiều tuyết). ++Gần như không bao giờ trộn hai màu trên cùng một đoạn đường++. !!Argentina cũng có khá nhiều đường vạch trắng toàn bộ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["AR"],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/road_lines.png", "maps": "https://goo.gl/maps/VhAPUMuHCE5DBEGn8" }]
+  },
+  {
+   "id": "CL-002", "src": ["cQZV"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe trắng không ăng-ten (Gen 3), xe xanh (Gen 4)",
+   "text": "Camera thế hệ 3 (Gen 3) của Chile là xe **trắng đặc, không ăng-ten**, có bản thường và bản có mảng đen (bản này chỉ Chile có). Thế hệ 4 (Gen 4) chuyển sang xe **màu xanh dương**. !!Xe trắng không ăng-ten ở thế hệ 3 cũng gặp ở Peru và Bolivia!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PE", "BO"],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/google_car.png", "maps": "https://goo.gl/maps/PbfTRJSm8EKRi7Y88" }]
+  },
+  {
+   "id": "CL-003", "src": ["y9xj"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột bê tông vuông lõm hai bên, ít thanh ngang",
+   "text": "Cột điện bê tông Chile hình vuông, có **phần lõm ở hai cạnh**, phần trên thường có lỗ ghim nhỏ. Cột gỗ cũng khá phổ biến. !!Cột lõm này giống cột Brazil nhưng Chile có ít thanh ngang hơn trong phần lõm!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["BR"],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/pole.png", "maps": "https://goo.gl/maps/WxRpuTbuzC5W8zsVA" }]
+  },
+  {
+   "id": "CL-004", "src": ["SjoP"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển trắng xe thường, biển cam xe thương mại",
+   "text": "Xe thường ở Chile dùng biển số **nền trắng**, xe thương mại và taxi dùng biển **nền cam**. !!Biển cam cũng có ở Ecuador; biển thương mại Brazil màu đỏ nhưng dưới một số ánh sáng trông khá giống!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["EC", "BR"],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Chile_License_Plate.png", "maps": "/images/chile/Chile_License_Plate.png" }]
+  },
+  {
+   "id": "CL-005", "src": ["dkLn"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển báo có khe rãnh ở đỉnh",
+   "text": "Đỉnh cột biển báo Chile thường có **khe rãnh (slot)** dễ nhận ra.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Slotted_Signs.png", "maps": "https://goo.gl/maps/i3K1P7vz84c6BX6P9" }]
+  },
+  {
+   "id": "CL-006", "src": ["fmHE"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua nền vàng, mũi tên đen",
+   "text": "Biển mũi tên chỉ khúc cua ở Chile nền **vàng**, mũi tên **đen**. !!Argentina dùng nền trắng, mũi tên đỏ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["AR"],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Chile Chevron.png", "maps": "https://maps.app.goo.gl/23cfpeUMuf1nrZ7P8" }]
+  },
+  {
+   "id": "CL-007", "src": ["tCeP"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu kiểu Tây Ban Nha",
+   "text": "Cột tiêu Chile giống **kiểu Tây Ban Nha**: phản quang trắng ở mặt trước, cam-vàng ở mặt sau. Không quá phổ biến.",
+   "scope": "", "uniqueness": "hiếm", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/bollard.png", "maps": "https://goo.gl/maps/R34MsRbL6RxhF4HY8" }]
+  },
+  {
+   "id": "CL-008", "src": ["DbSe"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu tạm màu cam, hai sọc trắng",
+   "text": "Ngoài cột tiêu thường (khá hiếm), Chile đôi khi có cột tiêu tạm **màu cam** với **hai sọc trắng** ở đỉnh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/temporary_bollards.png", "maps": "https://goo.gl/maps/PNoXXNqv4QDUh3rF9" }]
+  },
+  {
+   "id": "CL-009", "src": ["uW2V"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Cầu có cọc rào sơn đỏ",
+   "text": "Cầu ở Chile thường có **cọc rào sơn màu đỏ**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/chile/red_bridges.png", "maps": "https://goo.gl/maps/nPpsUWs4uuPDVjSc7" }]
+  },
+  {
+   "id": "CL-010", "src": ["JwjE"], "section": "vùng", "topic": "khác",
+   "title": "Số hiệu đường: chữ cái tăng dần Bắc-Nam",
+   "text": "Đường vùng của Chile đặt tên bằng chữ cái đầu, tăng dần từ **A ở miền Bắc đến Y ở miền Nam** – biết chữ cái giúp đoán vĩ độ gần đúng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 3, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Chile_Road_Naming_System_nobg.png", "maps": "" }]
+  },
+  {
+   "id": "CL-011", "src": ["GhN0"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại hai chữ số theo tỉnh",
+   "text": "Mã điện thoại Chile có **mã vùng hai chữ số** trước bảy số, khá dễ nhớ. Nhiều vùng trung tâm còn có mã riêng theo từng tỉnh, giúp đoán vị trí chính xác hơn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Chile_Area_Codes.png", "maps": "/images/chile/Chile_Area_Codes.png" }]
+  },
+  {
+   "id": "CL-012", "src": ["DDG0"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Sa mạc Atacama: khô cằn nhất hành tinh",
+   "text": "Sa mạc **Atacama** phủ một phần ba lãnh thổ phía bắc, một số nơi gần như **không có mưa**, chỉ toàn cát và đá trần, không cây cối. !!Atacama còn trải sang nam Peru, tây Bolivia và tây bắc Argentina!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 4, "confusable": ["PE", "BO", "AR"],
+   "region": "sa mạc Atacama (miền Bắc Chile)", "region_lat": -23.5, "region_lng": -69.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Atacama.png", "maps": "https://goo.gl/maps/DjsTsUnvvDHE1rTXA" }]
+  },
+  {
+   "id": "CL-013", "src": ["UfwZ"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Arica y Parinacota: núi cát mòn, có thung lũng",
+   "text": "Vùng Arica y Parinacota nhận ra qua núi **cát mịn, hơi mòn**, đôi khi có hình dạng phồng tròn; thung lũng cũng xuất hiện nhiều hơn hẳn so với các nơi khác của Chile.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng Arica y Parinacota", "region_lat": -18.5, "region_lng": -69.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Arica_Valleys.png", "maps": "https://goo.gl/maps/vL6uzWGMby1tNPJx8" }]
+  },
+  {
+   "id": "CL-014", "src": ["8vz6"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi đá gồ ghề ở Atacama và bắc Coquimbo",
+   "text": "Núi **đá gồ ghề, không đều** kiểu này thường gặp nhất ở vùng Atacama.",
+   "scope": "cũng gặp ở phía bắc vùng Coquimbo", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Atacama", "region_lat": -27.0, "region_lng": -70.0,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Atacama_Rocky_Mountains.png", "maps": "https://goo.gl/maps/CaUwY8rLKgR9YaCAA" }]
+  },
+  {
+   "id": "CL-015", "src": ["hgxy"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đất đỏ nâu ở vùng Atacama",
+   "text": "**Đất màu đỏ nâu** đôi khi thấy ở vùng Atacama. !!Dấu hiệu này đáng tin nhất ở camera thế hệ 3; ở thế hệ 4 màu đất này còn gặp ở vùng khác!!.",
+   "scope": "rõ nhất ở camera thế hệ 3", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Atacama", "region_lat": -27.0, "region_lng": -70.0,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Atacama_Red_Soil.png", "maps": "https://goo.gl/maps/CHMtHiiy1tQacC587" }]
+  },
+  {
+   "id": "CL-016", "src": ["ylGg"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Rừng bạch đàn ở tây nam Valparaíso",
+   "text": "**Rừng bạch đàn (eucalyptus)** kết hợp khí hậu khá khô là dấu hiệu tốt cho phía tây nam vùng Valparaíso.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "phía tây nam vùng Valparaíso", "region_lat": -33.3, "region_lng": -71.7,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/euca.png", "maps": "https://goo.gl/maps/zYK8vTz7dntHaSqP6" }]
+  },
+  {
+   "id": "CL-017", "src": ["rsYl"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Vùng Santiago: đồi khô, khí hậu bán khô hạn",
+   "text": "Vùng quanh Santiago có khí hậu bán khô hạn, **đồi khô** và thực vật thưa thớt.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": [],
+   "region": "vùng Santiago (Metropolitana)", "region_lat": -33.45, "region_lng": -70.65,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Santiago_Mediterrean_Climate_gen4.png", "maps": "https://maps.app.goo.gl/E7YdsuR5wzCQppER9" }]
+  },
+  {
+   "id": "CL-018", "src": ["2h86"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Vùng Maule: xanh hơn, nhiều vườn nho",
+   "text": "So với vùng Santiago, vùng Maule trông tương tự nhưng khí hậu **Địa Trung Hải**, nhìn chung **xanh hơn** và hay thấy **vườn nho**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Maule", "region_lat": -35.6, "region_lng": -71.6,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Maule_Vineyards_gen4.png", "maps": "https://maps.app.goo.gl/gZwrojTtSbknhDmo9" }]
+  },
+  {
+   "id": "CL-019", "src": ["1mL6"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Thông Concepción lá xù, chủ yếu ở Biobío",
+   "text": "Thông Concepción (Pinus radiata) có **lá kim xù, bồng**, chủ yếu thấy ở vùng Biobío – nơi có thành phố Concepción.",
+   "scope": "ít gặp hơn ở vùng Ñuble và vùng Araucanía", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Biobío", "region_lat": -37.0, "region_lng": -72.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Concepcion_Pines.png", "maps": "https://goo.gl/maps/bpUgaQY6RqpyJufy8" }]
+  },
+  {
+   "id": "CL-020", "src": ["dcv9"], "section": "vùng", "topic": "đường sá & vỉa hè",
+   "title": "Đường hẹp hai bên nhiều cây ở Biobío, Araucanía",
+   "text": "**Đường hẹp**, hai bên trồng nhiều cây, thường gặp ở vùng Biobío và vùng Araucanía.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Biobío", "region_lat": -37.2, "region_lng": -72.8,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Biobio__Araucania_Narrow_Roads.png", "maps": "https://goo.gl/maps/Z1HFbyH8mVW22YJeA" }]
+  },
+  {
+   "id": "CL-021", "src": ["Jl4B"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây araucaria ở phía đông Araucanía",
+   "text": "Cây araucaria (**monkey puzzle**, tán hình kim đặc trưng) mọc ở phía đông xa của vùng Araucanía. !!Cây này cũng có ở phía bên kia biên giới Argentina!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["AR"],
+   "region": "phía đông vùng Araucanía", "region_lat": -38.7, "region_lng": -71.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/monkeh.png", "maps": "https://goo.gl/maps/JeHErTZvKEZKGqPX6" }]
+  },
+  {
+   "id": "CL-022", "src": ["Dq9Y"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đảo Chiloé: đồi thoai thoải, đất nông nghiệp",
+   "text": "Đảo Chiloé (Isla Grande de Chiloé) có cảnh quan **đồi thoai thoải, đất nông nghiệp**, gợi nhớ New Zealand. !!Vài nơi khác trong nước trông tương tự nhưng thường bằng phẳng hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "đảo Chiloé (Isla Grande de Chiloé)", "region_lat": -42.6, "region_lng": -73.9,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Isla_Grande.png", "maps": "https://goo.gl/maps/8pgpdLa2PBzvDgeKA" }]
+  },
+  {
+   "id": "CL-023", "src": ["Gw6y"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đại hoàng Chile lá to như bắp cải",
+   "text": "**Đại hoàng Chile**, lá to giống bắp cải, thường thấy trên đảo Chiloé và vùng đất liền phía đông đảo.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đảo Chiloé và vùng đất liền phía đông", "region_lat": -42.5, "region_lng": -73.3,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Chilean_Rhubarb__281_29.png", "maps": "https://goo.gl/maps/fKBjAveb1dYtz8Yf9" }]
+  },
+  {
+   "id": "CL-024", "src": ["C3HY"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Thung lũng xanh mướt ở nam Los Lagos, bắc Aysén",
+   "text": "**Thung lũng xanh mướt**, núi đá và trời hay âm u thường thấy ở phía nam vùng Los Lagos và phía bắc vùng Aysén.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "phía nam vùng Los Lagos", "region_lat": -42.5, "region_lng": -72.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Southern_Valleys_gen4.png", "maps": "https://maps.app.goo.gl/jgF9W2ZUAnx4nKV27" }]
+  },
+  {
+   "id": "CL-025", "src": ["CYSq"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Nam Aysén: ảnh mùa thu, lá cam đỏ",
+   "text": "Phía nam vùng Aysén hay có ảnh chụp vào **mùa thu**, cây lá **cam đỏ**. !!Không phải toàn bộ ảnh vùng này đều có màu mùa thu!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "phía nam vùng Aysén", "region_lat": -46.5, "region_lng": -72.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Autumn_Coverage.png", "maps": "https://goo.gl/maps/EnzfXixtbLdBa4Mm9" }]
+  },
+  {
+   "id": "CL-026", "src": ["nN6I"], "section": "vùng", "topic": "vạch kẻ đường",
+   "title": "Vạch kẻ nét chấm ở Los Ríos, Aysén",
+   "text": "Vạch kẻ đường kiểu **nét chấm nhỏ** thường gặp ở vùng Los Ríos và vùng Aysén.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Los Ríos", "region_lat": -39.8, "region_lng": -72.8,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Dotted_roadlines.png", "maps": "https://maps.app.goo.gl/EFDmCcZLhdSCP3599" }]
+  },
+  {
+   "id": "CL-027", "src": ["BUtb"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Đường A-31: độ cao lớn, dốc đứng phía Bắc",
+   "text": "Đường A-31 nhận ra qua **độ cao lớn** và một **vách dốc đứng** đổ xuống thung lũng ở phía bắc; đoạn này có ảnh hoàng hôn ở camera thế hệ 3.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "đường A-31", "region_lat": -33.35, "region_lng": -70.28,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/dont_fall.png", "maps": "https://goo.gl/maps/mFNjpjmaCpnHqqKF9" }]
+  },
+  {
+   "id": "CL-028", "src": ["vasL"], "section": "điểm nổi bật", "topic": "mặt trời & khí hậu",
+   "title": "Ảnh hoàng hôn trên đường Ruta 21 ở Calama",
+   "text": "Ruta 21 từ Calama đến San Francisco de Chiu Chiu có ảnh hoàng hôn ở camera thế hệ 4: phía tây gần Calama là **vòm sáng trắng** lớn, phía đông bầu trời **chuyển màu ấm** với đỉnh núi lửa ánh hồng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "đường Ruta 21 (Calama - San Francisco de Chiu Chiu)", "region_lat": -22.33, "region_lng": -68.6,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/image.png", "maps": "https://goo.gl/maps/H22evjrYceQvBdRW6" }]
+  },
+  {
+   "id": "CL-029", "src": ["90Z1"], "section": "điểm nổi bật", "topic": "mặt trời & khí hậu",
+   "title": "Ảnh hoàng hôn trên đường B-710 và Ruta 5",
+   "text": "Đường B-710 và Ruta 5 cũng có ảnh hoàng hôn thế hệ 4. B-710 có **dải đồi nhẹ** ở phía tây, Ruta 5 trống trải hơn; nên dùng thêm góc đường hoặc dấu hiệu khác trước khi chốt.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đường B-710", "region_lat": -29.9, "region_lng": -71.25,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/sunset_roads.png", "maps": "https://goo.gl/maps/xnZVwVczikasUdqP6" }]
+  },
+  {
+   "id": "CL-030", "src": ["Zgh9"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Ruta 1: đường ven biển, núi đông biển tây",
+   "text": "Ruta 1 là đường ven biển, nhận ra qua **dãy núi** ở phía đông và **Thái Bình Dương** ở phía tây.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "đường Ruta 1 (ven biển)", "region_lat": -23.0, "region_lng": -70.4,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Regionguessing_Ruta_1.png", "maps": "/images/chile/Regionguessing_Ruta_1.png" }]
+  },
+  {
+   "id": "CL-031", "src": ["s7lU"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Ruta 41: thung lũng núi tuyết, vườn nho",
+   "text": "Một đoạn Ruta 41 nằm trong thung lũng, có **núi phủ tuyết** phía xa; hướng tây thường thấy nhiều cây và vườn nho, có đoạn vạch kẻ **ba vạch vàng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "đường Ruta 41", "region_lat": -23.3, "region_lng": -68.0,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/worm_looking_road.png", "maps": "https://goo.gl/maps/QRgjeXoyz2GdfcS79" }]
+  },
+  {
+   "id": "CL-032", "src": ["0Utw"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Hoa lupin tím dọc Ruta 240",
+   "text": "**Hoa lupin tím** (Large-leaved Lupine) thường thấy dọc đường Ruta 240.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đường Ruta 240", "region_lat": -36.77, "region_lng": -73.1,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/flower.png", "maps": "https://goo.gl/maps/43tBTJL8c9o2Bkn27" }]
+  },
+  {
+   "id": "CL-033", "src": ["vcdo"], "section": "vùng", "topic": "vạch kẻ đường",
+   "title": "Magallanes: vạch vàng toàn bộ trên đường bê tông",
+   "text": "**Vạch kẻ toàn vàng** trên **đường bê tông** là dấu hiệu tốt cho vùng Magallanes, cực nam Chile; cảnh quan ở đây thường trơ trọi, cỏ mọc, không cây. !!Ruta 9 chỉ xuất hiện ở camera thế hệ 3, các đường khác chỉ ở thế hệ 4!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "region": "vùng Magallanes (cực nam Chile)", "region_lat": -52.5, "region_lng": -70.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Magallanes_concrete_new.png", "maps": "https://maps.app.goo.gl/4muBTL7PdEf2vghe7" }]
+  },
+  {
+   "id": "CL-034", "src": ["mOVz"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Vườn quốc gia Lauca: hai núi lửa tuyết đối xứng",
+   "text": "Vườn quốc gia Lauca có dãy núi phủ tuyết cùng hai **núi lửa tuyết đối xứng** tách biệt. Đường trong vườn phần lớn mới trải nhựa, mặt đường **mịn, sẫm màu**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Vườn quốc gia Lauca", "region_lat": -18.2, "region_lng": -69.2,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Lauca.png", "maps": "https://goo.gl/maps/nQFNWkg5gTXxuAXR7" }]
+  },
+  {
+   "id": "CL-035", "src": ["jabn"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Cây tamarugo dọc đường ở Pampa del Tamarugal",
+   "text": "Phía bắc khu bảo tồn Pampa del Tamarugal nhận ra qua hàng **cây tamarugo** dọc đường; mặt đường chất lượng trung bình, hướng khá cố định về tây bắc.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Khu bảo tồn Pampa del Tamarugal", "region_lat": -20.2, "region_lng": -69.6,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/tama.png", "maps": "https://goo.gl/maps/fMm9HPQ1x245f8L98" }]
+  },
+  {
+   "id": "CL-036", "src": ["96JZ"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Khu bảo tồn Alto Loa: bãi muối, núi lửa tuyết",
+   "text": "Khu bảo tồn Alto Loa có cảnh quan rộng mở, tiếp đến các **bãi muối** rồi tới núi lửa phủ tuyết. Đường trong khu vực đã trải nhựa.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Khu bảo tồn Alto Loa", "region_lat": -21.7, "region_lng": -68.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Alta_Loa_gen4.png", "maps": "https://maps.app.goo.gl/FHUmhtU7ZWJK7pej7" }]
+  },
+  {
+   "id": "CL-037", "src": ["nGYF"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Los Flamencos: núi mịn ánh đỏ, bãi muối",
+   "text": "Khu bảo tồn Los Flamencos có núi **mịn, ánh đỏ**, cùng nhiều bãi muối. Vạch kẻ **ba vạch vàng**, phía tây có đoạn nét đứt ngắn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Khu bảo tồn Los Flamencos", "region_lat": -23.4, "region_lng": -68.1,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Los_Flamencos.png", "maps": "https://goo.gl/maps/4LjMG6AdTP2Sz9un9" }]
+  },
+  {
+   "id": "CL-038", "src": ["exGJ"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Nevado Tres Cruces: bãi muối và đèo núi lửa",
+   "text": "Phía tây vườn quốc gia Nevado Tres Cruces có **bãi muối** dẫn tới dãy núi; cát ở đây **ánh đỏ**. Phía đông, xe Google leo đèo núi với núi lửa phủ tuyết nhẹ và **tuyết đọng ven đường**. Đường trong vườn đã trải nhựa.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Vườn quốc gia Nevado Tres Cruces", "region_lat": -27.1, "region_lng": -68.8,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Tres_Cruces.png", "maps": "https://maps.app.goo.gl/VUMjTsMeg4WaBT7PA" }]
+  },
+  {
+   "id": "CL-039", "src": ["R9PE"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Llanos de Challe: đất nâu, cây bách xù",
+   "text": "Vườn quốc gia Llanos de Challe có **đất nâu** ven đường, mảng cát sáng, cây **bách xù (juniper)** và núi sẫm màu, trời thường âm u. !!Vườn quốc gia Pan de Azúcar trông tương tự nhưng ít cây hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Vườn quốc gia Llanos de Challe", "region_lat": -28.4, "region_lng": -71.2,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Llanos.png", "maps": "https://goo.gl/maps/vyQdbTpi3NKK7PSY9" }]
+  },
+  {
+   "id": "CL-040", "src": ["nARv"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Khu bảo tồn Alto Biobío: trống trải, độ cao lớn",
+   "text": "Khu bảo tồn Alto Biobío có cảnh quan **trống trải**, gần như không cây, vạch kẻ ba vạch vàng, cảm giác lạnh và **độ cao lớn**. Phía đông có cây araucaria. !!Ruta 181 dẫn vào khu bảo tồn cũng có ba vạch vàng nhưng ít trống trải, nhiều cây hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Khu bảo tồn Alto Biobío", "region_lat": -38.2, "region_lng": -71.4,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Alto_Bio_Bio.png", "maps": "https://goo.gl/maps/ugDgkhN1ziUumbPY7" }]
+  },
+  {
+   "id": "CL-041", "src": ["Imir"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Vườn quốc gia Puyehue: cây rậm, rắn nhựa đường",
+   "text": "Vườn quốc gia Puyehue có cây cối **rậm rạp** hai bên đường, mặt đường có ba vạch vàng và nhiều **vết rắn nhựa (tar snake)**. Phía đông hay thấy **cây chết trơ cành**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Vườn quốc gia Puyehue", "region_lat": -40.7, "region_lng": -72.2,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Puyehue.png", "maps": "https://goo.gl/maps/CiG5tKSCzU3nJ1hE9" }]
+  },
+  {
+   "id": "CL-042", "src": ["rTlS"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Arica: dải đồi cát thoải",
+   "text": "Ở Arica có một **dải đồi cát thoải**, dốc lên nhẹ nhàng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Arica", "region_lat": -18.48, "region_lng": -70.33,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/ari_gen4.png", "maps": "https://maps.app.goo.gl/ZtsVrtA4eBF7CVdc7" }]
+  },
+  {
+   "id": "CL-043", "src": ["tcEu"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Iquique: dải đồi lớn, cao vút",
+   "text": "Ở Iquique, dải đồi phía sau thành phố **lớn và cao vút** hơn hẳn Arica.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Iquique", "region_lat": -20.21, "region_lng": -70.15,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/queque_gen4.png", "maps": "https://maps.app.goo.gl/mjz5uizLMw75VKdz8" }]
+  },
+  {
+   "id": "CL-044", "src": ["Pjto"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Antofagasta: dải đồi đá, gồ ghề",
+   "text": "Ở Antofagasta, dải đồi phía sau thành phố **nhiều đá và gồ ghề** hơn Arica hay Iquique.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Antofagasta", "region_lat": -23.65, "region_lng": -70.4,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/anto_mountain.png", "maps": "https://goo.gl/maps/ZsA5U5DqrdCLC5Zx7" }]
+  },
+  {
+   "id": "CL-045", "src": ["ejML"], "section": "điểm nổi bật", "topic": "kiến trúc & nhà cửa",
+   "title": "San Pedro de Atacama: tường gạch đất sét",
+   "text": "San Pedro de Atacama nhận ra qua **tường xây bằng gạch đất sét**, đỉnh tường thường có hình tam giác.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "San Pedro de Atacama", "region_lat": -22.91, "region_lng": -68.2,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/mr_pedro.png", "maps": "https://goo.gl/maps/Rdab9qz9NjJoDFFH8" }]
+  },
+  {
+   "id": "CL-046", "src": ["jKZj"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường màu cam ở Lanco",
+   "text": "Gần như mọi giao lộ ở thị trấn Lanco đều có **biển tên đường màu cam**.",
+   "scope": "đôi khi cũng thấy ở thị trấn Malalhue gần đó", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Lanco", "region_lat": -39.45, "region_lng": -72.72,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/orange.png", "maps": "https://goo.gl/maps/3xTKLP1xgNezJmab8" }]
+  },
+  {
+   "id": "CL-047", "src": ["c7Jz"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Villa O'Higgins: núi sát làng, gỗ nhuộm cam",
+   "text": "Villa O'Higgins nhận ra qua **dãy núi lớn ngay sát phía đông** làng, phía tây thấy núi tuyết ở xa. Biển tên đường, hàng rào và nhiều công trình trong làng làm bằng **gỗ nhuộm cam**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Villa O'Higgins", "region_lat": -48.47, "region_lng": -72.57,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/OHiggins_gen4.png", "maps": "https://maps.app.goo.gl/CoQmJmvhNpF24FPf7" }]
+  },
+  {
+   "id": "CL-048", "src": ["0n0t"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đèn đường màu cam ở Calama, Chañaral",
+   "text": "**Đèn đường màu cam** thường thấy nhất ở Calama và Chañaral, hiếm hơn ở Antofagasta. !!Đèn cam hiếm khi cũng gặp ở vài thành phố nhỏ khác, nên cần thêm dấu hiệu khác để chắc chắn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Calama", "region_lat": -22.46, "region_lng": -68.93,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/cl_orange_lamp.webp", "maps": "https://goo.gl/maps/JcJXFTavR3Gj6DKD8" }]
+  },
+  {
+   "id": "CL-049", "src": ["YjE4"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đèn hình vòm xanh lá ở Copiapó",
+   "text": "Đèn đường hình **vòm xanh lá** là đặc trưng của Copiapó.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Copiapó", "region_lat": -27.37, "region_lng": -70.33,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Copiapo_Lamps.png", "maps": "https://goo.gl/maps/bHkJ1g7jCgEZwveM8" }]
+  },
+  {
+   "id": "CL-050", "src": ["EIJH"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đèn có cảm biến quang ở Santiago",
+   "text": "Đèn đường ở Santiago rất hay có **cảm biến quang (photocell)** gắn trên đỉnh, hiếm gặp ở Valparaíso, Osorno hay Loncoche.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Santiago", "region_lat": -33.45, "region_lng": -70.65,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Santiago_Photocells.png", "maps": "https://goo.gl/maps/ZkJYQXYkE9mrnsUu9" }]
+  },
+  {
+   "id": "CL-051", "src": ["nI4v"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đèn xám đáy tròn ở Talca",
+   "text": "Đèn đường **màu xám, đỉnh dẹt mỏng, đáy bo tròn** là kiểu riêng của Talca.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Talca", "region_lat": -35.43, "region_lng": -71.66,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/talca_lamp.png", "maps": "https://goo.gl/maps/UuMtjsAuieicfLtd9" }]
+  },
+  {
+   "id": "CL-052", "src": ["DujH"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đèn hộp xanh dương sọc vàng ở Concepción",
+   "text": "Đèn đường **hình hộp chữ nhật xanh dương**, có **sọc vàng**, là kiểu riêng của Concepción.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Concepción", "region_lat": -36.83, "region_lng": -73.05,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/concepcion_lamp.png", "maps": "https://goo.gl/maps/uk3EgmmanPoSCNpV8" }]
+  },
+  {
+   "id": "CL-053", "src": ["6sv4"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đèn đỉnh bạc đáy xám ở Puerto Montt, Temuco",
+   "text": "Đèn đường **đỉnh màu bạc, đáy màu xám** gặp ở cả Puerto Montt và Temuco.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Puerto Montt", "region_lat": -41.47, "region_lng": -72.94,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/grey_lamp.png", "maps": "https://goo.gl/maps/b28G24k8vf6iCsv57" }]
+  },
+  {
+   "id": "CL-054", "src": ["PgUw"], "section": "điểm nổi bật", "topic": "cột điện",
+   "title": "Cột trắng ở Arica, vàng ở thành phố khác",
+   "text": "Cột điện ở Arica sơn **trắng với số đen**, còn các thành phố khác trong sa mạc Atacama dùng cột sơn **màu vàng** (có thể đã bạc màu trông như trắng).",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Arica", "region_lat": -18.48, "region_lng": -70.33,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/arica.png", "maps": "https://goo.gl/maps/rt9BhmPU4eTh3jK99" }]
+  },
+  {
+   "id": "CL-055", "src": ["YLxR"], "section": "điểm nổi bật", "topic": "cột điện",
+   "title": "Cột tròn sơn đen ở El Salvador",
+   "text": "Cột điện **hình tròn, sơn đen** là dấu hiệu của thị trấn khai khoáng El Salvador.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "El Salvador", "region_lat": -26.25, "region_lng": -69.6,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/el_salvador.png", "maps": "https://goo.gl/maps/2DhibgapQJGLBkVp7" }]
+  },
+  {
+   "id": "CL-056", "src": ["Pt3R"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Xe kéo rơ-moóc 'Outback' phía nam Sở thú Santiago",
+   "text": "Xe Google kéo theo một **rơ-moóc trắng bạc** in chữ 'Outback' ở phía nam Sở thú Quốc gia Chile, Santiago.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "phía nam Sở thú Quốc gia Chile, Santiago", "region_lat": -33.42, "region_lng": -70.63,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/pace_american.png", "maps": "https://maps.app.goo.gl/R8jKYRN6vEqrTCUPA" }]
+  },
+  {
+   "id": "CL-057", "src": ["69po"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Toyota Hilux xám có ống thở quanh Baños Morales",
+   "text": "Một chiếc **Toyota Hilux màu xám**, chở đồ và có **ống thở (snorkel)** phía trước bên phải, xuất hiện quanh khu vực Baños Morales trước khi ba lô camera (trekker) tiếp tục đi bộ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "khu vực Baños Morales", "region_lat": -33.83, "region_lng": -70.09,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/banos_car.png", "maps": "https://goo.gl/maps/mpamVxLtLE6Q7jDr5" }]
+  },
+  {
+   "id": "CL-058", "src": ["PmJu"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Xe tải trắng ở Vườn quốc gia Conguillío",
+   "text": "Vườn quốc gia Conguillío nhận ra qua một **xe tải trắng** với gương chiếu hậu rõ và ăng-ten phía trước bên phải.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Vườn quốc gia Conguillío", "region_lat": -38.68, "region_lng": -71.7,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/conguillo_np.png", "maps": "https://goo.gl/maps/qBUxhzRVDdRTMEgKA" }]
+  },
+  {
+   "id": "CL-059", "src": ["t5nN"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Puerto Williams: xe bán tải trắng, thị trấn cực nam",
+   "text": "Puerto Williams, thị trấn cực nam có Street View, nhận ra qua một chiếc **xe bán tải màu trắng** gương chiếu hậu rõ. !!Vùng phủ Puerto Williams nằm khá xa vùng phủ ô tô thông thường; gần nhất là Fuerte Bulnes gần Punta Arenas!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Puerto Williams", "region_lat": -54.93, "region_lng": -67.61,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/p_william.png", "maps": "https://goo.gl/maps/DtDV21HPTutHCZ6b8" }]
+  },
+  {
+   "id": "CL-060", "src": ["CmTv"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "ALMA: nhiều kính viễn vọng radio giữa vùng tuyết",
+   "text": "Khu thiên văn ALMA (Atacama Large Millimeter Array) nhận ra qua rất nhiều **kính viễn vọng radio** đặt giữa vùng đất trơ trọi, có tuyết.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "khu thiên văn ALMA", "region_lat": -23.03, "region_lng": -67.75,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Atacama_Large_Millimeter_Array.png", "maps": "https://goo.gl/maps/Xuirnb6wH75bJcVq8" }]
+  },
+  {
+   "id": "CL-061", "src": ["rzZ2"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "ALMA OSF: kính viễn vọng giữa vùng nông thôn",
+   "text": "Cơ sở ALMA OSF nhận ra qua các **kính viễn vọng radio lớn** cùng các công trình phụ trợ giữa khu vực nông thôn.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "cơ sở ALMA OSF", "region_lat": -23.03, "region_lng": -67.75,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/ALMA_OSF.png", "maps": "https://goo.gl/maps/SsyzPSHSiurtbWqdA" }]
+  },
+  {
+   "id": "CL-062", "src": ["KTxH"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ba lô camera cưỡi ngựa ở đông bắc San Felipe",
+   "text": "Một đoạn ba lô camera (trekker) đi bằng **ngựa** xuất hiện ở đông bắc San Felipe. !!Một đoạn tương tự cũng đi bằng ngựa ở phía bên kia biên giới Argentina!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["AR"],
+   "region": "đông bắc San Felipe", "region_lat": -32.6, "region_lng": -70.5,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/Santiago_Horse_Trekker.png", "maps": "https://goo.gl/maps/euGRPNbRFKKxkuZPA" }]
+  },
+  {
+   "id": "CL-063", "src": ["kuAd"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Torres del Paine: núi nhọn, đi bộ trên sông băng",
+   "text": "Khu vực Torres del Paine nhận ra qua các **đỉnh núi nhọn hoắt**, cùng ba lô camera (trekker) đi trên **sông băng** cùng vài người đội **mũ bảo hộ cam**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Torres del Paine", "region_lat": -50.9, "region_lng": -73.05,
+   "images": [{ "url": "https://www.plonkit.net/images/chile/torres_del_paine.png", "maps": "https://goo.gl/maps/i31kFzdBpsQakRyH7" }]
+  }
+ ],
+ "skipped": [
+  { "src": "qcvj", "reason": "ảnh tổng hợp" },
+  { "src": "fFHl", "reason": "bản đồ khí hậu tổng quan, đã đưa ý vào location_vi/summary" },
+  { "src": "63Sg", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "EMW3", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "obBw", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "Ag5L", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "cR5y", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "k6ai", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "yK45", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "i2JB", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "vD7m", "reason": "chỉ là lời giới thiệu mục trekker, không có manh mối riêng" }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "slug": "north-macedonia",
+ "code": "MK",
+ "name_vi": "Bắc Macedonia",
+ "name_en": "North Macedonia",
+ "continent": "Châu Âu",
+ "subregion": "Đông Nam Âu (Balkan)",
+ "capital": "Skopje",
+ "lat": 41.6,
+ "lng": 21.7,
+ "bbox": [40.85, 20.45, 42.37, 23.03],
+ "location_vi": "Quốc gia không giáp biển ở bán đảo Balkan, giáp Kosovo và Serbia ở phía bắc, Bulgaria ở phía đông, Hy Lạp ở phía nam, Albania ở phía tây.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Kirin", "Latin (trên biển chỉ đường)"],
+  "languages": ["tiếng Macedonia"],
+  "tld": ".mk",
+  "phone": "+389",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng, có khối đỏ gần mép trái, đôi khi có dải xanh châu Âu",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Ảnh thế hệ 4 dùng camera 'smallcam' đặt thấp; ảnh thế hệ 3 khá thưa, chủ yếu ở đường cao tốc và vài thành phố lớn"
+ },
+ "summary": "Bắc Macedonia là nước Balkan không giáp biển, cảnh quan chủ yếu là ++đồng cỏ khô, đồi thấp, cây rải rác++. Chữ viết chính là **chữ Kirin**, kèm hai chữ cái riêng Ѓ và Ќ chỉ có ở tiếng Macedonia. Biển số xe nền trắng có khối đỏ đặc trưng gần mép trái. Xe Google ở đây không bao giờ có ăng-ten, đặc điểm chỉ chia sẻ với Serbia. Ảnh thế hệ 3 khá thưa, chỉ tập trung ở vài thành phố lớn như Skopje, Ohrid, Bitola.",
+ "summary_images": ["https://www.plonkit.net/images/north-macedonia/transparent-MK_Summary.png"],
+ "toolkit": ["biển số xe", "camera & xe Google", "chữ viết & ngôn ngữ", "biển báo", "cột tiêu", "hộ lan & rào chắn"],
+ "confusions": [
+  { "with": "RS", "how_to_tell": "Serbia hầu như luôn có dải xanh châu Âu trên biển số, dùng hộ lan kiểu B, và là nước duy nhất khác cũng thường không có ăng-ten trên xe Google" },
+  { "with": "HR", "how_to_tell": "Croatia dùng chung kiểu cột tiêu hình nêm với Bắc Macedonia" },
+  { "with": "HU", "how_to_tell": "Hungary có cột tiêu hình nêm tương tự nhưng phần nền trắng phía trên khối đen rộng hơn" },
+  { "with": "GR", "how_to_tell": "Hy Lạp cũng hay dùng đèn cột điện kiểu 'đèn Hy Lạp' và biển cảnh báo nền vàng" },
+  { "with": "SI", "how_to_tell": "Slovenia đôi khi cũng có biển cảnh báo nền vàng và biển chỉ đường tương tự" },
+  { "with": "ME", "how_to_tell": "Montenegro cũng có biển chỉ đường nền vàng tương tự nhưng không ghi song ngữ" }
+ ],
+ "cards": [
+  {
+   "id": "MK-001", "src": ["VYOQ"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển trắng, khối đỏ bên trái",
+   "text": "Biển số Bắc Macedonia **nền trắng**, có **khối đỏ** rõ gần mép trái, đôi khi có dải xanh châu Âu. !!Serbia hầu như luôn có dải xanh châu Âu trên biển số!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["RS"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/North_Macedonia_License_Plate.png", "maps": "/images/north-macedonia/North_Macedonia_License_Plate.png" }]
+  },
+  {
+   "id": "MK-002", "src": ["lNYT"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera 'smallcam' thế hệ 4",
+   "text": "Toàn bộ ảnh thế hệ 4 ở Bắc Macedonia dùng camera '**smallcam**' đặt thấp, vệt mờ tròn lớn có gờ nhỏ phía trước, đôi khi gần như trong suốt. !!Phần lớn Balkan và Nam Âu cũng dùng loại camera này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Smallcam.png", "maps": "https://maps.app.goo.gl/4cnPk5dAnrzTpKxK8" }]
+  },
+  {
+   "id": "MK-003", "src": ["jQXp"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu tròn mảnh hoặc hình nêm",
+   "text": "Bắc Macedonia dùng hai kiểu cột tiêu: **tròn rất mảnh** hoặc **hình nêm**, đều trắng với phản quang đỏ hoặc trắng trên nền đen. !!Croatia dùng chung kiểu cột hình nêm; Hungary tương tự nhưng phần nền trắng phía trên rộng hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["HR", "HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Bollards.png", "maps": "https://www.google.com/maps/@?api=1&fov=17.531467769923246&heading=156.27689367601636&map_action=pano&pano=uIVV6bxpOR7-gxEbGxXrIw&pitch=-13.367175877123586&viewpoint=41.376813%2C22.405482#extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-004", "src": ["dKOW"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan kiểu A, phản quang đỏ",
+   "text": "Bắc Macedonia dùng hộ lan **kiểu A** với phản quang đỏ, giống phần lớn châu Âu. !!Serbia dùng hộ lan kiểu B!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": ["RS"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Guardrail-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=37.67793187793628&heading=155.01585822565357&map_action=pano&pano=yKiPBi8KOVnnTJHSjZCbCg&pitch=-16.065180572385387&viewpoint=41.994641%2C20.979924#extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-005", "src": ["Gary"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường vàng, song ngữ",
+   "text": "Biển chỉ đường ở Bắc Macedonia **nền vàng**, ghi tên thị trấn bằng cả **chữ Latin và chữ Kirin**. !!Serbia, Slovenia, Croatia, Montenegro có biển tương tự, nhưng chỉ Serbia cũng ghi song ngữ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["RS", "SI", "HR", "ME"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Direction-Signs-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=23.09586801158694&heading=133.50243610238593&map_action=pano&pano=tnZKSXUnEuE-vnjQMQhxLA&pitch=-6.47976178606568&viewpoint=41.91066%2C22.473263#extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-006", "src": ["k3sg"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Kirin có Ѓ và Ќ riêng",
+   "text": "Tiếng Macedonia là ngôn ngữ Slav dùng **chữ Kirin**; biển đường có thêm chữ Latin nhưng các biển khác gần như toàn chữ Kirin. ++Hai chữ Ѓ và Ќ chỉ có trong tiếng Macedonia++, còn Љ, Њ, Џ chỉ dùng chung với tiếng Serbia.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 1, "confusable": ["RS"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/mk_language.png", "maps": "/images/north-macedonia/mk_language.png" }]
+  },
+  {
+   "id": "MK-007", "src": ["lY5z"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe Google không bao giờ có ăng-ten",
+   "text": "++Xe Google ở Bắc Macedonia không bao giờ có ăng-ten++ (ảnh thế hệ 3); các nước châu Âu khác đôi khi có xe không ăng-ten nhưng không phải luôn luôn. !!Serbia cũng thường không có ăng-ten, nhưng thỉnh thoảng vẫn có!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 3, "confusable": ["RS"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Antenna-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=133.16471841550288&heading=223.338540377321&map_action=pano&pano=KE3CO8T-svuWdIJ3ec4sCg&pitch=-46.43877284001876&viewpoint=41.78939%2C22.195939#extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-008", "src": ["NOTA"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Đồng cỏ khô, đồi thấp",
+   "text": "Cảnh quan chung của Bắc Macedonia là **đồng cỏ khô**, đồi thấp và cây mọc rải rác.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/General-Landscape-FYROM.png", "maps": "https://www.google.com/maps/@41.9702766,21.9312912,3a,63y,217.27h,87.05t/data=!3m6!1e1!3m4!1s3iikJG-Scs2qie7wlbTO6g!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-009", "src": ["FsbE"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đèn kiểu Hy Lạp trên cột điện",
+   "text": "Loại **đèn kiểu Hy Lạp** trên cột điện cũng xuất hiện ở Bắc Macedonia. !!Loại đèn này cũng thấy ở Hy Lạp và Serbia!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["GR", "RS"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Greek-Lamp-FYROM.png", "maps": "https://www.google.com/maps/@41.0299962,21.3274281,3a,26.3y,154.39h,135.54t/data=!3m6!1e1!3m4!1sU2VaxXf6zLbEjBwWs3ffLQ!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-010", "src": ["wBz4"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển cảnh báo nền vàng",
+   "text": "Bắc Macedonia thường dùng **biển cảnh báo nền vàng**, trong khi đa số châu Âu dùng nền trắng. !!Hy Lạp cũng hay dùng nền vàng, Slovenia thì thỉnh thoảng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["GR", "SI"],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Warning-Signs-FYROM.png", "maps": "https://www.google.com/maps/@42.1559312,21.7120628,3a,16.3y,304.79h,89.78t,1.11r/data=!3m6!1e1!3m4!1sN5navLp4tt38NLK68Ut6EQ!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-011", "src": ["F1TE"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Ảnh thế hệ 3 chỉ tập trung vài thành phố",
+   "text": "Ảnh thế hệ 3 ở Bắc Macedonia khá **thưa**, chỉ có ở vài đường cao tốc và một số thành phố lớn: Skopje, Bitola, Kumanovo, Prilep, Tetovo, Veles, Ohrid, Strumica.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/mk_coverage.png", "maps": "/images/north-macedonia/mk_coverage.png" }]
+  },
+  {
+   "id": "MK-012", "src": ["3Unt"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Skopje: chung cư, nhà cao tầng",
+   "text": "Skopje là thủ đô kiêm thành phố lớn nhất nước. ++Thấy chung cư hoặc nhà cao tầng lớn thì gần như chắc chắn đang ở Skopje++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Skopje", "region_lat": 41.9981, "region_lng": 21.4254,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Skopje-FYROM.png", "maps": "https://www.google.com/maps/@41.9989427,21.4294228,3a,75y,243.89h,96.03t/data=!3m6!1e1!3m4!1swQhCtrBjourV9dckRYj3Lg!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-013", "src": ["IeVN"], "section": "vùng", "topic": "khác",
+   "title": "Áp phích cáo phó theo từng thành phố",
+   "text": "Mỗi thành phố ở Bắc Macedonia có **áp phích cáo phó (thông báo tang lễ) kiểu riêng**, thường dán trên cột điện.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/City-Stickers-FYROM.png", "maps": "/images/north-macedonia/City-Stickers-FYROM.png" }]
+  },
+  {
+   "id": "MK-014", "src": ["BqvX"], "section": "vùng", "topic": "khác",
+   "title": "Kumanovo: cáo phó viền xanh lam dày",
+   "text": "++Cáo phó ở Kumanovo có viền xanh lam nhạt rất dày, chỉ riêng thành phố này có++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Kumanovo", "region_lat": 42.1322, "region_lng": 21.7144,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Kumanovo-Stickers-FYROM.png", "maps": "https://www.google.com/maps/@42.1270041,21.716013,3a,15y,255.93h,80.87t,358.81r/data=!3m6!1e1!3m4!1sKzz7r42EQF1g-Kh4xuOfEA!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-015", "src": ["RmZb"], "section": "vùng", "topic": "khác",
+   "title": "Bitola: cáo phó ngang, chữ thập giữa viền",
+   "text": "Cáo phó ở Bitola nằm **ngang**, màu xanh lam nhạt hoặc đậm, chữ thập nằm **giữa khoảng viền**, để hở một khoảng trong khung chữ nhật.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Bitola", "region_lat": 41.0297, "region_lng": 21.3347,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Bitola-Stickers-FYROM.png", "maps": "https://www.google.com/maps/@41.0313567,21.3402338,3a,15y,159.86h,76.31t/data=!3m6!1e1!3m4!1sjrPwI7nPuyhPPJzTiGj7cw!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-016", "src": ["GLwG"], "section": "vùng", "topic": "khác",
+   "title": "Ohrid: cáo phó ngang, chữ thập dưới viền",
+   "text": "Cáo phó ở Ohrid nằm ngang, màu đỏ hoặc xanh lam. ++Khi màu đỏ và chữ thập nằm dưới đường viền thì chỉ riêng Ohrid có kiểu này++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Ohrid", "region_lat": 41.1172, "region_lng": 20.8016,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Ohrid-Stickers-FYROM_fix.png", "maps": "https://www.google.com/maps/@41.1193819,20.8086791,3a,19.6y,146.42h,79.48t/data=!3m6!1e1!3m4!1s_E96vhATer0szA4tktVPGw!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-017", "src": ["f8ti"], "section": "vùng", "topic": "khác",
+   "title": "Strumica: cáo phó dọc, hoa văn góc",
+   "text": "Cáo phó ở Strumica nằm dọc, màu xanh lam. ++Chỉ riêng thành phố này có hoa văn cầu kỳ ở góc áp phích++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Strumica", "region_lat": 41.4382, "region_lng": 22.6433,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Strumica-Stickers-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=17.531467769923246&heading=15.239010551772239&map_action=pano&pano=IBqTzagp90PXCqsPXth_iw&pitch=-13.541064701087365&viewpoint=41.43488%2C22.639936#extra%5Btags%5D=stickers&extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-018", "src": ["CyWV"], "section": "vùng", "topic": "khác",
+   "title": "Veles: cáo phó dọc, chữ thập trên viền",
+   "text": "Cáo phó ở Veles nằm dọc, màu xanh lam, có nhiều kiểu nhất trong các thành phố nhưng không bao giờ có hoa văn góc như Strumica. ++Chỉ riêng Veles có kiểu chữ thập nằm trên đường viền khi cáo phó màu xanh lam++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Veles", "region_lat": 41.7161, "region_lng": 21.7756,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Veles-Stickers-FYROM.png", "maps": "https://www.google.com/maps/@41.7161871,21.7667479,3a,22.8y,25.61h,79.57t/data=!3m6!1e1!3m4!1sLAQXAuL5a2VxE2Si7DhoGA!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-019", "src": ["v0r9"], "section": "vùng", "topic": "khác",
+   "title": "Prilep: cáo phó dọc, viền không khép kín",
+   "text": "Cáo phó ở Prilep nằm dọc, màu đen. ++Đường viền không khép kín hết quanh áp phích, khá dễ nhận ra++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Prilep", "region_lat": 41.3453, "region_lng": 21.5541,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Prilep-Stickers-FYROM.png", "maps": "https://www.google.com/maps/@41.3478206,21.5537552,3a,37.5y,88.8h,66.66t/data=!3m6!1e1!3m4!1sAqV05Bws8CsZ_nqnIMhKtA!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-020", "src": ["F1Jf"], "section": "vùng", "topic": "khác",
+   "title": "Tetovo: cáo phó dọc, chữ thập đen",
+   "text": "Cáo phó ở Tetovo nằm dọc, màu đen, có hai kiểu: chữ thập nằm trên đường viền, hoặc chữ thập dày nằm giữa khoảng viền.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Tetovo", "region_lat": 42.0106, "region_lng": 20.9715,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Tetovo-Stickers-FYROM.png", "maps": "https://www.google.com/maps/@42.0056618,20.9763845,3a,19.4y,150.33h,78.59t/data=!3m6!1e1!3m4!1sDeiYnceBmcBCDs13-25K0w!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-021", "src": ["HFWt"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Strumica: bó vỉa sọc đen vàng",
+   "text": "++Bó vỉa kẻ sọc đen vàng thường gặp nhất ở Strumica++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "Strumica", "region_lat": 41.4382, "region_lng": 22.6433,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Strumica-Kerbs-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=46.11745086428941&heading=308.73308169262936&map_action=pano&pano=ZjAOq8U1PDatlxvIKrd2AQ&pitch=-15.079903519729157&viewpoint=41.438269%2C22.640426#extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-022", "src": ["HFWt"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Tetovo: bó vỉa sọc quanh vòng xuyến",
+   "text": "Nếu thấy bó vỉa kẻ sọc đen vàng quanh **vòng xuyến**, nhiều khả năng đang ở Tetovo hơn.",
+   "scope": "cũng hiếm gặp ở Skopje", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Tetovo", "region_lat": 42.0106, "region_lng": 20.9715,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Strumica-Kerbs-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=46.11745086428941&heading=308.73308169262936&map_action=pano&pano=ZjAOq8U1PDatlxvIKrd2AQ&pitch=-15.079903519729157&viewpoint=41.438269%2C22.640426#extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "MK-023", "src": ["Tm7m"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Ohrid: thành phố lớn duy nhất cạnh hồ",
+   "text": "++Ohrid là thành phố lớn duy nhất của Bắc Macedonia nằm cạnh hồ++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Ohrid", "region_lat": 41.1172, "region_lng": 20.8016,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Ohrid-Lake-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=133.04964979838056&heading=204.629251347448&map_action=pano&pano=i_O_8OB5KSPMdzpOzSptVg&pitch=7.64714594886&viewpoint=41.112122%2C20.79874" }]
+  },
+  {
+   "id": "MK-024", "src": ["BJh9"], "section": "điểm nổi bật", "topic": "cột điện",
+   "title": "Prilep: đèn cột hình chữ nhật dài",
+   "text": "++Kiểu đèn cột hình chữ nhật dài này chỉ thấy ở thành phố Prilep++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Prilep", "region_lat": 41.3453, "region_lng": 21.5541,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Prilep-Lamps-FYROM.png", "maps": "https://www.google.com/maps/@41.3460647,21.5467876,3a,46.8y,24.77h,114.15t,0.88r/data=!3m6!1e1!3m4!1suUqrFVwXOBLMwU0YdSnVwQ!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-025", "src": ["kkO5"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Prilep: hai ngọn đồi đá lởm chởm",
+   "text": "++Hai ngọn đồi đá rất lởm chởm này chỉ thấy ở vài khu vực của Prilep++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Prilep", "region_lat": 41.3453, "region_lng": 21.5541,
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Prilep-Hills-FYROM.png", "maps": "https://www.google.com/maps/@41.3557891,21.5464419,3a,58.9y,317.67h,102.73t/data=!3m6!1e1!3m4!1sLzse2fEW1cNkBajeiuOgDg!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "MK-026", "src": ["oHPQ"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Xe tải xanh trên quốc lộ E-65 (đã cũ)",
+   "text": "Trong ảnh thế hệ 3, đoạn quốc lộ E-65 từ Kichevo đến Arbinovo có **xe tải màu xanh lá** chạy phía sau xe Google. !!Manh mối này gần như đã lỗi thời, ít còn giá trị!!.",
+   "scope": "chỉ ảnh thế hệ 3 cũ, gần như đã lỗi thời", "uniqueness": "độc nhất", "weight": 1, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/north-macedonia/Green-Truck-FYROM.png", "maps": "https://www.google.com/maps/@?api=1&fov=92.07275318052157&heading=234.38047157144842&map_action=pano&pano=TxzzynVgllJzexefao-Qyg&pitch=-5.3870698603167&viewpoint=41.492533%2C20.940928#extra%5BloadMode%5D=latLng" }]
+  }
+ ],
+ "skipped": [
+  { "src": "OsO5", "reason": "ảnh tổng hợp" }
+ ]
+}

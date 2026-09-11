@@ -1,0 +1,273 @@
+{
+ "slug": "azores",
+ "title": "Azores",
+ "code": "PT-AZ",
+ "cat": [
+  "Europe"
+ ],
+ "updatedAt": "2025-11-13T00:00:00.000Z",
+ "source": "plonkit.net/azores",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying the Azores",
+   "items": [
+    {
+     "id": "bRaa",
+     "kind": "centeredImage",
+     "section": "Identifying the Azores",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/0_azores_summary_2025.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "fva4",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "Since the Azores is an autonomous region of Portugal, you will often come across various types of Portuguese infrastructure, such as poles, chevrons and bollards."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/portugueseinfra_az.png",
+       "maps": "https://maps.app.goo.gl/dCua4zV8CP73cDwB7"
+      }
+     ]
+    },
+    {
+     "id": "6R9V",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "Most of the Azores visible on Street View consists of open agricultural fields in a rolling landscape, often with taller round hills in the background.",
+      "NOTE: Madeira has a very mountainous landscape, and very rarely has open agricultural fields."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/landscape.png",
+       "maps": "https://maps.app.goo.gl/ift9UX9X6PRXE9Us9"
+      }
+     ]
+    },
+    {
+     "id": "MSfT",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "**Dry rock walls** made of volcanic rocks are very common on the Azores.",
+      "NOTE: Dry rock walls are not common on Madeira, and while they are somewhat common on mainland Portugal, they will not be made of volcanic rocks."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/rockwall.png",
+       "maps": "https://maps.app.goo.gl/JELtGUWRFWXeqiax8"
+      }
+     ]
+    },
+    {
+     "id": "uDZd",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "**Hydrangeas** can commonly be seen on the Azores.",
+      "NOTE: They can rarely be found on Madeira."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/hydrangeas.png",
+       "maps": "https://goo.gl/maps/WwH2bT56AzExbTEb7"
+      }
+     ]
+    },
+    {
+     "id": "2vH0",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "Japanese cedars ([cryptomeria japonica](https://en.wikipedia.org/wiki/Cryptomeria)) are very common on the Azores.",
+      "NOTE: While they can less commonly be seen on Madeira, they are not native to any part of mainland Europe."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/cedars.png",
+       "maps": "https://goo.gl/maps/qKec9TiRjEgvEbV8A"
+      }
+     ]
+    },
+    {
+     "id": "D5Ni",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "Houses in the Azores are typically one or two stories, with an orange tiled roof. They are painted **white** or in **pastel colours**, and dark green shutters on windows are common.",
+      "While you can also find [yellow](https://maps.app.goo.gl/eKrCqxAGLvi8JfKr8) or [blue](https://maps.app.goo.gl/tztY4hFYy1q7exjYA) highlights like in mainland Portugal, **grey highlights** are almost exclusive to the Azores."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/architecture.png",
+       "maps": "https://maps.app.goo.gl/nRkH1aPx9w6g4vFz7"
+      }
+     ]
+    },
+    {
+     "id": "159s",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "Street signs in the Azores are almost exclusively painted ceramic tiles, with blue letters and, typically, a decorative pattern around the edge."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/streetsign.png",
+       "maps": "https://goo.gl/maps/ToMozFbi74mPnijs8"
+      }
+     ]
+    },
+    {
+     "id": "rdxB",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "Signposts on the Azores are often striped.",
+      "NOTE: These are also seen on Madeira."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/signpost.png",
+       "maps": "https://goo.gl/maps/xC7HBpSxGej25Rsp8"
+      }
+     ]
+    },
+    {
+     "id": "eaE2",
+     "kind": "tip",
+     "section": "Identifying the Azores",
+     "text": [
+      "**Black and white cows** are very common on the Azores.",
+      "NOTE: Cows on Madeira are usually [brown with white spots](https://maps.app.goo.gl/6cXY7T6okctmsJ9FA)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/cows.png",
+       "maps": "https://maps.app.goo.gl/jG71PcRKRxBPq7cLA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Region-specific clues",
+   "items": [
+    {
+     "id": "lyKf",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "The only islands in the Azores with car coverage are Ilha de São Miguel, Ilha Terceira and Ilha do Faial."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/coverage_az_2025.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "j5G7",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "The only island with **Generation 4** coverage is Ilha de São Miguel."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/gen4.png",
+       "maps": "https://goo.gl/maps/FeT1ivRsqcdF96LH7"
+      }
+     ]
+    },
+    {
+     "id": "yWA1",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "**Shitcam** coverage is found on Ilha de São Miguel and Ilha do Faial. ",
+      "The car seen on [São Miguel](https://maps.app.goo.gl/JAvRHWSUTF1WN64C8) has an **indentation** in the centre, while the one on [Faial](https://maps.app.goo.gl/SFnsE3SAKAeeX8Pw7) appears as a smooth surface, sometimes with an antenna visible."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/azores_shitcam.png",
+       "maps": "https://maps.app.goo.gl/JAvRHWSUTF1WN64C8"
+      }
+     ]
+    },
+    {
+     "id": "Lvxy",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Ilha de São Miguel is the only island in the Azores or Madeira where you can find lakes."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/lakes.png",
+       "maps": "https://goo.gl/maps/9PbobNJkrBrYytE38"
+      }
+     ]
+    },
+    {
+     "id": "Ukps",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Rock walls with a white painted concrete top are somewhat common on Ilha Terceira."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/whiterockwall.png",
+       "maps": "https://maps.app.goo.gl/8XACx9KaiafrnRUk9"
+      }
+     ]
+    },
+    {
+     "id": "HWk5",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "On Ilha do Faial, you will sometimes find traditional whitewashed rock walls with unevenly sized dark basalt stones."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/faial_white_rocks_very_real_meta.png",
+       "maps": "https://maps.app.goo.gl/Wij62iKHRGLgfADw5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "2fiy",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "A trekker going along the edge of a crater can be seen on Ilha do Faial."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/azores/ilhadofaial.png",
+       "maps": "https://goo.gl/maps/uvf2SVtGtsuXkRXt5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

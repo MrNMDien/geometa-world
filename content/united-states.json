@@ -1,0 +1,4413 @@
+{
+ "slug": "united-states",
+ "code": "US",
+ "name_vi": "Mỹ",
+ "name_en": "United States",
+ "continent": "Bắc Mỹ",
+ "subregion": "Trung tâm Bắc Mỹ (48 bang liền kề); ngoài ra còn Alaska, Hawaii và các lãnh thổ hải ngoại",
+ "capital": "Washington, D.C.",
+ "lat": 39.8,
+ "lng": -98.6,
+ "bbox": [
+  24.5,
+  -125,
+  49.4,
+  -66.9
+ ],
+ "location_vi": "Chiếm phần lớn trung tâm Bắc Mỹ, giáp Canada ở phía bắc và Mexico ở phía nam, phía đông giáp Đại Tây Dương và phía tây giáp Thái Bình Dương; ngoài 48 bang liền kề và Washington, D.C., Mỹ còn có Alaska, Hawaii và nhiều lãnh thổ hải ngoại ở Caribe và Thái Bình Dương.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "Latin không dấu"
+  ],
+  "languages": [
+   "tiếng Anh"
+  ],
+  "tld": ".us",
+  "phone": "+1",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển số ngắn kiểu Bắc Mỹ, mẫu riêng theo từng bang; khoảng nửa số bang không bắt buộc biển trước xe",
+  "road_lines": "Vạch giữa vàng (thường là vạch đôi), vạch mép trắng",
+  "coverage": "Chủ yếu camera thế hệ 3 và 4; camera thế hệ 2 (Gen 2) khá hiếm ở 48 bang liền kề, phổ biến hơn ở Alaska và một phần Hawaii"
+ },
+ "summary": "Mỹ là nước rộng lớn ở Bắc Mỹ, nhận diện qua ++biển 'Speed Limit'++ (thay vì 'Maximum' như Canada) và cách viết tiếng Anh kiểu Mỹ dùng đơn vị dặm. Vạch kẻ đường đặc trưng là **vạch giữa màu vàng, thường là vạch đôi**, còn vạch mép trắng. Nhiều dấu hiệu như cột điện gỗ, máy biến áp hình trụ kim loại, hộp thư trên cọc... dùng chung với Canada nên chỉ giúp tách Bắc Mỹ khỏi châu Âu, cần thêm manh mối khác mới tách được Mỹ khỏi Canada. !!Mỗi bang trong 50 bang lại có biển số xe, cờ, biển báo phụ và cả kiểu cột tiêu riêng!!, nên phần lớn giáo trình Mỹ là học đặc điểm theo từng bang và từng vùng.",
+ "summary_images": [
+  "https://www.plonkit.net/images/united-states/0_us_summary_2025.png"
+ ],
+ "toolkit": [
+  "chữ viết & ngôn ngữ",
+  "vạch kẻ đường",
+  "biển báo",
+  "cột điện",
+  "biển số xe",
+  "kiến trúc & nhà cửa"
+ ],
+ "confusions": [
+  {
+   "with": "CA",
+   "how_to_tell": "Canada dùng chữ 'Maximum' trên biển tốc độ, biển báo ít chữ hơn, thường theo hệ mét, vạch giữa đôi ít phổ biến hơn, và vệt mờ che gương trên camera thế hệ 3 (Gen 3) có hai đỉnh thay vì một đỉnh như Mỹ."
+  }
+ ],
+ "cards": [
+  {
+   "src": [
+    "a9Az"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển tốc độ ghi chữ 'Speed Limit'",
+   "text": "Biển giới hạn tốc độ Mỹ ghi chữ **'Speed Limit'**. Số trên biển thường thấp hơn Canada vì dùng đơn vị dặm, và mức tận cùng bằng số 5 khá phổ biến. !!Canada dùng chữ 'Maximum' thay vì 'Speed Limit'!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/speedsign.png",
+     "maps": "https://goo.gl/maps/GjBjnrwJLoSmfyRR6"
+    }
+   ],
+   "id": "US-001",
+   "scope": ""
+  },
+  {
+   "src": [
+    "IcHf"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển báo dùng nhiều chữ hơn Canada",
+   "text": "Biển báo Mỹ có xu hướng ++dùng nhiều chữ hơn Canada++, ví dụ biển giao cắt đường sắt ghi hẳn chữ 'RAILROAD CROSSING' thay vì để trống. !!Ở Canada, biển mũi tên vàng cảnh báo thường có thêm biển chữ nhật riêng ghi chữ bên dưới, còn biển vàng ở Mỹ ghi chữ trực tiếp!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/wordysigns.png",
+     "maps": "https://goo.gl/maps/SsgYdVaJLsSGXsxu7"
+    }
+   ],
+   "id": "US-002",
+   "scope": ""
+  },
+  {
+   "src": [
+    "SykO"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chính tả tiếng Anh kiểu Mỹ",
+   "text": "Mỹ dùng ++chính tả tiếng Anh kiểu Mỹ++ ('center', 'color') và hệ đo lường Anh (dặm, feet, inch) thay vì hệ mét. !!Phần nói tiếng Anh của Canada dùng chính tả kiểu Anh và thường theo hệ mét!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/americanspelling.png",
+     "maps": "https://goo.gl/maps/LgpbYzyE4qgZWZMq5"
+    }
+   ],
+   "id": "US-003",
+   "scope": ""
+  },
+  {
+   "src": [
+    "qnm6"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển tam giác vàng 'No Passing Zone'",
+   "text": "Biển ++tam giác vàng ghi chữ 'No Passing Zone'++ chỉ có ở Mỹ.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/nopassingzone.png",
+     "maps": "https://goo.gl/maps/pJS3NcXAn5nD1Nu87"
+    }
+   ],
+   "id": "US-004",
+   "scope": ""
+  },
+  {
+   "src": [
+    "fz5Q"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển giao lộ hình chữ nhật",
+   "text": "Biển báo giao lộ ở Mỹ có dạng **hình chữ nhật** với một hoặc hai mũi tên. !!Canada dùng biển giao lộ hình thoi thay vì chữ nhật!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Junction_sign.png",
+     "maps": "https://goo.gl/maps/xQbkFceXv8LNKMm56"
+    }
+   ],
+   "id": "US-005",
+   "scope": ""
+  },
+  {
+   "src": [
+    "OEtX"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển nhường đường có chữ 'YIELD'",
+   "text": "Biển nhường đường Mỹ hình **tam giác ngược viền đỏ, nền trắng, có chữ 'YIELD'**. !!Biển Canada hình dạng tương tự nhưng không có chữ!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/yield_sign.png",
+     "maps": "https://goo.gl/maps/MwCckHK7LUsDDGir9"
+    }
+   ],
+   "id": "US-006",
+   "scope": ""
+  },
+  {
+   "src": [
+    "mvHr"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển một chiều luôn có chữ 'ONE WAY'",
+   "text": "Biển một chiều ở Mỹ thường là **hình chữ nhật ngang màu đen với mũi tên trắng**, luôn kèm chữ 'ONE WAY'; trong đô thị là biển trắng dọc có mũi tên bên dưới. !!Biển Canada cùng hình dạng, màu sắc nhưng có thể không ghi chữ!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/one_way_road_signs_final.png",
+     "maps": "https://goo.gl/maps/mdAKe6XzpRdz1Ex9A"
+    }
+   ],
+   "id": "US-007",
+   "scope": ""
+  },
+  {
+   "src": [
+    "LBiS"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Cột báo cáp quang trắng cam",
+   "text": "Cột báo hiệu cáp quang **trắng và cam** gần như chỉ có ở Mỹ. !!Rất hiếm khi cũng gặp ở Canada!!.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/fibre_line.png",
+     "maps": "https://goo.gl/maps/1dmhevu6t4bokFrt9"
+    }
+   ],
+   "id": "US-008",
+   "scope": ""
+  },
+  {
+   "src": [
+    "FU8a"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng, thường là vạch đôi",
+   "text": "Mỹ dùng **vạch giữa màu vàng** (thường là vạch đôi) và vạch mép trắng; trên đường phân làn, vạch sát dải phân cách cũng màu vàng. !!Vạch đôi ít phổ biến hơn ở Canada nhưng không hiếm, và vạch vàng nói chung rất hiếm ở châu Âu!!.",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 1,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/road_lines.png",
+     "maps": "https://goo.gl/maps/z2RcLtw1NR2Q6oEw7"
+    }
+   ],
+   "id": "US-009",
+   "scope": ""
+  },
+  {
+   "src": [
+    "1agU"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Dải rung ở mép đường cao tốc",
+   "text": "Đường liên bang, quốc lộ Mỹ và một số đường bang có **dải rung (rãnh nhỏ) ở mép đường**, đôi khi cả ở giữa các làn trên đường nhiều làn. !!Loại này khá hiếm ở Canada!!.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/rumble_strips.png",
+     "maps": "https://goo.gl/maps/KSHqJEN8fzFL3tFH6"
+    }
+   ],
+   "id": "US-010",
+   "scope": ""
+  },
+  {
+   "src": [
+    "70s3"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà lắp ghép nhỏ ở vùng quê",
+   "text": "**Nhà lắp ghép nhỏ hình chữ nhật** (nhà di động kiểu 'trailer') khá phổ biến ở vùng quê Mỹ, nhiều nhất ở Đông Nam nhưng gặp khắp cả nước. !!Ít gặp ở Canada!!.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/mobile_home.png",
+     "maps": "https://goo.gl/maps/yXGJAmyPaSubBN6G7"
+    }
+   ],
+   "id": "US-011",
+   "scope": ""
+  },
+  {
+   "src": [
+    "sJCE"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà thờ Baptist khắp 50 bang",
+   "text": "**Nhà thờ Baptist** rất phổ biến ở Mỹ, nhiều nhất ở vùng Nam Trung Bộ và Đông Nam nhưng có mặt ở cả 50 bang. !!Hiếm gặp ở Canada!!.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/baptist_church.png",
+     "maps": "https://goo.gl/maps/pKT4MGVu4HQEdrqM6"
+    }
+   ],
+   "id": "US-012",
+   "scope": ""
+  },
+  {
+   "src": [
+    "SyqR"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển cao tốc xanh lá, góc bo tròn",
+   "text": "Biển chỉ dẫn trên cao tốc lớn của Mỹ là **biển kim loại xanh lá, chữ trắng, góc bo tròn**, ghi lối ra, khoảng cách tới thị trấn. !!Biển Canada hình dáng tương tự nhưng góc vuông thay vì bo tròn!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/exit_signage.png",
+     "maps": "https://goo.gl/maps/F7e7sMKEDctfy4Rz6"
+    }
+   ],
+   "id": "US-013",
+   "scope": ""
+  },
+  {
+   "src": [
+    "z0ci"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển xanh dương chỉ dịch vụ gần lối ra",
+   "text": "Trước lối ra cao tốc lớn thường có **biển chữ nhật xanh dương, chữ trắng** ghi các dịch vụ như đồ ăn, chỗ nghỉ, xăng dầu. !!Canada cũng có biển tương tự trên một số cao tốc!!.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/services_signage.png",
+     "maps": "https://goo.gl/maps/gzg2bLMK5f3rbnJY8"
+    }
+   ],
+   "id": "US-014",
+   "scope": ""
+  },
+  {
+   "src": [
+    "0Th8"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera thế hệ 2 rất hiếm ở Mỹ",
+   "text": "**Camera thế hệ 2 (Gen 2)** rất hiếm ở 48 bang liền kề của Mỹ; gặp ảnh thế hệ 2 kiểu Bắc Mỹ thì nhiều khả năng đang ở Canada hơn. !!Ngoại lệ là Alaska, và ở mức ít hơn là Hawaii, nơi có khá nhiều ảnh thế hệ 2; miền quê Nam Sâu (Deep South) cũng thỉnh thoảng có loại camera này!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/cameragens_2025.png",
+     "maps": "https://goo.gl/maps/yFJraAXttNzm95JU7"
+    }
+   ],
+   "id": "US-015",
+   "scope": ""
+  },
+  {
+   "src": [
+    "0Th8"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera thế hệ 3 cũng ít hơn Canada",
+   "text": "**Camera thế hệ 3 (Gen 3)** ở Mỹ cũng ít phổ biến hơn hẳn so với Canada.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [
+    "CA"
+   ],
+   "images": [],
+   "id": "US-016",
+   "scope": ""
+  },
+  {
+   "src": [
+    "ZU6s"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Vệt mờ gương chỉ có một đỉnh",
+   "text": "Trên ảnh camera thế hệ 3 (Gen 3), vệt mờ che gương chiếu hậu ở Mỹ chỉ có ++một đỉnh++, trong khi Canada thường có hai đỉnh.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/gen3_blurs.png",
+     "maps": "https://maps.app.goo.gl/Qef4CPWaMgbMwPhCA"
+    }
+   ],
+   "id": "US-017",
+   "scope": ""
+  },
+  {
+   "src": [
+    "jGVD"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển đỗ xe nhiều chữ, ít ký hiệu",
+   "text": "Biển chỉ dẫn đỗ xe ở Mỹ thường là **biển kim loại trắng, chữ đỏ, xanh lá hoặc đen**, ghi rõ khung giờ và hướng cho phép đỗ. !!Canada dùng kiểu tương tự nhưng ít chữ hơn, thiên về ký hiệu!!.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 4,
+   "confusable": [
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_parking_singage.png",
+     "maps": "https://goo.gl/maps/86LoDjTdAV4cBjsc9"
+    }
+   ],
+   "id": "US-018",
+   "scope": ""
+  },
+  {
+   "src": [
+    "IJog"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Thùng chắn công trình cam sọc trắng",
+   "text": "Loại thùng chắn công trình phổ biến nhất ở Mỹ làm bằng **nhựa cam có sọc ngang trắng**, đế cao su đen.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_construction_barrel.png",
+     "maps": "https://maps.app.goo.gl/44BmStfLHch56idv9"
+    }
+   ],
+   "id": "US-019",
+   "scope": ""
+  },
+  {
+   "src": [
+    "IXin"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Hộp thư trên cọc có cờ nhỏ",
+   "text": "Kiểu **hộp thư đặt trên cọc, có cờ nhỏ bên hông**, chủ yếu gắn liền với Bắc Mỹ.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_mailbox.png",
+     "maps": "https://goo.gl/maps/p5hpSwFiqCzAVnKm6"
+    }
+   ],
+   "id": "US-020",
+   "scope": ""
+  },
+  {
+   "src": [
+    "wUyE"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện chủ yếu bằng gỗ",
+   "text": "Bắc Mỹ chủ yếu dùng **cột điện bằng gỗ**; ++cột bê tông thường là dấu hiệu của châu Âu++, không phải Bắc Mỹ.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/poles.png",
+     "maps": "https://goo.gl/maps/nAay19LWNowETBEu8"
+    }
+   ],
+   "id": "US-021",
+   "scope": ""
+  },
+  {
+   "src": [
+    "wUyE"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Máy biến áp hình trụ kim loại lớn",
+   "text": "Mỹ và Canada dùng **máy biến áp hình trụ kim loại lớn** gắn trên cột điện, kiểu này ++không bao giờ thấy ở châu Âu++.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 1,
+   "confusable": [],
+   "images": [],
+   "id": "US-022",
+   "scope": ""
+  },
+  {
+   "src": [
+    "ggsD"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Sứ cách điện nhô cao trên đỉnh cột",
+   "text": "Kiểu **sứ cách điện đặt nhô lên trên đỉnh cột**, nhất là ở cột đơn giản chỉ có một sứ, là dấu hiệu tốt cho Bắc Mỹ, ++ít gặp ở châu Âu++.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/na_insulator_final.png",
+     "maps": "https://goo.gl/maps/TWLRvCGsgnDgxz6E6"
+    }
+   ],
+   "id": "US-023",
+   "scope": ""
+  },
+  {
+   "src": [
+    "MT0w"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số xe ngắn kiểu Bắc Mỹ",
+   "text": "Mỹ và Canada dùng **biển số xe ngắn**; châu Âu thường dùng biển dài hơn kèm dải xanh châu Âu bên cạnh. Mỗi bang của Mỹ lại có mẫu biển riêng.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Short_license_plate.png",
+     "maps": "https://maps.app.goo.gl/55wLPX6UUgnbCmY2A"
+    }
+   ],
+   "id": "US-024",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Ir2p"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Đèn giao thông treo trên thanh ngang",
+   "text": "Ở các giao lộ lớn tại Mỹ và Canada, ++đèn tín hiệu thường treo trên thanh kim loại dài bắc ngang đường++; thanh này cũng hay gắn thêm biển tên đường hay biển cao tốc.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/na_stoplights.png",
+     "maps": "https://goo.gl/maps/PbUC5MmKzhvzDszx7"
+    }
+   ],
+   "id": "US-025",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Vjto"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Cột biển báo mảnh, có lỗ hoặc chữ U",
+   "text": "Cột biển báo ở Mỹ thường **mảnh, bằng kim loại**, có hàng lỗ nhỏ hoặc tiết diện hình chữ U.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_signposts.png",
+     "maps": "https://goo.gl/maps/iAPGhdGNJr8xbPAJ7"
+    }
+   ],
+   "id": "US-026",
+   "scope": ""
+  },
+  {
+   "src": [
+    "lDC9"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Xe đầu kéo mũi dài",
+   "text": "Xe đầu kéo Bắc Mỹ có **mũi dài** vì động cơ đặt trước ca-bin. !!Xe châu Âu và châu Á thường có dạng chữ L vì tài xế ngồi ngay trên động cơ; cả châu Mỹ đều dùng kiểu mũi dài này chứ không riêng Mỹ, còn xe Úc và New Zealand thường pha trộn cả hai kiểu!!.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/trucks.png",
+     "maps": "https://goo.gl/maps/6N6fZSyGZSDuv8R57"
+    }
+   ],
+   "id": "US-027",
+   "scope": ""
+  },
+  {
+   "src": [
+    "gdFs"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Tháp nước cao ghi tên thị trấn",
+   "text": "Tháp nước cao thường thấy ở các thị trấn Mỹ và Canada; đôi khi ghi ++tên thị trấn và tên bang++ ngay trên tháp, rất hữu ích để đoán vùng.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/water_tower_final.png",
+     "maps": "https://goo.gl/maps/nKvCJ4XxEie8e9ax7"
+    }
+   ],
+   "id": "US-028",
+   "scope": ""
+  },
+  {
+   "src": [
+    "LduI"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera thế hệ 3 thường không có ăng-ten",
+   "text": "Camera thế hệ 3 (Gen 3) ở Mỹ và Canada thường **không thấy ăng-ten**, khác với phần lớn ảnh cùng loại camera này ở châu Âu vẫn có ăng-ten.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_vs_eu_antennas.png",
+     "maps": "https://goo.gl/maps/mRjS1quRsYQVLze69"
+    }
+   ],
+   "id": "US-029",
+   "scope": ""
+  },
+  {
+   "src": [
+    "LduI"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Ăng-ten cụt ở vườn quốc gia",
+   "text": "Ngoại lệ: trong các vườn quốc gia Mỹ có thể gặp xe camera thế hệ 3 với ++ăng-ten cụt, quấn cuộn chéo quanh thân++; kiểu ăng-ten này không có ở châu Âu.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [],
+   "id": "US-030",
+   "scope": ""
+  },
+  {
+   "src": [
+    "fYC3"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera nhỏ (smallcam) thế hệ 4",
+   "text": "Mỹ và Canada còn có kiểu **camera thế hệ 4 gắn thấp ('smallcam')**, vệt mờ tròn lớn có phần nhô nhỏ phía trước, đôi khi vệt mờ trong suốt khó nhận ra; khi che không kỹ sẽ thấy **gương xe nhô ra bên phải**.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Smallcam_NA_.png",
+     "maps": "https://maps.app.goo.gl/AjkvvSmiNw5WaHzk7"
+    }
+   ],
+   "id": "US-031",
+   "scope": ""
+  },
+  {
+   "src": [
+    "a1wL"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Phía đông sông Missouri đông dân hơn",
+   "text": "Nhìn chung, khu vực **phía đông sông Missouri** đông dân hơn hẳn khu vực phía tây con sông này.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/US_population_map.png",
+     "maps": "/images/united-states/US_population_map.png"
+    }
+   ],
+   "id": "US-032",
+   "scope": ""
+  },
+  {
+   "src": [
+    "kNBA"
+   ],
+   "section": "vùng",
+   "topic": "biển số xe",
+   "title": "Khoảng nửa số bang không cần biển trước",
+   "text": "Mỹ dùng biển số ngắn như phần lớn châu Mỹ. Khoảng **một nửa số bang không bắt buộc gắn biển số phía trước xe**, đây cũng là manh mối để đoán bang.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_licenceplates_map_2025.png",
+     "maps": ""
+    }
+   ],
+   "id": "US-033",
+   "scope": ""
+  },
+  {
+   "src": [
+    "goZa"
+   ],
+   "section": "vùng",
+   "topic": "biển số xe",
+   "title": "Mỗi bang có mẫu biển số riêng",
+   "text": "Mỗi bang ở Mỹ có ++mẫu biển số xe riêng++; một số mẫu vẫn nhận ra được ngay cả khi bị che mờ, rất đáng học.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_licenceplates_2025.png",
+     "maps": ""
+    }
+   ],
+   "id": "US-034",
+   "scope": ""
+  },
+  {
+   "src": [
+    "WgiF"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Số hiệu đường liên bang theo hướng",
+   "text": "Đường cao tốc liên bang (Interstate) số chẵn chạy tây–đông, số nhỏ nằm gần vịnh Mexico; số lẻ chạy nam–bắc, số nhỏ nằm gần bờ tây.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_highway_map_final.png",
+     "maps": "/images/united-states/us_highway_map_final.png"
+    }
+   ],
+   "id": "US-035",
+   "scope": ""
+  },
+  {
+   "src": [
+    "WgiF"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Số hiệu quốc lộ ngược với liên bang",
+   "text": "Quốc lộ (US Highway) thường đánh số ngược lại với đường liên bang: số lẻ nhỏ nằm gần bờ đông, số chẵn nhỏ nằm gần biên giới Canada phía bắc. !!Quốc lộ có nhiều ngoại lệ về vị trí hơn đường liên bang!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [],
+   "id": "US-036",
+   "scope": ""
+  },
+  {
+   "src": [
+    "WxTi"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại 3 chữ số",
+   "text": "Số điện thoại Mỹ bắt đầu bằng **mã vùng 3 chữ số**; các mã không xếp theo cụm chữ số đầu nhưng vẫn đáng học vì khá ổn định theo khu vực.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/US_area_codes_map.jfif",
+     "maps": "/images/united-states/US_area_codes_map.jfif"
+    }
+   ],
+   "id": "US-037",
+   "scope": ""
+  },
+  {
+   "src": [
+    "7c7R"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Mỗi bang có cờ riêng",
+   "text": "Cả 50 bang đều có ++cờ bang riêng++; những lá cờ có hình dáng đặc biệt sẽ xuất hiện thường xuyên hơn trong ảnh nên đáng học trước.",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_stateflags_v2.png",
+     "maps": ""
+    }
+   ],
+   "id": "US-038",
+   "scope": ""
+  },
+  {
+   "src": [
+    "JWKa"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Địa hình cao ở phía tây, thấp ở phía đông",
+   "text": "Phần lớn địa hình cao của Mỹ nằm ở **phía tây** (núi lớn và cao nguyên bằng phẳng), trong khi phía đông thấp hơn nhiều, cao nhất là dãy Appalachian. Vài vùng đồi hiếm hoi giữa đồng bằng phía đông là khu Driftless (Trung Tây) và dãy Ozark (Missouri, Arkansas).",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/US_topographic_map.png",
+     "maps": "/images/united-states/US_topographic_map.png"
+    }
+   ],
+   "id": "US-039",
+   "scope": ""
+  },
+  {
+   "src": [
+    "yWN6"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng dày phía đông và bắc",
+   "text": "Vùng phía đông và bắc nước Mỹ thường có **thảm rừng dày hơn hẳn** so với phía tây và tây nam.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/forest_coverage.jpg",
+     "maps": "/images/united-states/forest_coverage.jpg"
+    }
+   ],
+   "id": "US-040",
+   "scope": ""
+  },
+  {
+   "src": [
+    "XccN"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đại Bình Nguyên bằng phẳng, ít cây",
+   "text": "Đại Bình Nguyên (Great Plains) trải dài từ biên giới Canada đến giữa bang Texas, đặc trưng bởi địa hình **bằng phẳng, ít cây**; có nơi là ruộng, có nơi là đồng cỏ khô cằn.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Đại Bình Nguyên (Great Plains)",
+   "region_lat": 40,
+   "region_lng": -100,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/great_plains_final.png",
+     "maps": "https://goo.gl/maps/mgE6ULCGUH3nX6eo7"
+    }
+   ],
+   "id": "US-041",
+   "scope": ""
+  },
+  {
+   "src": [
+    "g6RJ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Núi thấp có rừng ở dãy Appalachian",
+   "text": "Dãy Appalachian chạy qua các bang miền đông là **núi thấp, phủ rừng**, phổ biến cây sồi dẻ (beech) và sồi (oak).",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "dãy Appalachian",
+   "region_lat": 37.5,
+   "region_lng": -81,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_appalachian.png",
+     "maps": "https://goo.gl/maps/LRpV5To2KrUNm6VW9"
+    }
+   ],
+   "id": "US-042",
+   "scope": ""
+  },
+  {
+   "src": [
+    "g6RJ"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc New England ở bắc Appalachian",
+   "text": "Kiến trúc kiểu New England — **ván gỗ ốp tường, mái cao, có hiên trước** — phổ biến hơn về phía bắc dãy Appalachian, nhất là vùng New England. !!Nhà ở phía nam dãy núi này thường có ít tầng hơn!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng New England",
+   "region_lat": 44,
+   "region_lng": -70.5,
+   "images": [],
+   "id": "US-043",
+   "scope": ""
+  },
+  {
+   "src": [
+    "bdkQ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Dãy Rocky núi đá có tuyết quanh năm",
+   "text": "Từ biên giới Canada đến bắc New Mexico là dãy núi Rocky: **đá lởm chởm, nhiều thông, đỉnh cao có tuyết quanh năm**. Một số nơi trong dãy này lại khô cằn, ít cây.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "dãy núi Rocky",
+   "region_lat": 42,
+   "region_lng": -108,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/rocky_mtn_final.png",
+     "maps": "https://goo.gl/maps/DrQTEquPHqJUQ5LZ6"
+    }
+   ],
+   "id": "US-044",
+   "scope": ""
+  },
+  {
+   "src": [
+    "a9s6"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Great Basin: núi cao, đồng cỏ bụi khô",
+   "text": "Vùng Great Basin quanh Nevada có **núi cao, đôi khi phủ tuyết**, phía trước là đồng cỏ khô hơi có bụi cây. Núi cao nhất ở Nevada, Utah, California; đồi thoai thoải hơn ở Oregon; núi xanh hơn ở Idaho và trung Utah. !!Vẫn có ngoại lệ nên cần thêm manh mối khác!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Great Basin (quanh Nevada)",
+   "region_lat": 39.5,
+   "region_lng": -116.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/greatbasin.png",
+     "maps": "https://goo.gl/maps/xZmGr8MCocKTyb3C6"
+    }
+   ],
+   "id": "US-045",
+   "scope": ""
+  },
+  {
+   "src": [
+    "NHlY"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đất đỏ ở vùng Nam Sâu (Deep South)",
+   "text": "Nhiều nơi ở Nam Sâu (Deep South), từ Oklahoma đến South Carolina, có **đất màu đỏ**, sắc độ dao động từ vàng đến đỏ đậm.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Nam Sâu (Deep South)",
+   "region_lat": 33,
+   "region_lng": -88,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Red_soil2.png",
+     "maps": "https://goo.gl/maps/NtpXbkmkEV2cJKQi9"
+    }
+   ],
+   "id": "US-046",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Znxn"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vùng hố trũng đồng cỏ giáp Canada",
+   "text": "Từ biên giới Montana–Saskatchewan đến phía tây Ngũ Hồ có nhiều 'hố trũng đồng cỏ' — vùng đất ngập nước thấp với **cỏ đầm lầy và ao nhỏ nông**.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng hố trũng đồng cỏ (bắc Great Plains)",
+   "region_lat": 48.5,
+   "region_lng": -100,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/prairie_potholes_final.png",
+     "maps": "https://goo.gl/maps/D8gGpk41E5VZ1ukTA"
+    }
+   ],
+   "id": "US-047",
+   "scope": ""
+  },
+  {
+   "src": [
+    "jQ4N"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đồi cát Nebraska phủ cỏ",
+   "text": "Vùng Nebraska Sandhills ở trung-bắc bang Nebraska là **đồi cát thoai thoải phủ cỏ đồng cỏ**, khá dễ nhận ra.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đồi cát Nebraska (Sandhills)",
+   "region_lat": 42.1,
+   "region_lng": -101.4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Nebraska_Sandhills.png",
+     "maps": "https://goo.gl/maps/95hCGaXLdEw5fQ7P8"
+    }
+   ],
+   "id": "US-048",
+   "scope": ""
+  },
+  {
+   "src": [
+    "uWKN"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đồi rừng có thung lũng phẳng ở trung Appalachian",
+   "text": "Từ nam New York đến nam Virginia, dãy Appalachian có nhiều **đồi phủ rừng xen thung lũng phẳng**; phần lớn các dãy đồi chạy theo hướng tây nam – đông bắc.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "trung Appalachian (New York – Virginia)",
+   "region_lat": 38.7,
+   "region_lng": -78.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/blue_mountains_final.png",
+     "maps": "https://goo.gl/maps/4VnkssMZhegXRcnP8"
+    }
+   ],
+   "id": "US-049",
+   "scope": ""
+  },
+  {
+   "src": [
+    "tzrp"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng Mississippi dưới bằng phẳng, đất đỏ",
+   "text": "Thung lũng hạ lưu sông Mississippi (Tennessee, Arkansas, Mississippi, đông bắc Louisiana) **rất bằng phẳng, đất đỏ**, nhiều ruộng ngô và hoa màu khác.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "thung lũng hạ lưu Mississippi",
+   "region_lat": 34,
+   "region_lng": -90.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/lower_mississippi_river_valley_final.png",
+     "maps": "https://goo.gl/maps/uGrX5jqDZDKxWuFd7"
+    }
+   ],
+   "id": "US-050",
+   "scope": ""
+  },
+  {
+   "src": [
+    "jFoS"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Dãy Ouachita dốc hơn dãy Ozark",
+   "text": "Dãy núi Ouachita chạy từ đông Oklahoma sang tây-trung Arkansas; so với dãy Ozark gần đó, núi ở đây **dốc hơn và dễ nhận ra từ xa hơn**.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "dãy núi Ouachita",
+   "region_lat": 34.7,
+   "region_lng": -94,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/ouachita_mountains_final.png",
+     "maps": "https://goo.gl/maps/pBSvSUzDNHorkStT9"
+    }
+   ],
+   "id": "US-051",
+   "scope": ""
+  },
+  {
+   "src": [
+    "785L"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Cao nguyên đá đỏ vùng Tây Nam",
+   "text": "Vùng Tây Nam quanh khu Four Corners (Utah, Arizona, New Mexico, Colorado) có nhiều **cao nguyên và núi bàn màu đỏ**, đất cũng thường có màu đỏ.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "khu Four Corners (Tây Nam)",
+   "region_lat": 36.5,
+   "region_lng": -109,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/southwest_rocks_final.png",
+     "maps": "https://goo.gl/maps/aQUWNz8ikr17Heg5A"
+    }
+   ],
+   "id": "US-052",
+   "scope": ""
+  },
+  {
+   "src": [
+    "1p2i"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng mưa ôn đới ven biển tây bắc",
+   "text": "Vùng ven biển Washington, Oregon và bắc California có rừng mưa ôn đới với **cây lá rộng, cây lá kim lớn và dương xỉ**. !!Loại rừng này còn kéo dài lên vùng ven biển British Columbia và đông nam Alaska!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "ven biển tây bắc (Washington–Oregon)",
+   "region_lat": 46,
+   "region_lng": -123.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Pacific_rainforests_final.png",
+     "maps": "https://goo.gl/maps/PkFQR7v435nnYp576"
+    }
+   ],
+   "id": "US-053",
+   "scope": ""
+  },
+  {
+   "src": [
+    "v4sG"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ruộng vàng ở đông Washington",
+   "text": "**Ruộng nông nghiệp màu vàng óng** thường thấy ở phía đông bang Washington. !!Vùng bằng phẳng phía bắc và đông bang Oregon cũng có cảnh tương tự!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đông bang Washington",
+   "region_lat": 47,
+   "region_lng": -119,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/washingtongoldenfields.png",
+     "maps": "https://goo.gl/maps/4dHdKDvgB6zxhDRf6"
+    }
+   ],
+   "id": "US-054",
+   "scope": ""
+  },
+  {
+   "src": [
+    "EPc4"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thung lũng Trung tâm California kiểu Địa Trung Hải",
+   "text": "Thung lũng Trung tâm California có khí hậu kiểu Địa Trung Hải, thể hiện qua **vườn nho và cây ô liu**; rìa thung lũng thường có đồi thoai thoải.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "thung lũng Trung tâm California",
+   "region_lat": 36.7,
+   "region_lng": -119.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_cali_vali.png",
+     "maps": "https://goo.gl/maps/uaWhhBTssc41ZY177"
+    }
+   ],
+   "id": "US-055",
+   "scope": ""
+  },
+  {
+   "src": [
+    "WtoH"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồi đá khô có xương rồng ở Texas Hill Country",
+   "text": "Phía tây khu đô thị Austin và San Antonio (Texas) là vùng đồi đá khô với nhiều cây **yucca và xương rồng lê gai**; cây chủ đạo là sồi Texas.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Texas Hill Country",
+   "region_lat": 30,
+   "region_lng": -99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/texas_hill_country_final.png",
+     "maps": "https://goo.gl/maps/weCrc8Hyp45pXvF9A"
+    }
+   ],
+   "id": "US-056",
+   "scope": ""
+  },
+  {
+   "src": [
+    "lgT6"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng Rio Grande cực nam Texas",
+   "text": "Thung lũng Rio Grande ở cực nam Texas **rất bằng phẳng**, có cây bụi và ruộng nông nghiệp; giáp bang Tamaulipas của Mexico.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "thung lũng Rio Grande (nam Texas)",
+   "region_lat": 26.2,
+   "region_lng": -98,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/rio_grande_valley_final.png",
+     "maps": "https://goo.gl/maps/UkkANjscSifN6KwQ8"
+    }
+   ],
+   "id": "US-057",
+   "scope": ""
+  },
+  {
+   "src": [
+    "5lk0"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vành đai ngô ở Trung Tây",
+   "text": "**Ruộng ngô** tập trung nhiều nhất ở vành đai Trung Tây nước Mỹ (quanh Iowa, Illinois).",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vành đai ngô (Trung Tây)",
+   "region_lat": 41.5,
+   "region_lng": -93,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/corn.png",
+     "maps": "https://goo.gl/maps/d7c6kU95BzaftoUj6"
+    }
+   ],
+   "id": "US-058",
+   "scope": ""
+  },
+  {
+   "src": [
+    "W2CQ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đậu tương trồng cùng vùng với ngô",
+   "text": "**Đậu tương** là cây thấp, xanh đậm, trồng thành hàng dài, thường ở cùng khu vực với ngô: đồng bằng phía đông, Trung Tây, thung lũng hạ Mississippi và vài nơi ở Trung Đại Tây Dương.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "vành đai ngô và Trung Tây",
+   "region_lat": 40,
+   "region_lng": -89,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/soybean_fields_final.png",
+     "maps": "https://maps.app.goo.gl/pkZfEPYGo653EE4X9"
+    }
+   ],
+   "id": "US-059",
+   "scope": ""
+  },
+  {
+   "src": [
+    "177u"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ruộng hoa cải dầu vàng ở Bắc Dakota",
+   "text": "Dọc biên giới Canada ở bang North Dakota, và hiếm hơn ở Montana, có thể thấy ruộng **hoa cải dầu vàng nhỏ** ngay bên đường.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bắc North Dakota",
+   "region_lat": 48.7,
+   "region_lng": -100,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/canola_oil.png",
+     "maps": "https://goo.gl/maps/qycm4B3NgJwquibV8"
+    }
+   ],
+   "id": "US-060",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Tunp"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ruộng bông hoa trắng xốp",
+   "text": "**Bông** cho ruộng đầy **hoa trắng xốp**, trồng nhiều nhất ở các bang Đông Nam ven biển, thung lũng hạ Mississippi, tây Texas và một phần California, Arizona. !!Khi chưa chín, ruộng bông trông khác hẳn, không có bông trắng!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Đông Nam ven biển và thung lũng hạ Mississippi",
+   "region_lat": 32.5,
+   "region_lng": -90,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/updated_cotton_image.png",
+     "maps": "https://goo.gl/maps/hnPEetcJCVwDrLEb7"
+    }
+   ],
+   "id": "US-061",
+   "scope": ""
+  },
+  {
+   "src": [
+    "rPvm"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ruộng lúa chỉ ở vài nơi hiếm",
+   "text": "Lúa gạo chỉ trồng ở vài khu vực của Mỹ nên rất hữu ích để đoán vùng: **bắc-trung California** và thung lũng hạ Mississippi ở Arkansas, Louisiana, Texas, Mississippi. Ruộng trông giống đồng cỏ thấp, ngập nước.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bắc-trung California và thung lũng hạ Mississippi",
+   "region_lat": 35,
+   "region_lng": -92,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/rice_production_final.png",
+     "maps": "https://maps.app.goo.gl/RnrSjJ1NhQYggACDA"
+    }
+   ],
+   "id": "US-062",
+   "scope": ""
+  },
+  {
+   "src": [
+    "rRBK"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông trắng miền đông cành xếp tầng ngang",
+   "text": "Thông trắng miền đông có **cành xếp thành tầng ngang, cong nhẹ lên ở đầu**, dáng khá thanh thoát; phổ biến ở New England, bắc Trung Tây quanh Ngũ Hồ và dãy Appalachian.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "New England và bắc Trung Tây",
+   "region_lat": 45,
+   "region_lng": -85,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Pinus_strobus.png",
+     "maps": "https://maps.app.goo.gl/kMeATGBrjtTXN7zE7"
+    }
+   ],
+   "id": "US-063",
+   "scope": ""
+  },
+  {
+   "src": [
+    "xDsS"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông phương Nam khắp Đông Nam",
+   "text": "Thông loblolly và thông lá dài, gọi chung là 'thông phương Nam', mọc khắp Đông Nam nước Mỹ; cây **cao, chùm lá kim xù**, khá đặc trưng cho vùng này.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Đông Nam nước Mỹ",
+   "region_lat": 32,
+   "region_lng": -83,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Southern_Pines.png",
+     "maps": "https://goo.gl/maps/G6Ff9xJU3WaAVaNr6"
+    }
+   ],
+   "id": "US-064",
+   "scope": ""
+  },
+  {
+   "src": [
+    "JWY6"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cỏ sân vườn ngả nâu mùa đông miền Nam",
+   "text": "Cỏ sân vườn ở miền Nam nước Mỹ (giống Bermuda, St. Augustine) ngủ đông nên ++chuyển màu be hoặc nâu nhạt vào mùa đông++, trong khi cỏ ở vùng phía bắc vẫn xanh hơn nhiều vào mùa này.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền Nam nước Mỹ",
+   "region_lat": 32,
+   "region_lng": -85,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_southerngrass.png",
+     "maps": "https://maps.app.goo.gl/vLxR2gTPq5Dyy3BQA"
+    }
+   ],
+   "id": "US-065",
+   "scope": ""
+  },
+  {
+   "src": [
+    "J9Ng"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây bụi xanh xám ở miền tây khô cằn",
+   "text": "Cây ngải đắng Great Basin là **bụi thấp, màu xanh xám**, phổ biến ở miền tây nội địa nước Mỹ, nhất là vùng khô cằn.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền tây nội địa (Great Basin)",
+   "region_lat": 40,
+   "region_lng": -116,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Sagebrush_US.png",
+     "maps": "https://goo.gl/maps/TUYdtznoqRn21xD68"
+    }
+   ],
+   "id": "US-066",
+   "scope": ""
+  },
+  {
+   "src": [
+    "rZEx"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Xương rồng Saguaro ở nam Arizona",
+   "text": "Xương rồng Saguaro có dạng **ống thẳng cao, nhiều nhánh** mọc ra từ thân chính; phổ biến nhất ở nam Arizona, giáp sa mạc Sonoran.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "nam bang Arizona",
+   "region_lat": 32.2,
+   "region_lng": -111,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/36saguaro_cactus__281_29.png",
+     "maps": "https://goo.gl/maps/YW9ptveARQWUKhMg7"
+    }
+   ],
+   "id": "US-067",
+   "scope": ""
+  },
+  {
+   "src": [
+    "f8WU"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông Douglas cao vút vùng Cascadia",
+   "text": "Thông Douglas **rất cao, vỏ nâu sẫm, lá xanh đậm** thường thấy nhất ở vùng Cascadia, cũng gặp ở bắc California, Idaho và xa tới Montana. !!Loại cây này cũng rất phổ biến ở British Columbia, Canada!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "vùng Cascadia (tây bắc Thái Bình Dương)",
+   "region_lat": 45.8,
+   "region_lng": -122,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_cascadia_pines.png",
+     "maps": "https://goo.gl/maps/wjTLyHttCjXbK8Fv9"
+    }
+   ],
+   "id": "US-068",
+   "scope": ""
+  },
+  {
+   "src": [
+    "TM60"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây cọ ở Đông Nam và Tây Nam",
+   "text": "**Cây cọ** phổ biến ở vùng ven biển Đông Nam và vùng sa mạc Tây Nam. Cọ quạt Mexico (trong ảnh) hay gặp nhất ở California và dọc bờ vịnh Mexico.",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "ven biển Đông Nam và Tây Nam sa mạc",
+   "region_lat": 29,
+   "region_lng": -90,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/fan_palms_final.png",
+     "maps": "https://goo.gl/maps/FQgqrvHJVc4mYyZF7"
+    }
+   ],
+   "id": "US-069",
+   "scope": ""
+  },
+  {
+   "src": [
+    "i0f7"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rêu Tây Ban Nha rủ xám trắng ở Nam Sâu",
+   "text": "Rêu Tây Ban Nha rủ xuống từ cành cây như **dải vải xám trắng**, thỉnh thoảng thấy ở vùng Nam Sâu (Deep South).",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Nam Sâu (Deep South)",
+   "region_lat": 31,
+   "region_lng": -83,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/spanishmoss.png",
+     "maps": "https://goo.gl/maps/79kW4uw1vvMW9QpG9"
+    }
+   ],
+   "id": "US-070",
+   "scope": ""
+  },
+  {
+   "src": [
+    "avXB"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Mỗi bang có biển hiệu số đường riêng",
+   "text": "Mỗi bang có **hình dạng biển hiệu số đường (highway shield) riêng**; một số mẫu rất đặc trưng và dễ nhận ra ngay.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/1highway_shields.png",
+     "maps": "/images/united-states/1highway_shields.png"
+    }
+   ],
+   "id": "US-071",
+   "scope": ""
+  },
+  {
+   "src": [
+    "wJ5Q"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển 'Adopt-a-Highway' theo mẫu từng bang",
+   "text": "Phần lớn các bang có mẫu **biển 'Adopt-a-Highway'** riêng, khá đặc trưng và học được, dù đôi khi có vài biến thể nhỏ trong cùng bang.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/3adopt_a_highway_signs_final.png",
+     "maps": "/images/united-states/3adopt_a_highway_signs_final.png"
+    }
+   ],
+   "id": "US-072",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Okab"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển đường hạt xanh vàng ở một số bang",
+   "text": "Biển đường cấp hạt (county road) màu **xanh dương và vàng** chỉ dùng ở một số bang nhất định; vài hạt còn có mẫu riêng của mình.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/6county_shields.png",
+     "maps": "https://goo.gl/maps/MLEDLM2VdKVTcKTT6"
+    }
+   ],
+   "id": "US-073",
+   "scope": ""
+  },
+  {
+   "src": [
+    "8jCA"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan nâu trong vườn quốc gia miền Tây",
+   "text": "Hộ lan, biển báo và cột biển trong các vườn quốc gia Mỹ (đa phần ở miền Tây) thường sơn **màu nâu vừa**, có thể bằng gỗ, kim loại, hoặc thay bằng tường đá. !!Vẫn có ngoại lệ nên cần xem thêm manh mối khác!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "các vườn quốc gia (chủ yếu miền Tây)",
+   "region_lat": 40,
+   "region_lng": -112,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/4national_park_infrastructure.png",
+     "maps": "https://goo.gl/maps/syWa2BkK99zBRmzv5"
+    }
+   ],
+   "id": "US-074",
+   "scope": ""
+  },
+  {
+   "src": [
+    "rwXR"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Mốc phản quang hình chữ nhật ở nam và tây",
+   "text": "**Mốc phản quang hình chữ nhật gắn trên mặt đường** thấy ở các bang miền nam, miền tây, và cả bang Massachusetts.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền nam và miền tây nước Mỹ",
+   "region_lat": 35,
+   "region_lng": -100,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/highway2.png",
+     "maps": "https://maps.app.goo.gl/Z9FjXq2tnxTkP1uY8"
+    }
+   ],
+   "id": "US-075",
+   "scope": ""
+  },
+  {
+   "src": [
+    "GvVV"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Mốc chống cày tuyết hình chữ H ở miền đông",
+   "text": "Mốc phản quang chịu được lưỡi cày tuyết, gắn chìm vào mặt đường và có hình dáng gần giống **chữ H**, chỉ thấy trên cao tốc các bang miền đông.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "một số bang miền đông",
+   "region_lat": 42,
+   "region_lng": -75,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Hhighwaymarkers.png",
+     "maps": "https://maps.app.goo.gl/yL1GSTcJ64e53Tsa8"
+    }
+   ],
+   "id": "US-076",
+   "scope": ""
+  },
+  {
+   "src": [
+    "hMnP"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Mốc phản quang hai bên vạch đôi",
+   "text": "Mốc phản quang hình chữ nhật đặt **ở hai bên ngoài vạch giữa đôi** (thay vì ở giữa hai vạch) thường gặp ở Georgia, Florida, Texas và California.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Georgia, Florida, Texas, California",
+   "region_lat": 30,
+   "region_lng": -92,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Double_line_Two_Rpms.png",
+     "maps": "https://maps.app.goo.gl/CyiTyA5gBgX7U4Hp6"
+    }
+   ],
+   "id": "US-077",
+   "scope": ""
+  },
+  {
+   "src": [
+    "XV66"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng có khoảng cách rộng",
+   "text": "Vạch giữa hai nét vàng có **khoảng cách giữa hai nét rộng bất thường**, phổ biến nhất ở Texas, Arkansas, Louisiana, Mississippi và Oregon.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Texas, Arkansas, Louisiana, Mississippi, Oregon",
+   "region_lat": 32,
+   "region_lng": -93,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Wide_lines_updated.png",
+     "maps": "https://goo.gl/maps/Kth32BFRi9HxHa7T6"
+    }
+   ],
+   "id": "US-078",
+   "scope": ""
+  },
+  {
+   "src": [
+    "HdxL"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Mặt đường Texas dạng 'muối tiêu'",
+   "text": "Đường ở Texas thường có mặt nhựa **lổn nhổn kiểu 'muối tiêu'**. !!Kiểu mặt đường tương tự đôi khi cũng gặp ở New Mexico, Oklahoma, Colorado giáp ranh!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Texas",
+   "region_lat": 31.5,
+   "region_lng": -99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/17Texas_roads.png",
+     "maps": "https://goo.gl/maps/qHL8ZtoQZWa8rn51A"
+    }
+   ],
+   "id": "US-079",
+   "scope": ""
+  },
+  {
+   "src": [
+    "h8ml"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường quê 'muối tiêu' ở Thượng Trung Tây",
+   "text": "Một số đường quê ở Thượng Trung Tây, nhiều nhất ở Illinois, cũng có mặt đường **lổn nhổn kiểu 'muối tiêu'** giống Texas nhưng màu sắc khác đi.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Illinois (Thượng Trung Tây)",
+   "region_lat": 40,
+   "region_lng": -89.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/27grainy_roads_final.png",
+     "maps": "https://goo.gl/maps/hsF2o8ZZv6SdiH3R6"
+    }
+   ],
+   "id": "US-080",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Hbiu"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Sọc đen giữa hai vạch vàng ở California",
+   "text": "Đôi khi thấy một **sọc đen nằm giữa hai vạch vàng ở giữa đường**, đây là đặc trưng của bang California.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang California",
+   "region_lat": 37,
+   "region_lng": -120,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/12werwerwerwer.png",
+     "maps": "https://goo.gl/maps/mrfVRvZGKMbD9AbZ7"
+    }
+   ],
+   "id": "US-081",
+   "scope": ""
+  },
+  {
+   "src": [
+    "oxdW"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Đường nhỏ thiếu vạch giữa vàng",
+   "text": "Một số đường nhỏ ở California và Kentucky ++thiếu hẳn vạch giữa vàng++, chỉ có vạch trắng liền ở hai mép đường.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "California và Kentucky",
+   "region_lat": 36,
+   "region_lng": -100,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/plonkit cali kentucky roadlines.png",
+     "maps": "https://goo.gl/maps/XGkHpyRQavqx8rv86"
+    }
+   ],
+   "id": "US-082",
+   "scope": ""
+  },
+  {
+   "src": [
+    "K29K"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Dải rung dạng rãnh dài riêng của Kentucky",
+   "text": "Một số đường ở Kentucky dùng dải rung dạng **rãnh mảnh, khá dài**, nằm ở sát mép ngoài đường — hình dạng khác biệt so với dải rung thông thường.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Kentucky",
+   "region_lat": 37.5,
+   "region_lng": -85,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_kentuckyrumblestrip.png",
+     "maps": "https://maps.app.goo.gl/JgeziTSXMHTYya437"
+    }
+   ],
+   "id": "US-083",
+   "scope": ""
+  },
+  {
+   "src": [
+    "VoyH"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng dày bất thường",
+   "text": "Một số đường ở West Virginia, Maryland, Delaware và Virginia có **vạch giữa vàng dày hơn bình thường**. !!Không phải đường nào ở các bang này cũng có, và kiểu vạch này vẫn có thể gặp ở nơi khác!!.",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "West Virginia, Maryland, Delaware, Virginia",
+   "region_lat": 38.5,
+   "region_lng": -78,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Thick_roadlines_updated.png",
+     "maps": "https://goo.gl/maps/mvbnX1gh9NHboapk7"
+    }
+   ],
+   "id": "US-084",
+   "scope": ""
+  },
+  {
+   "src": [
+    "ljDv"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường bê tông thường ở bang Iowa",
+   "text": "**Đường bê tông** (không phải cầu, cao tốc hay trong đô thị) phổ biến ở Iowa hơn hẳn các bang khác.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Iowa",
+   "region_lat": 42,
+   "region_lng": -93.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/concrete_roads_updated.png",
+     "maps": "https://goo.gl/maps/6VYftfdTNdCwjTQS9"
+    }
+   ],
+   "id": "US-085",
+   "scope": ""
+  },
+  {
+   "src": [
+    "tVFe"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột điện 3 sọc vàng ở California",
+   "text": "Cột điện ở phần lớn California có **3 sọc vàng ở gốc cột**. !!Ngoại lệ chính là hạt Modoc và Lassen ở đông bắc bang; kiểu này cũng thấy ở thành phố Grants Pass, Oregon!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang California",
+   "region_lat": 37.5,
+   "region_lng": -120,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Cali_Striped_Updated.png",
+     "maps": "https://goo.gl/maps/UDPJyRCPfsQx6pQ89"
+    }
+   ],
+   "id": "US-086",
+   "scope": ""
+  },
+  {
+   "src": [
+    "R1je"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Biển kim loại trắng cam trên cột Wisconsin",
+   "text": "Tấm biển kim loại **trắng, có hình chữ nhật và hình thoi màu cam**, gắn trên hầu hết cột điện ở Wisconsin và phần bán đảo Thượng của Michigan.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Wisconsin và bán đảo Thượng Michigan",
+   "region_lat": 45.5,
+   "region_lng": -89.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/23us_wisconsinmichiganpolesticker.png",
+     "maps": "https://www.google.com/maps/@43.0893323,-89.501544,3a,15y,296.26h,79.14t/data=!3m6!1e1!3m4!1sjpD-_khPr--pv5urQu8dPA!2e0!7i16384!8i8192?entry=ttu"
+    }
+   ],
+   "id": "US-087",
+   "scope": ""
+  },
+  {
+   "src": [
+    "QHSQ"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Biển hãng điện PacifiCorp vàng dày",
+   "text": "Biển của hãng điện PacifiCorp là **tấm kim loại vàng dày, nằm ngang**, chữ nổi hoặc chữ đen; gặp nhiều ở Oregon, đông Idaho, Utah, Wyoming, ít hơn ở California và Washington.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Oregon, đông Idaho, Utah, Wyoming",
+   "region_lat": 42,
+   "region_lng": -113,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Pacificorp_Plates2.png",
+     "maps": "https://maps.app.goo.gl/PYQjVQX1akDg5Wzh8"
+    }
+   ],
+   "id": "US-088",
+   "scope": ""
+  },
+  {
+   "src": [
+    "y54R"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu que mảnh ở Nevada",
+   "text": "Cột tiêu ở Nevada là một **que mảnh gắn tấm phản quang chữ nhật đứng**, nền trắng viền đen.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Nevada",
+   "region_lat": 39.5,
+   "region_lng": -116.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/15Nevada_bollard.png",
+     "maps": "https://maps.app.goo.gl/KruoYymExNDZW5Pq6"
+    }
+   ],
+   "id": "US-089",
+   "scope": ""
+  },
+  {
+   "src": [
+    "FNeR"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu thò cao hơn phản quang ở Colorado, Wyoming",
+   "text": "Cột tiêu Colorado và Wyoming có cọc kim loại sẫm màu với **phản quang tròn trắng**, nhưng phần cọc lại nhô cao hơn cả phản quang. !!Đỉnh cọc sơn trắng hoặc xám chỉ có ở Wyoming!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Colorado và Wyoming",
+   "region_lat": 41,
+   "region_lng": -106.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Wyoming_Bollard.png",
+     "maps": "https://maps.app.goo.gl/ZLqjB34zuNBwqK7C9"
+    }
+   ],
+   "id": "US-090",
+   "scope": ""
+  },
+  {
+   "src": [
+    "jNem"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu hai ô vuông sau lưng ở Washington",
+   "text": "Cột tiêu bang Washington có cọc trắng hoặc nâu, mặt trước là **hình chữ nhật trắng**, mặt sau có **hai ô vuông nhỏ trắng hoặc bạc**.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Washington",
+   "region_lat": 47.4,
+   "region_lng": -120.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/washingtonbollard.png",
+     "maps": "https://maps.app.goo.gl/rCAieVzcSH1mrbST9"
+    }
+   ],
+   "id": "US-091",
+   "scope": ""
+  },
+  {
+   "src": [
+    "tH7v"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu vuông trắng trên đen chỉ ở Utah",
+   "text": "Cột tiêu với **phản quang vuông trắng đặt trên phản quang chữ nhật đen** chỉ có ở Utah.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Utah",
+   "region_lat": 39.3,
+   "region_lng": -111.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Utah_bollard.png",
+     "maps": "https://maps.app.goo.gl/x1Ja7WN7GFVJ9fwc9"
+    }
+   ],
+   "id": "US-092",
+   "scope": ""
+  },
+  {
+   "src": [
+    "ir1O"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu phản quang hình thoi trắng",
+   "text": "Loại cột tiêu phổ biến nhất ở South Dakota và Montana có **phản quang hình thoi trắng**; Montana thường chỉ 1 bu-lông, South Dakota thường 2 bu-lông. !!Kiểu này khá phổ biến, gặp ở nhiều bang khác nên dùng thận trọng; cột tiêu vuông xoay nghiêng cũng có thể trông giống hình thoi!!.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "South Dakota và Montana",
+   "region_lat": 45,
+   "region_lng": -104.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Diamond_bollard.png",
+     "maps": "https://goo.gl/maps/bRPsP1kJKHGdPL956"
+    }
+   ],
+   "id": "US-093",
+   "scope": ""
+  },
+  {
+   "src": [
+    "jDaH"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu phản quang dài ở Oregon",
+   "text": "Cột tiêu phổ biến nhất ở Oregon có **phản quang hình chữ nhật rất dài**. !!California cũng có cột tiêu khá giống kiểu này!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Oregon",
+   "region_lat": 43.9,
+   "region_lng": -120.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Oregon_bollard.png",
+     "maps": "https://maps.app.goo.gl/J6SAM17oJ7wHLKvN6"
+    }
+   ],
+   "id": "US-094",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Cusb"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu thân đen dáng mái chèo",
+   "text": "Cột tiêu **thân màu đen, dáng như mái chèo**, phổ biến ở Utah và Wyoming, cũng gặp ở Nebraska. !!Phản quang vuông trắng trên kiểu cột này chỉ có ở Wyoming!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Utah, Wyoming, Nebraska",
+   "region_lat": 41.5,
+   "region_lng": -104,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/black paddle bollard.png",
+     "maps": "https://maps.app.goo.gl/qnKh2sB9iPLtEJsf8"
+    }
+   ],
+   "id": "US-095",
+   "scope": ""
+  },
+  {
+   "src": [
+    "EhSf"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu ba phản quang tròn ở New Mexico",
+   "text": "Cột tiêu gắn **ba phản quang hình tròn** xếp chồng khá phổ biến ở New Mexico.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang New Mexico",
+   "region_lat": 34.5,
+   "region_lng": -106,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/NM_Bollard.png",
+     "maps": "https://goo.gl/maps/hxNuxK2ga48h2xTP6"
+    }
+   ],
+   "id": "US-096",
+   "scope": ""
+  },
+  {
+   "src": [
+    "95HC"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu trắng phản quang đen chỉ ở Wisconsin",
+   "text": "Cột tiêu đơn giản, **thân trắng, phản quang đen**, chỉ thấy ở Wisconsin.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Wisconsin",
+   "region_lat": 44.5,
+   "region_lng": -89.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Wisconsin_Bollard_Hint.png",
+     "maps": "https://goo.gl/maps/oEtycHJVejmDe5RV8"
+    }
+   ],
+   "id": "US-097",
+   "scope": ""
+  },
+  {
+   "src": [
+    "6HTI"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu phản quang hình vuông",
+   "text": "Cột tiêu với **phản quang hình vuông** phổ biến ở Utah, Arizona và Idaho. !!Cột tiêu hình thoi xoay nghiêng cũng có thể trông giống hình vuông, nên cần thận trọng!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Utah, Arizona, Idaho",
+   "region_lat": 38,
+   "region_lng": -112,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Square_Bollard_3.png",
+     "maps": "https://maps.app.goo.gl/TtPoWnDRqFwUi1Ps8"
+    }
+   ],
+   "id": "US-098",
+   "scope": ""
+  },
+  {
+   "src": [
+    "7mOi"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Biển nhỏ xanh đỏ đánh dấu đầu cầu",
+   "text": "Maine, New Hampshire và Massachusetts dùng **biển nhỏ hình chữ nhật màu xanh lá và đỏ** để đánh dấu hai đầu cầu và đoạn hộ lan.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Maine, New Hampshire, Massachusetts",
+   "region_lat": 43.8,
+   "region_lng": -70.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/38ne_bridge_markers_final.png",
+     "maps": "https://goo.gl/maps/2KLHDNKFkCBBsL2t8"
+    }
+   ],
+   "id": "US-099",
+   "scope": ""
+  },
+  {
+   "src": [
+    "TrbD"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tam giác đen báo cầu ở Minnesota",
+   "text": "Ở Minnesota, biển vàng với **các tam giác đen đứng thẳng hàng** được đặt trước hầu hết các cầu qua sông lớn và ở hai đầu đoạn hộ lan trên cao tốc.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Minnesota",
+   "region_lat": 46,
+   "region_lng": -94.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/20mn_bridge_updated.png",
+     "maps": "https://goo.gl/maps/PRs8q4UcXnDkKjui6"
+    }
+   ],
+   "id": "US-100",
+   "scope": ""
+  },
+  {
+   "src": [
+    "5v2z"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Chữ cái đánh số đường hạt ở Wisconsin, Missouri",
+   "text": "Wisconsin và Missouri là hai bang duy nhất **đánh số đường hạt bằng chữ cái** (A đến ZZZ). Biển Wisconsin thường có chữ 'County' phía trên, biển Missouri thì không; viền biển cũng hơi khác nhau.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Wisconsin và Missouri",
+   "region_lat": 40.5,
+   "region_lng": -91,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/5us_wisconsinmissourilettering.png",
+     "maps": "https://goo.gl/maps/Bs4Sh29aeyR4hyQz5"
+    }
+   ],
+   "id": "US-101",
+   "scope": ""
+  },
+  {
+   "src": [
+    "iftd"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tốc độ Oregon chỉ ghi 'Speed'",
+   "text": "Biển tốc độ ở Oregon thường chỉ ghi chữ **'Speed'** thay vì 'Speed Limit' như chuẩn thông thường.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Oregon",
+   "region_lat": 43.9,
+   "region_lng": -120.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/11Oregon_speed_sign.png",
+     "maps": "https://goo.gl/maps/BbYt2jQunrbfvkph9"
+    }
+   ],
+   "id": "US-102",
+   "scope": ""
+  },
+  {
+   "src": [
+    "PJKL"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Dải băng vàng đỏ quanh cột biển ở Texas",
+   "text": "**Dải băng màu vàng hoặc đỏ** quấn quanh cột biển báo thường gặp ở Texas. !!Phản quang tương tự đôi khi cũng gặp ở bang khác, như Hawaii!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Texas",
+   "region_lat": 31,
+   "region_lng": -99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/18ketchup_and_mustard.png",
+     "maps": "https://goo.gl/maps/bYtoDsZD4fGreXzt8"
+    }
+   ],
+   "id": "US-103",
+   "scope": ""
+  },
+  {
+   "src": [
+    "U1Mv"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tên đường ở cuối lối vào nhà",
+   "text": "Biển ngang màu xanh dương, đỏ hoặc xanh lá ở cuối lối vào nhà, ghi số nhà kèm **tên thị trấn hoặc tên đường**, thường gặp ở Wisconsin và bán đảo Michigan. !!Bang lân cận cũng có biển tương tự nhưng thường chỉ ghi số, không có tên thị trấn hay tên đường!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Wisconsin và bán đảo Michigan",
+   "region_lat": 45.5,
+   "region_lng": -88,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/25us_wisconsinmichiganpeninsulasign.png",
+     "maps": "https://goo.gl/maps/tcEv3GSWnpnnDd9CA"
+    }
+   ],
+   "id": "US-104",
+   "scope": ""
+  },
+  {
+   "src": [
+    "fzDT"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển gắn trên hai cột thay vì một",
+   "text": "Biển báo gắn trên **hai cột song song** thay vì một cột thường gặp ở Michigan, Ohio, Minnesota và New York, dù không phải biển nào cũng vậy.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Michigan, Ohio, Minnesota, New York",
+   "region_lat": 42.5,
+   "region_lng": -83,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Doubled_Signpost.png",
+     "maps": "https://goo.gl/maps/47fewmxmw2LGAMsx6"
+    }
+   ],
+   "id": "US-105",
+   "scope": ""
+  },
+  {
+   "src": [
+    "gGzS"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển hình phân số trong vòng tròn ở West Virginia",
+   "text": "West Virginia thỉnh thoảng có biển tên đường với ký hiệu giống **hình phân số trong vòng tròn**.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang West Virginia",
+   "region_lat": 38.6,
+   "region_lng": -80.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/29us_wv_fractional_roads.png",
+     "maps": ""
+    }
+   ],
+   "id": "US-106",
+   "scope": ""
+  },
+  {
+   "src": [
+    "S13A"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tên đường kèm số và mũi tên",
+   "text": "North Carolina hay dùng kiểu biển tên đường có thêm **số nhà và mũi tên** bên cạnh tên đường. !!Vài bang khác cũng có kiểu biển tương tự nên cần thêm manh mối khác!!.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang North Carolina",
+   "region_lat": 35.5,
+   "region_lng": -79,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/30us_ncstreetsign.png",
+     "maps": "https://goo.gl/maps/onnUEePwzcpi6EAg9"
+    }
+   ],
+   "id": "US-107",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Wa4g"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển xanh 3 hàng số sau biển dừng ở Oklahoma",
+   "text": "Ở các giao lộ nông thôn Oklahoma, phía sau biển dừng thường có thêm **biển xanh lá với 3 hàng số**.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Oklahoma",
+   "region_lat": 35.5,
+   "region_lng": -97.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/31us_okmarker.png",
+     "maps": "https://maps.app.goo.gl/bpnMqXxyFzPQqDFA9"
+    }
+   ],
+   "id": "US-108",
+   "scope": ""
+  },
+  {
+   "src": [
+    "R6mQ"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tuyến xe địa hình chỉ ở Wisconsin",
+   "text": "Biển xanh lá đánh dấu **tuyến đường xe địa hình (ATV)** chỉ có ở Wisconsin.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Wisconsin",
+   "region_lat": 44.5,
+   "region_lng": -89.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/22Wisconsin_ATV_route_sign.png",
+     "maps": "https://goo.gl/maps/AuYVaRffPWvSX3cf8"
+    }
+   ],
+   "id": "US-109",
+   "scope": ""
+  },
+  {
+   "src": [
+    "lESA"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển trắng ghi số đường bang ở Pennsylvania",
+   "text": "Ở các giao lộ tại Pennsylvania, đôi khi có **biển trắng ghi số đường bang giao nhau** gắn trên cột biển.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Pennsylvania",
+   "region_lat": 41,
+   "region_lng": -77.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/Pennsylvania_signs.png",
+     "maps": "https://goo.gl/maps/jDS3BowkpqgqBkCw8"
+    }
+   ],
+   "id": "US-110",
+   "scope": ""
+  },
+  {
+   "src": [
+    "c26l"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển trắng tại giao lộ ở Virginia",
+   "text": "Virginia đôi khi có **biển trắng hình chữ nhật** tại các giao lộ.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Virginia",
+   "region_lat": 37.5,
+   "region_lng": -78.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/32us_vi_white_signs.png",
+     "maps": "https://maps.app.goo.gl/LzGqZhUHJcjw2CJs7"
+    }
+   ],
+   "id": "US-111",
+   "scope": ""
+  },
+  {
+   "src": [
+    "wGfP"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển trắng gắn cột biển ở North Carolina",
+   "text": "**Biển trắng** gắn trên cột biển báo cũng khá thường gặp ở North Carolina.",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang North Carolina",
+   "region_lat": 35.5,
+   "region_lng": -79,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/33ejejej.png",
+     "maps": "https://goo.gl/maps/EEQ3Rs7N8R7TG8Et6"
+    }
+   ],
+   "id": "US-112",
+   "scope": ""
+  },
+  {
+   "src": [
+    "CeHA"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tên đường đen chữ trắng ở South Carolina",
+   "text": "Giao lộ ở South Carolina thường có **biển tên đường màu đen, chữ trắng**.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang South Carolina",
+   "region_lat": 34,
+   "region_lng": -81,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/34cheesy.png",
+     "maps": "https://maps.app.goo.gl/eHS7Wh2jA2EwVrVR9"
+    }
+   ],
+   "id": "US-113",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Pvk9"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển xanh 3 hàng số ở New York, Vermont",
+   "text": "New York và Vermont dùng **biển xanh lá nhỏ với 3 hàng số**; hàng trên cùng là số hiệu đường. Vermont gần như luôn bắt đầu hàng thứ hai bằng số 0, còn hàng thứ hai của New York cho biết vùng quản lý giao thông, giúp thu hẹp vị trí.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "New York và Vermont",
+   "region_lat": 43.2,
+   "region_lng": -74.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/VT_Green_sign_updated.png",
+     "maps": "https://maps.app.goo.gl/Hvshu9rHj5BH6Yg38"
+    }
+   ],
+   "id": "US-114",
+   "scope": ""
+  },
+  {
+   "src": [
+    "3KOY"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển trắng 'E-2' cạnh cầu ở New Hampshire",
+   "text": "New Hampshire thường có **biển kim loại trắng ghi 'E-2'** đặt cạnh đường, thường ở hai đầu cầu.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang New Hampshire",
+   "region_lat": 43.6,
+   "region_lng": -71.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/36us_nhsign.png",
+     "maps": "https://goo.gl/maps/cfL8hAufrVtj2FTx9"
+    }
+   ],
+   "id": "US-115",
+   "scope": ""
+  },
+  {
+   "src": [
+    "HIKl"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Mốc đen trắng ngang trên cột biển dừng Minnesota",
+   "text": "Một số cột biển dừng ở vùng quê Minnesota có gắn thêm **mốc đen trắng nằm ngang**, hình dạng có thể khác nhau đôi chút.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Minnesota",
+   "region_lat": 46,
+   "region_lng": -94.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/21Mn_zoomed_in_stop_sign_marker_final.png",
+     "maps": "https://goo.gl/maps/qPkRNnWB2pUsegu2A"
+    }
+   ],
+   "id": "US-116",
+   "scope": ""
+  },
+  {
+   "src": [
+    "dSRB"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Phản quang trắng trên cột biển chỉ ở Kansas",
+   "text": "**Phản quang trắng gắn trên cột biển**, thường thấy nhất ở biển dừng vùng quê, chỉ có ở Kansas.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Kansas",
+   "region_lat": 38.5,
+   "region_lng": -98,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/19Only_interesting_thing_in_Kansas.png",
+     "maps": "https://goo.gl/maps/BPpLgvJdCb9AwPZk9"
+    }
+   ],
+   "id": "US-117",
+   "scope": ""
+  },
+  {
+   "src": [
+    "DYNm"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Tường đá thấp ven đường ở New England",
+   "text": "Ở vùng quê Connecticut, Rhode Island, Massachusetts và New Hampshire hay thấy **tường đá xếp thấp** sát bên đường. !!Cũng hiếm khi gặp ở bang lân cận!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "nam New England",
+   "region_lat": 42,
+   "region_lng": -72,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/39rock_walls_final.png",
+     "maps": "https://goo.gl/maps/QGxf1Nxd6xp48T8GA"
+    }
+   ],
+   "id": "US-118",
+   "scope": ""
+  },
+  {
+   "src": [
+    "0Q5f"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Máy bơm dầu ở các bang miền Tây",
+   "text": "**Máy bơm dầu (pumpjack)**, cấu trúc kim loại thấp bơm dầu thô, phổ biến nhất ở các bang miền Tây, đặc biệt là Texas, đông New Mexico và North Dakota.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Texas, đông New Mexico, North Dakota",
+   "region_lat": 32,
+   "region_lng": -102,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/oil_derrick_final.png",
+     "maps": "https://goo.gl/maps/U5pSkL1isueubuQG7"
+    }
+   ],
+   "id": "US-119",
+   "scope": ""
+  },
+  {
+   "src": [
+    "NrjG"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan chân vuông phổ biến ở New York",
+   "text": "Hộ lan **thanh ngang dài đỡ trên nhiều chân vuông** là kiểu chiếm ưu thế (không phải duy nhất) ở bang New York. !!Kiểu này cũng gặp ít hơn ở vài bang lân cận!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang New York",
+   "region_lat": 42.9,
+   "region_lng": -75.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/35us_newyorkwisconsinguardrail.png",
+     "maps": "https://goo.gl/maps/fBbRGnoEPdg1cbMn8"
+    }
+   ],
+   "id": "US-120",
+   "scope": ""
+  },
+  {
+   "src": [
+    "NrjG"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan chân vuông cũng phổ biến ở Wyoming",
+   "text": "Kiểu hộ lan **thanh ngang dài đỡ trên nhiều chân vuông** cũng là kiểu chiếm ưu thế ở bang Wyoming, cách xa New York.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Wyoming",
+   "region_lat": 43,
+   "region_lng": -107.5,
+   "images": [],
+   "id": "US-121",
+   "scope": ""
+  },
+  {
+   "src": [
+    "bFMK"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Tên đường bằng số và hướng ở Utah, Idaho",
+   "text": "Ở đô thị Utah và Idaho, tên đường thường ghép **số và hướng la bàn** (ví dụ '600 South'). !!Cách đặt tên này hiếm khi gặp ở vài bang miền Tây khác!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Utah và Idaho",
+   "region_lat": 41.7,
+   "region_lng": -113,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/16utah_streets_final.png",
+     "maps": "https://goo.gl/maps/UVLhBTwAkWDKFST78"
+    }
+   ],
+   "id": "US-122",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Khhw"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hàng rào gỗ sẫm nhiều thanh ở Appalachia",
+   "text": "Hàng rào **gỗ màu sẫm với nhiều thanh ngang** thường thấy ở vùng nông trại trung và nam Appalachia, từ Pennsylvania đến Georgia. !!Cũng gặp ở nơi khác nhưng ít hơn!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "trung và nam Appalachia",
+   "region_lat": 38,
+   "region_lng": -81,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/40us_appalachiafence_final.png",
+     "maps": "https://goo.gl/maps/2kQfihV5gQLJ4FyK8"
+    }
+   ],
+   "id": "US-123",
+   "scope": ""
+  },
+  {
+   "src": [
+    "aAVg"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Đèn tín hiệu treo trên dây ở Michigan",
+   "text": "Ở nhiều giao lộ lớn tại Michigan, đèn và biển tín hiệu **treo trên dây căng ngang giao lộ**, thường đặt trong hộp màu vàng. !!Kiểu này không chỉ riêng Michigan nhưng phổ biến nhất ở đây!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Michigan",
+   "region_lat": 43,
+   "region_lng": -84.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/26michigan_hanging_signs_final.png",
+     "maps": "https://goo.gl/maps/wmXHBCkg7dh3Uutc7"
+    }
+   ],
+   "id": "US-124",
+   "scope": ""
+  },
+  {
+   "src": [
+    "71B8"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà sàn cọc cao ven biển phía nam",
+   "text": "**Nhà dựng trên cọc cao** đôi khi thấy ở vùng ven biển, nhiều nhất về phía nam, dọc bờ Đại Tây Dương và vịnh Mexico.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "ven biển Đại Tây Dương và vịnh Mexico phía nam",
+   "region_lat": 29,
+   "region_lng": -88,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/41lowering_sea_levels.png",
+     "maps": "https://goo.gl/maps/dXiqPrzuMBbPEygh9"
+    }
+   ],
+   "id": "US-125",
+   "scope": ""
+  },
+  {
+   "src": [
+    "vhEL"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà cọc thấp ở bờ vịnh Mexico",
+   "text": "Giống nhà sàn cọc cao nhưng thấp hơn, nhà có **cọc bê tông hoặc gỗ cao khoảng 0,3–1m**, phổ biến ở bờ vịnh Mexico phía tây và trung tâm, gần biển và sông.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bờ vịnh Mexico (tây và trung tâm)",
+   "region_lat": 29.5,
+   "region_lng": -93,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/42raised_houses_final.png",
+     "maps": "https://goo.gl/maps/9D6BN4QwLx8cvhWR6"
+    }
+   ],
+   "id": "US-126",
+   "scope": ""
+  },
+  {
+   "src": [
+    "5zZB"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà mái dốc lớn ở Oklahoma, Texas, Louisiana",
+   "text": "Nhà có **mái dốc rất lớn** phổ biến nhất ở Oklahoma, Texas và Louisiana, cũng gặp ít hơn ở các bang lân cận.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Oklahoma, Texas, Louisiana",
+   "region_lat": 31,
+   "region_lng": -95,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_texashouse.png",
+     "maps": "https://goo.gl/maps/azi7P8Ua1weP9wNt9"
+    }
+   ],
+   "id": "US-127",
+   "scope": ""
+  },
+  {
+   "src": [
+    "IFHA"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà ván gỗ lợp vảy ở ven biển New England",
+   "text": "Nhà ven biển New England hay có **tường ốp ván gỗ xếp vảy cá chồng lên nhau**.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "ven biển New England",
+   "region_lat": 43,
+   "region_lng": -70.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/43jonnys_second_house.png",
+     "maps": "https://maps.app.goo.gl/werRxqc1JVy8RENk6"
+    }
+   ],
+   "id": "US-128",
+   "scope": ""
+  },
+  {
+   "src": [
+    "kbLP"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà gỗ ba tầng xếp chồng đô thị Đông Bắc",
+   "text": "Nhà gỗ **ba tầng xếp chồng lên nhau** ('stacked triplex') rất phổ biến ở khu đô thị Đông Bắc, nhiều nhất tại New York, Connecticut, Rhode Island và Massachusetts. !!Kiểu nhà này cũng khá phổ biến ở vùng Đại Tây Dương của Canada!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "đô thị Đông Bắc (New York, Connecticut, Rhode Island, Massachusetts)",
+   "region_lat": 41.8,
+   "region_lng": -72.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/three-decker.png",
+     "maps": "https://maps.app.goo.gl/X2wyDo2XqCABfCL77"
+    }
+   ],
+   "id": "US-129",
+   "scope": ""
+  },
+  {
+   "src": [
+    "mVMG"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà xây gạch nâu 'brownstone' ở đô thị Đông Bắc",
+   "text": "Nhà 'brownstone' — dãy nhà phố hoặc công sở xây bằng **gạch và sa thạch màu nâu** — phổ biến ở khu đô thị đông đúc vùng Đông Bắc. !!Cũng khá phổ biến ở thành phố Chicago!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đô thị Đông Bắc",
+   "region_lat": 40.9,
+   "region_lng": -73.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/44brownstone_final.png",
+     "maps": "https://goo.gl/maps/bjvgR2VhX8hsaorQ7"
+    }
+   ],
+   "id": "US-130",
+   "scope": ""
+  },
+  {
+   "src": [
+    "rxbf"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái kim loại đỏ vùng Trung Nam, Nam Appalachia",
+   "text": "Nhà có **mái kim loại màu đỏ** phổ biến nhất ở vùng Trung Nam và Nam Appalachia: Virginia, West Virginia, Ohio, Kentucky, Tennessee, Arkansas, North Carolina. !!Cũng gặp ở nơi khác nên cần thêm manh mối!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Trung Nam và Nam Appalachia",
+   "region_lat": 37,
+   "region_lng": -82,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/45metal_roof1.png",
+     "maps": ""
+    }
+   ],
+   "id": "US-131",
+   "scope": ""
+  },
+  {
+   "src": [
+    "EuM3"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà gỗ một tầng hẹp kiểu 'shotgun'",
+   "text": "Nhà gỗ **rất hẹp, chỉ một tầng**, gọi là 'shotgun house', phổ biến nhất quanh New Orleans, Houston, Louisville và khắp bang Mississippi.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Mississippi và quanh New Orleans, Houston, Louisville",
+   "region_lat": 32.7,
+   "region_lng": -89.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/46shotgun_house_maybe.png",
+     "maps": "https://goo.gl/maps/7f8AGZeG2Ltu9BmY8"
+    }
+   ],
+   "id": "US-132",
+   "scope": ""
+  },
+  {
+   "src": [
+    "mJxO"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà kiểu Pueblo bo tròn, mái phẳng ở New Mexico",
+   "text": "Nhà kiểu Pueblo Revival ở New Mexico xây bằng đất nện hoặc gạch-bê tông, có **góc bo tròn, mái phẳng**, thường màu nâu cát. !!Cũng gặp ít hơn ở Arizona và Colorado!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang New Mexico",
+   "region_lat": 34.5,
+   "region_lng": -106,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/47Pueblo_Style_home_hint.png",
+     "maps": "https://goo.gl/maps/TKEAzqGqeygzcNAdA"
+    }
+   ],
+   "id": "US-133",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Kijw"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Tường vữa sáng, mái ngói đỏ Tây Ban Nha",
+   "text": "Kiến trúc kiểu Tây Ban Nha thuộc địa có **tường vữa sáng màu và mái ngói đất nung đỏ**, gặp ở các bang sa mạc Tây Nam: California, Nevada, Arizona, Texas. !!Kiểu tương tự cũng có ở Florida và ven biển Georgia!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "sa mạc Tây Nam (California, Nevada, Arizona, Texas)",
+   "region_lat": 34,
+   "region_lng": -114,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/spanish_revival_updated.png",
+     "maps": "https://goo.gl/maps/geZGWJjxfZ1n4T3QA"
+    }
+   ],
+   "id": "US-134",
+   "scope": ""
+  },
+  {
+   "src": [
+    "WfNn"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà ván gỗ sẫm ở miền núi Tây",
+   "text": "Nhà và công trình ở miền núi phía Tây nội địa hay dùng nhiều **ván gỗ và xà gỗ sẫm màu**; nhà ở vùng cao thường có thêm mái kim loại để tránh đọng tuyết.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền núi Tây nội địa",
+   "region_lat": 43,
+   "region_lng": -112,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/49rocky_mtn_buildings_final.png",
+     "maps": "https://goo.gl/maps/WQLbf4DNwkUBb7eV8"
+    }
+   ],
+   "id": "US-135",
+   "scope": ""
+  },
+  {
+   "src": [
+    "8y7S"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Alaska là bang lớn nhất, cực bắc",
+   "text": "Alaska là bang **lớn nhất nước Mỹ**, đồng thời là bang cực bắc, cực tây và cực đông. Alaska có giáo trình riêng vì đặc điểm nhận diện khác hẳn 48 bang liền kề.",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "US-AK"
+   ],
+   "region": "bang Alaska",
+   "region_lat": 64,
+   "region_lng": -153,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/19us_alaskalocator.png",
+     "maps": "/images/united-states/19us_alaskalocator.png"
+    }
+   ],
+   "id": "US-136",
+   "scope": ""
+  },
+  {
+   "src": [
+    "k7r4"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Hawaii là bang duy nhất ngoài Bắc Mỹ",
+   "text": "Hawaii là bang **trẻ nhất** và là bang duy nhất của Mỹ nằm ngoài lục địa Bắc Mỹ. Hawaii cũng có giáo trình riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "US-HI"
+   ],
+   "region": "bang Hawaii",
+   "region_lat": 20.8,
+   "region_lng": -156.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/20us_hawaiilocator.png",
+     "maps": "/images/united-states/20us_hawaiilocator.png"
+    }
+   ],
+   "id": "US-137",
+   "scope": ""
+  },
+  {
+   "src": [
+    "FNhx"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Puerto Rico là lãnh thổ ở Caribe",
+   "text": "Puerto Rico là ++lãnh thổ Thịnh vượng chung++ của Mỹ ở vùng Caribe, có giáo trình nhận diện riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Puerto Rico",
+   "region_lat": 18.2,
+   "region_lng": -66.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/21pr.png",
+     "maps": "/images/united-states/21pr.png"
+    }
+   ],
+   "id": "US-138",
+   "scope": ""
+  },
+  {
+   "src": [
+    "jWDu"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "American Samoa ở nam Thái Bình Dương",
+   "text": "American Samoa là cụm đảo Nam Thái Bình Dương, lãnh thổ Mỹ chưa hợp nhất tổ chức, có giáo trình nhận diện riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "American Samoa",
+   "region_lat": -14.3,
+   "region_lng": -170.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/American_samoa.png",
+     "maps": "/images/united-states/American_samoa.png"
+    }
+   ],
+   "id": "US-139",
+   "scope": ""
+  },
+  {
+   "src": [
+    "NsIk"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Guam là đảo lớn nhất Micronesia",
+   "text": "Guam là lãnh thổ chưa hợp nhất của Mỹ, đồng thời là ++đảo lớn nhất vùng Micronesia++, có giáo trình nhận diện riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Guam",
+   "region_lat": 13.4,
+   "region_lng": 144.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/23Guam_in_Oceania__28-mini_map_-rivers_29.png",
+     "maps": "/images/united-states/23Guam_in_Oceania__28-mini_map_-rivers_29.png"
+    }
+   ],
+   "id": "US-140",
+   "scope": ""
+  },
+  {
+   "src": [
+    "3TBG"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Quần đảo Bắc Mariana ở tây bắc Thái Bình Dương",
+   "text": "Quần đảo Bắc Mariana là chuỗi đảo tây bắc Thái Bình Dương, lãnh thổ Thịnh vượng chung của Mỹ, có giáo trình nhận diện riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "quần đảo Bắc Mariana",
+   "region_lat": 15.2,
+   "region_lng": 145.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/24Northern_Mariana_Islands_in_Oceania__28-mini_map_-rivers_29.png",
+     "maps": "/images/united-states/24Northern_Mariana_Islands_in_Oceania__28-mini_map_-rivers_29.png"
+    }
+   ],
+   "id": "US-141",
+   "scope": ""
+  },
+  {
+   "src": [
+    "2pAs"
+   ],
+   "section": "vùng",
+   "topic": "chiều lái",
+   "title": "Quần đảo Virgin thuộc Mỹ lái xe bên trái",
+   "text": "Quần đảo Virgin thuộc Mỹ là lãnh thổ Caribe, và là ++nơi duy nhất của Mỹ lái xe bên trái++. Có giáo trình nhận diện riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Quần đảo Virgin thuộc Mỹ",
+   "region_lat": 18.3,
+   "region_lng": -64.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/25-United_States_Virgin_Islands_in_United_States_28closer_zoom29_28US4829.png",
+     "maps": "/images/united-states/25-United_States_Virgin_Islands_in_United_States_28closer_zoom29_28US4829.png"
+    }
+   ],
+   "id": "US-142",
+   "scope": ""
+  },
+  {
+   "src": [
+    "n3GR"
+   ],
+   "section": "vùng",
+   "topic": "cách chơi",
+   "title": "Các đảo nhỏ xa vẫn tính là nước Mỹ",
+   "text": "Các đảo nhỏ xa của Mỹ là tên gọi chung cho vài lãnh thổ đảo nhỏ, quan trọng nhất trong GeoGuessr là đảo san hô Midway. Có giáo trình nhận diện riêng.",
+   "uniqueness": "độc nhất",
+   "weight": 1,
+   "level": 5,
+   "confusable": [
+    "UM-MQ"
+   ],
+   "region": "đảo san hô Midway",
+   "region_lat": 28.2,
+   "region_lng": -177.35,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/26Midway_Atoll_in_Oceania.png",
+     "maps": "/images/united-states/26Midway_Atoll_in_Oceania.png"
+    }
+   ],
+   "id": "US-143",
+   "scope": ""
+  },
+  {
+   "src": [
+    "lB5Q"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng rậm nhiệt đới Nam Sâu Florida",
+   "text": "Vùng giữa Fort Myers và Miami ở cực nam Florida có **rừng rậm nhiệt đới**, gần như không người ở; đường qua đây thường rất thẳng và dài.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/29everglades_updated_final.png",
+     "maps": "https://goo.gl/maps/dPutRgUQwVWxupJo8"
+    }
+   ],
+   "id": "US-144",
+   "scope": ""
+  },
+  {
+   "src": [
+    "PWG0"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Quần đảo Florida Keys đất cát trắng",
+   "text": "Quần đảo Florida Keys ở phía tây Miami nhận ra qua **cây nhiệt đới xanh mướt hai bên đường một làn** và **đất cát trắng**. Khu đô thị trên đảo có nhiều cọ trồng và cỏ cắt gọn.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/28alaskan_locks.png",
+     "maps": "https://goo.gl/maps/bDGzVxbK1EwTvkpr8"
+    }
+   ],
+   "id": "US-145",
+   "scope": ""
+  },
+  {
+   "src": [
+    "FrXC"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đồi thoải hiếm hoi giữa Orlando và Lakeland",
+   "text": "Khu vực giữa Orlando và Lakeland (Florida) có **đồi thoai thoải**, hồ nước và ruộng nông nghiệp — đây là vùng đồi chính duy nhất ở trung-nam Florida.",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_floridahills.png",
+     "maps": "https://maps.app.goo.gl/mvb85GtEfMVd5v1r6"
+    }
+   ],
+   "id": "US-146",
+   "scope": ""
+  },
+  {
+   "src": [
+    "SmGr"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Núi đá hồng nhỏ ở tây nam Oklahoma",
+   "text": "Tây nam Oklahoma có một vùng núi nhỏ **đá lởm chởm, nhiều bụi cây**, đá đôi khi ánh **hồng đỏ**; vài đỉnh còn phủ cây.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/31wichita_mountains_final.png",
+     "maps": "https://goo.gl/maps/Mo7MXkWrSMdq3cxX7"
+    }
+   ],
+   "id": "US-147",
+   "scope": ""
+  },
+  {
+   "src": [
+    "45FS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Dãy núi bắc-nam chia đôi trung Colorado",
+   "text": "Trung Colorado có một **dãy núi chạy bắc–nam** ngăn cách dãy Rocky ở phía tây với Đại Bình Nguyên ở phía đông, sát các đô thị Boulder, Denver và Colorado Springs.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/32colorado_front_range_final.png",
+     "maps": "https://goo.gl/maps/bKpikuJnbSSUx7Gr7"
+    }
+   ],
+   "id": "US-148",
+   "scope": ""
+  },
+  {
+   "src": [
+    "eHVg"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Dãy núi khô Guadalupe biên giới Texas",
+   "text": "Dọc biên giới New Mexico và Texas có dãy núi Guadalupe: **đỉnh cao, khô, trơ trọi**; vùng chân núi lân cận có đồi thấp đỉnh bằng, cây bụi thưa thớt.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/34guadalupe_mountains_final.png",
+     "maps": "https://goo.gl/maps/6AFVmxydw6vAY9gH9"
+    }
+   ],
+   "id": "US-149",
+   "scope": ""
+  },
+  {
+   "src": [
+    "a8x9"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đồi Black Hills nhiều thông, đá lộ",
+   "text": "Black Hills ở cực tây South Dakota và cực đông Wyoming là dãy đồi vừa phải, nhiều **cây lá kim và đá lộ thiên**, khác hẳn vùng xung quanh bằng phẳng hơn. !!Cảnh khá giống một số nơi trong dãy Rocky xa hơn về phía tây!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/43black_hills_final.png",
+     "maps": "https://goo.gl/maps/vVxRFg7zpmzjNUf2A"
+    }
+   ],
+   "id": "US-150",
+   "scope": ""
+  },
+  {
+   "src": [
+    "FmvU"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Xe Ford Bronco trên cung đường xuyên Mỹ",
+   "text": "Vì mục đích quảng cáo, cung đường TransAmerica Trail từ Oregon đến North Carolina được chụp bằng một **chiếc Ford Bronco** mui đen, capo đỏ không che mờ, chủ yếu trên đường đất vùng quê; nhìn ra phía sau còn thấy ++hai xe SUV Ford khác đi kèm hộ tống++.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/fordbronco.png",
+     "maps": "https://maps.app.goo.gl/agYjaFJTJbMiN38C7"
+    }
+   ],
+   "id": "US-151",
+   "scope": ""
+  },
+  {
+   "src": [
+    "kaMy"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "biển báo",
+   "title": "Đường 19 Arizona dùng đơn vị km",
+   "text": "Đường liên bang số 19 ở Arizona, đoạn từ Tucson tới biên giới Mexico, ++dùng đơn vị ki-lô-mét trên biển lối ra và khoảng cách++ — đây là đoạn đường duy nhất cả nước dùng km thay vì dặm. !!Biển giới hạn tốc độ ở đây vẫn dùng dặm/giờ như bình thường!!.",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/35Interstate_19_KM_hint.png",
+     "maps": "https://goo.gl/maps/GdHjVZoApEAi6NPD9"
+    }
+   ],
+   "id": "US-152",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Z4Ew"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Cầu thép vàng nhiều ở Pittsburgh",
+   "text": "Pittsburgh (Pennsylvania) có nhiều **cầu thép sơn vàng tươi** nối các khu phố; thành phố còn được bao quanh bởi 3 con sông và các vách đá dốc, khá dễ nhận ra.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/44pitt_bridge_final.png",
+     "maps": "https://goo.gl/maps/idk5HaBV3ayNfe1Y9"
+    }
+   ],
+   "id": "US-153",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Uwv0"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà phố Victoria nhiều màu ở San Francisco",
+   "text": "Nhà phố San Francisco thường theo kiến trúc Victoria: **cửa sổ lồi, tháp nhỏ, chi tiết trang trí cầu kỳ**, xây sát nhau và thường sơn nhiều màu sặc sỡ.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/38san_fran_final.png",
+     "maps": "https://goo.gl/maps/7aNgrY3tg6YHRhtN8"
+    }
+   ],
+   "id": "US-154",
+   "scope": ""
+  },
+  {
+   "src": [
+    "RIXH"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà 'shotgun' nhiều màu ở New Orleans",
+   "text": "Khắp New Orleans có nhiều **nhà 'shotgun' cổ, nhiều màu sắc**; khu trung tâm thành phố còn có mặt tiền sặc sỡ với ban công quấn quanh tầng hai.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/us_neworleans.png",
+     "maps": "https://maps.app.goo.gl/WbbDNrRpJM1qcGsK6"
+    }
+   ],
+   "id": "US-155",
+   "scope": ""
+  },
+  {
+   "src": [
+    "1Iuf"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc Art Deco nhiều tầng ở Miami",
+   "text": "Khu lịch sử của Miami và Miami Beach có nhiều toà nhà **Art Deco nhiều tầng**, thường sơn màu tươi sáng, nằm gần bờ biển.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/30miami_art_deco_final.png",
+     "maps": "https://goo.gl/maps/6fhcbkEQHbiLoSG77"
+    }
+   ],
+   "id": "US-156",
+   "scope": ""
+  },
+  {
+   "src": [
+    "tLW4"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Pháo đài gạch lục giác ở Dry Tortugas",
+   "text": "Đảo chính của vườn quốc gia Dry Tortugas, phía tây Key West, nhận ra qua **pháo đài gạch hình lục giác** có hào nước bao quanh.",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/27wtf_nation_park.png",
+     "maps": "https://goo.gl/maps/NXk9trLwqxppSXUJ9"
+    }
+   ],
+   "id": "US-157",
+   "scope": ""
+  },
+  {
+   "src": [
+    "tLW4"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Hải đăng Loggerhead nửa nâu nửa trắng",
+   "text": "Trên đảo Loggerhead Key gần đó có hải đăng Loggerhead: **nửa trên màu nâu, nửa dưới màu trắng**; lối đi lát bê tông sáng màu, xung quanh nhiều cây cọ.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [],
+   "id": "US-158",
+   "scope": ""
+  },
+  {
+   "src": [
+    "BP7h"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Núi đá khô, xương rồng ở Big Bend",
+   "text": "Vườn quốc gia Big Bend dọc biên giới Mexico ở tây nam Texas có **núi đá khô, cây bụi thưa**, giáp sa mạc Chihuahua nên nhiều xương rồng lê gai và cây yucca.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/33big_bend_final.png",
+     "maps": "https://goo.gl/maps/vaX6LpGTsuZWt8ME9"
+    }
+   ],
+   "id": "US-159",
+   "scope": ""
+  },
+  {
+   "src": [
+    "7kSA"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Núi cát khô trơ trụi ở Thung lũng Chết",
+   "text": "Vườn quốc gia Thung lũng Chết (Death Valley) dễ nhận ra qua **núi cát khô, không cây**, nhìn thấy dọc các con đường xuyên vườn.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/37alivent_valley.png",
+     "maps": "https://goo.gl/maps/QCo4csAqPYi7zFsS9"
+    }
+   ],
+   "id": "US-160",
+   "scope": ""
+  },
+  {
+   "src": [
+    "7kSA"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Trời bụi ở Thung lũng Chết trên thế hệ 3",
+   "text": "Trên ảnh camera thế hệ 3 (Gen 3) ở Thung lũng Chết, bầu trời thường có vẻ ++bụi mờ đặc trưng++. !!Nhiều đường nhỏ trong vườn chỉ có ảnh camera thế hệ 1!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [],
+   "id": "US-161",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Wlwb"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đỉnh núi dựng đứng ở vườn quốc gia Glacier",
+   "text": "Vườn quốc gia Glacier dọc biên giới Canada ở Montana có **đỉnh núi rất cao và dốc đứng**; phần lớn ảnh cũng hơi mờ sương và chụp vào mùa hè. !!Các vườn quốc gia khác trong dãy Rocky có thể trông tương tự!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/39gnp_final.png",
+     "maps": "https://maps.app.goo.gl/GAj2CNTwtuSDexKo9"
+    }
+   ],
+   "id": "US-162",
+   "scope": ""
+  },
+  {
+   "src": [
+    "eKQc"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đá xói mòn nâu cát ở Badlands",
+   "text": "Vườn quốc gia Badlands nổi bật với các **khối đá xói mòn màu nâu cát**; có nơi đá tròn hơn và màu nhạt hơn.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/41goodsea_continental_field.png",
+     "maps": "https://goo.gl/maps/8rpZjRBVMTzvydFf8"
+    }
+   ],
+   "id": "US-163",
+   "scope": ""
+  },
+  {
+   "src": [
+    "5T1y"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đá nâu cát nhiều cây, sắc thu Theodore Roosevelt",
+   "text": "Vườn quốc gia Theodore Roosevelt có đá xói mòn **nâu cát** giống Badlands nhưng nhiều cây hơn, và hầu như ảnh nào cũng thấy ++màu lá mùa thu++. !!Cảnh tương tự cũng gặp ở cực đông Montana!!.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/40Theodore_Roosevelt_National_Park_final.png",
+     "maps": "https://goo.gl/maps/YFcYx2YS8X2Gy8yCA"
+    }
+   ],
+   "id": "US-164",
+   "scope": ""
+  },
+  {
+   "src": [
+    "rLEY"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Tháp đá đơn độc Devil's Tower",
+   "text": "Ở cực đông bắc Wyoming có Devil's Tower — một **khối đá đơn độc rất cao** nhô hẳn lên khỏi mặt đất xung quanh, nhìn thấy được từ rất xa vì không có núi nào gần đó.",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/42devils_tower_final.png",
+     "maps": "https://goo.gl/maps/14rVPFKwNU5pHh6p8"
+    }
+   ],
+   "id": "US-165",
+   "scope": ""
+  },
+  {
+   "src": [
+    "CZYl"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Một số hãng xăng chỉ có ở Mỹ",
+   "text": "Có một nhóm **hãng trạm xăng và cửa hàng tiện lợi** chỉ hoạt động ở Mỹ, ++không có ở Canada++. Đây chỉ là vài hãng phổ biến, không phải danh sách đầy đủ.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/american_gas_station_only_chains.png",
+     "maps": "/images/united-states/american_gas_station_only_chains.png"
+    }
+   ],
+   "id": "US-166",
+   "scope": ""
+  },
+  {
+   "src": [
+    "RO1J"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Một số chuỗi nhà hàng chỉ có ở Mỹ",
+   "text": "Nhiều **chuỗi nhà hàng** chỉ hoạt động ở Mỹ, ++không có ở Canada++ (ngoại lệ nhỏ là Chick-fil-A, có vài điểm ở khu vực Toronto). Đây chỉ là vài hãng phổ biến, không phải danh sách đầy đủ.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/american_food_chains.png",
+     "maps": "/images/united-states/american_food_chains.png"
+    }
+   ],
+   "id": "US-167",
+   "scope": ""
+  },
+  {
+   "src": [
+    "qWZp"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Siêu thị 'Shoprite' ở Đông Bắc",
+   "text": "Chuỗi siêu thị **'Shoprite'** chỉ có mặt ở 6 bang vùng Đông Bắc và Trung Đại Tây Dương: Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Đông Bắc và Trung Đại Tây Dương",
+   "region_lat": 40.5,
+   "region_lng": -74.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/1shoprite_locs.png",
+     "maps": "https://goo.gl/maps/bjUzZSTX1KJ68Js78"
+    }
+   ],
+   "id": "US-168",
+   "scope": ""
+  },
+  {
+   "src": [
+    "Fz62"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Siêu thị 'Hy-Vee' ở Thượng Trung Tây",
+   "text": "Chuỗi siêu thị **'Hy-Vee'** phổ biến ở Thượng Trung Tây: Iowa, Minnesota, Wisconsin, Illinois.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Iowa, Minnesota, Wisconsin, Illinois",
+   "region_lat": 42.5,
+   "region_lng": -92,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/2hy-vee_locs.png",
+     "maps": "https://goo.gl/maps/TkVMi3RdU4h8ycwP8"
+    }
+   ],
+   "id": "US-169",
+   "scope": ""
+  },
+  {
+   "src": [
+    "i6uG"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Siêu thị 'Piggly Wiggly' ở Đông Nam",
+   "text": "Chuỗi siêu thị **'Piggly Wiggly'** có nhiều nhất ở vùng Đông Nam. !!Ngoài ra cũng có một cụm cửa hàng ở bang Wisconsin, khá xa vùng Đông Nam!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Đông Nam",
+   "region_lat": 33,
+   "region_lng": -85,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/3piggly_wiggly.png",
+     "maps": "https://goo.gl/maps/AsDXQZaqmEkTS7ar8"
+    }
+   ],
+   "id": "US-170",
+   "scope": ""
+  },
+  {
+   "src": [
+    "4eeS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Siêu thị 'H-E-B' chỉ có ở Texas",
+   "text": "Chuỗi siêu thị **'H-E-B'** chỉ có ở bang Texas, phần lớn nằm trong các thành phố lớn.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Texas",
+   "region_lat": 31,
+   "region_lng": -99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/4h-e-b_locs.png",
+     "maps": "https://goo.gl/maps/ZKFCAhft43cbVGZB9"
+    }
+   ],
+   "id": "US-171",
+   "scope": ""
+  },
+  {
+   "src": [
+    "ntS3"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Siêu thị 'Publix' ở Florida",
+   "text": "Chuỗi siêu thị **'Publix'** tập trung chủ yếu ở Florida và vùng Nam Sâu lân cận.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Florida và vùng Nam Sâu lân cận",
+   "region_lat": 28,
+   "region_lng": -82,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/6Publix_locs.png",
+     "maps": "https://goo.gl/maps/23UPoe47yiZuGNsH6"
+    }
+   ],
+   "id": "US-172",
+   "scope": ""
+  },
+  {
+   "src": [
+    "ri5Z"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Nhà hàng 'Waffle House' ở miền Nam",
+   "text": "Chuỗi **'Waffle House'** chủ yếu ở miền Nam và Đông Nam, có thêm vài điểm ở Trung Tây và Trung Đại Tây Dương; bang Georgia có nhiều điểm nhất.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền Nam và Đông Nam",
+   "region_lat": 33,
+   "region_lng": -84,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/6waffle_house_final.png",
+     "maps": "https://goo.gl/maps/NAFF4rqptraSpG9BA"
+    }
+   ],
+   "id": "US-173",
+   "scope": ""
+  },
+  {
+   "src": [
+    "0fzw"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Carl's Jr' ở miền tây, cùng hãng với Hardee's",
+   "text": "'Carl's Jr' và 'Hardee's' cùng một công ty, logo và màu sắc giống nhau, nhưng 'Carl's Jr' chỉ có ở **bờ Tây và Tây Nam**. !!Wyoming và Oklahoma là hai bang duy nhất có cả hai thương hiệu!!.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bờ Tây và Tây Nam",
+   "region_lat": 36,
+   "region_lng": -116,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/7hardees_map_final.png",
+     "maps": "https://goo.gl/maps/jf4j4Yvu79sm7J6dA"
+    }
+   ],
+   "id": "US-174",
+   "scope": ""
+  },
+  {
+   "src": [
+    "0fzw"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Hardee's' ở miền trung và miền đông",
+   "text": "'Hardee's', cùng công ty với 'Carl's Jr' và có logo giống hệt, chỉ xuất hiện ở khu vực **trung tâm và miền đông** nước Mỹ.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "trung tâm và miền đông nước Mỹ",
+   "region_lat": 37,
+   "region_lng": -88,
+   "images": [],
+   "id": "US-175",
+   "scope": ""
+  },
+  {
+   "src": [
+    "j2CG"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Gà rán 'Zaxby's' ở Đông Nam",
+   "text": "Chuỗi gà rán **'Zaxby's'** phổ biến nhất ở Đông Nam, Georgia có nhiều điểm nhất; ngoài ra có thêm vài cụm nhỏ ở Utah và Montana.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Đông Nam",
+   "region_lat": 33,
+   "region_lng": -83,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/8zaxbys_map_final.png",
+     "maps": "https://goo.gl/maps/APhduxZqyEbV87Ry9"
+    }
+   ],
+   "id": "US-176",
+   "scope": ""
+  },
+  {
+   "src": [
+    "iP7y"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Whataburger' nhiều nhất ở Texas",
+   "text": "Nhà hàng burger **'Whataburger'** có mặt khắp Nam Trung Bộ, nhưng Texas là bang có nhiều điểm hơn hẳn các bang khác.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Nam Trung Bộ (nhiều nhất ở Texas)",
+   "region_lat": 29.5,
+   "region_lng": -98,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/9whataburger_locs_updated.png",
+     "maps": "https://goo.gl/maps/Knq1pyAbVe9MGoeN8"
+    }
+   ],
+   "id": "US-177",
+   "scope": ""
+  },
+  {
+   "src": [
+    "EG9C"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Pizza Ranch' ở giữa nước Mỹ",
+   "text": "Chuỗi **'Pizza Ranch'** nằm ở khu vực trung tâm nước Mỹ, Iowa và Minnesota có nhiều điểm nhất.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Iowa và Minnesota",
+   "region_lat": 43,
+   "region_lng": -93.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/11pizza_ranch.png",
+     "maps": "https://goo.gl/maps/Q9yeRhtcnmxfaUWm6"
+    }
+   ],
+   "id": "US-178",
+   "scope": ""
+  },
+  {
+   "src": [
+    "UIK0"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Tim Hortons' gần biên giới Canada",
+   "text": "'Tim Hortons' nổi tiếng là chuỗi được yêu thích nhất ở Canada, nhưng cũng có nhiều điểm ở Mỹ, chủ yếu tại các bang giáp tỉnh Ontario và Québec; ngoài ra có thêm vài điểm ở Texas và Georgia.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CA"
+   ],
+   "region": "các bang giáp Ontario và Québec",
+   "region_lat": 43.5,
+   "region_lng": -77,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/11tim_hortons_us_locs.png",
+     "maps": "https://maps.app.goo.gl/y5N3DCompwSXqRWK9"
+    }
+   ],
+   "id": "US-179",
+   "scope": ""
+  },
+  {
+   "src": [
+    "7hxg"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'In-N-Out Burger' chủ yếu ở California",
+   "text": "Chuỗi **'In-N-Out Burger'** chủ yếu ở Tây Nam nước Mỹ; khoảng hai phần ba số cửa hàng nằm ở California.",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Tây Nam (chủ yếu California)",
+   "region_lat": 36,
+   "region_lng": -119.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/12in_n_out_burger_03_2026.png",
+     "maps": "https://goo.gl/maps/KFyQHWRnUBMNE1gp7"
+    }
+   ],
+   "id": "US-180",
+   "scope": ""
+  },
+  {
+   "src": [
+    "fDFh"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'WaWa' ở Trung Đại Tây Dương",
+   "text": "Trạm xăng kiêm cửa hàng tiện lợi **'WaWa'** có mặt ở các bang Trung Đại Tây Dương và Florida; mật độ cao nhất ở New Jersey và khu vực Philadelphia (Pennsylvania).",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Trung Đại Tây Dương và Florida",
+   "region_lat": 39.5,
+   "region_lng": -75,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/13wawa_locs.png",
+     "maps": "https://goo.gl/maps/CMHCiSYF1aU6KjDT9"
+    }
+   ],
+   "id": "US-181",
+   "scope": ""
+  },
+  {
+   "src": [
+    "3Trb"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Sheetz' ở Trung Đại Tây Dương",
+   "text": "Trạm xăng kiêm cửa hàng tiện lợi **'Sheetz'** phổ biến ở Trung Đại Tây Dương và trung tâm Appalachia; Pennsylvania có nhiều điểm nhất.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Trung Đại Tây Dương và trung Appalachia",
+   "region_lat": 40.5,
+   "region_lng": -78,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/14sheetz_locs.png",
+     "maps": "https://goo.gl/maps/275v2Fza6DMj5A5S9"
+    }
+   ],
+   "id": "US-182",
+   "scope": ""
+  },
+  {
+   "src": [
+    "6MhQ"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Kwik Trip' ở Wisconsin, Minnesota",
+   "text": "Chuỗi trạm xăng **'Kwik Trip'** có ở Wisconsin và Minnesota; tại Iowa, cùng hãng nhưng đổi tên thành 'Kwik Star', và vài nơi còn mang tên 'Stop-N-Go'.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Wisconsin và Minnesota",
+   "region_lat": 45,
+   "region_lng": -91.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/15kwik_trip_locs.png",
+     "maps": "https://goo.gl/maps/Lj4DwmYHJuMgxQNS9"
+    }
+   ],
+   "id": "US-183",
+   "scope": ""
+  },
+  {
+   "src": [
+    "1MNA"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Kum & Go' gốc từ Iowa",
+   "text": "Chuỗi trạm xăng **'Kum & Go'** có trụ sở ở Iowa, thêm vài cụm ở vùng Ozark, Colorado, Wyoming và North Dakota.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Iowa và vùng Ozark",
+   "region_lat": 41.5,
+   "region_lng": -94,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/17Kum_N_go_locs.png",
+     "maps": "https://goo.gl/maps/bJ1Yv7TWAacGoUpC6"
+    }
+   ],
+   "id": "US-184",
+   "scope": ""
+  },
+  {
+   "src": [
+    "h1bS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "'Casey's' ở Trung Tây và Đồng bằng",
+   "text": "Trạm xăng kiêm cửa hàng tiện lợi **'Casey's'** phổ biến ở Trung Tây, vùng Đồng bằng và một phần Trung Nam; Illinois, Iowa và Missouri có nhiều điểm nhất.",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Illinois, Iowa, Missouri",
+   "region_lat": 40.5,
+   "region_lng": -91.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/16caseys_locs.png",
+     "maps": "https://goo.gl/maps/dzLDfweiZPsd3iDd9"
+    }
+   ],
+   "id": "US-185",
+   "scope": ""
+  },
+  {
+   "src": [
+    "PPTf"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Trạm xăng khổng lồ 'Buc-ee's' ở Texas",
+   "text": "'Buc-ee's' là chuỗi trạm xăng **cỡ lớn bất thường**, chủ yếu ở Texas, với nhiều hàng trụ bơm xăng và cửa hàng tiện lợi rất rộng. !!Vài bang lân cận cũng có nhưng khá hiếm ngoài Texas!!.",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Texas",
+   "region_lat": 30.5,
+   "region_lng": -97,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/united-states/18bucees_locs.png",
+     "maps": "https://goo.gl/maps/x3c2HJ3j2BgZAx6g8"
+    }
+   ],
+   "id": "US-186",
+   "scope": ""
+  }
+ ],
+ "skipped": [
+  {
+   "src": "oNFr",
+   "reason": "chỉ là tiêu đề mục, không có manh mối"
+  },
+  {
+   "src": "Q84V",
+   "reason": "chỉ là tiêu đề mục, không có manh mối"
+  },
+  {
+   "src": "oKnC",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "I0ly",
+   "reason": "chỉ là lời dẫn, đã đưa ý vào summary"
+  },
+  {
+   "src": "aUz1",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "A1rZ",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "g7tD",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "46Hy",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "tnMF",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "JSKt",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "ysma",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "hTCY",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "EXPU",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "gDb7",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "dXP9",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "O9Zt",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "C0ni",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  },
+  {
+   "src": "J6wS",
+   "reason": "chỉ là dấu phân cách mục, không có manh mối"
+  }
+ ]
+}

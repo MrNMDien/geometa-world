@@ -1,0 +1,295 @@
+{
+ "slug": "greece",
+ "code": "GR",
+ "name_vi": "Hy Lạp",
+ "name_en": "Greece",
+ "continent": "Châu Âu",
+ "subregion": "Nam Âu",
+ "capital": "Athens",
+ "lat": 39.0,
+ "lng": 22.0,
+ "bbox": [34.8, 19.3, 41.75, 29.65],
+ "location_vi": "Nằm ở cực nam bán đảo Balkan, giáp Albania, Bắc Macedonia và Bulgaria ở phía bắc, Thổ Nhĩ Kỳ ở phía đông bắc; ba mặt còn lại là biển Địa Trung Hải với hàng nghìn hòn đảo.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["chữ Hy Lạp"],
+  "languages": ["tiếng Hy Lạp"],
+  "tld": ".gr",
+  "phone": "+30",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng, có thể có dải xanh châu Âu bên trái; taxi dùng biển vàng",
+  "road_lines": "Vạch giữa đôi màu trắng hơi bạc màu rất phổ biến; vạch vàng cũng khá thường gặp",
+  "coverage": "Đất liền và đảo Crete có đủ ba thế hệ camera; nhiều đảo nhỏ chỉ có một phần. Có camera thế hệ 4 dạng 'smallcam' gắn thấp và nhiều ảnh thế hệ 3 chụp mùa đông, mùa thu"
+ },
+ "summary": "Hy Lạp là nước Nam Âu lái xe bên phải, dùng ++bảng chữ cái Hy Lạp riêng biệt++ mà gần như không nước nào khác có, trừ Síp. Cột điện gỗ nâu sẫm với đầu cột hình đàn hạc, vạch giữa đường đôi trắng bạc màu và biển báo nền vàng viền đỏ là những dấu hiệu nhận diện chính. Địa hình rất nhiều núi, đường đèo quanh co, và ++nhà thờ tí hon đặt ven đường chỉ có ở Hy Lạp++ là dấu hiệu chốt gần như chắc chắn.",
+ "summary_images": ["https://www.plonkit.net/images/greece/transparent-gr_summary_2026.png"],
+ "toolkit": ["chữ viết & ngôn ngữ", "biển báo", "cột điện", "vạch kẻ đường", "cột tiêu", "kiến trúc & nhà cửa"],
+ "confusions": [
+  { "with": "CY", "how_to_tell": "Síp cũng dùng chữ Hy Lạp và có đầu cột hình đàn hạc giống hệt, cần nhìn kiến trúc và cảnh quan để phân biệt" },
+  { "with": "AL", "how_to_tell": "Albania cũng có nhiều đất đỏ và biển mũi tên chỉ khúc cua màu tương tự" },
+  { "with": "MK", "how_to_tell": "Bắc Macedonia cũng có loại đèn nhỏ chụp tròn gắn trên cột điện" },
+  { "with": "RS", "how_to_tell": "Serbia cũng có loại đèn nhỏ chụp tròn gắn trên cột điện" }
+ ],
+ "cards": [
+  {
+   "id": "GR-001", "src": ["rFeU"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số trắng hoặc chuẩn châu Âu, taxi vàng",
+   "text": "Biển số Hy Lạp **toàn trắng** hoặc kiểu chuẩn châu Âu có dải xanh bên trái. Taxi có biển **vàng**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_licenceplate.png", "maps": "/images/greece/gr_licenceplate.png" }]
+  },
+  {
+   "id": "GR-002", "src": ["Pz7M"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Bảng chữ cái Hy Lạp riêng biệt",
+   "text": "Tiếng Hy Lạp dùng ++bảng chữ cái riêng++, không ngôn ngữ nào khác dùng. Gần giống cả Latin và Kirin nhưng chữ thường mềm mại hơn Kirin. !!Síp cũng dùng chữ Hy Lạp!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": ["CY"],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_language.png", "maps": "/images/greece/gr_language.png" }]
+  },
+  {
+   "id": "GR-003", "src": ["iK1n"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ nâu sẫm, cao bất thường",
+   "text": "Cột điện Hy Lạp chủ yếu bằng **gỗ, màu nâu sẫm**, thường cao hơn hẳn so với nước khác.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_woodenpole.png", "maps": "https://goo.gl/maps/XQNh2Qh9hEDBsxUX7" }]
+  },
+  {
+   "id": "GR-004", "src": ["stIX"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đầu cột khung kim loại hình đàn hạc",
+   "text": "Đầu cột có khung kim loại hình dáng như **cây đàn hạc**. !!Chỉ có ở Hy Lạp và Síp!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["CY"],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_poletop.png", "maps": "https://goo.gl/maps/Ew9nFEzg4b8DDyLP8" }]
+  },
+  {
+   "id": "GR-005", "src": ["9EGM"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột có 5 sứ đứng thẳng hàng",
+   "text": "Nhiều cột điện có **5 sứ đứng thẳng hàng**, gắn trực tiếp vào cột hoặc vào khung hình đàn hạc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_insulators.png", "maps": "https://www.google.com/maps/@38.021455,23.7599009,3a,15y,110.16h,118.15t/data=!3m6!1e1!3m4!1scoA-FhYp3AieTLLlLE5xog!2e0!7i13312!8i6656?entry=ttu" }]
+  },
+  {
+   "id": "GR-006", "src": ["LomS"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đèn nhỏ chụp tròn gắn bên cột",
+   "text": "Một số cột có gắn **đèn nhỏ, chụp tròn** ở bên hông. !!Cũng gặp ở Bắc Macedonia và Serbia!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["MK", "RS"],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_lamp.png", "maps": "https://goo.gl/maps/rSnrVdTGecgndtDG9" }]
+  },
+  {
+   "id": "GR-007", "src": ["t5zz"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch giữa đôi trắng hơi bạc màu",
+   "text": "Vạch giữa **đôi, màu trắng** hơi bạc màu khá phổ biến, giúp phân biệt Hy Lạp với hầu hết nước Địa Trung Hải khác.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_roadlines.png", "maps": "https://goo.gl/maps/UmESCSxoVCPvCHfKA" }]
+  },
+  {
+   "id": "GR-008", "src": ["W9N2"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch vàng nhiều hơn Nam Âu khác",
+   "text": "**Vạch kẻ đường màu vàng** phổ biến ở Hy Lạp hơn bất kỳ nước Nam Âu nào khác.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_yellowroadlines.png", "maps": "https://www.google.com/maps/@40.5399748,21.4696156,3a,90y,226.27h,76.22t/data=!3m6!1e1!3m4!1s4_y_sv7Qif_tp_yDHyQHYA!2e0!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "GR-009", "src": ["P33J"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu hình nêm, phản quang vuông",
+   "text": "Cột tiêu Hy Lạp hình **nêm**, phản quang gần như **vuông**, mặt trước đỏ mặt sau trắng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_bollard.png", "maps": "https://goo.gl/maps/bia7yQBWYgWtMd2e9" }]
+  },
+  {
+   "id": "GR-010", "src": ["UvYA"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua trắng nền đen",
+   "text": "Biển mũi tên chỉ khúc cua Hy Lạp **mũi tên trắng, nền đen**. !!Albania, Ý, Anh cũng có mẫu tương tự; Tây Ban Nha cùng màu nhưng thường 2 hoặc 4 mũi tên!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["AL", "IT", "GB", "ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_chevron.png", "maps": "https://goo.gl/maps/6zQFVB55gnHkDfh49" }]
+  },
+  {
+   "id": "GR-011", "src": ["ZlI6"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển cảnh báo nền vàng viền đỏ",
+   "text": "Biển cảnh báo Hy Lạp viền đỏ, **nền vàng**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_warningsign.png", "maps": "https://goo.gl/maps/n5bpunFarzjo3EKt6" }]
+  },
+  {
+   "id": "GR-012", "src": ["Mulx"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường xanh, chữ Hy Lạp vàng",
+   "text": "Biển chỉ đường nền xanh dương; tên địa danh viết **chữ Hy Lạp màu vàng** và chữ Anh màu trắng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_directionalsigns.png", "maps": "https://goo.gl/maps/MEEBupwmygH8a8ae9" }]
+  },
+  {
+   "id": "GR-013", "src": ["ui2d"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển vào thị trấn sọc xanh ngang",
+   "text": "Biển vào thị trấn nền trắng, có **sọc xanh dương ngang dày** ở trên và dưới.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_townentry.png", "maps": "https://goo.gl/maps/LWboq1rdF8eLh2Pm7" }]
+  },
+  {
+   "id": "GR-014", "src": ["2vBM"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Mốc km xanh, ghi hai bảng chữ",
+   "text": "Mốc km màu xanh dương, chữ 'km' ghi bằng cả **chữ Latin và chữ Hy Lạp**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_kmmarker.png", "maps": "https://goo.gl/maps/T8QQR5Kw9iUQ7K286" }]
+  },
+  {
+   "id": "GR-015", "src": ["9dRJ"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển người đi bộ 2 vạch chấm ngang",
+   "text": "Biển người đi bộ có **2 vạch chấm ngang** thay vì sọc dọc như thường thấy.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_pedestriansign.png", "maps": "https://goo.gl/maps/RCxiJ5SWmjfFM3TB8" }]
+  },
+  {
+   "id": "GR-016", "src": ["uCkV"], "section": "nhận diện", "topic": "khác",
+   "title": "Nhà thờ tí hon ven đường",
+   "text": "++Nhà thờ tí hon đặt trên bệ nhỏ++ ven đường, chỉ có ở Hy Lạp.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_minichurches.png", "maps": "https://goo.gl/maps/ijD7VCRuaB4nMfVo8" }]
+  },
+  {
+   "id": "GR-017", "src": ["OinI"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà đá trắng, pastel, mái ngói cam",
+   "text": "Nhà đá **trắng hoặc pastel**, mái ngói cam, khá giống Địa Trung Hải khác nhưng **nhà trắng** phổ biến hơn hẳn. Nhà phố nhiều tầng, sáng màu, hay có ban công nối liền. !!Kiểu nhà trắng cửa xanh nổi tiếng chủ yếu ở các đảo!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_architecture.png", "maps": "https://goo.gl/maps/r4Eud81jAxZzSdTm6" }]
+  },
+  {
+   "id": "GR-018", "src": ["OXmC"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Nhiều đường đèo núi quanh co",
+   "text": "Hy Lạp rất nhiều núi, phần lớn ảnh chụp trên **đường đèo núi quanh co**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_mountainroads.png", "maps": "https://goo.gl/maps/bKvuNXgGtgFjZWVP8" }]
+  },
+  {
+   "id": "GR-019", "src": ["D0RT"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Đất đỏ khá phổ biến",
+   "text": "**Đất đỏ** khá phổ biến ở Hy Lạp. !!Albania cũng có nhiều đất đỏ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["AL"],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_reddirt.png", "maps": "https://goo.gl/maps/iuStzioDWdWQnko49" }]
+  },
+  {
+   "id": "GR-020", "src": ["PD64"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera thế hệ 4 'smallcam' gắn thấp",
+   "text": "Hy Lạp có camera thế hệ 4 dạng 'smallcam', gắn **thấp hơn** thường lệ, vệt mờ tròn có mấu nhỏ phía trước, đôi khi gần như trong suốt.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/europe_smallcam.png", "maps": "https://maps.app.goo.gl/z4XT1tgshszgbgTr8" }]
+  },
+  {
+   "id": "GR-021", "src": ["gSZ9"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Nhiều ảnh thế hệ 3 mùa đông ảm đạm",
+   "text": "Có nhiều ảnh **camera thế hệ 3 chụp mùa đông, mùa thu**, trông khá ảm đạm.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_wintergen3.png", "maps": "https://goo.gl/maps/Vp75s8ddQsapxaYw7" }]
+  },
+  {
+   "id": "GR-022", "src": ["OrNT"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Nhiều đảo nhỏ không đủ ba thế hệ camera",
+   "text": "Hy Lạp có rất nhiều đảo nhỏ, một số không có ảnh. Đất liền và đảo Crete có đủ ba thế hệ camera, nhưng hầu hết đảo khác thì không.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_coverage.png", "maps": "/images/greece/gr_coverage.png" }]
+  },
+  {
+   "id": "GR-023", "src": ["4veg"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại luôn bắt đầu số 2",
+   "text": "**Mã vùng điện thoại** Hy Lạp luôn bắt đầu bằng số 2, theo sau là 1-3 chữ số xác định khu vực. !!Số thứ ba là 1 thì ở thành phố lớn nhất vùng, là 9 thì ở vùng ngoại ô quanh đó!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_areacodes_darkmode.png", "maps": "" }]
+  },
+  {
+   "id": "GR-024", "src": ["0HUg"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đồng bằng nông nghiệp lớn quanh Thessaloniki, Larissa",
+   "text": "Đồng bằng nông nghiệp **bằng phẳng** lớn nhất nằm gần Thessaloniki và Larissa; các thung lũng nhỏ hơn cũng rải rác ở miền bắc và miền trung.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "quanh Thessaloniki và Larissa", "region_lat": 40.0, "region_lng": 22.3,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_flatvalleys.png", "maps": "https://goo.gl/maps/dSDwKjSW5WX7ZfUM9" }]
+  },
+  {
+   "id": "GR-025", "src": ["LYqE"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi cao nhất tập trung nửa phía tây",
+   "text": "Những ngọn núi **cao nhất** Hy Lạp nằm ở nửa phía tây, cũng là nơi có nhiều đường núi cao có ảnh Street View nhất.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "nửa tây nước Hy Lạp", "region_lat": 39.5, "region_lng": 21.3,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_westernmountains.png", "maps": "https://goo.gl/maps/aSvMDddt19EkE8DeA" }]
+  },
+  {
+   "id": "GR-026", "src": ["gZjk"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà trắng cửa xanh ở quần đảo Cyclades",
+   "text": "Kiểu nhà ++tường trắng, cửa và cửa chớp xanh dương++ nổi tiếng chủ yếu ở các đảo Cyclades nhỏ giữa biển Aegea.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "quần đảo Cyclades", "region_lat": 37.0, "region_lng": 25.3,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_whitebluehouse.png", "maps": "https://goo.gl/maps/huRUpj39j9knpijJ9" }]
+  },
+  {
+   "id": "GR-027", "src": ["1EYq"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cảnh hoang sơ, cây bụi thấp ở đảo trung tâm",
+   "text": "Nhiều đảo trung tâm có cảnh **hoang sơ, cây bụi thấp, không cây cao**, đặc biệt ở các đảo nhỏ có ảnh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "các đảo trung tâm biển Aegea", "region_lat": 37.0, "region_lng": 25.0,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_centralislandslandscape.png", "maps": "https://goo.gl/maps/fei5QoyWXasfZvdM8" }]
+  },
+  {
+   "id": "GR-028", "src": ["czh8"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền ô liu ven biển Crete, nam Peloponnese",
+   "text": "**Đồn điền ô liu** tập trung ở vùng ven biển, nhiều nhất ở đảo Crete và nam bán đảo Peloponnese.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đảo Crete và nam bán đảo Peloponnese", "region_lat": 35.2, "region_lng": 24.9,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_oliveplantations.png", "maps": "https://www.google.com/maps/@35.3110874,25.3634001,3a,84.8y,116.37h,86.03t/data=!3m6!1e1!3m4!1s_RKJMbJpvRedOTGFAa5fKA!2e0!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "GR-029", "src": ["IAgW"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền cam quýt ở nam Peloponnese",
+   "text": "**Đồn điền cam quýt** chủ yếu ở vùng ven biển, nhiều nhất ở nam bán đảo Peloponnese.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "nam bán đảo Peloponnese", "region_lat": 36.8, "region_lng": 22.4,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_citrus.png", "maps": "https://goo.gl/maps/jYPsyjs5oEN6rSv7A" }]
+  },
+  {
+   "id": "GR-030", "src": ["NfLS"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Ăng-ten đầu phình nhẹ ở đảo Crete",
+   "text": "Ở đảo Crete có thể gặp ăng-ten xe với **đầu hơi phình** ra, khá riêng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đảo Crete", "region_lat": 35.24, "region_lng": 24.8,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_creteantenna.png", "maps": "https://goo.gl/maps/cPnsLsDkXv4DrJ9R9" }]
+  },
+  {
+   "id": "GR-031", "src": ["LaWJ"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Núi Pangaion đơn độc, nam thung lũng",
+   "text": "Núi Pangaion là **núi đơn độc** chứ không phải dãy núi dài, nằm ở phía **nam** một thung lũng nông nghiệp bằng phẳng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "núi Pangaion", "region_lat": 40.9, "region_lng": 24.15,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_pangaion.png", "maps": "https://goo.gl/maps/VtEyfppwnoTu59bi9" }]
+  },
+  {
+   "id": "GR-032", "src": ["mBGi"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Núi đá tảng Meteora, bắc Trikala",
+   "text": "Những khối núi đá tảng khổng lồ đứng riêng lẻ gọi là **Meteora**, nằm ở phía bắc thành phố Trikala.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Meteora, bắc Trikala", "region_lat": 39.72, "region_lng": 21.63,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_meteora.png", "maps": "https://goo.gl/maps/7rpKD4hmLhDbGE338" }]
+  },
+  {
+   "id": "GR-033", "src": ["EurJ"], "section": "điểm nổi bật", "topic": "thương hiệu & cửa hàng",
+   "title": "Taxi vàng ở Athens",
+   "text": "**Taxi màu vàng** là đặc trưng của thủ đô Athens.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Athens", "region_lat": 37.98, "region_lng": 23.73,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_athenstaxi.png", "maps": "https://goo.gl/maps/JZx5ugETzPT2DY1ZA" }]
+  },
+  {
+   "id": "GR-034", "src": ["nWCE"], "section": "điểm nổi bật", "topic": "thương hiệu & cửa hàng",
+   "title": "Taxi xanh mui trắng ở Thessaloniki",
+   "text": "**Taxi xanh dương, mui trắng** là đặc trưng của thành phố Thessaloniki.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Thessaloniki", "region_lat": 40.64, "region_lng": 22.94,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_thessalonikitaxi.png", "maps": "https://goo.gl/maps/ZXm4H8xf48XuxBJH7" }]
+  },
+  {
+   "id": "GR-035", "src": ["iTtu"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Nhiều ăng-ten cao trên mái nhà Thessaloniki",
+   "text": "Ở Thessaloniki hay thấy **rất nhiều ăng-ten cao bất thường** trên mái nhà.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Thessaloniki", "region_lat": 40.64, "region_lng": 22.94,
+   "images": [{ "url": "https://www.plonkit.net/images/greece/gr_thessalonikiantennas.png", "maps": "https://goo.gl/maps/hxVyNZcKDLxSjLjE6" }]
+  }
+ ],
+ "skipped": [
+  { "src": "5o68", "reason": "ảnh tổng hợp" }
+ ]
+}

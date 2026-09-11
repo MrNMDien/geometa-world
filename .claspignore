@@ -1,0 +1,6 @@
+# Chi day len Apps Script: manifest + .gs + .html o THU MUC GOC.
+# Thu muc con (plonkit-raw/, tools/, content/...) KHONG bao gio bi day.
+**/**
+!appsscript.json
+!*.gs
+!*.html

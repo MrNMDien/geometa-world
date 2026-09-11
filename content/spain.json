@@ -1,0 +1,2959 @@
+{
+ "slug": "spain",
+ "code": "ES",
+ "name_vi": "Tây Ban Nha",
+ "name_en": "Spain",
+ "continent": "Châu Âu",
+ "subregion": "Nam Âu",
+ "capital": "Madrid",
+ "lat": 40,
+ "lng": -3.7,
+ "bbox": [
+  27.6,
+  -18.2,
+  43.9,
+  4.3
+ ],
+ "location_vi": "Nằm ở bán đảo Iberia, tây nam châu Âu, giáp Pháp và Andorra ở phía bắc, Bồ Đào Nha ở phía tây, phía đông và nam giáp Địa Trung Hải, phía tây bắc giáp Đại Tây Dương. Ngoài phần lục địa, Tây Ban Nha còn có quần đảo Balearic trên Địa Trung Hải, quần đảo Canary ngoài khơi tây bắc châu Phi, và hai vùng đất Ceuta, Melilla ở Bắc Phi.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "Latin có dấu"
+  ],
+  "languages": [
+   "tiếng Tây Ban Nha",
+   "tiếng Catalan (Catalonia, Valencia, Balearic)",
+   "tiếng Basque (xứ Basque, bắc Navarra)",
+   "tiếng Galicia (Galicia)"
+  ],
+  "tld": ".es",
+  "phone": "+34",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng, dải xanh châu Âu bên trái",
+  "road_lines": "Vạch mép ngoài có thể nét đứt hoặc nét liền tuỳ vùng; màu vạch giữa cần kiểm chứng",
+  "coverage": "Có camera thế hệ 3 (ăng-ten dài, ngắn hoặc không có) và thế hệ 4 (xe xanh dương hoặc đen, kể cả loại \"smallcam\" gắn thấp); từng có ảnh camera chất lượng thấp thời kỳ đầu"
+ },
+ "summary": "Tây Ban Nha là nước lớn, cảnh quan rất đa dạng nhưng phần lớn mang khí hậu Địa Trung Hải khô. Biển số **trắng dải xanh bên trái**, cột tiêu phản quang cam-trắng và biển người đi bộ **8 sọc** là những dấu hiệu nhận diện mạnh, dễ nhầm nhất với Bồ Đào Nha và Andorra. ++Bốn ngôn ngữ vùng — Catalan, Basque, Galicia và cả tiếng Tây Ban Nha chuẩn — là chìa khoá để đoán vùng chính xác, cùng với mã vùng điện thoại chỉ cần hai chữ số đầu++. Ngoài lục địa còn có quần đảo Balearic, quần đảo Canary xa ngoài khơi châu Phi, và hai vùng đất Ceuta, Melilla ở Bắc Phi — những nơi hay khiến người chơi mới bất ngờ.",
+ "summary_images": [
+  "https://www.plonkit.net/images/spain/transparent-es_summary_2026.png"
+ ],
+ "toolkit": [
+  "chữ viết & ngôn ngữ",
+  "biển số xe",
+  "cột tiêu",
+  "biển báo",
+  "vạch kẻ đường",
+  "cảnh quan & thực vật",
+  "kiến trúc & nhà cửa",
+  "camera & xe Google"
+ ],
+ "confusions": [
+  {
+   "with": "PT",
+   "how_to_tell": "Bồ Đào Nha có dải vàng bên phải biển số (Tây Ban Nha dải xanh bên trái), chữ STOP to hơn, không có Ñ nhưng có Ç và lh, và có viền trắng quanh biển báo đỏ"
+  },
+  {
+   "with": "AD",
+   "how_to_tell": "Andorra dùng cột tiêu, cột mốc đường, biển người đi bộ 8 sọc và phản quang hộ lan vàng khá giống Tây Ban Nha; cảnh quan Pyrenees hai bên biên giới cũng rất giống nhau"
+  },
+  {
+   "with": "FR",
+   "how_to_tell": "Pháp cũng có đầu cột điện kiểu \"Pháp\", biển cua xanh-trắng, cột biển tròn có gân ở Catalonia và tiếng Basque ở vùng biên giới tây nam"
+  },
+  {
+   "with": "IT",
+   "how_to_tell": "Italy có hai dải xanh trên biển số (Tây Ban Nha chỉ một), biển cua đen-trắng tương tự, viền trắng quanh biển báo đỏ, và vùng Bari có tường đá giống Balearic"
+  }
+ ],
+ "cards": [
+  {
+   "id": "ES-001",
+   "src": [
+    "bPCs"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số trắng, dải xanh bên trái",
+   "text": "Biển số xe Tây Ban Nha là loại **dài, nền trắng**, có một **dải xanh châu Âu bên trái**. !!Bồ Đào Nha thường có dải vàng bên phải; Italy có hai dải xanh ở cả hai bên!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 1,
+   "confusable": [
+    "PT",
+    "IT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_License_Plate.png",
+     "maps": "/images/spain/Spain_License_Plate.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-002",
+   "src": [
+    "v8wo"
+   ],
+   "section": "nhận diện",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu phản quang cam trước, hai chấm trắng sau",
+   "text": "Cột tiêu tiêu chuẩn Tây Ban Nha có phản quang **vàng cam** ở mặt trước, mặt sau có **hai chấm trắng** (hoặc để trống), thường rỗng ruột. !!Gần Andorra có kiểu hơi khác, cũng dùng luôn ở Andorra!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 2,
+   "confusable": [
+    "AD"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_bollards.png",
+     "maps": "https://goo.gl/maps/f39TkzykcUZ8ZmqaA"
+    }
+   ]
+  },
+  {
+   "id": "ES-003",
+   "src": [
+    "qBpO"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện bê tông kiểu thang",
+   "text": "Ở thị trấn nhỏ và vùng nông thôn thưa dân, phổ biến nhất là **cột bê tông kiểu thang** (có khấc như bậc thang) và cột gỗ.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ladder_and_wooden_poles.png",
+     "maps": "https://goo.gl/maps/b9iGeWrUo1v6XRBJ6"
+    }
+   ]
+  },
+  {
+   "id": "ES-004",
+   "src": [
+    "20Je"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Đầu cột kiểu Pháp hình tam giác ngược",
+   "text": "Đầu cột kiểu \"Pháp\" khá phổ biến: hình **tam giác ngược**, thanh ngang trên cong nhẹ lên trên, thường gắn trên cột thang cao hoặc cột thép. !!Kiểu đầu cột này cũng rất phổ biến ở Pháp!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "FR"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Frenchpoletop_Spain.png",
+     "maps": "https://goo.gl/maps/ZbqqMWFzWxYZ78Xy5"
+    }
+   ]
+  },
+  {
+   "id": "ES-005",
+   "src": [
+    "aLWf"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Nhiều cột điện cao thế",
+   "text": "Đường dây điện cao thế trên **cột tháp thép** rất phổ biến ở Tây Ban Nha, nhiều hơn hẳn so với các nước Địa Trung Hải khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Pylons.png",
+     "maps": "https://goo.gl/maps/ohasmeD8ikFRBtRm8"
+    }
+   ]
+  },
+  {
+   "id": "ES-006",
+   "src": [
+    "oE35"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Cột mốc đường viền nhiều màu",
+   "text": "Cột mốc đường ở Tây Ban Nha có nhiều **viền màu khác nhau**, số ở trên cùng là số hiệu đường. !!Andorra có cột mốc tương tự!!; chữ cái đứng trước số là manh mối đoán vùng quan trọng.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "AD"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_marker.png",
+     "maps": "https://goo.gl/maps/g5W1QhLR6gQpoHB38"
+    }
+   ]
+  },
+  {
+   "id": "ES-007",
+   "src": [
+    "0bDx"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển săn bắn \"coto... caza\"",
+   "text": "Ở vùng nông thôn hay gặp biển săn bắn, ++chỉ có ở Tây Ban Nha++: một kiểu nền trắng chữ bắt đầu bằng \"coto\" kết thúc bằng \"caza\", kiểu kia nền chia chéo đen trắng. Đôi khi đọc được mã vùng trên biển, ví dụ \"Ex\" là Extremadura.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Caza.png",
+     "maps": "https://goo.gl/maps/MZj8GHNroBUSrTr9A"
+    }
+   ]
+  },
+  {
+   "id": "ES-008",
+   "src": [
+    "okgv"
+   ],
+   "section": "nhận diện",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan bo tròn, phản quang vàng",
+   "text": "Hộ lan kiểu A bo tròn của Tây Ban Nha có **phản quang màu vàng**. !!Bỉ, Andorra, Gibraltar và phần lớn nước Mỹ Latinh cũng dùng phản quang vàng!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "AD"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/2022-12-11_5.png",
+     "maps": "https://goo.gl/maps/shMgzeFPhLmZMiqX6"
+    }
+   ]
+  },
+  {
+   "id": "ES-009",
+   "src": [
+    "JLZT"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển người đi bộ tám sọc",
+   "text": "Biển người đi bộ qua đường ở Tây Ban Nha có **8 sọc**, nhiều nhất châu Âu. !!Chỉ có Andorra cũng dùng 8 sọc!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 2,
+   "confusable": [
+    "AD"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/2022-12-11_11.png",
+     "maps": "https://goo.gl/maps/tsQ3wkTxKwZuebwp9"
+    }
+   ]
+  },
+  {
+   "id": "ES-010",
+   "src": [
+    "xE7c"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển dừng chữ cỡ nhỏ",
+   "text": "Biển dừng (STOP) ở Tây Ban Nha có **chữ khá nhỏ**. !!Bồ Đào Nha dùng chữ to hơn rõ rệt, hữu ích để phân biệt hai nước!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "PT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_stop_sign.png",
+     "maps": "https://goo.gl/maps/SUXT7FNpH5v8swEx5"
+    }
+   ]
+  },
+  {
+   "id": "ES-011",
+   "src": [
+    "lZxf"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Viền đỏ biển báo sát mép, không viền trắng",
+   "text": "Viền đỏ trên biển báo Tây Ban Nha kéo **sát ra tận mép biển**, không có viền trắng mỏng ngăn cách. !!Pháp, Italy và Bồ Đào Nha đều có viền trắng nhỏ ở mép biển!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 3,
+   "confusable": [
+    "FR",
+    "IT",
+    "PT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Red_border.png",
+     "maps": "https://goo.gl/maps/tKQ4odjgSCKWXY4K6"
+    }
+   ]
+  },
+  {
+   "id": "ES-012",
+   "src": [
+    "t0On"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Cột biển báo dẹt",
+   "text": "Hầu hết biển báo, cột mốc km, biển mũi tên cua và một số biển chỉ đường ở Tây Ban Nha dùng **cột dẹt**. !!Bồ Đào Nha, Pháp và Andorra cũng dùng cột dẹt!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [
+    "PT",
+    "FR",
+    "AD"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Flat_signpost.png",
+     "maps": "https://goo.gl/maps/Q9uB8jo2xpJ7ayxF8"
+    }
+   ]
+  },
+  {
+   "id": "ES-013",
+   "src": [
+    "4Xxl"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển mũi tên cua đen-trắng hoặc xanh-trắng",
+   "text": "Tây Ban Nha có hai kiểu biển mũi tên cua: **đen với mũi tên trắng**, và **xanh dương với mũi tên trắng**; loại một mũi tên hiếm gặp. !!Đen-trắng cũng có ở Italy, Hy Lạp, Albania; chỉ Pháp cũng có kiểu xanh-trắng; Bồ Đào Nha dùng đen-vàng!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "IT",
+    "FR",
+    "PT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Chevrons.png",
+     "maps": "https://goo.gl/maps/Low1oeKYDh4tgeWd8"
+    }
+   ]
+  },
+  {
+   "id": "ES-014",
+   "src": [
+    "4F9m"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển chỉ đường có ô số hiệu nhiều màu",
+   "text": "Biển chỉ đường Tây Ban Nha nền trắng, hay có **ô số hiệu đường nhiều màu sắc** dễ nhận ra. Biển đường cao tốc thì nền xanh dương.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_direction_signs.png",
+     "maps": "https://goo.gl/maps/a6a8Lmd7TWGus1wu9"
+    }
+   ]
+  },
+  {
+   "id": "ES-015",
+   "src": [
+    "Pr6E"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch mép ngoài có thể nét đứt",
+   "text": "Đường nông thôn đôi khi có **vạch mép ngoài nét đứt**, giúp phân biệt với Bồ Đào Nha và Italy nơi kiểu này gần như không có. !!Chiều ngược lại không đúng: Tây Ban Nha cũng có rất nhiều đường vạch mép liền như hai nước kia!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "PT",
+    "IT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Dashed_road_lines.png",
+     "maps": "https://goo.gl/maps/eSxQan5zqS16zN9c7"
+    }
+   ]
+  },
+  {
+   "id": "ES-016",
+   "src": [
+    "15qx"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Tây Ban Nha khác tiếng Bồ Đào Nha",
+   "text": "Tiếng Tây Ban Nha là ngôn ngữ Romance, gần với tiếng Bồ Đào Nha.\n• **Ñ** chỉ có ở tiếng Tây Ban Nha.\n• Ç và lh chỉ có ở tiếng Bồ Đào Nha (ç còn có ở tiếng Catalan).\n• Bồ Đào Nha dùng đuôi từ -ao và -nh- thay vì ñ.\n• Tây Ban Nha dùng \"de\", \"del\"; tiếng Bồ Đào Nha hay rút gọn thành da, do, das, dos.\n!!Tây Ban Nha còn có nhiều ngôn ngữ vùng miền!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 4,
+   "level": 1,
+   "confusable": [
+    "PT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_language.png",
+     "maps": "/images/spain/es_language.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-017",
+   "src": [
+    "gdaf"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "\"Calle\" nghĩa là phố",
+   "text": "Từ tiếng Tây Ban Nha chỉ đường phố là **'calle'**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_calle.png",
+     "maps": "https://goo.gl/maps/Lb6KPRC8c5nRiuTT8"
+    }
+   ]
+  },
+  {
+   "id": "ES-018",
+   "src": [
+    "Pfi5"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển cấm đỗ \"Vado permanente\"",
+   "text": "Biển cấm đỗ trước cổng, ga-ra thường ghi **'Vado permanente'**, hay kèm tên thị trấn sau chữ \"Ayuntamiento de\". !!Italy dùng chữ 'Passo carrabile'!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [
+    "IT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Vado_Pernamente.png",
+     "maps": "https://goo.gl/maps/ggB6ahzm9wQpcbV18"
+    }
+   ]
+  },
+  {
+   "id": "ES-019",
+   "src": [
+    "COji"
+   ],
+   "section": "nhận diện",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cảnh quan rất đa dạng",
+   "text": "Tây Ban Nha có **cảnh quan rất đa dạng**, từ rừng ẩm kiểu Đại Tây Dương đến bán sa mạc khô cằn; địa hình cũng đủ loại, từ cao nguyên đồi thoải đến núi cao và đồng bằng phẳng.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_landscape_diversity.png",
+     "maps": "https://goo.gl/maps/hDzbVSrJbPSPQVnJ7"
+    }
+   ]
+  },
+  {
+   "id": "ES-020",
+   "src": [
+    "mAZ9"
+   ],
+   "section": "nhận diện",
+   "topic": "mặt trời & khí hậu",
+   "title": "Khí hậu Địa Trung Hải khô",
+   "text": "Không có một kiểu cảnh quan cố định, nhưng phần lớn đất nước mang khí hậu **Địa Trung Hải khô**, với thảm thực vật và nông nghiệp phù hợp.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/2022-12-13_17.png",
+     "maps": "https://goo.gl/maps/LEwY4TUekCVdWyzw7"
+    }
+   ]
+  },
+  {
+   "id": "ES-021",
+   "src": [
+    "wz9Z"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Xe thế hệ 3 ăng-ten dài, ngắn hoặc không có",
+   "text": "Xe camera thế hệ 3 (Gen 3) ở Tây Ban Nha có ăng-ten dài, ngắn hoặc không có; đuôi xe nếu thấy được thì màu đen hoặc trắng. !!Ở đông Andalusia, Huesca và Lleida đôi khi có ăng-ten dài đầu trắng đặc trưng!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Gen_3_cars.png",
+     "maps": "https://goo.gl/maps/JaBU6J9bD7NtPEbRA"
+    }
+   ]
+  },
+  {
+   "id": "ES-022",
+   "src": [
+    "ni44"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Xe thế hệ 4 màu xanh dương hoặc đen",
+   "text": "Xe camera thế hệ 4 (Gen 4) ở Tây Ban Nha màu **xanh dương** hoặc ít gặp hơn là màu đen; xe có thể ẩn hoàn toàn.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Gen_4_cars.png",
+     "maps": "https://goo.gl/maps/Lp9G3bYicay2j1KGA"
+    }
+   ]
+  },
+  {
+   "id": "ES-023",
+   "src": [
+    "ejSh"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera \"smallcam\" thế hệ 4 gắn thấp",
+   "text": "Tây Ban Nha còn có kiểu camera thế hệ 4 \"smallcam\", gắn thấp hơn bình thường, vệt mờ tròn khá to có phần nhô nhỏ phía trước; vệt mờ đôi khi gần như trong suốt, khó nhận ra.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/europe_2Bsmallcam.png",
+     "maps": "https://maps.app.goo.gl/RZagzwWrJNhXTS2m6"
+    }
+   ]
+  },
+  {
+   "id": "ES-024",
+   "src": [
+    "JopK"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera chất lượng thấp \"Ari\"",
+   "text": "Google từng dùng một loại **camera chất lượng thấp** ở Tây Ban Nha, vệt mờ tròn rộng, không có quầng sáng trên trời như thế hệ 2, ảnh thường ngả màu nâu. Bản đồ tốt thường không xoá hẳn loại này nên vẫn cần biết để không bị bất ngờ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Screenshot__28213_29.png",
+     "maps": "https://maps.app.goo.gl/hv2AT9SvyV1Rr2a87"
+    }
+   ]
+  },
+  {
+   "id": "ES-025",
+   "src": [
+    "CAu9"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Mã đường theo cộng đồng tự trị",
+   "text": "Số hiệu đường vùng có **mã chữ riêng theo cộng đồng tự trị**, thấy trên cột mốc và đôi khi trên biển chỉ đường (ví dụ mã SG là tỉnh Segovia).\n• Đường quốc gia dùng mã E, AP, A, R, N, có ở khắp nước.\n• Mã A cũng được dùng cho đường cấp vùng ở Andalusia và Aragón.\n• Asturias có rất nhiều mã đường địa phương riêng.\n• Ceuta chỉ có đường mã N; Melilla dùng mã ML.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-road-codes-small-version-v2_darkmode.png",
+     "maps": "/images/spain/Spain-road-prefixes-final-version-hopefully.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-026",
+   "src": [
+    "RiC9"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại bắt đầu bằng 9",
+   "text": "Mã vùng điện thoại tại Tây Ban Nha rất hữu ích: chỉ cần hai chữ số đầu là đoán khá chính xác. Số điện thoại cố định luôn bắt đầu bằng **9**, theo sau là mã vùng. Số di động bắt đầu bằng 6, không dùng để đoán vùng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-telephone-codes__281_29_darkmode.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "ES-027",
+   "src": [
+    "yq2C"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Ba ngôn ngữ vùng chính: Catalan, Basque, Galicia",
+   "text": "Ba ngôn ngữ vùng hữu ích nhất khi đoán vị trí là **tiếng Catalan, tiếng Basque và tiếng Galicia**. Một số vùng khác như Asturias cũng có tiếng địa phương riêng, nhưng biển hiệu không phải tiếng Tây Ban Nha ở đó hiếm hơn nhiều.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_languages4.png",
+     "maps": "/images/spain/Spain_languages2.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-028",
+   "src": [
+    "Y8q6"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Nhận biết tiếng Catalan",
+   "text": "Tiếng Catalan là ngôn ngữ Romance gần với cả tiếng Tây Ban Nha và tiếng Pháp, dùng ở Catalonia, Cộng đồng Valencia và Balearic; ở Catalonia và Balearic còn **phổ biến hơn cả tiếng Tây Ban Nha** trên biển hiệu.\n• \"Và\" trong tiếng Catalan là i, tiếng Tây Ban Nha là y.\n• Dấu huyền (**à, è, ò**) chỉ có ở tiếng Catalan trong phạm vi Tây Ban Nha.\n• Chữ **ç** cũng chỉ riêng tiếng Catalan (trong nội bộ Tây Ban Nha).",
+   "scope": "cũng gặp ở Cộng đồng Valencia và quần đảo Balearic",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_catalan_language.png",
+     "maps": "/images/spain/es_catalan_language.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-029",
+   "src": [
+    "NHoP"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "\"Carrer\" là phố trong tiếng Catalan",
+   "text": "Từ tiếng Catalan chỉ đường phố là **'carrer'**.",
+   "scope": "cũng gặp ở Valencia, Balearic",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_catalan_carrer.png",
+     "maps": "https://goo.gl/maps/vYS6MdsXbVuU13tU8"
+    }
+   ]
+  },
+  {
+   "id": "ES-030",
+   "src": [
+    "lQAo"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển cấm đỗ tiếng Catalan \"Gual permanent\"",
+   "text": "Ở vùng nói tiếng Catalan, biển cấm đỗ trước cổng ghi **'Gual permanent'**. Từ \"gual\" phổ biến nhất ở Catalonia và Balearic; Valencia hay pha trộn biển tiếng Tây Ban Nha và Catalan.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Gual_permanent.png",
+     "maps": "https://goo.gl/maps/epSS158R5h1HiiHd9"
+    }
+   ]
+  },
+  {
+   "id": "ES-031",
+   "src": [
+    "yAfo"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Basque, ngôn ngữ biệt lập",
+   "text": "Tiếng Basque là ngôn ngữ **biệt lập**, không họ hàng với ngôn ngữ nào khác, dùng ở xứ Basque và bắc Navarra (biển thường song ngữ Tây Ban Nha-Basque). Chữ **Z và K** xuất hiện nhiều, tạo hình dạng chữ rất riêng. !!Tiếng Basque cũng được dùng ở vùng biên giới tây nam nước Pháp!!.",
+   "scope": "cũng gặp ở bắc Navarra",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [
+    "FR"
+   ],
+   "region": "xứ Basque",
+   "region_lat": 43.1,
+   "region_lng": -2.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_basque_language.png",
+     "maps": "/images/spain/es_basque_language.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-032",
+   "src": [
+    "rcrC"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "\"Kalea\" là phố trong tiếng Basque",
+   "text": "Đường phố ở vùng nói tiếng Basque đôi khi gọi là **'kalea'**, nhưng từ 'calle' tiếng Tây Ban Nha vẫn rất phổ biến.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "xứ Basque",
+   "region_lat": 43.1,
+   "region_lng": -2.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_basque_kalea2.png",
+     "maps": "https://goo.gl/maps/4UpRZLnzVKTNbNxHA"
+    }
+   ]
+  },
+  {
+   "id": "ES-033",
+   "src": [
+    "lFNR"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển phụ song ngữ viền đen dày",
+   "text": "Biển chỉ đường ở xứ Basque và Navarra hay có **biển phụ song ngữ với viền đen dày**. Ở xứ Basque, tiếng Basque thường nằm trên; ở Navarra, tiếng Tây Ban Nha thường nằm trên.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "xứ Basque và Navarra",
+   "region_lat": 42.9,
+   "region_lng": -1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_basque_signs.png",
+     "maps": "https://goo.gl/maps/X5BcsozteeLjGNBDA"
+    }
+   ]
+  },
+  {
+   "id": "ES-034",
+   "src": [
+    "4l5N"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Galicia gần tiếng Bồ Đào Nha",
+   "text": "Tiếng Galicia là ngôn ngữ Romance gần với tiếng Bồ Đào Nha, dùng ở Galicia; ít áp đảo hơn tiếng Catalan nên vẫn còn nhiều biển chỉ có tiếng Tây Ban Nha. Phân biệt với tiếng Bồ Đào Nha: tiếng Galicia có **ñ** và không có ç.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 4,
+   "confusable": [
+    "PT"
+   ],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_galician_language.png",
+     "maps": "/images/spain/es_galician_language.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-035",
+   "src": [
+    "NyOz"
+   ],
+   "section": "vùng",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Rúa có dấu ở Galicia",
+   "text": "Đường phố ở Galicia thường gọi là **'Rúa'** (có dấu), trong khi Bồ Đào Nha viết \"Rua\" không dấu. !!Đôi khi Galicia cũng có biển thiếu dấu, phải xem thêm dấu hiệu khác!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "PT"
+   ],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Rua.png",
+     "maps": "https://goo.gl/maps/KMKB57aSYFRoRujs5"
+    }
+   ]
+  },
+  {
+   "id": "ES-036",
+   "src": [
+    "7jLe"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Tên thị trấn Galicia bắt đầu bằng A, O",
+   "text": "Nhiều **tên thị trấn Galicia** bắt đầu bằng mạo từ A, O, As hoặc Os (ví dụ \"A Pena\", \"O Burgo\", \"As Cruces\"). ++Đặc điểm này rất phổ biến và gần như chỉ có ở Galicia++, hiếm khi lan sang tây Asturias.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/es_galician_town_names.png",
+     "maps": "https://www.google.com/maps/@?api=1&fov=63.09341616260334&heading=279.28773509966504&map_action=pano&pano=IMJhyMjcVU8YpaM_KXsrpA&pitch=4.267219056162247&viewpoint=43.315836%2C-8.361698#extra%5BloadMode%5D=latLng"
+    }
+   ]
+  },
+  {
+   "id": "ES-037",
+   "src": [
+    "H1IB"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Học cờ các cộng đồng tự trị",
+   "text": "Cờ của các cộng đồng tự trị khá hay gặp trong ảnh, ++đáng để học thuộc để nhận diện vùng++.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Regional-flags-of-Spain.png",
+     "maps": "/images/spain/Regional-flags-of-Spain.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-038",
+   "src": [
+    "eqyH"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Cờ độc lập Catalan sọc đỏ vàng",
+   "text": "Cờ đòi độc lập của Catalonia không chính thức nhưng rất hay gặp ở vùng nói tiếng Catalan, dùng hoa văn **sọc đỏ-vàng Senyera**, cũng xuất hiện trong bốn lá cờ cộng đồng tự trị khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_catalonian_independence_flag.png",
+     "maps": "https://goo.gl/maps/NrDeepkEVq1kXCG49"
+    }
+   ]
+  },
+  {
+   "id": "ES-039",
+   "src": [
+    "Pgs1"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Bố cục núi và lưu vực sông chính",
+   "text": "Tây Ban Nha rất nhiều núi. Dãy Pyrenees ở đông bắc và hệ thống Baetic (gồm Sierra Nevada) ở đông nam là hai dãy cao nhất. Ở giữa là cao nguyên **Meseta Central** bằng phẳng, cao, bao quanh bởi dãy Cantabrian (bắc), hệ thống Iberia (đông) và Sierra Morena (nam); bên trong Meseta còn có Sistema Central và Montes de Toledo.\n• Sông Tajo và Guadiana chảy qua Extremadura sang Bồ Đào Nha.\n• Sông Guadalquivir chảy qua tây nam Andalusia.\n• Sông Ebro bắt nguồn từ Navarra, đổ ra Địa Trung Hải ở nam Catalonia.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain_topo.png",
+     "maps": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Spain_topo.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ES-040",
+   "src": [
+    "FDKM"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Bắc bộ xanh mướt như Ireland",
+   "text": "Cảnh quan cực bắc **xanh và tươi tốt** hơn hẳn phần còn lại của đất nước, địa hình đồi thoải, nhiều hàng rào cây và đồng cỏ xanh. Có nơi hao hao Ireland, Pháp hoặc Anh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "region": "bờ biển bắc Tây Ban Nha",
+   "region_lat": 43.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-northern-coast.png",
+     "maps": "https://goo.gl/maps/eYzpg7ycDnLhghrF7"
+    }
+   ]
+  },
+  {
+   "id": "ES-041",
+   "src": [
+    "df4l"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Dãy Pyrenees đá xám, thông, tường đá",
+   "text": "Dãy Pyrenees, biên giới Tây Ban Nha - Pháp, có những ngọn núi cao nhất nước, nhận ra qua **đá màu xám nhạt** và rừng thông dày; kiến trúc địa phương hay xây **tường đá**. !!Andorra và phần Pyrenees thuộc Pháp trông rất giống!!; vùng đất Llívia tách biệt vẫn thuộc Tây Ban Nha.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [
+    "AD",
+    "FR"
+   ],
+   "region": "dãy Pyrenees, đông bắc",
+   "region_lat": 42.6,
+   "region_lng": 0.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-pyrenees.png",
+     "maps": "https://goo.gl/maps/ke9G9833nL9NYqCy5"
+    }
+   ]
+  },
+  {
+   "id": "ES-042",
+   "src": [
+    "rjCb"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng thông cao trong núi nhỏ Basque, Navarra",
+   "text": "Rừng thông cao rậm rạp phủ khắp Pyrenees. Nếu gặp kiểu rừng này trên núi nhỏ hơn, xen giữa đồng cỏ chăn nuôi hoặc đất nông nghiệp, nhiều khả năng đang ở xứ Basque hoặc Navarra.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "xứ Basque và Navarra",
+   "region_lat": 42.9,
+   "region_lng": -1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Pyrinees_pines.png",
+     "maps": "https://goo.gl/maps/bFjSYDN2q9PSXsBo6"
+    }
+   ]
+  },
+  {
+   "id": "ES-043",
+   "src": [
+    "JhZA"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đồng ruộng lúa mì Castilla y León",
+   "text": "Trung tâm Castilla y León là **vùng nông nghiệp bằng phẳng**, cao độ ít thay đổi, phần lớn trồng lúa mì, lúa mạch, khá hay gặp ruộng hoa hướng dương.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Castilla y León",
+   "region_lat": 41.6,
+   "region_lng": -4.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/CyL_secarral.png",
+     "maps": "https://goo.gl/maps/kJLBSFvGbncmZBYa8"
+    }
+   ]
+  },
+  {
+   "id": "ES-044",
+   "src": [
+    "OutB"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vườn nho kẹp giữa núi ở La Rioja",
+   "text": "Vườn nho có ở nhiều nơi tại Tây Ban Nha, nhưng nếu thấy vườn nho **kẹp giữa hai dãy núi bắc và nam**, nhiều khả năng đang ở La Rioja.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng La Rioja",
+   "region_lat": 42.3,
+   "region_lng": -2.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/La_Rioja.png",
+     "maps": "https://goo.gl/maps/ZaUNCcymNruxxrvG8"
+    }
+   ]
+  },
+  {
+   "id": "ES-045",
+   "src": [
+    "TrLp"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Dải bán sa mạc dọc sông Ebro",
+   "text": "Từ Navarra cắt ngang giữa Aragón, có một dải cảnh quan **bán sa mạc** hai bên lưu vực sông Ebro: đất cát sáng màu, cây bụi nhỏ mọc trên đồi thấp.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "lưu vực sông Ebro, Navarra - Aragón",
+   "region_lat": 41.9,
+   "region_lng": -1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Aragon_semidesert.png",
+     "maps": "https://goo.gl/maps/QgC8LU6YhtxwCsUAA"
+    }
+   ]
+  },
+  {
+   "id": "ES-046",
+   "src": [
+    "pz9i"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đất khô cằn, đá trắng ở Aragón",
+   "text": "Vùng trung và nam Aragón khá **khô cằn, bằng phẳng**. Đất phía bắc trắng và nhiều đá, còn đất đỏ phổ biến hơn ở Teruel.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Aragón",
+   "region_lat": 41,
+   "region_lng": -1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Aragon_dry.png",
+     "maps": "https://goo.gl/maps/XCdkqQ1DtBocG93u5"
+    }
+   ]
+  },
+  {
+   "id": "ES-047",
+   "src": [
+    "vbq8"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đồng bằng nho Castilla la Mancha",
+   "text": "Castilla la Mancha có thể **hoàn toàn bằng phẳng**, phẳng hơn Castilla y León. Vùng này sản xuất **một nửa lượng rượu vang** cả nước nên vườn nho rất phổ biến. Ở tỉnh Ciudad Real và Toledo phía tây hay gặp vườn ô liu trên nền đất bằng phẳng hơn so với Andalusia.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Castilla la Mancha",
+   "region_lat": 39.3,
+   "region_lng": -3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/ClM.png",
+     "maps": "https://goo.gl/maps/ppr8Q74o2jsKJYCg7"
+    }
+   ]
+  },
+  {
+   "id": "ES-048",
+   "src": [
+    "FT9W"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây sồi lùn (dehesa) ở Extremadura",
+   "text": "Extremadura và các vùng lân cận hay có cánh đồng thưa thớt **cây sồi lùn và sồi bần**, dáng nhỏ, mang vẻ Địa Trung Hải; !!dễ nhầm với cây ô liu nếu không để ý kỹ!!. Phía bắc Cáceres cây cối tươi tốt hơn, hay gặp ảnh chụp mùa đông xuân.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Extremadura",
+   "region_lat": 39.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ex_Dehesa.png",
+     "maps": "https://goo.gl/maps/b4DxTDQwswDgrU97A"
+    }
+   ]
+  },
+  {
+   "id": "ES-049",
+   "src": [
+    "080h"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đất cát khô, núi vừa ở đông nam",
+   "text": "Đông nam Tây Ban Nha, nhất là Murcia, có cảnh quan **khô cằn, đất cát**, xung quanh là núi cỡ vừa. Ven đường nông thôn hay gặp cây bụi nhỏ và vườn cây ăn quả, ô liu nhỏ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Murcia",
+   "region_lat": 38,
+   "region_lng": -1.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Murcia_and_near.png",
+     "maps": "https://goo.gl/maps/DEJUca4LJ872HMfL9"
+    }
+   ]
+  },
+  {
+   "id": "ES-050",
+   "src": [
+    "zUkq"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Núi trơ trọi, mờ sương ở Murcia",
+   "text": "Núi ở khu vực Murcia và nam Alicante có dáng vẻ rất riêng: **gồ ghề, gần như trơ trụi**, khung cảnh thường **mờ sương** khiến núi phía xa như bị che một lớp mù.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Murcia và nam Alicante",
+   "region_lat": 38.1,
+   "region_lng": -1.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Murcia_mountains.png",
+     "maps": "https://goo.gl/maps/mJq9nGCerifikDxMA"
+    }
+   ]
+  },
+  {
+   "id": "ES-051",
+   "src": [
+    "9frM"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đỉnh tuyết Sierra Nevada",
+   "text": "Dãy Sierra Nevada có **đỉnh phủ tuyết** từ tháng 11 đến tháng 5, ++là dãy núi duy nhất ở miền nam Tây Ban Nha có tuyết gần như quanh năm++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "dãy Sierra Nevada",
+   "region_lat": 37.05,
+   "region_lng": -3.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Sierra_nevada.png",
+     "maps": "https://maps.app.goo.gl/5KsdEtTDPX14otEd9"
+    }
+   ]
+  },
+  {
+   "id": "ES-052",
+   "src": [
+    "2KLU"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Làng trắng trên sườn núi kiểu Málaga",
+   "text": "Những thị trấn xây **trên sườn núi**, toàn nhà **sơn trắng**, rất phổ biến ở bờ biển phía nam quanh Málaga.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Málaga",
+   "region_lat": 36.9,
+   "region_lng": -4.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Malaga_style_villages.png",
+     "maps": "https://goo.gl/maps/gdiMYjENFoed9D7m7"
+    }
+   ]
+  },
+  {
+   "id": "ES-053",
+   "src": [
+    "oi9R"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây ô liu ở hơn nửa đất nước",
+   "text": "Cây **ô liu** là một trong những cây trồng chính của Tây Ban Nha, thấy được ở hơn một nửa đất nước.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Olivares_gral.png",
+     "maps": "https://goo.gl/maps/CAKR7SobykgcJ3sK8"
+    }
+   ]
+  },
+  {
+   "id": "ES-054",
+   "src": [
+    "GkGj"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ô liu bạt ngàn ở Córdoba, Jaén",
+   "text": "Quanh Córdoba và Jaén có những **đồn điền ô liu khổng lồ** trải trên đồi thoải, nhìn xa tít tắp. Đồn điền lớn và hẻo lánh hơn thường chỉ có ảnh camera thế hệ 2 (Gen 2).",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Córdoba và Jaén",
+   "region_lat": 37.9,
+   "region_lng": -4.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Olivares_andalucia.png",
+     "maps": "https://goo.gl/maps/JULxPQ9Ph1RjzvFx6"
+    }
+   ]
+  },
+  {
+   "id": "ES-055",
+   "src": [
+    "kVqr"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Ô liu đất đỏ phía nam Madrid",
+   "text": "Phía nam Madrid, vườn ô liu thường ở quy mô nhỏ hoặc vừa, trên nền đất bằng phẳng và hay kèm **đất đỏ**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "phía nam Madrid",
+   "region_lat": 39.8,
+   "region_lng": -3.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Olivares_clm.png",
+     "maps": "https://goo.gl/maps/mYFHjAJXm4LQU5d67"
+    }
+   ]
+  },
+  {
+   "id": "ES-056",
+   "src": [
+    "mvou"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ô liu có tường đá ở bờ đông",
+   "text": "Vườn ô liu trên bờ biển phía đông thường có **hàng rào hoặc tường đá bao quanh**, và hầu như lúc nào cũng thấy núi ở một hướng nào đó.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bờ biển phía đông (Levante)",
+   "region_lat": 39,
+   "region_lng": -0.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Olivares_costa_este.png",
+     "maps": "https://goo.gl/maps/CqfJP3Xs7hScd7Ng6"
+    }
+   ]
+  },
+  {
+   "id": "ES-057",
+   "src": [
+    "pPsk"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng bạch đàn bờ biển bắc",
+   "text": "Khắp bờ biển bắc Tây Ban Nha có nhiều **đồn điền bạch đàn**; Galicia có diện tích trồng nhiều hơn cả phần còn lại của miền bắc cộng lại. !!Bạch đàn cũng cực kỳ phổ biến ở Bồ Đào Nha!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "PT"
+   ],
+   "region": "bờ biển bắc, đặc biệt Galicia",
+   "region_lat": 43.2,
+   "region_lng": -7.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Eucaliptos_N.png",
+     "maps": "https://goo.gl/maps/jArZTuXLeREpy9Zn9"
+    }
+   ]
+  },
+  {
+   "id": "ES-058",
+   "src": [
+    "pS3a"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Bạch đàn giữa vùng khô ở Huelva",
+   "text": "Gặp **cây bạch đàn trong môi trường khô cằn** thì nhiều khả năng đang ở tỉnh Huelva; hiếm hơn có thể gặp ở Extremadura phía bắc và xa tới tận Córdoba phía đông.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Huelva",
+   "region_lat": 37.5,
+   "region_lng": -6.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Eucaliptos_S.png",
+     "maps": "https://goo.gl/maps/oCZsg2TwdDGmUmeC7"
+    }
+   ]
+  },
+  {
+   "id": "ES-059",
+   "src": [
+    "Pohw"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vườn cam trong thung lũng bờ đông",
+   "text": "Bờ biển phía đông có nhiều **vườn cam**, thường nằm trong các thung lũng nhỏ; nếu ở đất bằng thì thường thấy núi ở phía tây, bắc hoặc nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bờ biển phía đông (Levante)",
+   "region_lat": 39.4,
+   "region_lng": -0.4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Levante_naranjos.png",
+     "maps": "https://goo.gl/maps/NLfV5hgbUWpgGASr8"
+    }
+   ]
+  },
+  {
+   "id": "ES-060",
+   "src": [
+    "5Z5E"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vườn cam đất bằng lưu vực Guadalquivir",
+   "text": "Lưu vực sông Guadalquivir cũng có nhiều vườn cam, nhưng địa hình **mở và bằng phẳng hơn** so với bờ biển phía đông. Một số đồn điền lớn nằm trong núi có ảnh khá thưa.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "lưu vực sông Guadalquivir",
+   "region_lat": 37.5,
+   "region_lng": -5.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Naranjos_andaluces.png",
+     "maps": "https://goo.gl/maps/Wk4oKZr4bMc1KuqR8"
+    }
+   ]
+  },
+  {
+   "id": "ES-061",
+   "src": [
+    "rzeV"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ngô ở các lưu vực sông lớn",
+   "text": "**Ngô** được trồng nhiều nhất ở các lưu vực sông lớn, cũng phổ biến ở bờ biển bắc (đặc biệt Galicia) và một vùng ở tây bắc Castilla y León.",
+   "scope": "cũng gặp ở tây bắc Castilla y León và các lưu vực sông lớn khác",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Maiz.png",
+     "maps": "https://goo.gl/maps/uNPn3mQ2k9x5njFu6"
+    }
+   ]
+  },
+  {
+   "id": "ES-062",
+   "src": [
+    "EBga"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông ô (stone pine) tán tròn xoè",
+   "text": "**Thông ô** có tán lá xù, hình bầu tròn **rộng hơn cao**. Rừng thuần thông ô trên đất bằng hay gặp quanh Valladolid và Huelva; trong núi gần Barcelona thường thấy ở khu dân cư.",
+   "scope": "cũng gặp trong khu dân cư núi gần Barcelona",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Valladolid và Huelva",
+   "region_lat": 41.6,
+   "region_lng": -4.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Stone_pine.png",
+     "maps": "https://goo.gl/maps/ERjpr3H4kE1WSAtw9"
+    }
+   ]
+  },
+  {
+   "id": "ES-063",
+   "src": [
+    "Hrj7"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông Aleppo tán lộn xộn, cao hơn",
+   "text": "**Thông Aleppo** cũng có lá xù nhưng tán lỏng lẻo hơn, lộn xộn hơn và thường cao hơn thông ô. Đây là loại thông phổ biến nhất ở bờ biển phía đông và quần đảo Balearic.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bờ biển phía đông và Balearic",
+   "region_lat": 39.5,
+   "region_lng": 1.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Aleppo_pines.png",
+     "maps": "https://goo.gl/maps/scmkov6nSQGomsg38"
+    }
+   ]
+  },
+  {
+   "id": "ES-064",
+   "src": [
+    "SBbI"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông Baltic thân cao, vỏ bong màu cam",
+   "text": "**Thông Baltic** thân cao, mảnh, vỏ sẫm màu bong ra ở phần trên để lộ gỗ **cam-đỏ**; thường trụi cành ở nửa dưới thân khi cây trưởng thành. Loại này chủ yếu có ở ba dãy núi: Pyrenees, Sierra de Guadarrama và hệ thống Iberia.",
+   "scope": "cũng gặp ở Pyrenees và hệ thống núi Iberia",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "dãy Sierra de Guadarrama",
+   "region_lat": 40.8,
+   "region_lng": -4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Pinus_Sylvestris.png",
+     "maps": "https://goo.gl/maps/gayB5YpffURv5XbV7"
+    }
+   ]
+  },
+  {
+   "id": "ES-065",
+   "src": [
+    "C47E"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông biển kiểu Đại Tây Dương",
+   "text": "Thông biển ở bờ Đại Tây Dương có vỏ **xám ánh đỏ**, cành xù bông hướng lên trên; cây già thường trụi cành nửa dưới. !!Loại thông này được trồng rất nhiều ở bắc và trung Bồ Đào Nha!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "PT"
+   ],
+   "region": "bờ biển Đại Tây Dương, tây bắc",
+   "region_lat": 42.5,
+   "region_lng": -8.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Pinus_Pinaster_Atlantic.png",
+     "maps": "https://goo.gl/maps/5qPFyyqvZo81MM5L7"
+    }
+   ]
+  },
+  {
+   "id": "ES-066",
+   "src": [
+    "Boq6"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông biển kiểu Địa Trung Hải",
+   "text": "Biến thể Địa Trung Hải của thông biển cũng có vỏ xám ánh đỏ nhưng **nứt nẻ nhiều hơn**. Gặp ở phần lớn các dãy núi miền trung và nam; có đồn điền lớn trên đất bằng ở phía bắc Segovia.",
+   "scope": "cũng gặp ở các dãy núi miền trung và nam",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Segovia",
+   "region_lat": 41,
+   "region_lng": -4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Pinus_Pinaster_Mediterranean.png",
+     "maps": "https://goo.gl/maps/ZeayT99uGm7midUM8"
+    }
+   ]
+  },
+  {
+   "id": "ES-067",
+   "src": [
+    "DSs8"
+   ],
+   "section": "vùng",
+   "topic": "vạch kẻ đường",
+   "title": "Kiểu vạch kẻ đường theo từng tỉnh",
+   "text": "Ở đường nhỏ không có vạch giữa, kiểu vạch mép là manh mối đoán vùng khá tốt: nơi hay dùng vạch liền thì hiếm khi có vạch đứt, và ngược lại.\n• Araba hay dùng **vạch giữa nét đứt dài đơn giản**.\n• Gipuzkoa hay có **vạch mép ngoài nét đứt dài** trên đường có vạch giữa.\n• Catalonia có vạch kẻ khác thường nhưng không theo kiểu cố định.",
+   "scope": "Gipuzkoa và Catalonia cũng có kiểu vạch kẻ riêng",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Araba",
+   "region_lat": 42.85,
+   "region_lng": -2.67,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Roadlines_infographic.png",
+     "maps": "/images/spain/Roadlines_infographic.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-068",
+   "src": [
+    "EYsT"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Cột mốc km theo vùng: Andalusia, Madrid",
+   "text": "Phần lớn cột mốc km Tây Ban Nha hình chữ nhật hoặc vuông. Một số kiểu riêng:\n• Andalusia: cột **cao hơn hẳn**, có thêm dải ghi tên cơ quan quản lý đường.\n• Madrid: cột vuông, có cờ vùng ở đỉnh.\n• Biscay: cột **to hơn bình thường**, đỉnh hình bán nguyệt.\n!!Đường quốc gia luôn dùng cột mốc **hình chữ nhật màu đỏ**!!.",
+   "scope": "kiểu riêng còn có ở Madrid và Biscay",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Andalusia",
+   "region_lat": 37.5,
+   "region_lng": -4.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/KM_Marker_Infographic.png",
+     "maps": "/images/spain/KM_Marker_Infographic.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-069",
+   "src": [
+    "LcNX"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Màu viền cột mốc km theo cấp đường",
+   "text": "Cột mốc km có viền màu theo cấp đường, từ đường lớn tới nhỏ thường là **cam, xanh lá, vàng**. Một số cộng đồng và tỉnh dùng màu khác hoặc thiết kế hoàn toàn riêng.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Km_marker_border_colour_infographic.png",
+     "maps": "/images/spain/Km_marker_border_colour_infographic.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-070",
+   "src": [
+    "Sxg8"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển tên thị trấn Galicia dải xanh trên đỉnh",
+   "text": "Thị trấn Galicia hay dùng biển có **dải xanh lá hoặc xanh dương ở trên cùng**, ghi tên đô thị. !!\"Concello\" là từ tiếng Galicia chỉ đô thị, chỉ dùng riêng ở vùng này!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Galicia_concello.png",
+     "maps": "https://goo.gl/maps/QSavtfceg9RkYsHZ9"
+    }
+   ]
+  },
+  {
+   "id": "ES-071",
+   "src": [
+    "H9Dc"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Trạm buýt cột đỏ, logo CTA ở Asturias",
+   "text": "Phần lớn trạm xe buýt ở Asturias có **cột đỏ với logo CTA** ở trên đỉnh. !!Dễ nhầm với trạm xe buýt Madrid cũng có cột đỏ, nhưng công ty vận tải Madrid là EMT!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Asturias",
+   "region_lat": 43.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Asturias_bus_stop.png",
+     "maps": "https://goo.gl/maps/UpTYb5CZmxNPPKSg9"
+    }
+   ]
+  },
+  {
+   "id": "ES-072",
+   "src": [
+    "PXQL"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác logo COGERSA ở Asturias",
+   "text": "Thùng rác ở Asturias hay có logo **COGERSA**, hình dạng đặc trưng, nhận ra được từ xa. Thùng tái chế cũng có thể mang logo này.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Asturias",
+   "region_lat": 43.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Asturias_cogersa.png",
+     "maps": "https://goo.gl/maps/4Xhuh4E9rVjr7e4P6"
+    }
+   ]
+  },
+  {
+   "id": "ES-073",
+   "src": [
+    "3rNS"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Cột báo tuyết vàng ở Asturias",
+   "text": "Cột báo tuyết màu vàng với một hoặc hai miếng phản quang ++chỉ có ở Asturias++, thường gặp ở phía nam vùng này.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "phía nam Asturias",
+   "region_lat": 43.05,
+   "region_lng": -5.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Asturias_snowpole_new.png",
+     "maps": "https://goo.gl/maps/ZyEteJYS2Xy93kGr5"
+    }
+   ]
+  },
+  {
+   "id": "ES-074",
+   "src": [
+    "d6lH"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu que trắng dẹt ở Aragón",
+   "text": "Ở Aragón hay gặp cột tiêu kiểu que **dẹt hình chữ nhật, màu trắng**, phản quang xám ở cả hai mặt. !!Kiểu này cũng có ở vài vùng khác nhưng ít gặp hơn nhiều so với Aragón!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Aragón",
+   "region_lat": 41.5,
+   "region_lng": -1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Aragon_bollard.png",
+     "maps": "https://goo.gl/maps/4vo3GsLyZwTHtAk77"
+    }
+   ]
+  },
+  {
+   "id": "ES-075",
+   "src": [
+    "vcUq"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Cột biển tròn có gân ở Catalonia",
+   "text": "Nhiều biển báo ở Catalonia, nhất là biển chỉ đường, dùng **cột tròn có gân**. Kiểu này cũng thấy ở xứ Basque và Balearic; biển báo giao thông tiêu chuẩn vẫn dùng cột dẹt thông thường. !!Biển báo Pháp có thiết kế cột rất giống!!.",
+   "scope": "cũng gặp ở xứ Basque, Balearic",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "FR"
+   ],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Round_singpost.png",
+     "maps": "https://goo.gl/maps/VsTC4uo8tqGKt2or9"
+    }
+   ]
+  },
+  {
+   "id": "ES-076",
+   "src": [
+    "IRH5"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển săn bắn tiếng Catalan",
+   "text": "Ở Catalonia và đôi khi Balearic, biển săn bắn thường ghi bằng tiếng Catalan: **'Àrea privada de Caça'**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Caca.png",
+     "maps": "https://goo.gl/maps/woWJHSd2b4TVeEFp6"
+    }
+   ]
+  },
+  {
+   "id": "ES-077",
+   "src": [
+    "uZlj"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu vuông cam ở Lleida, Tarragona",
+   "text": "Trong đất liền, cột tiêu này gần như ++chỉ có ở tỉnh Lleida và Tarragona++ (Catalonia): phản quang **vuông và cam hơn** so với cột tiêu chuẩn, mặt sau chỉ có một chấm trắng thay vì hai. Một vài cao tốc thu phí như AP-6 cũng dùng kiểu này. !!Cột tiêu này còn thấy ở nửa đông quần đảo Canary!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Lleida và Tarragona",
+   "region_lat": 41.5,
+   "region_lng": 0.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Lleida_Tarragona_bollard.png",
+     "maps": "https://goo.gl/maps/mL2DFqqyKmqZwAtF6"
+    }
+   ]
+  },
+  {
+   "id": "ES-078",
+   "src": [
+    "Pptg"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển cua vuông to, một mũi tên",
+   "text": "Biển mũi tên cua **vuông to, chỉ một mũi tên**, hay gặp ở Catalonia.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Catalan_chevron.png",
+     "maps": "https://maps.app.goo.gl/XwWATKRZJa4B8zk67"
+    }
+   ]
+  },
+  {
+   "id": "ES-079",
+   "src": [
+    "iLYe"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển cua vuông nhỏ, mũi tên đỏ",
+   "text": "Biển mũi tên cua **vuông nhỏ, mũi tên đỏ trên nền trắng** ++chỉ có ở Murcia++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Murcia",
+   "region_lat": 38,
+   "region_lng": -1.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Murcia_chevron.png",
+     "maps": "https://maps.app.goo.gl/Ws1WpfKxYYqgWQQC8"
+    }
+   ]
+  },
+  {
+   "id": "ES-080",
+   "src": [
+    "0hzs"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Trạm đỏ, xe buýt xanh lá vùng Madrid",
+   "text": "Vùng ngoại ô Madrid có trạm xe buýt mái vòm **màu đỏ** và **xe buýt xanh lá**; một số trạm chỉ là cột đỏ đơn giản. Trong trung tâm thành phố có xe buýt đô thị **màu xanh dương**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Madrid",
+   "region_lat": 40.4,
+   "region_lng": -3.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Buses_Madrid.png",
+     "maps": "https://goo.gl/maps/ycAkVESR4bqnKcP5A"
+    }
+   ]
+  },
+  {
+   "id": "ES-081",
+   "src": [
+    "Ghny"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu đầu xanh lá ở Extremadura",
+   "text": "Cột tiêu tiêu chuẩn nhưng có **đầu sơn xanh lá** ++chỉ có ở Extremadura++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Extremadura",
+   "region_lat": 39.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/extremadura_bollard.png",
+     "maps": "https://goo.gl/maps/bNd56dntwaq7EPSE6"
+    }
+   ]
+  },
+  {
+   "id": "ES-082",
+   "src": [
+    "6msN"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Cột đá huy hiệu Castilla la Mancha",
+   "text": "Ở Castilla la Mancha có các cột đá mang **huy hiệu vùng** dùng để phân ranh giới cánh đồng, nhận ra từ xa nhờ **nửa trái sơn xanh dương**, nửa phải để mộc.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Castilla la Mancha",
+   "region_lat": 39.3,
+   "region_lng": -3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Castilla_la_Mancha_stone_marker.png",
+     "maps": "https://goo.gl/maps/m2PYoipkkZ7A4YWb9"
+    }
+   ]
+  },
+  {
+   "id": "ES-083",
+   "src": [
+    "lRNZ"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột lưới thép hình chữ nhật ở miền nam",
+   "text": "Cột điện lưới thép tạo hình **chữ nhật** thay vì tam giác thường thấy, có ở nửa nam đất nước, đặc biệt phổ biến ở Murcia và nam Alicante.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Murcia và nam Alicante",
+   "region_lat": 38.1,
+   "region_lng": -1.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Murcia_Poles.png",
+     "maps": "https://goo.gl/maps/rgr76NxPTxtTaFQs8"
+    }
+   ]
+  },
+  {
+   "id": "ES-084",
+   "src": [
+    "Ug5F"
+   ],
+   "section": "vùng",
+   "topic": "biển báo",
+   "title": "Biển chính quyền Andalusia sọc xanh lá",
+   "text": "Biển của chính quyền vùng Andalusia dễ nhận nhờ **sọc xanh lá bên trái**. Quanh khu bảo tồn thiên nhiên hay gặp bản thu nhỏ của loại biển này với **cột biển màu xanh lá**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Andalusia",
+   "region_lat": 37.5,
+   "region_lng": -4.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Junta_de_Andaluc_C3_ADa_signs.png",
+     "maps": "https://goo.gl/maps/J3W5obgqGsV8YMmd8"
+    }
+   ]
+  },
+  {
+   "id": "ES-085",
+   "src": [
+    "ckbR"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Cột báo tuyết xanh-vàng ở Andalusia",
+   "text": "Cột báo tuyết **màu xanh dương và vàng** ++chỉ có ở Andalusia++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Andalusia",
+   "region_lat": 37.5,
+   "region_lng": -4.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Snowpole_Andalucia.png",
+     "maps": "https://goo.gl/maps/FpkQ9iRL8Pt46agf6"
+    }
+   ]
+  },
+  {
+   "id": "ES-086",
+   "src": [
+    "MxpO"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái đá phiến đen ở tây bắc",
+   "text": "Một vùng rộng ở tây bắc Tây Ban Nha gần như chỉ dùng **mái lợp đá phiến** (màu gần đen), thưa dần về phía tây tới bờ biển Galicia, nhưng kết thúc khá đột ngột ở phía đông. Mái đá phiến còn gặp ở Pyrenees gần Andorra và các dãy núi đông bắc Madrid.",
+   "scope": "cũng gặp ở Pyrenees gần Andorra và núi đông bắc Madrid",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tây bắc Tây Ban Nha (Castilla y León - Galicia)",
+   "region_lat": 42.6,
+   "region_lng": -6.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spa_NW_slate.png",
+     "maps": "https://goo.gl/maps/X2riv2Bw3goWX5sC8"
+    }
+   ]
+  },
+  {
+   "id": "ES-087",
+   "src": [
+    "D6m4"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà khối bê tông lớn ở Galicia",
+   "text": "Nhiều nhà ở Galicia xây bằng **khối bê tông lớn**, đôi khi tạo vân giả đá tự nhiên. Bê tông trần cũng rất hay dùng để xây tường rào và nhà phụ như ga-ra.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Galicia_concrete_block.png",
+     "maps": "https://goo.gl/maps/E3gzfJZBtm61fd9Y9"
+    }
+   ]
+  },
+  {
+   "id": "ES-088",
+   "src": [
+    "EV7o"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà kho \"horreo\" của Galicia",
+   "text": "Ở Galicia rất hay gặp loại nhà kho nhỏ đặc trưng gọi là **\"horreo gallego\"** hay \"cabazo\"; vật liệu xây có thể khác nhau nhưng hình dáng luôn giống nhau.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Galicia",
+   "region_lat": 42.8,
+   "region_lng": -8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Gal_horreos.png",
+     "maps": "https://goo.gl/maps/BJ4xh4NSahrRbtPJ8"
+    }
+   ]
+  },
+  {
+   "id": "ES-089",
+   "src": [
+    "11lN"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "\"Horreo\" vuông to ở Asturias",
+   "text": "Ở Asturias, \"horreo\" to hơn, thường vuông, đứng trên **bốn cột**, có hoặc không có vách. Biến thể hình chữ nhật đứng trên sáu tới tám cột gọi là \"panera\". !!Nếu horreo có mái đá phiến thì đang ở tây Asturias!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Asturias",
+   "region_lat": 43.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ast_horreos.png",
+     "maps": "https://goo.gl/maps/tAq6cQE2jd6sZh978"
+    }
+   ]
+  },
+  {
+   "id": "ES-090",
+   "src": [
+    "woK5"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà trắng khung gỗ ở xứ Basque, Cantabria",
+   "text": "Nhà lớn **sơn trắng với khung gỗ** lộ ra ngoài phổ biến ở xứ Basque, phần Navarra nói tiếng Basque và Cantabria.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "xứ Basque và Cantabria",
+   "region_lat": 43.1,
+   "region_lng": -3.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Casa_vasca.png",
+     "maps": "https://goo.gl/maps/Sdv3U7z9YXkk9ceSA"
+    }
+   ]
+  },
+  {
+   "id": "ES-091",
+   "src": [
+    "ln7z"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà nông trại đá \"masía\"",
+   "text": "Nhà nông trại truyền thống gọi là **\"masía\"**, xây bằng đá, đứng riêng lẻ hoặc thành cụm nhỏ, phổ biến ở Catalonia, đông Aragón và một phần Cộng đồng Valencia.",
+   "scope": "cũng gặp ở đông Aragón, Cộng đồng Valencia",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Catalonia",
+   "region_lat": 41.7,
+   "region_lng": 1.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Masia.png",
+     "maps": "https://goo.gl/maps/cvGcZP23XYpbA7zA7"
+    }
+   ]
+  },
+  {
+   "id": "ES-092",
+   "src": [
+    "7JxR"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Thị trấn toàn nhà trắng ở Andalucía",
+   "text": "Ở miền trung và nam, những thị trấn **toàn bộ nhà sơn trắng** rất phổ biến ở Andalucía và Extremadura. Castilla la Mancha cũng có khá nhiều nhà trắng nhưng hiếm khi cả con phố đều trắng như vậy.",
+   "scope": "cũng gặp ở Extremadura",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Andalucía",
+   "region_lat": 37.5,
+   "region_lng": -4.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/White_houses_south.png",
+     "maps": "https://goo.gl/maps/xwEPuuUaYZfzhCCSA"
+    }
+   ]
+  },
+  {
+   "id": "ES-093",
+   "src": [
+    "kZ8q"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe đen không ăng-ten ở Asturias",
+   "text": "Ở Asturias có thể gặp xe camera **màu đen, không ăng-ten**, đèn phanh nhìn rõ. !!Xe này đôi khi lấn nhẹ sang Galicia!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Asturias",
+   "region_lat": 43.3,
+   "region_lng": -6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Asturias_Black_Car_no_Antenna.png",
+     "maps": "https://goo.gl/maps/8awDBFdhfrrt6dL6A"
+    }
+   ]
+  },
+  {
+   "id": "ES-094",
+   "src": [
+    "RAmj"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Ăng-ten đầu trắng như Gibraltar",
+   "text": "Đôi khi gặp xe thế hệ 3 với ăng-ten đặc biệt có **đầu trắng**, giống loại thấy ở Gibraltar. Loại này có ở đông Andalusia và các tỉnh Huesca, Lleida phía đông bắc.",
+   "scope": "cũng gặp ở Huesca và Lleida",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đông Andalusia",
+   "region_lat": 37,
+   "region_lng": -3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/White_tip_antenna.png",
+     "maps": "https://maps.app.goo.gl/ki4oERN1z6hZCjqe6"
+    }
+   ]
+  },
+  {
+   "id": "ES-095",
+   "src": [
+    "XXLv"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cảnh quan Địa Trung Hải của Balearic",
+   "text": "Quần đảo **Balearic** mang vẻ Địa Trung Hải ven biển dễ nhận ra: đồi phủ rừng thông Aleppo khô ráo, xen các mảnh đất nông nghiệp nhỏ trồng cây ăn quả và ô liu ở vùng bằng phẳng giữa các thị trấn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "quần đảo Balearic",
+   "region_lat": 39.6,
+   "region_lng": 2.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/General_look_baleares.png",
+     "maps": "https://goo.gl/maps/zyyVZpuMRz6S4BXo9"
+    }
+   ]
+  },
+  {
+   "id": "ES-096",
+   "src": [
+    "HdDf"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Tường đá thấp khắp Balearic",
+   "text": "**Tường đá thấp** cực kỳ phổ biến trên quần đảo Balearic. !!Vùng quanh Bari, Italy cũng có nhiều tường đá tương tự và đôi khi trông khá giống Balearic!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "IT"
+   ],
+   "region": "quần đảo Balearic",
+   "region_lat": 39.6,
+   "region_lng": 2.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-balearic-rock-walls.png",
+     "maps": "https://goo.gl/maps/odvfXqYQMNbVcbCx6"
+    }
+   ]
+  },
+  {
+   "id": "ES-097",
+   "src": [
+    "B90V"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà trắng mái ngói dốc nhẹ ở Balearic",
+   "text": "Nhà kiểu Balearic điển hình sơn **toàn trắng**. Có cả mái bằng, nhưng phổ biến nhất vẫn là mái ngói dốc nhẹ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "quần đảo Balearic",
+   "region_lat": 39.6,
+   "region_lng": 2.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Baleares_architecture.png",
+     "maps": "https://goo.gl/maps/1cdJoVmc1sEV2Nb4A"
+    }
+   ]
+  },
+  {
+   "id": "ES-098",
+   "src": [
+    "WihJ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồng cỏ chăn thả chỉ có ở Menorca",
+   "text": "Trong quần đảo Balearic, **đồng cỏ chăn thả** gần như ++chỉ có ở đảo Menorca++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Menorca",
+   "region_lat": 40,
+   "region_lng": 4.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Menorca_Grazing_fields.png",
+     "maps": "https://goo.gl/maps/iaScHTA1ffRFwvYj9"
+    }
+   ]
+  },
+  {
+   "id": "ES-099",
+   "src": [
+    "Ci25"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây bụi ven biển ở Formentera",
+   "text": "Đảo nhỏ Formentera hay có **cây bụi thấp ven biển**. Từ bờ bắc đảo thường nhìn thấy được núi của đảo Ibiza.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Formentera",
+   "region_lat": 38.7,
+   "region_lng": 1.43,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Formentera.png",
+     "maps": "https://goo.gl/maps/Tn4Ec1hfxbQR85At6"
+    }
+   ]
+  },
+  {
+   "id": "ES-100",
+   "src": [
+    "wOmb"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Dãy núi cao tây bắc Mallorca",
+   "text": "Tây bắc đảo Mallorca có **dãy núi cao**, nhìn thấy từ nhiều nơi trên đảo. ++Đây là đảo duy nhất trong Balearic có núi lớn cỡ này++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tây bắc đảo Mallorca",
+   "region_lat": 39.8,
+   "region_lng": 2.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Mallorca_mountains.png",
+     "maps": "https://goo.gl/maps/LAi1w18oncrhaJFfA"
+    }
+   ]
+  },
+  {
+   "id": "ES-101",
+   "src": [
+    "Ozxq"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Quần đảo Canary ngoài khơi tây bắc Phi",
+   "text": "Quần đảo **Canary** là lãnh thổ Tây Ban Nha nằm ngoài khơi tây bắc châu Phi, cách xa đất liền nên cần nhận ra chắc chắn để không mất điểm oan. !!Đừng nhầm vị trí với quần đảo Azores và Madeira của Bồ Đào Nha gần đó!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [
+    "PT"
+   ],
+   "region": "quần đảo Canary",
+   "region_lat": 28.3,
+   "region_lng": -16.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Canary-islands-locator-map.png",
+     "maps": "/images/spain/Canary-islands-locator-map.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-102",
+   "src": [
+    "pq0v"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cảnh quan cực kỳ đa dạng ở Canary",
+   "text": "Quần đảo Canary có cảnh quan **cực kỳ đa dạng**: núi dốc, rừng thông, đất núi lửa, vùng khô hạn khắc nghiệt, nhưng cũng có nơi trông khá giống đất liền Tây Ban Nha. !!Nếu các dấu hiệu khớp với Tây Ban Nha nhưng cảm giác chung có gì đó \"lạ\", hãy nghĩ tới Canary!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "quần đảo Canary",
+   "region_lat": 28.3,
+   "region_lng": -16.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-Canary-Islands-landscape-diversity.png",
+     "maps": "/images/spain/Spain-Canary-Islands-landscape-diversity.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-103",
+   "src": [
+    "Npdc"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đất núi lửa đen như mặt trăng",
+   "text": "Một số nơi trên đảo **Lanzarote** có đất núi lửa **đen sẫm, trơ trụi**, cảnh quan phần nào giống bề mặt Mặt Trăng. !!Các đảo Canary khác đôi khi cũng có cảnh này nhưng phổ biến nhất vẫn là ở Lanzarote!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Lanzarote",
+   "region_lat": 29,
+   "region_lng": -13.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-Lanzarote-moon-landscape.png",
+     "maps": "https://goo.gl/maps/KAjMHdMDrEMepECQ7"
+    }
+   ]
+  },
+  {
+   "id": "ES-104",
+   "src": [
+    "DtCL"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đất cam khô cằn ở Fuerteventura",
+   "text": "Đảo **Fuerteventura** rất khô cằn, gần như không có cây cối. Đất màu **cam** rất đặc trưng, ++trong quần đảo Canary gần như chỉ đảo này có++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Fuerteventura",
+   "region_lat": 28.4,
+   "region_lng": -14,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-Fuerteventura-landscape.png",
+     "maps": "https://maps.app.goo.gl/6xuWw5RxuiKj1ACo7"
+    }
+   ]
+  },
+  {
+   "id": "ES-105",
+   "src": [
+    "QsFO"
+   ],
+   "section": "vùng",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu vuông cam ở tỉnh Las Palmas",
+   "text": "Cột tiêu **vuông, phản quang cam** rất phổ biến ở tỉnh Las Palmas (gồm Gran Canaria, Fuerteventura, Lanzarote); mặt sau chỉ có một chấm trắng thay vì hai như tiêu chuẩn. Kiểu này cũng có ở Lleida, Tarragona trên đất liền. !!Tỉnh Santa Cruz de Tenerife chỉ dùng cột tiêu kiểu này trên cao tốc, còn lại là kiểu tiêu chuẩn!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Las Palmas",
+   "region_lat": 28.1,
+   "region_lng": -15.4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/GC_bollard.png",
+     "maps": "https://goo.gl/maps/uSyWhSZcGbTVX4dU8"
+    }
+   ]
+  },
+  {
+   "id": "ES-106",
+   "src": [
+    "b7or"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vườn nho hình bán nguyệt ở Lanzarote",
+   "text": "Trên đảo Lanzarote có kiểu **vườn nho rất riêng**: trồng trên đất núi lửa, mỗi gốc nho được quây đá thành hình **bán nguyệt**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Lanzarote",
+   "region_lat": 29,
+   "region_lng": -13.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Lanzarote_vinedos.png",
+     "maps": "https://goo.gl/maps/qXCJVJWXDKmUvh2j8"
+    }
+   ]
+  },
+  {
+   "id": "ES-107",
+   "src": [
+    "kpT2"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Đảo hoang sơ La Graciosa",
+   "text": "Ngoài khơi bắc Lanzarote là đảo nhỏ **La Graciosa**, cảnh quan hoàn toàn hoang sơ, ảnh toàn đảo đều chụp trong **thời tiết âm u**. Đảo có hai thị trấn ở bờ nam, nhà mái bằng sơn trắng giống các đảo Canary phía đông.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo La Graciosa",
+   "region_lat": 29.23,
+   "region_lng": -13.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/La_graciosa.png",
+     "maps": "https://goo.gl/maps/XXUakF2Vcs1ykdg49"
+    }
+   ]
+  },
+  {
+   "id": "ES-108",
+   "src": [
+    "k10w"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Hai vùng đất Ceuta, Melilla ở Bắc Phi",
+   "text": "**Ceuta** và **Melilla** là hai vùng đất của Tây Ban Nha ở Bắc Phi, bị Morocco bao quanh gần hết. Cả hai đều có ảnh Street View và hay khiến người chơi mới bất ngờ, nên cần biết trước vị trí.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 4,
+   "confusable": [],
+   "region": "Ceuta và Melilla",
+   "region_lat": 35.3,
+   "region_lng": -3.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ceuta-and-Melilla-location.png",
+     "maps": "/images/spain/Ceuta-and-Melilla-location.png"
+    }
+   ]
+  },
+  {
+   "id": "ES-109",
+   "src": [
+    "TrmZ"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc Bắc Phi, trời xanh ở Ceuta",
+   "text": "Ceuta có kiến trúc kiểu Bắc Phi: nhà **mái bằng**, màu ấm từ vàng nhạt tới đỏ. Gần như toàn bộ ảnh camera thế hệ 4 ở đây chụp trời **nắng, xanh trong**, đôi khi có ít mây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Ceuta",
+   "region_lat": 35.89,
+   "region_lng": -5.32,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ceuta_arq.png",
+     "maps": "https://goo.gl/maps/GpqBoCF1ddhKsR5T8"
+    }
+   ]
+  },
+  {
+   "id": "ES-110",
+   "src": [
+    "k4DO"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Núi Địa Trung Hải ở Ceuta",
+   "text": "Ceuta có cảnh quan **núi non kiểu Địa Trung Hải**, pha trộn cây bạch đàn và thông.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Ceuta",
+   "region_lat": 35.89,
+   "region_lng": -5.32,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ceuta_landscape.png",
+     "maps": "https://goo.gl/maps/GLrit3j6NQireMCk9"
+    }
+   ]
+  },
+  {
+   "id": "ES-111",
+   "src": [
+    "EW4H"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan đen-trắng chỉ có ở Ceuta",
+   "text": "Trong phạm vi Tây Ban Nha, hộ lan **sọc đen-trắng** ++chỉ có ở Ceuta++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Ceuta",
+   "region_lat": 35.89,
+   "region_lng": -5.32,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Ceuta_guardrail.png",
+     "maps": "https://goo.gl/maps/cp4XhCwxPTJ2McRA6"
+    }
+   ]
+  },
+  {
+   "id": "ES-112",
+   "src": [
+    "m1NG"
+   ],
+   "section": "vùng",
+   "topic": "mặt trời & khí hậu",
+   "title": "Trời mờ, ít bão hoà màu ở Melilla",
+   "text": "Melilla cũng có kiến trúc kiểu Bắc Phi tương tự Ceuta, nhưng ảnh có vẻ **mờ sương**, bầu trời kém bão hoà màu hơn hẳn Ceuta, phần lớn là trời nhiều mây hoặc âm u. Melilla có rất ít ảnh vùng nông thôn, chủ yếu gần biên giới Morocco - Tây Ban Nha.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Melilla",
+   "region_lat": 35.29,
+   "region_lng": -2.94,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Melilla.png",
+     "maps": "https://goo.gl/maps/2aqse7QqfQgSKeoQ6"
+    }
+   ]
+  },
+  {
+   "id": "ES-113",
+   "src": [
+    "RGJT"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đường hành hương Camino de Santiago",
+   "text": "**Đường hành hương Camino de Santiago** dẫn tới thánh địa Santiago de Compostela, thường đánh dấu bằng **vỏ sò vàng trên nền xanh dương**, trên biển báo hoặc cột đá ven đường. Mùa hè hay gặp người đi bộ hoặc đạp xe hành hương trên các tuyến này. !!Biển đánh dấu tuyến đường này có ở khắp châu Âu, xa tới tận Lithuania, nhưng càng gần Santiago càng dày đặc!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Santiago de Compostela",
+   "region_lat": 42.88,
+   "region_lng": -8.54,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Camino_de_Santiago.png",
+     "maps": "https://goo.gl/maps/uUgkTvG5bKepKaA2A"
+    }
+   ]
+  },
+  {
+   "id": "ES-114",
+   "src": [
+    "yHR2"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Ảnh đầu xuân ở Castilla la Mancha",
+   "text": "Vùng trung bắc Castilla la Mancha hay có ảnh chụp **đầu mùa xuân**: đường đất giữa cánh đồng cỏ xanh và vườn nho trụi lá trên đất đỏ. Kiểu ảnh này đặc biệt nhiều ở phía bắc, hầu như chỉ trên camera thế hệ 3; phía nam cũng có cảnh tương tự nhưng ở thế hệ 4.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Castilla la Mancha",
+   "region_lat": 39.5,
+   "region_lng": -3.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Radial_towns_coverage.png",
+     "maps": "https://goo.gl/maps/rhRLbpVHghzhQfSo8"
+    }
+   ]
+  },
+  {
+   "id": "ES-115",
+   "src": [
+    "IsPo"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Cột tiêu và hộ lan đỏ ở AP-15",
+   "text": "Cao tốc AP-15 ở Navarra có cột tiêu riêng: thiết kế dẹt đơn giản, phản quang **vuông màu đỏ**. Hộ lan ở đây cũng có phản quang **đỏ**, khác với phần còn lại của Tây Ban Nha.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "cao tốc AP-15, Navarra",
+   "region_lat": 42.7,
+   "region_lng": -1.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/AP-15_Bollard.png",
+     "maps": "https://maps.app.goo.gl/g41Ea3yUR3nJ15Sh7"
+    }
+   ]
+  },
+  {
+   "id": "ES-116",
+   "src": [
+    "NrMX"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Taxi đen cửa vàng ở Barcelona",
+   "text": "Taxi ở Barcelona sơn **đen với cửa vàng**, kể cả cửa cốp sau.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Barcelona",
+   "region_lat": 41.39,
+   "region_lng": 2.17,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Barcelona_taxis.png",
+     "maps": "https://goo.gl/maps/RSepeAC9qJ7Ezosv5"
+    }
+   ]
+  },
+  {
+   "id": "ES-117",
+   "src": [
+    "ATBx"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đồng bằng Ebro: ruộng lúa, kênh nước",
+   "text": "Đồng bằng sông Ebro (Deltebre trong tiếng Catalan) rất **bằng phẳng**, nhiều **ruộng lúa** và **kênh dẫn nước**. Có núi lớn ở nam, tây và bắc, hầu như luôn nhìn thấy được từ mọi điểm trong đồng bằng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Ebro (Deltebre)",
+   "region_lat": 40.72,
+   "region_lng": 0.72,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Deltebre.png",
+     "maps": "https://goo.gl/maps/YtjprEmcrf8DhdAR7"
+    }
+   ]
+  },
+  {
+   "id": "ES-118",
+   "src": [
+    "bzWl"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Nhà kính mái trắng giữa Almería, Motril",
+   "text": "Giữa Almería và Motril, sát biển, có rất nhiều **nhà kính mái trắng**, đặc biệt dày đặc quanh El Ejido.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng El Ejido, Almería",
+   "region_lat": 36.78,
+   "region_lng": -2.82,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/el_ejido_greenhouses.png",
+     "maps": "https://goo.gl/maps/rmLxhUUjG6WfnyFY7"
+    }
+   ]
+  },
+  {
+   "id": "ES-119",
+   "src": [
+    "GGQR"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "biển báo",
+   "title": "Biển tên đường hoa văn cầu kỳ ở Bilbao",
+   "text": "Thành phố Bilbao dùng loại biển tên đường riêng, khung **trang trí hoa văn cầu kỳ**, ++không thấy ở nơi nào khác tại Tây Ban Nha++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Bilbao",
+   "region_lat": 43.26,
+   "region_lng": -2.92,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/bilbao3.png",
+     "maps": "https://goo.gl/maps/FS8h1bCUaAjQRdD78"
+    }
+   ]
+  },
+  {
+   "id": "ES-120",
+   "src": [
+    "VJKm"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Xe camera riêng ở vườn quốc gia Doñana",
+   "text": "Vườn quốc gia Doñana, tây nam Seville, có một kiểu **xe camera hiếm và rất riêng**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vườn quốc gia Doñana",
+   "region_lat": 37,
+   "region_lng": -6.35,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/spain/Spain-Donona-NP-car.png",
+     "maps": "https://www.google.com/maps/@37.1374522,-6.4325362,2a,90y,137.89h,93.95t/data=!3m6!1e1!3m4!1sUm_rzvXsliXcGy93pRqtoQ!2e0!7i13312!8i6656"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "cd9Z",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "Vq71",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "Mfzy",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "ZeSa",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "ormC",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "qhd8",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "gmAw",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "D9Le",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "DSRu",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "3qif",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  }
+ ]
+}

@@ -1,0 +1,1145 @@
+{
+ "slug": "philippines",
+ "code": "PH",
+ "name_vi": "Philippines",
+ "name_en": "Philippines",
+ "continent": "Châu Á",
+ "subregion": "Đông Nam Á",
+ "capital": "Manila",
+ "lat": 12.5,
+ "lng": 122,
+ "bbox": [
+  4.6,
+  116.9,
+  21.1,
+  126.6
+ ],
+ "location_vi": "Quần đảo Đông Nam Á với hơn 7.000 đảo, giáp Biển Đông ở phía tây và biển Philippines ở phía đông; gồm đảo Luzon ở phía bắc, cụm đảo Visayas ở giữa và đảo Mindanao ở phía nam.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "Latin không dấu"
+  ],
+  "languages": [
+   "tiếng Filipino",
+   "tiếng Anh"
+  ],
+  "tld": ".ph",
+  "phone": "+63",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển trắng chữ đen; biển đời 2002 cũ hơn ám xanh lá",
+  "road_lines": "Vạch giữa vàng hoặc trắng, đôi khi kết hợp cả hai; vạch vàng thường ám cam",
+  "coverage": "Có camera thế hệ 3 với nhiều loại xe khác nhau tuỳ vùng"
+ },
+ "summary": "Philippines là quần đảo Đông Nam Á **lái xe bên phải**, dùng chữ Latin không dấu và ++là nước Đông Nam Á duy nhất dễ gặp tiếng Anh nhiều trên biển báo++. **Đường bê tông** và **xe lôi ba bánh** cực kỳ phổ biến khắp nơi. Vạch giữa có thể là vàng ám cam, trắng, hoặc kết hợp cả hai, còn cột mốc đường vàng cao vuông là dấu hiệu riêng của nước này. Trong nước, tên tỉnh trên biển báo, kiểu cột điện và loại cây trồng (cọ dầu, dứa, chuối ở Mindanao; mía ở Negros, Panay) giúp thu hẹp vùng miền.",
+ "summary_images": [],
+ "toolkit": [
+  "đường sá & vỉa hè",
+  "chiều lái",
+  "cột điện",
+  "vạch kẻ đường",
+  "chữ viết & ngôn ngữ",
+  "cảnh quan & thực vật"
+ ],
+ "confusions": [
+  {
+   "with": "TH",
+   "how_to_tell": "Thái Lan cũng có nhiều đường bê tông nhưng lái xe bên trái và dùng chữ Thái"
+  },
+  {
+   "with": "KH",
+   "how_to_tell": "Campuchia cũng lái bên phải nhưng dùng chữ Khmer"
+  },
+  {
+   "with": "LA",
+   "how_to_tell": "Lào cũng lái bên phải nhưng dùng chữ Lào"
+  },
+  {
+   "with": "TW",
+   "how_to_tell": "Đài Loan cũng lái bên phải nhưng dùng chữ Hán"
+  },
+  {
+   "with": "VN",
+   "how_to_tell": "Việt Nam cũng lái bên phải và có thói quen phơi ngũ cốc trên đường, nhưng dùng chữ Latin có dấu"
+  },
+  {
+   "with": "BD",
+   "how_to_tell": "Bangladesh đôi khi cũng có cột điện tám cạnh nhưng cảnh quan và chữ viết khác hẳn"
+  },
+  {
+   "with": "MY",
+   "how_to_tell": "Vài nơi ở Malaysia cũng có cột điện tám cạnh nhưng chữ viết và biển số khác hẳn"
+  },
+  {
+   "with": "BT",
+   "how_to_tell": "Bhutan cũng có loại xe Street View màu xám bạc giống thế hệ 3 ở Philippines"
+  }
+ ],
+ "cards": [
+  {
+   "id": "PH-001",
+   "src": [
+    "qKJU"
+   ],
+   "section": "nhận diện",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường bê tông rất phổ biến",
+   "text": "**Đường bê tông** cực kỳ phổ biến ở Philippines. !!Thái Lan cũng có nhiều đường bê tông!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 2,
+   "confusable": [
+    "TH"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_concreteroad.png",
+     "maps": "https://goo.gl/maps/FgRvzDJXeHmsLgXf7"
+    }
+   ]
+  },
+  {
+   "id": "PH-002",
+   "src": [
+    "paH1"
+   ],
+   "section": "nhận diện",
+   "topic": "chiều lái",
+   "title": "Lái xe bên phải",
+   "text": "Philippines **lái xe bên phải**. !!Ở Đông Nam Á, Campuchia, Lào, Đài Loan và Việt Nam cũng lái bên phải!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [
+    "KH",
+    "LA",
+    "TW",
+    "VN"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_rightdrive.png",
+     "maps": "https://goo.gl/maps/E27xRSUNjbRxz2fm8"
+    }
+   ]
+  },
+  {
+   "id": "PH-003",
+   "src": [
+    "SJtk"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển trắng chữ đen, biển cũ ám xanh lá",
+   "text": "Xe con dùng biển **nền trắng chữ đen**. Loại biển đời 2002 cũ hơn nhận ra qua **ám xanh lá**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_licenseplate.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "PH-004",
+   "src": [
+    "2hW1"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện kim loại tám cạnh",
+   "text": "**Cột điện kim loại tám cạnh** khá phổ biến ở Philippines. !!Đôi khi cũng gặp ở Bangladesh và vài nơi Malaysia!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "BD",
+    "MY"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_octopole.png",
+     "maps": "https://goo.gl/maps/HpjZEr6E6bi1PLGh8"
+    }
+   ]
+  },
+  {
+   "id": "PH-005",
+   "src": [
+    "leAL"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Một sứ cách điện gắn trên thanh dọc bên cột",
+   "text": "Thường thấy **một sứ cách điện** ở đỉnh một thanh dọc gắn vào bên sườn cột điện.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_poleinsulator.png",
+     "maps": "https://goo.gl/maps/YkWnBEsJAoJSsvEA6"
+    }
+   ]
+  },
+  {
+   "id": "PH-006",
+   "src": [
+    "IPDO"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng và trắng kết hợp, vàng ám cam",
+   "text": "Vạch giữa có thể vàng hoặc trắng; ++kết hợp cả vạch vàng và trắng cùng lúc là điều hiếm gặp ở Đông Á++. Vạch vàng thường có **ám màu cam**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_roadline.png",
+     "maps": "https://goo.gl/maps/Q2AZ1fJ3kvxmveGs6"
+    }
+   ]
+  },
+  {
+   "id": "PH-007",
+   "src": [
+    "uStw"
+   ],
+   "section": "nhận diện",
+   "topic": "đường sá & vỉa hè",
+   "title": "Cột mốc đường vàng, cao, vuông - riêng Philippines",
+   "text": "++Loại cột mốc đường màu vàng, cao và vuông này chỉ có ở Philippines++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_kmstone.png",
+     "maps": "https://goo.gl/maps/zLRpTBMnNcuWgtmT8"
+    }
+   ]
+  },
+  {
+   "id": "PH-008",
+   "src": [
+    "DIih"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển mũi tên đỏ trên nền trắng",
+   "text": "Biển mũi tên chỉ khúc cua thường **đỏ trên nền trắng**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_chevron.png",
+     "maps": "https://goo.gl/maps/DtWn7Bz1QRuvUAXd7"
+    }
+   ]
+  },
+  {
+   "id": "PH-009",
+   "src": [
+    "aUOw"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Cột biển báo sơn đỏ, cam hoặc vàng",
+   "text": "Cột biển báo thường sơn **đỏ, cam hoặc vàng**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_signpost.png",
+     "maps": "https://goo.gl/maps/RDvAhT5frZQnwcEU9"
+    }
+   ]
+  },
+  {
+   "id": "PH-010",
+   "src": [
+    "cmeG"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Xe lôi ba bánh (tricycle) cực kỳ phổ biến",
+   "text": "**Xe lôi ba bánh** (tricycle) cực kỳ phổ biến, nhiều nơi còn nhiều hơn cả ô tô thường.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_tuktuk.png",
+     "maps": "https://goo.gl/maps/UPic5escJYYpYpJFA"
+    }
+   ]
+  },
+  {
+   "id": "PH-011",
+   "src": [
+    "NKYi"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Anh rất phổ biến trên biển báo",
+   "text": "Dù ngôn ngữ chính thức là tiếng Filipino, ++tiếng Anh xuất hiện rất nhiều trên biển báo, và đây là nước Đông Nam Á duy nhất dễ gặp tiếng Anh như vậy++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_english.png",
+     "maps": "https://goo.gl/maps/SiEkvm5AzDbXX41N6"
+    }
+   ]
+  },
+  {
+   "id": "PH-012",
+   "src": [
+    "Qhbg"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Xe trắng, mui đen, thế hệ 3",
+   "text": "Camera thế hệ 3 (Gen 3) hay dùng xe **trắng, mui màu đen**. !!Cũng gặp xe màu xám bạc, loại này còn thấy ở Bhutan!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "BT"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_gen3car.png",
+     "maps": "https://goo.gl/maps/5H3wM64Jz4eg8WaT6"
+    }
+   ]
+  },
+  {
+   "id": "PH-013",
+   "src": [
+    "yIwj"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Ngũ cốc phơi ngay trên mặt đường",
+   "text": "Thỉnh thoảng thấy **ngũ cốc được rải phơi trên mặt đường**. !!Việt Nam cũng có tập quán này!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 4,
+   "confusable": [
+    "VN"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/1_roadgrain.png",
+     "maps": "https://goo.gl/maps/C8N4azDdLd2FePXX8"
+    }
+   ]
+  },
+  {
+   "id": "PH-014",
+   "src": [
+    "QPqh"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Hộp đen/trắng trên cột điện ghi tắt tên xã",
+   "text": "Hộp màu đen hoặc trắng gắn trên cột điện thường ghi **3 chữ cái viết tắt tên xã**, đôi khi 2 chữ đầu là xã và chữ thứ 3 là tỉnh. !!Không phải xã nào cũng có quy tắc viết tắt chuẩn, nên có thể gặp nhiều biến thể cho cùng một nơi!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_blackwhiteboxes.png",
+     "maps": "https://goo.gl/maps/2eaEm2sVPfvbdSXW8"
+    }
+   ]
+  },
+  {
+   "id": "PH-015",
+   "src": [
+    "fCvm"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Kiểu xe lôi ba bánh khác nhau theo từng vùng",
+   "text": "Philippines có nhiều **kiểu xe lôi ba bánh** khác nhau, phân bố theo từng vùng cụ thể trên bản đồ đính kèm.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_tuktukmap.jpeg",
+     "maps": "/images/philippines/2_tuktukmap.jpeg"
+    }
+   ]
+  },
+  {
+   "id": "PH-016",
+   "src": [
+    "KVEg"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Tên tỉnh trên biển báo, không có trên bản đồ",
+   "text": "**Tên tỉnh** rất hay xuất hiện trên biển báo và rất hữu ích, nhưng không hiện trên bản đồ trong game nên phải học thuộc trước. !!Tỉnh Davao de Oro đổi tên từ Compostela Valley năm 2019!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/provinces.png",
+     "maps": "/images/philippines/provinces.png"
+    }
+   ]
+  },
+  {
+   "id": "PH-017",
+   "src": [
+    "f897"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Số điện thoại cố định: số 0 và mã vùng",
+   "text": "Số điện thoại cố định bắt đầu bằng số 0 rồi tới **mã vùng**; số di động bắt đầu bằng 09.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_areacodes.png",
+     "maps": "/images/philippines/2_areacodes.png"
+    }
+   ]
+  },
+  {
+   "id": "PH-018",
+   "src": [
+    "3TK5"
+   ],
+   "section": "vùng",
+   "topic": "biển số xe",
+   "title": "Biển xe máy có dải màu theo vùng",
+   "text": "Biển xe máy có **dải màu mã hoá theo vùng**. Nửa phía bắc đất nước đặt dải màu ở trên biển số, nửa phía nam đặt ở dưới.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_licenceplates.png",
+     "maps": "/images/philippines/2_licenceplates.png"
+    }
+   ]
+  },
+  {
+   "id": "PH-019",
+   "src": [
+    "40U4"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Núi khô có thông ở bắc Luzon",
+   "text": "Dãy núi có rừng ở bắc Luzon đặc trưng bởi **sườn núi hơi khô** và nhiều **cây thông**. Cảnh tương tự hiếm khi cũng gặp trên đường cao ở Mindanao.",
+   "scope": "hiếm khi cũng gặp ở vùng núi cao Mindanao",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền núi bắc Luzon",
+   "region_lat": 17.5,
+   "region_lng": 120.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_luzonmountain.png",
+     "maps": "https://goo.gl/maps/mZPXSCNt1RuBdi8f6"
+    }
+   ]
+  },
+  {
+   "id": "PH-020",
+   "src": [
+    "9hUv"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ngô phổ biến nhất ở bắc Luzon và Mindanao",
+   "text": "**Ngô** tuy gặp ở hầu hết cả nước nhưng phổ biến nhất ở bắc Luzon và Mindanao.",
+   "scope": "cũng phổ biến ở Mindanao",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bắc Luzon",
+   "region_lat": 17.5,
+   "region_lng": 120.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_corn.png",
+     "maps": "https://maps.app.goo.gl/9eUeqb9dHZadMfWn9"
+    }
+   ]
+  },
+  {
+   "id": "PH-021",
+   "src": [
+    "2ctB"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền cọ dầu hầu hết ở Mindanao",
+   "text": "Tuyệt đại đa số **đồn điền cọ dầu** nằm ở Mindanao.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Mindanao",
+   "region_lat": 7.5,
+   "region_lng": 125,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_oilpalms.png",
+     "maps": "https://goo.gl/maps/GXZDvjtk4sHYGHRP7"
+    }
+   ]
+  },
+  {
+   "id": "PH-022",
+   "src": [
+    "GaHP"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Mía chủ yếu ở đảo Negros và Panay",
+   "text": "Phần lớn **ruộng mía** của Philippines nằm trên đảo Negros và Panay.",
+   "scope": "cũng nhiều ở đảo Panay",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Negros",
+   "region_lat": 10,
+   "region_lng": 123.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_sugarcane.png",
+     "maps": "https://goo.gl/maps/W47zcsTCUBzoqtDb6"
+    }
+   ]
+  },
+  {
+   "id": "PH-023",
+   "src": [
+    "lS7l"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền dứa chủ yếu ở Mindanao",
+   "text": "**Đồn điền dứa** chủ yếu nằm ở Mindanao.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Mindanao",
+   "region_lat": 7.8,
+   "region_lng": 125.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_pineapple.png",
+     "maps": "https://maps.app.goo.gl/Kxhx2xjx95cWvqC56"
+    }
+   ]
+  },
+  {
+   "id": "PH-024",
+   "src": [
+    "2cMP"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền chuối gần như chỉ ở trung-nam Mindanao",
+   "text": "++Đồn điền chuối gần như chỉ có ở trung và nam Mindanao++. !!Cây chuối mọc hoang có thể thấy khắp cả nước, phải phân biệt với đồn điền thật sự!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "trung và nam Mindanao",
+   "region_lat": 6.8,
+   "region_lng": 124.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_banana.png",
+     "maps": "https://maps.app.goo.gl/np21VcRX7hLuSHdd9"
+    }
+   ]
+  },
+  {
+   "id": "PH-025",
+   "src": [
+    "YkcX"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây thân sáng, lá kép ở đông-trung Mindanao",
+   "text": "Cây có **thân sáng màu** và **lá kép nhỏ** gần ngọn (Moluccan albizia) chủ yếu mọc ở Mindanao, đặc biệt vùng đông và trung đảo.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đông và trung Mindanao",
+   "region_lat": 8,
+   "region_lng": 125.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_mindanaotree.png",
+     "maps": "https://maps.app.goo.gl/5YFYGtojcTspDdQj9"
+    }
+   ]
+  },
+  {
+   "id": "PH-026",
+   "src": [
+    "ZiXa"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Vách tre đan hình thoi ở nửa phía nam",
+   "text": "Nhà có vách tre đan (amakan) hoạ tiết **hình thoi** gần như chỉ thấy ở nửa phía nam đất nước.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "nửa phía nam Philippines",
+   "region_lat": 9,
+   "region_lng": 124,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_diamondpatternhouse.png",
+     "maps": "https://goo.gl/maps/vSv1Gi8195d1HqBc8"
+    }
+   ]
+  },
+  {
+   "id": "PH-027",
+   "src": [
+    "XOvY"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Vách tre đan chéo chủ yếu ở đảo Palawan",
+   "text": "Vách tre đan (gọi là Sawali ở miền bắc) hoạ tiết **đan chéo** chủ yếu thấy ở đảo Palawan, nhưng cũng gặp khắp nửa phía bắc đất nước.",
+   "scope": "cũng gặp khắp nửa phía bắc",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Palawan",
+   "region_lat": 9.8,
+   "region_lng": 118.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_palawanpatternhouse.png",
+     "maps": "https://maps.app.goo.gl/FuUUoEs8Ljfd6QCSA"
+    }
+   ]
+  },
+  {
+   "id": "PH-028",
+   "src": [
+    "qoLR"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan bê tông sọc đen vàng ở vùng Cordillera",
+   "text": "Vùng hành chính Cordillera có **hộ lan bê tông sọc đen vàng**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng hành chính Cordillera (CAR)",
+   "region_lat": 16.9,
+   "region_lng": 120.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_baguioconcreteguardrail.png",
+     "maps": "https://goo.gl/maps/kqVLEQ54141uZrGi8"
+    }
+   ]
+  },
+  {
+   "id": "PH-029",
+   "src": [
+    "yYbQ"
+   ],
+   "section": "vùng",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan trắng 3 sọc đen - riêng vùng Bicol",
+   "text": "++Hộ lan trắng có 3 sọc đen lặp lại chỉ có ở vùng Bicol, nam Luzon++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Bicol, nam Luzon",
+   "region_lat": 13.4,
+   "region_lng": 123.4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_bicolguardrail.png",
+     "maps": "https://maps.app.goo.gl/WHUsCdk1s9xB1bgY6"
+    }
+   ]
+  },
+  {
+   "id": "PH-030",
+   "src": [
+    "OkTN"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột bê tông có khấc lõm hai bên, kiểu Chile",
+   "text": "Cột bê tông vuông có **khấc lõm hai bên**, giống kiểu ở Chile, chủ yếu ở phía bắc Manila và quanh Bacolod trên đảo Negros.",
+   "scope": "cũng gặp quanh Bacolod, đảo Negros",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "CL"
+   ],
+   "region": "phía bắc Manila",
+   "region_lat": 15,
+   "region_lng": 120.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_chilepole.png",
+     "maps": "https://maps.app.goo.gl/Lvo39xWMktPZ1cyJ9"
+    }
+   ]
+  },
+  {
+   "id": "PH-031",
+   "src": [
+    "vjQB"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đầu cột hình thang giống cầu thang - riêng Manila",
+   "text": "++Đầu cột gồm hai thanh kim loại dọc tiết diện chữ L nối bằng nhiều dây nhỏ như bậc thang chỉ có ở Manila và vùng lân cận++. !!Kiểu tương tự với thanh vuông thay vì chữ L gặp khắp cả nước, nhưng không bao giờ có hơn 2 dây nối!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "Manila",
+   "region_lat": 14.6,
+   "region_lng": 120.98,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_manilapoletop.png",
+     "maps": "https://maps.app.goo.gl/ZuKcaLnDmJwRezRE6"
+    }
+   ]
+  },
+  {
+   "id": "PH-032",
+   "src": [
+    "xdvo"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột lưới thép vuông ở bán đảo Zamboanga",
+   "text": "**Cột lưới thép vuông** thấy ở Mindanao, chủ yếu trên bán đảo Zamboanga. !!Cột ngoài bán đảo này thường nằm dọc cao tốc, đầu cột có 3 sứ cách điện treo!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bán đảo Zamboanga, Mindanao",
+   "region_lat": 6.9,
+   "region_lng": 122.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_zamboangapole.png",
+     "maps": "https://maps.app.goo.gl/VG5pgvu2jQDB9Q3SA"
+    }
+   ]
+  },
+  {
+   "id": "PH-033",
+   "src": [
+    "H99u"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Tây Mindanao là vùng đa số theo Hồi giáo",
+   "text": "Phần lớn Philippines theo Kitô giáo, nhưng một vùng ở tây Mindanao đa số theo **Hồi giáo**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "tây Mindanao",
+   "region_lat": 7.2,
+   "region_lng": 122.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_islam.png",
+     "maps": "https://maps.app.goo.gl/JFPibwYLuMFLbgDJ6"
+    }
+   ]
+  },
+  {
+   "id": "PH-034",
+   "src": [
+    "yzp6"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Trang trí chai Mountain Dew xanh neon, bắc Luzon",
+   "text": "Đồ trang trí làm từ **chai Mountain Dew xanh neon** phổ biến ở miền bắc, đặc biệt bắc Luzon.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bắc Luzon",
+   "region_lat": 18,
+   "region_lng": 120.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_mountaindew.png",
+     "maps": "https://maps.app.goo.gl/xfPMbC2swXDqC38R7"
+    }
+   ]
+  },
+  {
+   "id": "PH-035",
+   "src": [
+    "dWWI"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Máy kéo tự chế \"kuliglig\" quanh Cauayan",
+   "text": "Loại máy kéo tự chế gọi là \"kuliglig\" chủ yếu thấy trên đồng bằng quanh Cauayan, bắc Luzon.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Cauayan, bắc Luzon",
+   "region_lat": 16.93,
+   "region_lng": 121.77,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/2_cambocar.png",
+     "maps": "https://maps.app.goo.gl/D2zwmozfRyoSW9Pw5"
+    }
+   ]
+  },
+  {
+   "id": "PH-036",
+   "src": [
+    "S1IY"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đồi Chocolate Hills tròn, cỏ phủ đất nâu ở Bohol",
+   "text": "Giữa đảo Bohol có các **đồi tròn phủ cỏ**, bên dưới là đất **nâu sẫm**, được gọi là Chocolate Hills.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_chocolatehills.png",
+     "maps": "https://goo.gl/maps/fXkn35BfsZKgXVFR8"
+    }
+   ]
+  },
+  {
+   "id": "PH-037",
+   "src": [
+    "AvQg"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Núi lửa Arayat giữa cánh đồng bằng phẳng",
+   "text": "Núi lửa Arayat nhận ra qua việc bị **bao quanh hoàn toàn bởi ruộng đồng bằng phẳng**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_arayatvolcano.png",
+     "maps": "https://maps.app.goo.gl/n9iyjLZbKrq1ioq87"
+    }
+   ]
+  },
+  {
+   "id": "PH-038",
+   "src": [
+    "oQjn"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Núi lửa Mayon hình nón hoàn hảo, hay có mây",
+   "text": "Núi lửa Mayon, một trong những núi cao nhất Philippines, có **hình nón gần như hoàn hảo**. !!Rất hay bị mây che khuất!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_mayonvolcano.png",
+     "maps": "https://goo.gl/maps/vXtbDF5GRaBAQRKN9"
+    }
+   ]
+  },
+  {
+   "id": "PH-039",
+   "src": [
+    "Js5k"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà đổ nát ở Marawi từ cuộc vây hãm 2017",
+   "text": "Trong và quanh thành phố Marawi, Mindanao, còn nhiều **nhà cửa đổ nát** để lại từ cuộc vây hãm Marawi năm 2017.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_marawiruins.png",
+     "maps": "https://goo.gl/maps/nKdeGFcNawNyHocf6"
+    }
+   ]
+  },
+  {
+   "id": "PH-040",
+   "src": [
+    "LrWc"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Bia đá trắng dọc tuyến hành quân tử thần Bataan",
+   "text": "Các **bia đá trắng trang trí cầu kỳ** tưởng niệm cuộc hành quân tử thần Bataan nằm dọc đường từ Mariveles và Bagac ở phía nam lên San Fernando ở phía bắc.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_bataandeathmarchstone.png",
+     "maps": "https://maps.app.goo.gl/5nQ6XvzkeWU8aeKc6"
+    }
+   ]
+  },
+  {
+   "id": "PH-041",
+   "src": [
+    "2IcS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Cao tốc xuyên Palawan - rất rộng, vắng xe",
+   "text": "Đường cao tốc phía nam Puerto Princesa, đảo Palawan, đặc trưng bởi **rất rộng** (có đoạn 6 làn) nhưng **rất ít xe**. Dọc đường thường thấy một đường dây điện đôi.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_trans-palawanhighway.png",
+     "maps": "https://maps.app.goo.gl/bz6ZtHxMvTtEEWvK8"
+    }
+   ]
+  },
+  {
+   "id": "PH-042",
+   "src": [
+    "lYvE"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Cột đèn vàng sọc đen ở đảo Siquijor",
+   "text": "Cột đèn đường trên đảo Siquijor thường sơn **vàng**, có **sọc đen** ở phần chân cột.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_siquijorlamp.png",
+     "maps": "https://maps.app.goo.gl/yAyR3bv3gpcFmtV67"
+    }
+   ]
+  },
+  {
+   "id": "PH-043",
+   "src": [
+    "A2hm"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Tượng lính La Mã cổ trên đảo Marinduque",
+   "text": "Hình ảnh và **tượng lính La Mã cổ** chỉ thấy trên đảo Marinduque.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_marinduqueromansoldier.png",
+     "maps": "https://maps.app.goo.gl/N6vitTTfZiH97ioq6"
+    }
+   ]
+  },
+  {
+   "id": "PH-044",
+   "src": [
+    "9xJp"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Xe đen có giá nóc ở General Santos",
+   "text": "Xe Google **màu đen, có giá nóc** thấy rõ, xuất hiện trong và quanh General Santos.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_generalsantoscar.png",
+     "maps": "https://goo.gl/maps/LMCfR3NPt5Qh33KD6"
+    }
+   ]
+  },
+  {
+   "id": "PH-045",
+   "src": [
+    "xgaV"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Xe có băng dính phía sau ở tây bắc Bohol",
+   "text": "Xe Google có **băng dính dán ở đuôi xe**, thấy ở tây bắc đảo Bohol.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_boholcar.png",
+     "maps": "https://goo.gl/maps/ciM45GtvbvdBqiWy7"
+    }
+   ]
+  },
+  {
+   "id": "PH-046",
+   "src": [
+    "o4Or"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Xe cam thấy rõ gương ở đảo Corregidor",
+   "text": "Xe Google **màu cam, thấy rõ gương chiếu hậu**, xuất hiện trên đảo Corregidor.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_corregidorcar.png",
+     "maps": "https://goo.gl/maps/ASB8NsDjGoDg5Hu29"
+    }
+   ]
+  },
+  {
+   "id": "PH-047",
+   "src": [
+    "jvOq"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Xe có thanh chắn đen dày, nam núi Mayon",
+   "text": "Xe có nhiều **thanh chắn màu đen dày** thấy ngay phía nam núi lửa Mayon.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/philippines/3_mayoncar.png",
+     "maps": "https://goo.gl/maps/HvpzfxCbgcdodo1BA"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "dkko",
+   "reason": "ảnh tổng hợp"
+  }
+ ]
+}

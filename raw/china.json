@@ -1,0 +1,277 @@
+{
+ "slug": "china",
+ "title": "China",
+ "code": "CN",
+ "cat": [
+  "Asia"
+ ],
+ "updatedAt": "2024-02-07T00:00:00.000Z",
+ "source": "plonkit.net/china",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying China",
+   "items": [
+    {
+     "id": "eZ6p",
+     "kind": "centeredImage",
+     "section": "Identifying China",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/0_cn_summary.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "0D6J",
+     "kind": "tip",
+     "section": "Identifying China",
+     "text": [
+      "All official coverage in mainland China is taken with a **tripod**. Objects in the image will usually have motion blur, and slightly saturated colours.",
+      "NOTE: Hong Kong and Macau both have full Google Car coverage.",
+      "_A separate Plonk It guide to Hong Kong can be found [here](https://www.plonkit.net/hong-kong). The Macau guide can be found [here](https://www.plonkit.net/macau)._"
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_tripod.png",
+       "maps": "https://goo.gl/maps/otmXAQfR43YAKUzYA"
+      }
+     ]
+    },
+    {
+     "id": "7ABL",
+     "kind": "tip",
+     "section": "Identifying China",
+     "text": [
+      "Chinese writing consists of often complicated symbols made up of several strokes. On mainland China, you’ll typically find [simplified Chinese](https://en.wikipedia.org/wiki/Simplified_Chinese_characters), where the number of strokes of many symbols have been greatly reduced compared to [traditional Chinese](https://en.wikipedia.org/wiki/Traditional_Chinese_characters).",
+      "NOTE: Traditional Chinese is widely used in Taiwan, Hong Kong and Macau."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_language.png",
+       "maps": "/images/china/cn_language.png"
+      }
+     ]
+    },
+    {
+     "id": "CygQ",
+     "kind": "tip",
+     "section": "Identifying China",
+     "text": [
+      "Chinese licence plates are **blue** with white text."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_licenceplate.png",
+       "maps": "/images/china/cn_licenceplate.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Region-specific clues",
+   "items": [
+    {
+     "id": "R4Q8",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Coverage in mainland China is limited to several small spots, mainly in or near major urban areas on the east coast. A significant portion of the coverage is considered **hidden**, which is also shown on this map. Hidden means it won’t show up on Google Maps, however you can still access it in the [Map Making App](https://map-making.app/)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_coverage.png",
+       "maps": "/images/china/cn_coverage.png"
+      }
+     ]
+    },
+    {
+     "id": "y76w",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "A significant portion of the coverage was taken **inside museums** and can be found in many cities, however a majority of the covered museums are located in and around Beijing and Shanghai."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_museums.png",
+       "maps": "https://goo.gl/maps/3CuSgZx5AikTBYwa9"
+      }
+     ]
+    },
+    {
+     "id": "dosV",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "**Ancient cities** with coverage can be found along the east coast in [Zhoucun](https://goo.gl/maps/HtrBBDFAqr4kmpsi7), northeast of [Xuzhou](https://goo.gl/maps/ZBQ6DJwNq9GaX48v5), in [Yangzhou](https://goo.gl/maps/Jv38RED54kjAMofy9), west of [Jiaxing](https://goo.gl/maps/9ShXFknmEMANdcw67) and west of [Zhangzhou](https://goo.gl/maps/obaDwScAwCNoynGs5)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_ancienttowns.png",
+       "maps": "https://goo.gl/maps/HXYKRv6u9YGqz4uA8"
+      }
+     ]
+    },
+    {
+     "id": "bsTm",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Coverage taken outside in modern **urban areas** can be found in [Beijing](https://goo.gl/maps/6LT8nsRuT7ZzY3t57), [Yangzhou](https://goo.gl/maps/Dka3nyFnF2jdkMAh8), [Shanghai](https://goo.gl/maps/Q3GDwGHXSckc6M7z7), [Shenzhen](https://goo.gl/maps/M6rYq1LDtTUvphnMA) and [Chengdu](https://goo.gl/maps/u334vZ7Q9KAFmYvW9)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_urban.png",
+       "maps": "https://goo.gl/maps/N1EK4YpxPCeLrZFDA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pinpointable coverage",
+   "items": [
+    {
+     "id": "E0cV",
+     "kind": "centeredText",
+     "section": "Pinpointable coverage",
+     "text": [
+      "This section contains more in-depth descriptions of all coverage considered **pinpointable **in mainland China. For a complete guide to the Chinese coverage, read [this document](https://docs.google.com/document/d/10FNd5ZpL6mU5EbgtwqJf76hy9kWShY7XNuhk2vuIeI0/edit?usp=sharing)."
+     ],
+     "images": []
+    },
+    {
+     "id": "pTop",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "The Palace Museum (commonly referred to as the [Forbidden City](https://en.wikipedia.org/wiki/Forbidden_City)) is a **massive palace** in the centre of Beijing."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_forbiddencity.png",
+       "maps": "https://goo.gl/maps/zAALwQg5wcHqz6AH8"
+      }
+     ]
+    },
+    {
+     "id": "2kV6",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "By the Today Art Museum in Beijing you can find this modern urban street with several cafes and bars along the road. In front of the museum you can also find this [uncanny statue](https://goo.gl/maps/GE62dTna3EgiyzWv5)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_todayartmuseum.png",
+       "maps": "https://goo.gl/maps/VjETDsdh2ZkTfUab8"
+      }
+     ]
+    },
+    {
+     "id": "9s1q",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "The **parking area** outside Sichuan Museum in Chengdu has a lot of **greenery**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_sichuanmuseum.png",
+       "maps": "https://goo.gl/maps/bKxeaX3N6Dnzi5AN7"
+      }
+     ]
+    },
+    {
+     "id": "TjfT",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "The Hubei Museum in Wuhan can be recognised by its **palace-like** architecture with **grey roofs**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_hubeimuseum.png",
+       "maps": "https://goo.gl/maps/mQEmfDV1VzCJjqAM6"
+      }
+     ]
+    },
+    {
+     "id": "ZSAE",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "The Museum of silk production in Hangzhou can be recognised by the **rounded glass facade** and the **fountain** by the front."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_museumofsilk.png",
+       "maps": "https://www.google.com/maps/@30.2232945,120.1526687,2a,79.6y,249.45h,96.54t/data=!3m6!1e1!3m4!1sZdljSlLFkKAAAAQvxgSQgg!2e0!7i13312!8i6656?entry=ttu"
+      }
+     ]
+    },
+    {
+     "id": "Fgo6",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "Shanghai Long Museum can be recognised by the **boxy concrete main building**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_longmuseum.png",
+       "maps": "https://goo.gl/maps/ZadE469v7gEDyHRJA"
+      }
+     ]
+    },
+    {
+     "id": "V4ba",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "Suzhou Museum can be recognised by the white and grey **symmetric angular architecture**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_suzhoumuseum.png",
+       "maps": "https://goo.gl/maps/GnG3GnGZ3vKFwro57"
+      }
+     ]
+    },
+    {
+     "id": "d3En",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "The Yangzhou Museum can be recognised by the **beige rounded stone building**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_yangzhoumuseum.png",
+       "maps": "https://goo.gl/maps/UEYT4oc5eK6drFYp8"
+      }
+     ]
+    },
+    {
+     "id": "CodW",
+     "kind": "tip",
+     "section": "Pinpointable coverage",
+     "text": [
+      "The ancient city of Zhoucun is the only pinpointable ancient city in China, and can be recognised by the street going straight north to south."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/china/cn_zhoucunancientcity.png",
+       "maps": "https://goo.gl/maps/TnNb1jRvNsKdTun58"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": "GeoGuessr’s own official maps are not very good, for a variety of reasons. Plonk It recommends the following maps instead:\n- **Mainland China (official incl. hidden coverage) **([map link](https://www.geoguessr.com/maps/639830917274a5e2480cd39f)) - This map contains all official coverage in Mainland China including hidden coverage.\nIn addition, here are some resources to help you practise China:\n- **Complete Guide to Mainland China Trekkers** ([link](https://docs.google.com/document/d/10FNd5ZpL6mU5EbgtwqJf76hy9kWShY7XNuhk2vuIeI0/edit?usp=sharing)) - A comprehensive guide describing every tripod on mainland China. Includes descriptions for hidden coverage."
+}

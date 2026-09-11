@@ -1,0 +1,2956 @@
+{
+  "slug": "russia",
+  "code": "RU",
+  "name_vi": "Nga",
+  "name_en": "Russia",
+  "continent": "Châu Âu",
+  "subregion": "Đông Âu (trải dài sang Bắc Á)",
+  "capital": "Moskva",
+  "lat": 56,
+  "lng": 50,
+  "bbox": [
+    41,
+    19.6,
+    77.7,
+    -169
+  ],
+  "location_vi": "Nước rộng nhất thế giới, trải dài từ Đông Âu sang hết Bắc Á, giáp 14 nước từ Na Uy, Phần Lan ở phía tây đến Triều Tiên ở phía đông; phía bắc là Bắc Băng Dương, phía đông là Thái Bình Dương.",
+  "facts": {
+    "drive_side": "phải",
+    "scripts": [
+      "Cyrillic"
+    ],
+    "languages": [
+      "tiếng Nga"
+    ],
+    "tld": ".ru",
+    "phone": "+7",
+    "hemisphere": "Bắc bán cầu",
+    "plate": "Nền trắng hoàn toàn, chữ đen, không có dải xanh châu Âu",
+    "road_lines": "cần kiểm chứng",
+    "coverage": "Vùng phủ rất thưa ở miền đông và miền bắc. Thế hệ 3 chủ yếu là xe trắng hoặc đen ăng-ten dài, hoặc chỉ thấy ăng-ten ngắn không có xe. Thế hệ 4 phủ hầu hết các vùng nhưng thiếu ở dãy Altai và phần lớn Viễn Đông; loại phổ biến nhất là ảnh mùa hè"
+  },
+  "summary": "Nga là nước rộng nhất thế giới, trải dài từ Đông Âu sang hết Bắc Á nên phần lớn kỹ năng nâng cao nằm ở việc đoán đúng vùng miền. Nhận diện tổng quát dựa vào biển số ++hoàn toàn trắng, không có dải xanh châu Âu++, chữ Kirin với các chữ riêng **Ы, Э, Ё, Ъ**, và giao lộ rất rộng với rất nhiều cột tiêu mảnh. Cột điện chủ yếu là **cột bê tông vuông**. Vì diện tích khổng lồ, cây cối, màu đất, kiểu ăng-ten xe và mùa chụp ảnh là chìa khoá để đoán đúng từng tỉnh, cộng hoà.",
+  "summary_images": [
+    "https://www.plonkit.net/images/russia/0_summary.png"
+  ],
+  "toolkit": [
+    "biển số xe",
+    "chữ viết & ngôn ngữ",
+    "cột tiêu",
+    "cột điện",
+    "cảnh quan & thực vật",
+    "camera & xe Google"
+  ],
+  "confusions": [
+    {
+      "with": "KZ",
+      "how_to_tell": "Kazakhstan cũng có cột bê tông vuông, chân biển đen, vạch trắng-vàng đối lập; phải dựa vào cột tiêu, kiểu ăng-ten xe và cây cối để tách hai nước"
+    },
+    {
+      "with": "UA",
+      "how_to_tell": "Ukraina dùng chữ 'вулиця' (vul.) thay vì 'улица' của Nga cho từ đường phố, dù cột bê tông vuông khá giống nhau"
+    }
+  ],
+  "cards": [
+    {
+      "id": "RU-001",
+      "src": [
+        "B27i"
+      ],
+      "section": "nhận diện",
+      "topic": "biển số xe",
+      "title": "Biển số trắng hoàn toàn, chữ đen",
+      "text": "Biển số xe Nga **nền trắng hoàn toàn**, chữ đen. !!Hầu hết nước châu Âu có dải xanh bên trái!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/licenceplate.png",
+          "maps": "/images/russia/licenceplate.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-002",
+      "src": [
+        "dbaI"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Chữ Kirin riêng Ы, Э, Ё, Ъ",
+      "text": "Tiếng Nga dùng chữ Kirin với các chữ riêng **Ы, Э, Ё, Ъ**. !!Ё cũng có ở tiếng Mông Cổ, Ъ cũng có ở tiếng Bulgaria!! Hiếm khi cũng gặp tiếng Nga ở Ukraina và đông Estonia.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 1,
+      "confusable": [
+        "MN",
+        "BG",
+        "UA",
+        "EE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/cyrillic.png",
+          "maps": "/images/russia/cyrillic.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-003",
+      "src": [
+        "aRud"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Từ 'đường' là улица, viết tắt ул.",
+      "text": "Từ chỉ đường phố trong tiếng Nga là **улица** (ulitsa), viết tắt **ул.**. !!Bulgaria và hầu hết tiếng Slav cũng dùng từ này; Ukraina lại dùng вулиця, viết tắt вул.!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "BG",
+        "UA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ulitsa.png",
+          "maps": "https://goo.gl/maps/4PsrdL9nX5NqQUTJA"
+        }
+      ]
+    },
+    {
+      "id": "RU-004",
+      "src": [
+        "cqfa"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Từ 'thành phố' là город, viết tắt г.",
+      "text": "Từ chỉ thành phố trong tiếng Nga là **город** (gorod), viết tắt **г.**. !!Ukraina dùng місто, viết tắt м.!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "UA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/gorod.png",
+          "maps": "https://goo.gl/maps/VTaGQTTv3EZGQ2Co7"
+        }
+      ]
+    },
+    {
+      "id": "RU-005",
+      "src": [
+        "zEsz"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu mảnh gắn trên que",
+      "text": "Một kiểu cột tiêu Nga rất **mảnh, gắn trên một que thẳng** đơn giản.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/bollards.png",
+          "maps": "https://goo.gl/maps/GVDB9sHJBTd8978Q7"
+        }
+      ]
+    },
+    {
+      "id": "RU-006",
+      "src": [
+        "zEsz"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu đầu đen, phản quang đỏ dọc",
+      "text": "Một kiểu cột tiêu khác có **đầu đen** và một dải **phản quang đỏ dọc** phía dưới.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/bollards.png",
+          "maps": "https://goo.gl/maps/GVDB9sHJBTd8978Q7"
+        }
+      ]
+    },
+    {
+      "id": "RU-007",
+      "src": [
+        "zEsz"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu kiểu Đức",
+      "text": "Nga cũng có một kiểu cột tiêu **giống kiểu của Đức**.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/bollards.png",
+          "maps": "https://goo.gl/maps/GVDB9sHJBTd8978Q7"
+        }
+      ]
+    },
+    {
+      "id": "RU-008",
+      "src": [
+        "h2Gm"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Rất nhiều cột tiêu gần giao lộ",
+      "text": "Gần các giao lộ ở Nga thường thấy ++rất nhiều cột tiêu cắm san sát nhau++.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/bollardspam.png",
+          "maps": "https://goo.gl/maps/ZGBpUA11k4x4p76q9"
+        }
+      ]
+    },
+    {
+      "id": "RU-009",
+      "src": [
+        "wbja"
+      ],
+      "section": "nhận diện",
+      "topic": "đường sá & vỉa hè",
+      "title": "Giao lộ rộng bất thường",
+      "text": "Ngoài nhiều cột tiêu, nhiều giao lộ ở Nga còn **rộng bất thường** so với các nước khác.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/bigintersections.png",
+          "maps": "https://goo.gl/maps/QkpnsbjrHzEwxKCm8"
+        }
+      ]
+    },
+    {
+      "id": "RU-010",
+      "src": [
+        "bXD0"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Cột biển báo sơn đen ở đáy",
+      "text": "Cột biển báo ở Nga thường được **sơn đen ở phần đáy**. !!Kazakhstan cũng hay làm vậy!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "KZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/blacksocks.png",
+          "maps": "https://goo.gl/maps/uKrSd1rnudHc6cMK9"
+        }
+      ]
+    },
+    {
+      "id": "RU-011",
+      "src": [
+        "PVJx"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột điện bê tông vuông",
+      "text": "Nga chủ yếu dùng **cột điện bê tông tiết diện vuông**. !!Kiểu này cũng gặp ở nhiều nước hậu Xô Viết: Ukraina, Litva, Estonia, Gruzia, Kazakhstan, Kyrgyzstan!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [
+        "UA",
+        "LT",
+        "EE",
+        "GE",
+        "KZ",
+        "KG"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/Russian_pole.png",
+          "maps": "https://maps.app.goo.gl/w5haSEDdzyYAet9i7"
+        }
+      ]
+    },
+    {
+      "id": "RU-012",
+      "src": [
+        "mXjR"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Khối bê tông đỡ chân cột",
+      "text": "Nhiều cột điện có **khối bê tông đỡ ở chân**, cột gỗ thường được nâng cao khỏi mặt đất nhờ khối đỡ này. !!Nhiều nước Trung và Đông Âu cũng có khối đỡ tương tự!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/polebottomblocks.png",
+          "maps": "https://www.google.com/maps/@52.1956702,109.8450814,3a,16.4y,292.18h,84.59t/data=!3m6!1e1!3m4!1sOIMbE783tISrhr8eII12Bg!2e0!7i16384!8i8192?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "RU-013",
+      "src": [
+        "zl6d"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Xe thế hệ 3: đen, trắng, ăng-ten dài",
+      "text": "Ba xe thế hệ 3 hay gặp ở Nga, hữu ích nhất là **xe đen và xe trắng đều có ăng-ten dài**; cũng có thể chỉ thấy ăng-ten ngắn mà không thấy xe. !!Ăng-ten ngắn không xe khá phổ biến ở châu Âu; xe đen/trắng ăng-ten dài ở châu Âu thì hiếm hơn!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/gen3car.png",
+          "maps": "https://goo.gl/maps/YnCt2HnsRyQss5Kk8"
+        }
+      ]
+    },
+    {
+      "id": "RU-014",
+      "src": [
+        "jZWe"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển người đi bộ ba sọc, viền vàng",
+      "text": "Biển người đi bộ ở Nga vẽ người đơn giản với **ba sọc**, thường có **viền vàng sáng**. !!Ukraina, Litva, Mông Cổ, Kazakhstan, Kyrgyzstan dùng chung kiểu này!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [
+        "UA",
+        "LT",
+        "MN",
+        "KZ",
+        "KG"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/pedestriansign.png",
+          "maps": "https://goo.gl/maps/T9CAd1bhMmYMgMwN8"
+        }
+      ]
+    },
+    {
+      "id": "RU-015",
+      "src": [
+        "LVQ6"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Vạch qua đường trắng xen vàng",
+      "text": "Vạch qua đường ở Nga có các sọc **trắng xen vàng** xen kẽ. !!Kazakhstan cũng hay có kiểu này!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "KZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/zebrapath.png",
+          "maps": "https://goo.gl/maps/Yt2XFCGLvtAwyYrDA"
+        }
+      ]
+    },
+    {
+      "id": "RU-016",
+      "src": [
+        "YqxG"
+      ],
+      "section": "nhận diện",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hộ lan, bó vỉa sọc đen trắng",
+      "text": "**Hộ lan, bó vỉa và rào cầu sọc đen trắng** khá phổ biến ở Nga.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/blackandwhiteguardrail.png",
+          "maps": "https://www.google.com/maps/@53.0086641,46.0641101,3a,43.6y,253.72h,59.73t/data=!3m6!1e1!3m4!1sixMXGbP7YBNyBRqbEbn4fQ!2e0!7i16384!8i8192?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "RU-017",
+      "src": [
+        "ssZ0"
+      ],
+      "section": "nhận diện",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà tập thể bê tông hình chữ nhật",
+      "text": "Nhà ở đô thị phần lớn là **khối nhà tập thể bê tông hình chữ nhật** đơn giản; khu khá giả có nhà mới hiện đại hơn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/urbanapartmentblock.png",
+          "maps": "https://goo.gl/maps/Q8R9taS7PqU1EipQ9"
+        }
+      ]
+    },
+    {
+      "id": "RU-018",
+      "src": [
+        "vyBb"
+      ],
+      "section": "nhận diện",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà nông thôn gỗ, mái tôn",
+      "text": "Nhà ở nông thôn Nga chủ yếu là **kết cấu gỗ đơn giản** với mái kim loại.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/suburbanhousing.png",
+          "maps": "https://goo.gl/maps/82i6HKt77YGYev5WA"
+        }
+      ]
+    },
+    {
+      "id": "RU-019",
+      "src": [
+        "tnNR"
+      ],
+      "section": "nhận diện",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Khung cửa sổ chạm trổ cầu kỳ",
+      "text": "Nhà gỗ truyền thống Nga, nhất là nhà gỗ khúc, thường có ++khung cửa sổ chạm trổ cầu kỳ++, hay được sơn màu xanh dương.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/windows.png",
+          "maps": "https://goo.gl/maps/NvGEx7dgGnbXjZ346"
+        }
+      ]
+    },
+    {
+      "id": "RU-020",
+      "src": [
+        "OYvI"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Ống dẫn lộ thiên đỡ bằng ống đứng",
+      "text": "Ở khu đô thị đôi khi thấy **ống dẫn lộ thiên** được đỡ bởi các ống đứng khác. !!Cũng gặp ở Gruzia, Ukraina (ít hơn)!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "GE",
+        "UA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/Russia_Pipes.png",
+          "maps": "https://maps.app.goo.gl/F74erqrTJSUG9MiP6"
+        }
+      ]
+    },
+    {
+      "id": "RU-021",
+      "src": [
+        "EAAw"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Biển gắn cột sọc đen trắng ven cao tốc",
+      "text": "**Biển sọc đen trắng gắn trên cột** thường thấy dọc các tuyến cao tốc, đặc biệt ở phần châu Âu của Nga.",
+      "scope": "chủ yếu phần châu Âu của Nga",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/blackandwhitepolemarking.png",
+          "maps": "https://www.google.com/maps/@56.1332327,29.6543334,3a,16y,43.78h,81.84t/data=!3m6!1e1!3m4!1sW5Exi0Es9MruYHen7ZQPLQ!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "RU-022",
+      "src": [
+        "WkyB"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây bạch dương phân bố rộng",
+      "text": "Cây bạch dương (vỏ trắng bong tróc) có phạm vi rất rộng ở Nga, nhưng hầu như không thấy ở cực nam hay cực bắc của phần châu Âu.",
+      "scope": "trừ cực nam, cực bắc phần châu Âu của Nga",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/birchtree.png",
+          "maps": "https://goo.gl/maps/cWZ3bAys3eYgBR9u5"
+        }
+      ]
+    },
+    {
+      "id": "RU-023",
+      "src": [
+        "LP1h"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Rừng thuần bạch dương phía đông Ural",
+      "text": "Bạch dương mọc **sát nhau thành rừng thuần một loại** là dấu hiệu của khu vực phía đông dãy Ural, phổ biến nhất giữa tỉnh Chelyabinsk và tỉnh Novosibirsk.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "giữa tỉnh Chelyabinsk và tỉnh Novosibirsk (đông dãy Ural)",
+      "region_lat": 55,
+      "region_lng": 68,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/clusteredbirches.png",
+          "maps": "https://maps.app.goo.gl/FAAYHNLcaibXTRsC6"
+        }
+      ]
+    },
+    {
+      "id": "RU-024",
+      "src": [
+        "FB0Q"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây lãnh sam Siberia ở miền đông",
+      "text": "Cây lãnh sam Siberia, nhận ra qua **lá kim đặc trưng**, là loài chủ đạo ở miền đông Nga; càng về phía đông và càng lên cao thì càng nhiều.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "miền đông nước Nga (Siberia)",
+      "region_lat": 60,
+      "region_lng": 100,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/siberianlarches.png",
+          "maps": "https://goo.gl/maps/KmXxwXZ541aFnJc4A"
+        }
+      ]
+    },
+    {
+      "id": "RU-025",
+      "src": [
+        "SdNy"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây vân sam thường xanh, cành rủ",
+      "text": "Cây vân sam thường xanh, cành **rậm, rủ xuống hoặc song song**, màu sẫm hơn hầu hết cây khác. !!Cây lãnh sam có cành chĩa lên, thưa hơn, dễ nhầm nên cần cẩn thận, nhất là ở vòng chơi trông có vẻ miền đông!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/Russian_Spruce.png",
+          "maps": "https://maps.app.goo.gl/KLMJ9f3LrSyFdwz88"
+        }
+      ]
+    },
+    {
+      "id": "RU-026",
+      "src": [
+        "SdNy"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Linh sam Caucasus ở dãy Caucasus",
+      "text": "Một loài thường xanh tương tự vân sam, linh sam Caucasus, mọc ở dãy núi Caucasus, cành **thẳng và gọn gàng hơn** vân sam.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "dãy núi Caucasus (miền nam nước Nga)",
+      "region_lat": 43.5,
+      "region_lng": 42.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/Russian_Spruce.png",
+          "maps": "https://maps.app.goo.gl/KLMJ9f3LrSyFdwz88"
+        }
+      ]
+    },
+    {
+      "id": "RU-027",
+      "src": [
+        "8PIl"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây chút chít khổng lồ ở Sakhalin",
+      "text": "Cây chút chít khổng lồ (còn gọi là 'bắp cải Sakhalin') rất phổ biến ở tỉnh Sakhalin, nhất là nửa phía nam.",
+      "scope": "cây họ hàng cũng rất hiếm gặp ở Adygea",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "đảo Sakhalin (nửa phía nam)",
+      "region_lat": 48.5,
+      "region_lng": 142.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/sakhalincabbage.png",
+          "maps": "https://goo.gl/maps/1yHZdYmaYSQkfqeR9"
+        }
+      ]
+    },
+    {
+      "id": "RU-028",
+      "src": [
+        "OKfi"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Hoa trắng cỏ heo quanh Moskva",
+      "text": "Loài hoa trắng cỏ heo khổng lồ này thường gặp nhất quanh Moskva.",
+      "scope": "cũng gặp ở Cộng hoà Komi và Perm Krai",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "khu vực quanh Moskva",
+      "region_lat": 55.7,
+      "region_lng": 37.6,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/sosnowskyshogweed.png",
+          "maps": "https://goo.gl/maps/t7qnYs8rYR53jtas8"
+        }
+      ]
+    },
+    {
+      "id": "RU-029",
+      "src": [
+        "mt14"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Hoa liễu hồng nhiều ở miền bắc",
+      "text": "Nhiều **hoa liễu màu hồng hoặc đỏ** thường chỉ ra một vùng phía bắc của Nga; hoa này cũng phổ biến ở mọi nơi phía bắc Moskva.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "miền bắc nước Nga",
+      "region_lat": 60,
+      "region_lng": 40,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/fireweed.png",
+          "maps": "https://maps.app.goo.gl/AWV7HckC66odDnYJ7"
+        }
+      ]
+    },
+    {
+      "id": "RU-030",
+      "src": [
+        "jeND"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Hoa hướng dương dọc biên giới Ukraina",
+      "text": "**Hoa hướng dương** phổ biến dọc biên giới giáp Ukraina.",
+      "scope": "cũng gặp ở tỉnh Ulyanovsk, Samara và bắc Orenburg",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "dọc biên giới phía nam giáp Ukraina",
+      "region_lat": 50.5,
+      "region_lng": 37,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ru_sunflower.png",
+          "maps": "https://maps.app.goo.gl/dp6QM7BkZzwscwwG8"
+        }
+      ]
+    },
+    {
+      "id": "RU-031",
+      "src": [
+        "MFON"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Hoa lupin xanh ở bắc Vladimir",
+      "text": "Hoa lupin cánh xanh xuất hiện rất nhiều ở bắc tỉnh Vladimir.",
+      "scope": "cũng gặp ở đông Ivanovo, tây nam Kostroma, ít hơn ở Kirov và gần vùng Baltic",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "bắc tỉnh Vladimir",
+      "region_lat": 56.3,
+      "region_lng": 40.8,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/vladimirflowers.png",
+          "maps": "https://goo.gl/maps/wEY7uAYwAneF5eje9"
+        }
+      ]
+    },
+    {
+      "id": "RU-032",
+      "src": [
+        "eHxy"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Dương đen ở biên giới Ukraina",
+      "text": "Cây **dương đen** thường thấy ở miền nam gần biên giới Ukraina.",
+      "scope": "cũng gặp dọc biên giới phía tây giáp Kazakhstan",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "biên giới phía nam giáp Ukraina",
+      "region_lat": 50,
+      "region_lng": 39,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/blackpoplar.png",
+          "maps": "https://goo.gl/maps/YBuMbvWGsatUxLtW7"
+        }
+      ]
+    },
+    {
+      "id": "RU-033",
+      "src": [
+        "2mXt"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Nga liều nhỏ ở biên giới Kazakhstan",
+      "text": "Cây nga liều nhỏ (lá bạc) thường mọc dọc biên giới giáp Kazakhstan.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "dọc biên giới giáp Kazakhstan",
+      "region_lat": 51,
+      "region_lng": 55,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/russianolive.png",
+          "maps": "https://goo.gl/maps/4uayWuR4eLbByvLt6"
+        }
+      ]
+    },
+    {
+      "id": "RU-034",
+      "src": [
+        "lb3J"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Sồi có vạch trắng quanh thân ở Kaliningrad",
+      "text": "Cây sồi có ++một vạch trắng vòng quanh thân++ cực kỳ phổ biến ở tỉnh Kaliningrad.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "tỉnh Kaliningrad",
+      "region_lat": 54.7,
+      "region_lng": 20.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/kaliningradtrees.png",
+          "maps": "https://goo.gl/maps/qKMUetED6xQTLxwf7"
+        }
+      ]
+    },
+    {
+      "id": "RU-035",
+      "src": [
+        "pyqm"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Lãnh sam trồng thưa ở Tatarstan",
+      "text": "Cây lãnh sam **trồng thưa thớt** ven đường giữa cánh đồng thoai thoải là hình ảnh quen thuộc của Tatarstan và các vùng lân cận.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Tatarstan",
+      "region_lat": 55.3,
+      "region_lng": 51.3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/tatartrees.png",
+          "maps": "https://goo.gl/maps/9tK5XfWoYRpQwanBA"
+        }
+      ]
+    },
+    {
+      "id": "RU-036",
+      "src": [
+        "i2zA"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Lề đường cát ở Khanty-Mansi",
+      "text": "**Lề đường cát** phổ biến ở Khanty-Mansi, Yamalo-Nenets và các khu lân cận.",
+      "scope": "cũng gặp quanh Nizhny Novgorod, Karelia, Murmansk, tây Sakha; cẩn thận vì gần sông ở nơi khác cũng có lề cát",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "Khanty-Mansi và Yamalo-Nenets",
+      "region_lat": 62,
+      "region_lng": 70,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/sandyroads.png",
+          "maps": "https://maps.app.goo.gl/wWPYyEnJizxSTCTy5"
+        }
+      ]
+    },
+    {
+      "id": "RU-037",
+      "src": [
+        "r4Fx"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đất đỏ quanh Izhevsk và Perm",
+      "text": "**Đất màu đỏ** hay gặp quanh Izhevsk và Perm.",
+      "scope": "cũng gặp ở Arkhangelsk, Leningrad, Pskov, quanh Volgograd và Astrakhan; đất đỏ có thể gặp gần nước hoặc mỏ sắt ở bất kỳ đâu",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "quanh Izhevsk và Perm",
+      "region_lat": 57.5,
+      "region_lng": 54,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/redsoil.png",
+          "maps": "https://maps.app.goo.gl/o4Zem4m79BcRBUAd9"
+        }
+      ]
+    },
+    {
+      "id": "RU-038",
+      "src": [
+        "K6A7"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đất sỏi xám, núi lửa ở Kamchatka",
+      "text": "Bán đảo Kamchatka có ++đất sỏi màu xám riêng biệt và nhiều núi lửa nhất nước Nga++, đôi khi thấy khá gần nhau.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "bán đảo Kamchatka",
+      "region_lat": 56,
+      "region_lng": 159,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/kamchatkalandscape.png",
+          "maps": "https://goo.gl/maps/rmR1bcqLZQxEkyeA6"
+        }
+      ]
+    },
+    {
+      "id": "RU-039",
+      "src": [
+        "Ja8F"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đất sỏi thô phía đông Yakutsk",
+      "text": "Đất **rất nhiều sỏi**, đôi khi sẫm màu, xuất hiện khi tới gần dãy núi phía đông Yakutsk, bắt đầu từ khu vực Keskil.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "phía đông Yakutsk (gần Keskil)",
+      "region_lat": 62,
+      "region_lng": 132,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/eastofyakutsksoil.png",
+          "maps": "https://goo.gl/maps/vLbD2djpqpFX6CQC9"
+        }
+      ]
+    },
+    {
+      "id": "RU-040",
+      "src": [
+        "4aKj"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Rừng rậm, đồi ấm quanh Vladivostok",
+      "text": "Khu vực quanh Vladivostok ấm hơn rõ rệt, có **rừng rậm rạp trên đồi**; phần lớn ảnh nhiều mây, xe trắng ăng-ten dài.",
+      "scope": "xa hơn về phía nam gần điểm giáp ba nước thì đồi thoáng hơn",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "quanh Vladivostok",
+      "region_lat": 43.1,
+      "region_lng": 131.9,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/vladivostokarea.png",
+          "maps": "https://goo.gl/maps/jTaoHVhy338mpvur7"
+        }
+      ]
+    },
+    {
+      "id": "RU-041",
+      "src": [
+        "KNFH"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Sương mù, đồi núi ở đường tới Magadan",
+      "text": "Nửa phía đông đường cao tốc Kolyma đi Magadan có nhiều **đồi núi cao, thường phủ sương mù**, đường đất sỏi sẫm màu. !!Nửa phía tây không có sương mù!!",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "region": "nửa phía đông đường cao tốc Kolyma (đến Magadan)",
+      "region_lat": 62.5,
+      "region_lng": 151,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/magadanlandscape.png",
+          "maps": "https://goo.gl/maps/tqqLURWPTNjXw9sp9"
+        }
+      ]
+    },
+    {
+      "id": "RU-042",
+      "src": [
+        "YXiH"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Lãnh sam và núi lớn ở nam Yakutsk",
+      "text": "Lãnh sam Siberia cùng núi lớn trên đường nhựa (đôi khi đường sỏi rộng) là dấu hiệu của quốc lộ chính phía nam Yakutsk; xe trắng thế hệ 4 xuất hiện từ phía bắc Berkakit.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "quốc lộ phía nam Yakutsk",
+      "region_lat": 59.5,
+      "region_lng": 129.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/roadtoyakutsk.png",
+          "maps": "https://maps.app.goo.gl/bZfDo3ouwhCtNqQh9"
+        }
+      ]
+    },
+    {
+      "id": "RU-043",
+      "src": [
+        "QkQy"
+      ],
+      "section": "vùng",
+      "topic": "mặt trời & khí hậu",
+      "title": "Sương mù dày đông và nam Mirny",
+      "text": "**Sương mù rất dày**, thường màu cam hoặc trắng, xuất hiện ở phía đông và nam thị trấn Mirny, dọc sông Vilyuy.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "region": "quanh Mirny, dọc sông Vilyuy",
+      "region_lat": 62.5,
+      "region_lng": 114,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/sakhahaze.png",
+          "maps": "https://goo.gl/maps/uDG4TPTim2cDJeYg6"
+        }
+      ]
+    },
+    {
+      "id": "RU-044",
+      "src": [
+        "epdP"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đồng cỏ và núi ở Buryatia",
+      "text": "Cộng hoà Buryatia có cảnh quan rất riêng: **đồng cỏ trống với bụi cây và núi**; gần hồ Baikal thì xanh tốt hơn nhưng núi vẫn còn.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Buryatia",
+      "region_lat": 53,
+      "region_lng": 109,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/buryatialandscape.png",
+          "maps": "https://goo.gl/maps/dXEaTjcsvo6Uez2j6"
+        }
+      ]
+    },
+    {
+      "id": "RU-045",
+      "src": [
+        "UwoE"
+      ],
+      "section": "vùng",
+      "topic": "mặt trời & khí hậu",
+      "title": "Khói cháy rừng ở hồ Gusinoye",
+      "text": "**Khói cháy rừng** gặp gần hồ Gusinoye, tây nam Ulan-Ude (Buryatia). !!Giống sương mù ở Mirny, nhưng khu này có địa hình đồi thoáng, còn Mirny thì không!!",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "region": "hồ Gusinoye, tây nam Ulan-Ude (Buryatia)",
+      "region_lat": 51.3,
+      "region_lng": 106.2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/buryatiahaze.png",
+          "maps": "https://goo.gl/maps/6Z3wrbafJNrd62o58"
+        }
+      ]
+    },
+    {
+      "id": "RU-046",
+      "src": [
+        "K40M"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đường chính Cộng hoà Altai qua núi",
+      "text": "Quốc lộ chính của Cộng hoà Altai có xe đen ăng-ten dài, chạy hướng bắc **xuyên dãy núi Altai**, thường có mưa hoặc sương mù.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Altai",
+      "region_lat": 50.5,
+      "region_lng": 86.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/altairepublic.png",
+          "maps": "https://maps.app.goo.gl/XxRFD3abiQUCnqtA8"
+        }
+      ]
+    },
+    {
+      "id": "RU-047",
+      "src": [
+        "SZCQ"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Núi thảo nguyên khô ở Tuva",
+      "text": "**Núi thảo nguyên khô** với ăng-ten dài thường chỉ ra Cộng hoà Tuva. !!Phía nam đường chính Altai cũng khô tương tự, phải dựa vào hướng đi và độ nhiều mây để phân biệt!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Tuva",
+      "region_lat": 51.5,
+      "region_lng": 94.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/tuva.png",
+          "maps": "https://maps.app.goo.gl/jdvgFpu8FcYmz9vp9"
+        }
+      ]
+    },
+    {
+      "id": "RU-048",
+      "src": [
+        "grzn"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Lãnh nguyên bằng phẳng ở cực bắc",
+      "text": "Vùng cực bắc nhận ra qua địa hình **tương đối bằng phẳng, thực vật rất thấp** (lãnh nguyên).",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 4,
+      "region": "vùng cực bắc nước Nga (lãnh nguyên)",
+      "region_lat": 68,
+      "region_lng": 70,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/tundra.png",
+          "maps": "https://goo.gl/maps/innLMT7qLkRM68Qw5"
+        }
+      ]
+    },
+    {
+      "id": "RU-049",
+      "src": [
+        "91yN"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đồng ruộng xen rừng bạch dương ở Omsk",
+      "text": "Ảnh ở tỉnh Omsk rất dễ nhận: thường là mùa hè thế hệ 4, ++cánh đồng nông nghiệp xanh xen kẽ những mảng rừng bạch dương riêng lẻ++.",
+      "scope": "lan nhẹ sang nam Tyumen và khu Tatarsk (Novosibirsk); ở ảnh thế hệ 3 vùng có cảnh này rộng hơn nhiều",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "tỉnh Omsk",
+      "region_lat": 55,
+      "region_lng": 73.4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/omsklandscape.png",
+          "maps": "https://goo.gl/maps/5KT7fh9mz3D4Wmhk6"
+        }
+      ]
+    },
+    {
+      "id": "RU-050",
+      "src": [
+        "TE6r"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Khô và phẳng phía tây biển Caspi",
+      "text": "Khu vực phía tây biển Caspi có địa hình **cực kỳ khô và bằng phẳng**, rõ nhất ở Kalmykia.",
+      "scope": "cũng đúng ở tỉnh Astrakhan và Cộng hoà Dagestan",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Kalmykia",
+      "region_lat": 46.3,
+      "region_lng": 44.3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/desertsteppes.png",
+          "maps": "https://goo.gl/maps/CiZnnmCmH5CU2qfy9"
+        }
+      ]
+    },
+    {
+      "id": "RU-051",
+      "src": [
+        "sPRH"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cánh đồng cỏ bụi cây ở Dagestan",
+      "text": "**Cánh đồng cỏ với bụi cây**, ảnh đầu xuân thế hệ 4, là hình ảnh tiêu biểu của Dagestan; địa hình có thể phẳng hoặc nhiều núi.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Dagestan",
+      "region_lat": 42.5,
+      "region_lng": 47,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/dagestanlandscape.png",
+          "maps": "https://goo.gl/maps/KXimvpYBFBd7oUQA9"
+        }
+      ]
+    },
+    {
+      "id": "RU-052",
+      "src": [
+        "mZpj"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Dãy Caucasus, đỉnh Elbrus cao nhất",
+      "text": "Dãy núi Caucasus là một trong những dãy núi lớn nhất nước Nga; đỉnh cao nhất, núi Elbrus, nằm trên ranh giới Kabardino-Balkaria và Karachay-Cherkessia.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "dãy núi Caucasus",
+      "region_lat": 43.5,
+      "region_lng": 42.4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/caucasusmountains.png",
+          "maps": "https://goo.gl/maps/iwfvrmDzatnNtLxc9"
+        }
+      ]
+    },
+    {
+      "id": "RU-053",
+      "src": [
+        "ABdR"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đá ven đường ở Karelia, Murmansk",
+      "text": "**Đá ven đường** cực kỳ phổ biến khắp Cộng hoà Karelia và tỉnh Murmansk.",
+      "scope": "cũng gặp ít hơn và đá nhỏ hơn ở Perm Krai, Buryatia",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Karelia và tỉnh Murmansk",
+      "region_lat": 65,
+      "region_lng": 33,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/kareliamurmanskrocks.png",
+          "maps": "https://goo.gl/maps/eG9ScjZpdAvrHjCz7"
+        }
+      ]
+    },
+    {
+      "id": "RU-054",
+      "src": [
+        "LBZi"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đồi trống, bụi thấp ở Murmansk",
+      "text": "Địa hình đồi trống với bụi cây thấp và hoa liễu hồng thường chỉ ra tỉnh Murmansk; bụi càng thấp thì càng về phía bắc.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Murmansk",
+      "region_lat": 68,
+      "region_lng": 33,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/murmansklandscape.png",
+          "maps": "https://maps.app.goo.gl/S6wb1bDqd1Q23vA18"
+        }
+      ]
+    },
+    {
+      "id": "RU-055",
+      "src": [
+        "XM6p"
+      ],
+      "section": "vùng",
+      "topic": "tên miền & điện thoại",
+      "title": "Mã vùng điện thoại theo số đầu",
+      "text": "Mã vùng điện thoại Nga: số đầu **8** ở miền tây, **3** ở khu vực khá trung tâm, **4** thì hoặc ở miền đông hoặc quanh Moskva.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/areacodes.png",
+          "maps": "/images/russia/areacodes.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-056",
+      "src": [
+        "X2he"
+      ],
+      "section": "vùng",
+      "topic": "biển số xe",
+      "title": "Mã vùng in trên biển số",
+      "text": "Ở ảnh thế hệ 3 không bị che, biển số xe có **mã vùng** bên phải, đánh số theo thứ tự chữ cái trong từng loại chủ thể liên bang: cộng hoà 01 (Adygea) trở đi, tỉnh 28 (Amur) trở đi. Nếu gặp mã 3 chữ số, lấy 2 số cuối làm mã vùng (123 thành 23, Krasnodar Krai). Mã này còn được ghi trên xe tải, xe van.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ru_licenceplatecodes.png",
+          "maps": "/images/russia/ru_licenceplatecodes.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-057",
+      "src": [
+        "NFlW"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Trạm xe buýt kiểu riêng ở Krasnoyarsk",
+      "text": "Nhiều chủ thể liên bang có kiểu trạm xe buýt riêng, dễ nhớ nhất là ở Krasnoyarsk Krai.",
+      "scope": "cũng có kiểu trạm riêng dễ nhận ở Chuvashia, Tatarstan, Cộng hoà Mari El",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "Krasnoyarsk Krai",
+      "region_lat": 60,
+      "region_lng": 96,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/busstops.png",
+          "maps": "/images/russia/busstops.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-058",
+      "src": [
+        "F3DF"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Xe Nhật tay lái nghịch từ Novosibirsk",
+      "text": "Xe hơi Nhật với **tay lái bên phải** ngày càng phổ biến khi đi về phía đông, bắt đầu rõ từ khoảng Novosibirsk.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "từ Novosibirsk trở về phía đông",
+      "region_lat": 55,
+      "region_lng": 83,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/japanesecars.png",
+          "maps": "https://goo.gl/maps/zBqhBu5X8wbCmnoh6"
+        }
+      ]
+    },
+    {
+      "id": "RU-059",
+      "src": [
+        "4DR5"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu mảnh từ Omsk về phía đông",
+      "text": "Cột tiêu rất mảnh gắn trên que thường thấy ở phần phía đông đất nước, bắt đầu từ khoảng Omsk; cột tiêu thường vẫn còn nhiều ở đây.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "từ Omsk trở về phía đông",
+      "region_lat": 55,
+      "region_lng": 73.4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/Eastern_bollard.png",
+          "maps": "https://maps.app.goo.gl/KRj3vWkaLkH5K2D97"
+        }
+      ]
+    },
+    {
+      "id": "RU-060",
+      "src": [
+        "hjXS"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Chân biển báo màu đen ở Stavropol",
+      "text": "**Chân biển báo sơn đen** chủ yếu thấy ở Stavropol và Chechnya.",
+      "scope": "cũng gặp ở tây Dagestan; hiếm khi thấy không tô màu ở các chủ thể phía nam khác",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Stavropol và Chechnya",
+      "region_lat": 44.5,
+      "region_lng": 44.8,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/southtrafficsignbottom.png",
+          "maps": "https://goo.gl/maps/zwxnrMnKH4jgBTzU6"
+        }
+      ]
+    },
+    {
+      "id": "RU-061",
+      "src": [
+        "EN2b"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Kẹp mép biển ở Leningrad, Peterburg",
+      "text": "**Kẹp kim loại ở mép** biển báo thường thấy ở tỉnh Leningrad và thành phố Sankt-Peterburg.",
+      "scope": "rất hiếm ở Pskov, Novgorod hoặc nơi khác",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Leningrad và Sankt-Peterburg",
+      "region_lat": 59.9,
+      "region_lng": 30.3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/leningradstpetersburgpedestriansign.png",
+          "maps": "https://goo.gl/maps/qySyVbfHYLb4HoiB7"
+        }
+      ]
+    },
+    {
+      "id": "RU-062",
+      "src": [
+        "PJiO"
+      ],
+      "section": "vùng",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch mép nét đứt khắp tỉnh Kursk",
+      "text": "**Vạch mép đường nét đứt** thường thấy khắp tỉnh Kursk.",
+      "scope": "ngoại lệ ở Cộng hoà Tuva; hiếm hơn ở Karelia, Primorsky Krai, Khabarovsk Krai",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Kursk",
+      "region_lat": 51.7,
+      "region_lng": 36.2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/kurskroadlines.png",
+          "maps": "https://goo.gl/maps/HEcxm3bJHcqDcJ4q8"
+        }
+      ]
+    },
+    {
+      "id": "RU-063",
+      "src": [
+        "trOH"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường lát khối bê tông ở Komi",
+      "text": "Càng lên phía bắc, một số đường được lát bằng **các khối bê tông**, đặc biệt phổ biến ở Cộng hoà Komi.",
+      "scope": "cũng gặp ở khu tự trị Nenets và Yamalo-Nenets",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Komi",
+      "region_lat": 63,
+      "region_lng": 53,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/concreteroads.png",
+          "maps": "https://maps.app.goo.gl/hqVW4ndMfYCkECPP7"
+        }
+      ]
+    },
+    {
+      "id": "RU-064",
+      "src": [
+        "sKGo"
+      ],
+      "section": "vùng",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Biển song ngữ ở Bashkortostan",
+      "text": "Một số cộng hoà có ngôn ngữ thiểu số dùng biển vào thị trấn và biển chỉ đường **song ngữ**, như Bashkortostan hiển thị tiếng Bashkir.",
+      "scope": "cũng gặp ở Tatarstan (tiếng Tatar)",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "Cộng hoà Bashkortostan",
+      "region_lat": 54,
+      "region_lng": 56,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/bilingual.png",
+          "maps": "https://goo.gl/maps/S3BdxHUF7N1Fe8GA6"
+        }
+      ]
+    },
+    {
+      "id": "RU-065",
+      "src": [
+        "aGiM"
+      ],
+      "section": "vùng",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Tên thị trấn ghi cả chữ Latin",
+      "text": "Tên thị trấn viết cả bằng **chữ Kirin lẫn chữ Latin** phổ biến gần biên giới các nước Baltic.",
+      "scope": "cũng phổ biến quanh Moskva, ít hơn ở biên giới Phần Lan",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "vùng biên giới giáp các nước Baltic",
+      "region_lat": 56.5,
+      "region_lng": 28,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/latintownnames.png",
+          "maps": "https://goo.gl/maps/MbMYDGTceL2mav369"
+        }
+      ]
+    },
+    {
+      "id": "RU-066",
+      "src": [
+        "BhB9"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển nâu chỉ điểm du lịch quanh Moskva",
+      "text": "**Biển màu nâu** chỉ điểm tham quan du lịch thường thấy ở tỉnh Moskva và các tỉnh giáp ranh.",
+      "scope": "cũng ít gặp ở trung tâm thành phố hoặc gần điểm du lịch ở vùng khác",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "tỉnh Moskva và các tỉnh giáp ranh",
+      "region_lat": 55.5,
+      "region_lng": 37.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/browntouristsigns.png",
+          "maps": "https://goo.gl/maps/pdj5rPVWdodES1eA9"
+        }
+      ]
+    },
+    {
+      "id": "RU-067",
+      "src": [
+        "Jm4W"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà gạch vôi trắng ở Dagestan",
+      "text": "Nhà xây bằng **gạch đá vôi trắng** là dấu hiệu của Dagestan và vùng lân cận. !!Càng thấy nhiều công trình gạch trong vòng chơi thì dấu hiệu càng chắc chắn!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "Cộng hoà Dagestan",
+      "region_lat": 42.5,
+      "region_lng": 47,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/limestonebrick.png",
+          "maps": "https://maps.app.goo.gl/Gjowyzxxrf9Wojfa8"
+        }
+      ]
+    },
+    {
+      "id": "RU-068",
+      "src": [
+        "l2qi"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà gạch đỏ ở miền nam",
+      "text": "Nhà xây gần như toàn bộ bằng **gạch đỏ** chủ yếu gặp ở miền nam nước Nga.",
+      "scope": "ngoại lệ: cũng gặp ở Magnitogorsk, Orsk, Omsk dù không thuộc miền nam",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "miền nam nước Nga",
+      "region_lat": 45,
+      "region_lng": 42,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/redbrick.png",
+          "maps": "https://goo.gl/maps/TQrENQEemwc4qTocA"
+        }
+      ]
+    },
+    {
+      "id": "RU-069",
+      "src": [
+        "O53i"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà thờ Hồi giáo nhiều ở miền nam",
+      "text": "Nhà thờ Hồi giáo có ở khắp nước Nga nhưng đông nhất ở các khu vực đa số theo đạo Hồi, chủ yếu miền nam.",
+      "scope": "cũng đặc trưng ở Tatarstan, Bashkortostan",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "miền nam nước Nga",
+      "region_lat": 44,
+      "region_lng": 45,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/mosque.png",
+          "maps": "https://goo.gl/maps/cRLVBZfTdeK4gu4k8"
+        }
+      ]
+    },
+    {
+      "id": "RU-070",
+      "src": [
+        "jLBa"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà cổ mái xanh, gạch đỏ ở Mari El",
+      "text": "Công trình cổ ở Cộng hoà Mari El có kiến trúc riêng: ++mái xanh, gạch đỏ điểm xuyết đá trắng++; nhà thờ địa phương cũng theo phong cách này.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "Cộng hoà Mari El",
+      "region_lat": 56.6,
+      "region_lng": 47.9,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/30.png",
+          "maps": "https://goo.gl/maps/2on5gcGeEgDEG7NJ9"
+        }
+      ]
+    },
+    {
+      "id": "RU-071",
+      "src": [
+        "JN8Z"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe trắng ăng-ten dài ở nam Chelyabinsk",
+      "text": "Xe **trắng, ăng-ten dài** xuất hiện ở nhiều nơi, rõ nhất ở nam tỉnh Chelyabinsk.",
+      "scope": "cũng gặp trên ảnh tuyết quanh Novosibirsk và Viễn Đông từ tỉnh Amur trở đi; Kamchatka có xe màu bạc dễ nhầm thành trắng",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "nam tỉnh Chelyabinsk",
+      "region_lat": 53,
+      "region_lng": 61.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ru_whitecar.png",
+          "maps": "/images/russia/ru_whitecar.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-072",
+      "src": [
+        "HjJe"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten ngắn kiểu A ở Kaluga",
+      "text": "Ăng-ten ngắn **kiểu A** (đỉnh cao nhất bên phải) hay gặp quanh tỉnh Kaluga.",
+      "scope": "cũng gặp ở Orenburg, Krasnodar",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Kaluga",
+      "region_lat": 54.5,
+      "region_lng": 36.3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/2.png",
+          "maps": "/images/russia/2.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-073",
+      "src": [
+        "dzLd"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten ngắn kiểu B ở Nizhny Novgorod",
+      "text": "Ăng-ten ngắn **kiểu B** (đỉnh cao nhất bên trái) khá phổ biến, rõ nhất quanh Nizhny Novgorod.",
+      "scope": "cũng gặp nhiều ở Elista, Yekaterinburg, Tyumen",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "Nizhny Novgorod",
+      "region_lat": 56.3,
+      "region_lng": 44,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/3.png",
+          "maps": "/images/russia/3.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-074",
+      "src": [
+        "FXIF"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten ngắn kiểu B góc vuông ở Moskva",
+      "text": "Một biến thể của ăng-ten ngắn kiểu B có gờ **vuông vức hơn**, khá hiếm, chủ yếu ở tỉnh Moskva.",
+      "scope": "cũng gặp ở Kurgan, gần Krasnoyarsk, tây nam Krasnodar",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Moskva",
+      "region_lat": 55.5,
+      "region_lng": 37.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/4.png",
+          "maps": "/images/russia/4.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-075",
+      "src": [
+        "xPyY"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten ngắn kiểu C ở bắc, đông Moskva",
+      "text": "Ăng-ten ngắn **kiểu C**, giống kiểu A thấp và hơi xoắn, thấy ở phía bắc và đông Moskva.",
+      "scope": "xa nhất về phía nam là tỉnh Rostov",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "phía bắc và đông Moskva",
+      "region_lat": 57,
+      "region_lng": 39,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/5.png",
+          "maps": "/images/russia/5.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-076",
+      "src": [
+        "fDEc"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten ngắn mờ hơn ở Ufa",
+      "text": "Một kiểu ăng-ten ngắn có **vệt mờ rõ hơn** các loại khác, tập trung quanh Ufa.",
+      "scope": "cụm thứ hai trải dài từ Stavropol tới Makhachkala",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "quanh Ufa",
+      "region_lat": 54.7,
+      "region_lng": 55.9,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/6.png",
+          "maps": "/images/russia/6.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-077",
+      "src": [
+        "RADI"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten dài kiểu A ở Leningrad",
+      "text": "Ăng-ten dài **kiểu A** (đỉnh cao nhất bên phải) hay thấy ở tỉnh Leningrad; gần như mọi ảnh xe trắng ăng-ten dài đều thuộc kiểu này.",
+      "scope": "cũng gặp ở Cộng hoà Karelia, tỉnh Vologda",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Leningrad",
+      "region_lat": 59.5,
+      "region_lng": 30.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/7.png",
+          "maps": "/images/russia/7.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-078",
+      "src": [
+        "lyOi"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten dài kiểu B từ Yaroslavl tới Vladimir",
+      "text": "Ăng-ten dài **kiểu B** (đỉnh cao nhất bên trái) hay gặp từ Yaroslavl tới Vladimir.",
+      "scope": "cũng nhiều ở tỉnh Tula, quanh Tuva và Irkutsk",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "từ Yaroslavl tới Vladimir",
+      "region_lat": 56.5,
+      "region_lng": 39.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/8.png",
+          "maps": "/images/russia/8.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-079",
+      "src": [
+        "AsJS"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten dài mờ ở Sakhalin",
+      "text": "Ăng-ten dài có **vệt mờ rõ hơn** các loại ăng-ten dài khác là dấu hiệu mạnh của đảo Sakhalin và nhiều tuyến đường miền đông, gồm cả phần lớn Khanty-Mansi.",
+      "scope": "phía tây thì gặp ở Bryansk và một phần Tula",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "đảo Sakhalin",
+      "region_lat": 50,
+      "region_lng": 143,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/9.png",
+          "maps": "/images/russia/9.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-080",
+      "src": [
+        "U8sf"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten ngắn nghiêng từ Peterburg tới Volgograd",
+      "text": "Ăng-ten ngắn **nghiêng rõ về bên trái** chủ yếu nằm trên đường chéo từ Sankt-Peterburg xuống Volgograd.",
+      "scope": "ngoại lệ ở Stavropol và Ufa",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "dải chéo từ Sankt-Peterburg tới Volgograd",
+      "region_lat": 55,
+      "region_lng": 40,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/10.png",
+          "maps": "/images/russia/10.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-081",
+      "src": [
+        "4Mgv"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Đèn phanh đỏ to ở Kaliningrad",
+      "text": "**Đèn phanh xe màu đỏ, kích thước lớn** thường thấy ở Kaliningrad, cũng gặp trong vài ảnh cũ ở phần phía tây nước Nga.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Kaliningrad",
+      "region_lat": 54.7,
+      "region_lng": 20.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/11.png",
+          "maps": "https://goo.gl/maps/gfZEabrqUKZDgfiHA"
+        }
+      ]
+    },
+    {
+      "id": "RU-082",
+      "src": [
+        "suQF"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ảnh mùa thu chỉ có ở Kaliningrad",
+      "text": "Ảnh **thế hệ 3 mùa thu** phổ biến ở Kaliningrad, Bryansk, Tula, Belgorod; ++riêng Kaliningrad chỉ có duy nhất ảnh mùa thu++.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "tỉnh Kaliningrad",
+      "region_lat": 54.7,
+      "region_lng": 20.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/12.png",
+          "maps": "https://goo.gl/maps/37gLm8BJAfZAUubf9"
+        }
+      ]
+    },
+    {
+      "id": "RU-083",
+      "src": [
+        "uO7t"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Tuyết dày ở Saratov",
+      "text": "Ảnh thế hệ 4 có **tuyết phủ dày trên mặt đất** thường gặp nhất ở tỉnh Saratov.",
+      "scope": "cũng gặp ở đông tỉnh Voronezh",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "tỉnh Saratov",
+      "region_lat": 51.5,
+      "region_lng": 46,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/Voronezh.png",
+          "maps": "https://maps.app.goo.gl/v24UqU4rLyehhg7U8"
+        }
+      ]
+    },
+    {
+      "id": "RU-084",
+      "src": [
+        "iFTC"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ảnh mùa đông thế hệ 4 ở miền nam",
+      "text": "Ảnh **mùa đông thế hệ 4** phổ biến nhất ở miền nam, từ Ryazan xuống tới Kabardino-Balkaria và Dagestan; kiểu tuyết còn khác nhau theo tháng, giúp đoán vùng chính xác hơn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "miền nam nước Nga",
+      "region_lat": 47,
+      "region_lng": 42,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/14.png",
+          "maps": "/images/russia/14.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-085",
+      "src": [
+        "lQl1"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ảnh mùa xuân quanh Kemerovo, Krasnoyarsk",
+      "text": "Ảnh **mùa xuân thế hệ 4** tập trung ở vài nơi tách biệt, rõ nhất quanh Kemerovo và Krasnoyarsk.",
+      "scope": "cũng gặp quanh Orenburg và Kamyshin, quanh Lipetsk, và tại thành phố Moskva; phân biệt các nơi này chủ yếu dựa vào địa hình xung quanh",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "quanh Kemerovo và Krasnoyarsk",
+      "region_lat": 56,
+      "region_lng": 91,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/15.png",
+          "maps": "/images/russia/15.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-086",
+      "src": [
+        "7siN"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ảnh mùa thu thế hệ 4 hiếm ở Kazan",
+      "text": "Ảnh **mùa thu thế hệ 4** khá hiếm, chỉ gặp quanh Kazan.",
+      "scope": "cũng vài tuyến ở Murmansk và một phần Ulan-Ude",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "region": "quanh Kazan",
+      "region_lat": 55.8,
+      "region_lng": 49.1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/17.png",
+          "maps": "/images/russia/17.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-087",
+      "src": [
+        "SwXM"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe đỏ thế hệ 4 phổ biến ở Khanty-Mansi",
+      "text": "Xe **đỏ thế hệ 4** là kiểu xe phổ biến nhất trong thế hệ 4, chủ yếu quanh Khanty-Mansi.",
+      "scope": "cũng dọc quốc lộ chính tới Irkutsk, Ulan-Ude; có mảng lớn quanh Penza, Tatarstan và Rostov-on-Don",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "quanh Khanty-Mansi",
+      "region_lat": 61,
+      "region_lng": 69,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/18.png",
+          "maps": "/images/russia/18.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-088",
+      "src": [
+        "KOU6"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe trắng thế hệ 4 ở bắc Berkakit",
+      "text": "Xe **trắng thế hệ 4** phủ gần như toàn bộ khu vực phía bắc Berkakit, thuộc Cộng hoà Sakha và tỉnh Magadan.",
+      "scope": "cũng gặp ở ảnh tháng 5 quanh Lipetsk và tại thành phố Moskva",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "phía bắc Berkakit (Cộng hoà Sakha) và tỉnh Magadan",
+      "region_lat": 60,
+      "region_lng": 130,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/19.png",
+          "maps": "/images/russia/19.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-089",
+      "src": [
+        "Ohdq"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe đen thế hệ 4 quanh Moskva",
+      "text": "Xe **đen thế hệ 4** chủ yếu quanh Moskva, Tver và Voronezh.",
+      "scope": "cũng gặp ở Tatarstan, ít hơn ở miền nam",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "region": "quanh Moskva, Tver và Voronezh",
+      "region_lat": 55.7,
+      "region_lng": 37.6,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/20.png",
+          "maps": "/images/russia/20.png"
+        }
+      ]
+    },
+    {
+      "id": "RU-090",
+      "src": [
+        "leH6"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Ảnh mùa đông chết chóc ở Vorkuta",
+      "text": "Vorkuta, cực bắc Cộng hoà Komi, có ảnh mùa đông trông **hoang tàn, thiếu sức sống**, đôi khi đất hơi đỏ; nhà tập thể có móng cao đặc trưng vùng cực bắc.",
+      "scope": "Vorkuta, cực bắc Cộng hoà Komi",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/21.png",
+          "maps": "https://goo.gl/maps/skpoE8BfJ4KZMhSLA"
+        }
+      ]
+    },
+    {
+      "id": "RU-091",
+      "src": [
+        "z9D5"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Ảnh mùa đông giống Vorkuta ở Vanino",
+      "text": "Sovetskaya Gavan và Vanino, đông tỉnh Khabarovsk, có ảnh mùa đông khá giống Vorkuta. !!Vorkuta phẳng hơn, thực vật thấp hơn, cằn cỗi hơn Vanino!!",
+      "scope": "Sovetskaya Gavan và Vanino, đông tỉnh Khabarovsk",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/24.png",
+          "maps": "https://goo.gl/maps/QpHaBrEup19Pi1Ee8"
+        }
+      ]
+    },
+    {
+      "id": "RU-092",
+      "src": [
+        "wOuI"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đường tới Okha, đất cát, cây thấp",
+      "text": "Đường tới Okha ở bắc đảo Sakhalin không trải nhựa, lộ rõ **đất cát**, hai bên là cây bụi thấp, còi cọc.",
+      "scope": "đường tới Okha, bắc đảo Sakhalin",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/28.png",
+          "maps": "https://goo.gl/maps/s7ZbbiA22SRZxMHR9"
+        }
+      ]
+    },
+    {
+      "id": "RU-093",
+      "src": [
+        "UcDG"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đường Khabarovsk - Vanino, núi và nắng",
+      "text": "Quốc lộ Khabarovsk - Vanino có **địa hình núi non**, ảnh rất nắng; đi hướng tây có xe đen, ăng-ten dài hơi mờ để xác nhận.",
+      "scope": "quốc lộ Khabarovsk - Vanino",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/25.png",
+          "maps": "https://goo.gl/maps/zziDfkbiuRycig5C8"
+        }
+      ]
+    },
+    {
+      "id": "RU-094",
+      "src": [
+        "Om12"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "mặt trời & khí hậu",
+      "title": "Mưa mù ở phía tây Khu tự trị Do Thái",
+      "text": "Khu tự trị Do Thái gần như chỉ có phủ sóng trên một con đường ngoài Birobidzhan; phía tây con đường này ảnh rất **mưa và sương mù**.",
+      "scope": "Khu tự trị Do Thái, phía tây, ngoài Birobidzhan",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/22.png",
+          "maps": "https://goo.gl/maps/NmnwHHvFen4MmGb57"
+        }
+      ]
+    },
+    {
+      "id": "RU-095",
+      "src": [
+        "ZovR"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "mặt trời & khí hậu",
+      "title": "Đường ướt sau mưa ở phía đông",
+      "text": "Ở phía đông Khu tự trị Do Thái, ảnh chuyển từ mưa sang **đường ướt sau khi mưa tạnh**.",
+      "scope": "Khu tự trị Do Thái, phía đông",
+      "uniqueness": "độc nhất",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/23.png",
+          "maps": "https://goo.gl/maps/YxVGggLfEf34mRHeA"
+        }
+      ]
+    },
+    {
+      "id": "RU-096",
+      "src": [
+        "FyT4"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "mặt trời & khí hậu",
+      "title": "Hoàng hôn trên quốc lộ P-297",
+      "text": "Ảnh **mặt trời sát chân trời**, nhìn về hướng đông, là quốc lộ P-297 tỉnh Amur, khoảng giữa hai thị trấn Never và Sivaki.",
+      "scope": "quốc lộ P-297 tỉnh Amur, giữa Never và Sivaki",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/38.png",
+          "maps": "https://goo.gl/maps/nhA7jLuKuZu9tQUZ6"
+        }
+      ]
+    },
+    {
+      "id": "RU-097",
+      "src": [
+        "IeTE"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Đồi cát hoàng hôn trên đảo Olkhon",
+      "text": "Đảo Olkhon trên hồ Baikal chỉ có một con đường, chạy qua **đồi cát lượn sóng lúc hoàng hôn**; thường thấy trực tiếp hồ Baikal với dãy núi phía bên kia bờ.",
+      "scope": "đảo Olkhon, hồ Baikal",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/27.png",
+          "maps": "https://maps.app.goo.gl/cCQTrKpkJBRXrKgM7"
+        }
+      ]
+    },
+    {
+      "id": "RU-098",
+      "src": [
+        "aHVz"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Lòng sông xanh, núi nhọn ở Tunkinsky",
+      "text": "Vườn quốc gia Tunkinsky, tây Buryatia, là một **lòng sông xanh tươi** với núi cao nhọn ở phía bắc; xanh hơn hẳn phần còn lại của Buryatia.",
+      "scope": "Vườn quốc gia Tunkinsky, tây Buryatia",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/26.png",
+          "maps": "https://goo.gl/maps/tmrfzfrMoCE8rFvHA"
+        }
+      ]
+    },
+    {
+      "id": "RU-099",
+      "src": [
+        "KHIG"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đường đất giữa sa mạc ở bắc Dagestan",
+      "text": "Trong vùng khô cằn phía tây biển Caspi, kiểu ảnh thế hệ 4 hoàn toàn phẳng, nông thôn, trên đường đất mờ vệt bánh xe chỉ có ở bắc Dagestan và tây nam tỉnh Astrakhan.",
+      "scope": "bắc Dagestan và tây nam tỉnh Astrakhan",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ruralgen4desert.png",
+          "maps": "https://goo.gl/maps/wLZatgSoH4XRQW3EA"
+        }
+      ]
+    },
+    {
+      "id": "RU-100",
+      "src": [
+        "ys4b"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây nhiệt đới chỉ có ở Biển Đen",
+      "text": "Cây nhiệt đới như cây cọ ở Nga ++chỉ mọc ven Biển Đen++, phổ biến nhất quanh Sochi.",
+      "scope": "ven Biển Đen, đặc biệt quanh Sochi",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ru_tropicalplants.png",
+          "maps": "https://maps.app.goo.gl/ptMmP1Tn8tCK23Ev9"
+        }
+      ]
+    },
+    {
+      "id": "RU-101",
+      "src": [
+        "xTY6"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "camera & xe Google",
+      "title": "Ba lô camera Kamchatka chiếm đa số",
+      "text": "Phần lớn ảnh ba lô camera đi bộ ở Nga nằm ở bán đảo Kamchatka, nhận ra bằng các dấu hiệu Kamchatka thông thường.",
+      "scope": "bán đảo Kamchatka",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/29.png",
+          "maps": "https://goo.gl/maps/4apMNhW3vrne6rzD8"
+        }
+      ]
+    },
+    {
+      "id": "RU-102",
+      "src": [
+        "tmTL"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển xanh dịch tiếng Anh ở Moskva",
+      "text": "Những biển màu xanh này ++chỉ có ở Moskva++, thường kèm **dịch tiếng Anh** cho các điểm du lịch quan trọng.",
+      "scope": "thành phố Moskva",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/31.png",
+          "maps": "https://goo.gl/maps/KTWF8wxtUWYJEnpJ7"
+        }
+      ]
+    },
+    {
+      "id": "RU-103",
+      "src": [
+        "wFmP"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường phiên âm ở Peterburg",
+      "text": "Biển tên đường ở Sankt-Peterburg có thêm phần **phiên âm La-tinh** trên nền đen, chủ yếu ở khu trung tâm.",
+      "scope": "trung tâm Sankt-Peterburg",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/32.png",
+          "maps": "https://goo.gl/maps/V7MwQJ9dVoBp6LbD8"
+        }
+      ]
+    },
+    {
+      "id": "RU-104",
+      "src": [
+        "ZPuK"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường tròn bốn thứ tiếng ở Saransk",
+      "text": "Thành phố Saransk có ++kiểu biển tên đường hình tròn riêng++, ghi tên đường bằng tới **4 ngôn ngữ**.",
+      "scope": "thành phố Saransk",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/saransksign.png",
+          "maps": "https://goo.gl/maps/NUGf4XDKhe5AfBxA8"
+        }
+      ]
+    },
+    {
+      "id": "RU-105",
+      "src": [
+        "vEQX"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Biển song ngữ Tatar dùng урамы",
+      "text": "Biển song ngữ tiếng Tatar dùng từ **'урамы'** (viết tắt ур.) thay cho 'улица', xuất hiện ở Tatarstan.",
+      "scope": "Cộng hoà Tatarstan",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/34.png",
+          "maps": "https://goo.gl/maps/NTJzdt2Lowh6t6vB9"
+        }
+      ]
+    },
+    {
+      "id": "RU-106",
+      "src": [
+        "O98Q"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Biển song ngữ Bashkir cũng dùng урамы",
+      "text": "Biển song ngữ tiếng Bashkir ở Bashkortostan cũng dùng **'урамы'** như tiếng Tatar, nhưng thường **không viết tắt**.",
+      "scope": "Cộng hoà Bashkortostan",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/33.png",
+          "maps": "https://goo.gl/maps/wvkoq736SbbDMzv37"
+        }
+      ]
+    },
+    {
+      "id": "RU-107",
+      "src": [
+        "mcGi"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Biển song ngữ Chuvash dùng урамӗ",
+      "text": "Biển song ngữ tiếng Chuvash, ở Chuvashia, dùng từ **'урамӗ'** cho đường phố.",
+      "scope": "Cộng hoà Chuvashia",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/35.png",
+          "maps": "https://goo.gl/maps/hn1opBqTADjTaXrMA"
+        }
+      ]
+    },
+    {
+      "id": "RU-108",
+      "src": [
+        "BBhW"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Biển song ngữ Mari dùng урем",
+      "text": "Biển song ngữ tiếng Mari, ở Mari El, dùng từ **'урем'** cho đường phố.",
+      "scope": "Cộng hoà Mari El",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/36.png",
+          "maps": "https://goo.gl/maps/wqsN4hkkPLwMRx976"
+        }
+      ]
+    },
+    {
+      "id": "RU-109",
+      "src": [
+        "eXFX"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Biển song ngữ Komi dùng улича",
+      "text": "Biển song ngữ tiếng Komi, ở Cộng hoà Komi, dùng từ **'улича'** cho đường phố.",
+      "scope": "Cộng hoà Komi",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/37.png",
+          "maps": "https://goo.gl/maps/Uv8ehvnkbKvwkAXG7"
+        }
+      ]
+    },
+    {
+      "id": "RU-110",
+      "src": [
+        "ENMg"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Cột sọc đỏ trắng ở Ulyanovsk",
+      "text": "Cột điện **sọc đỏ trắng xen kẽ** chủ yếu ở thành phố Ulyanovsk.",
+      "scope": "thành phố Ulyanovsk, cũng ít gặp quanh Nizhny Novgorod",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ulyanovskpole.png",
+          "maps": "https://goo.gl/maps/NwZMY8wXe9zC7fDL6"
+        }
+      ]
+    },
+    {
+      "id": "RU-111",
+      "src": [
+        "920v"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Cột kẻ vằn đỏ trắng ở Saransk",
+      "text": "Cột điện có **hoạ tiết vằn đỏ trắng** chủ yếu ở Saransk, cũng vài thành phố khác của Mordovia.",
+      "scope": "thành phố Saransk và vài nơi khác ở Cộng hoà Mordovia",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/saranskpole.png",
+          "maps": "https://goo.gl/maps/kfLttxjqBwDdtPxj7"
+        }
+      ]
+    },
+    {
+      "id": "RU-112",
+      "src": [
+        "gi5v"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Biển vàng đai kim loại ở Tatarstan",
+      "text": "**Biển số vàng gắn đai kim loại** quanh cột thường thấy ở Tatarstan, trên phần lớn (không phải tất cả) các cột.",
+      "scope": "Cộng hoà Tatarstan",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/39.png",
+          "maps": "https://goo.gl/maps/HB79yJrkMnhGpvP69"
+        }
+      ]
+    },
+    {
+      "id": "RU-113",
+      "src": [
+        "OENY"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Hai dải vàng quấn cột biển ở Murmansk",
+      "text": "Trên quốc lộ chính của Murmansk (thế hệ 4) và vài tuyến ở Karelia chụp năm 2018, phần lớn cột biển báo có **hai dải vàng quấn quanh**.",
+      "scope": "quốc lộ chính Murmansk, một số tuyến ở Karelia",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/murmanskpoleband.png",
+          "maps": "https://maps.app.goo.gl/g8UjT7NVhqaBmMibA"
+        }
+      ]
+    },
+    {
+      "id": "RU-114",
+      "src": [
+        "I6aA"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường lát đá cuội ở Kaliningrad",
+      "text": "**Đường lát đá cuội** đáng chú ý ở Kaliningrad, Nizhny Tagil (Sverdlovsk) và Kizel (Perm Krai).",
+      "scope": "Kaliningrad, Nizhny Tagil (Sverdlovsk), Kizel (Perm Krai)",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/ru_cobblestones.png",
+          "maps": "https://maps.app.goo.gl/iUD3LBhJYxSxdHFeA"
+        }
+      ]
+    },
+    {
+      "id": "RU-115",
+      "src": [
+        "LPj1"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Thanh sứ kéo dài ở nam Chelyabinsk",
+      "text": "**Thanh gắn sứ cách điện kéo dài** trên cột thường thấy ở nam tỉnh Chelyabinsk, đông Orenburg và nam Kemerovo.",
+      "scope": "nam Chelyabinsk, đông Orenburg, nam Kemerovo",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/40.png",
+          "maps": "https://goo.gl/maps/2mDHfZLuaQnfhAHQA"
+        }
+      ]
+    },
+    {
+      "id": "RU-116",
+      "src": [
+        "Ht2R"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Cột khung lưới thép ở Petrozavodsk",
+      "text": "Cột điện có **khung dạng lưới thép** thường thấy ở Petrozavodsk, hiếm hơn ở các thành phố như Tolyatti.",
+      "scope": "thành phố Petrozavodsk",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/42.png",
+          "maps": "https://goo.gl/maps/qYMotiwGEdrBw9DW9"
+        }
+      ]
+    },
+    {
+      "id": "RU-117",
+      "src": [
+        "2n7S"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Cột sơn đỏ chỉ có ở Murom",
+      "text": "Những **cột điện sơn đỏ** này ++chỉ thấy ở thành phố Murom++.",
+      "scope": "thành phố Murom",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/43.png",
+          "maps": "https://goo.gl/maps/3xNLTMmDTYyAwj4a7"
+        }
+      ]
+    },
+    {
+      "id": "RU-118",
+      "src": [
+        "y5RK"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Thanh sứ chéo góc ở Chita",
+      "text": "**Thanh gắn sứ cách điện kéo dài, chếch góc** trên cột là kiểu chỉ thấy ở thành phố Chita.",
+      "scope": "thành phố Chita",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/44.png",
+          "maps": "https://goo.gl/maps/Y7e9A9sXeWnLHApX8"
+        }
+      ]
+    },
+    {
+      "id": "RU-119",
+      "src": [
+        "344J"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu xám, hai phản quang đỏ ở P100",
+      "text": "Cột tiêu riêng biệt với **khối chữ nhật xám** và **hai phản quang đỏ** chỉ có trên quốc lộ P100, tỉnh Kostroma.",
+      "scope": "quốc lộ P100, tỉnh Kostroma",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/45.png",
+          "maps": "https://goo.gl/maps/Mcr4QFiPJLAxVFT6A"
+        }
+      ]
+    },
+    {
+      "id": "RU-120",
+      "src": [
+        "kMlj"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Móc chữ U giữ biển ở Chelyabinsk",
+      "text": "Biển người đi bộ gắn bằng **móc hình chữ U** trên cột chỉ có ở thành phố Chelyabinsk.",
+      "scope": "thành phố Chelyabinsk",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/46.png",
+          "maps": "https://goo.gl/maps/EAhm9boHG5wnar4L8"
+        }
+      ]
+    },
+    {
+      "id": "RU-121",
+      "src": [
+        "PzBt"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Khung giữ biển trang trí riêng ở Pskov",
+      "text": "Kiểu khung giữ biển người đi bộ **trang trí cầu kỳ, đặc trưng** chỉ thấy ở tỉnh Pskov.",
+      "scope": "tỉnh Pskov",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/47.png",
+          "maps": "https://goo.gl/maps/95TNogJjaX1rocKv6"
+        }
+      ]
+    },
+    {
+      "id": "RU-122",
+      "src": [
+        "kBRg"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển người đi bộ treo ở Nizhnevartovsk",
+      "text": "Thành phố Nizhnevartovsk có kiểu **biển người đi bộ treo lơ lửng** riêng.",
+      "scope": "thành phố Nizhnevartovsk",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/48.png",
+          "maps": "https://goo.gl/maps/DztUVR1jsTqVjcbh7"
+        }
+      ]
+    },
+    {
+      "id": "RU-123",
+      "src": [
+        "24Ka"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hàng rào chữ nhật bo tròn có vạch giữa",
+      "text": "Hàng rào hình chữ nhật bo góc, có **một vạch chạy giữa**, chỉ thấy ở tỉnh Chelyabinsk và đông Orenburg.",
+      "scope": "tỉnh Chelyabinsk và đông Orenburg",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/41.png",
+          "maps": "https://goo.gl/maps/iEP56gT1uyUqT4Dm6"
+        }
+      ]
+    },
+    {
+      "id": "RU-124",
+      "src": [
+        "aWaE"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hàng rào bo tròn mảnh ở Samara",
+      "text": "Hàng rào có **thanh trên bo tròn mảnh** gặp ở Syzran, Tolyatti và Samara; ở Tolyatti thường sơn màu vàng.",
+      "scope": "Syzran, Tolyatti, Samara",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/49.png",
+          "maps": "https://goo.gl/maps/NxMCLkBw4hDmXi268"
+        }
+      ]
+    },
+    {
+      "id": "RU-125",
+      "src": [
+        "3ve1"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hàng rào cam trang trí ở Irkutsk",
+      "text": "Hàng rào thiết kế trang trí, thường **màu cam sáng**, chỉ có ở thành phố Irkutsk.",
+      "scope": "thành phố Irkutsk",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/russia/50.png",
+          "maps": "https://goo.gl/maps/AKJzBqqmgKU1tvNu7"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "src": "fxVk",
+      "reason": "ảnh tổng hợp"
+    },
+    {
+      "src": "BFx0",
+      "reason": "chỉ là dấu phân cách mục, không có nội dung"
+    },
+    {
+      "src": "MXl5",
+      "reason": "chỉ là dấu phân cách mục, không có nội dung"
+    },
+    {
+      "src": "5QI9",
+      "reason": "chỉ là dấu phân cách mục, không có nội dung"
+    },
+    {
+      "src": "343R",
+      "reason": "chỉ là dấu phân cách mục, không có nội dung"
+    },
+    {
+      "src": "Lso1",
+      "reason": "lời giới thiệu mục con, không có manh mối"
+    },
+    {
+      "src": "fV2M",
+      "reason": "bản đồ vùng phủ tổng quan, đã đưa vào facts.coverage"
+    },
+    {
+      "src": "0522",
+      "reason": "mô tả phân bố camera thế hệ 4 tổng quát, đã đưa vào facts.coverage"
+    },
+    {
+      "src": "zTYx",
+      "reason": "mô tả loại ảnh phổ biến nhất mang tính nền, đã đưa vào facts.coverage"
+    },
+    {
+      "src": "3Urh",
+      "reason": "chỉ là dấu phân cách mục, không có nội dung"
+    },
+    {
+      "src": "tEq3",
+      "reason": "chỉ là dấu phân cách mục, không có nội dung"
+    }
+  ]
+}

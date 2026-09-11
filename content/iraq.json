@@ -1,0 +1,103 @@
+{
+ "slug": "iraq",
+ "code": "IQ",
+ "name_vi": "Iraq",
+ "name_en": "Iraq",
+ "continent": "Châu Á",
+ "subregion": "Tây Á (Trung Đông)",
+ "capital": "Baghdad",
+ "lat": 33.31,
+ "lng": 44.36,
+ "bbox": [33.30, 44.35, 33.33, 44.38],
+ "location_vi": "Iraq nằm ở Tây Á, giáp Thổ Nhĩ Kỳ ở phía bắc, Iran ở phía đông, Ả Rập Xê Út và Kuwait ở phía nam, Jordan và Syria ở phía tây; chỉ có một đoạn bờ biển ngắn ra vịnh Ba Tư ở đông nam.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["chữ Ả Rập"],
+  "languages": ["tiếng Ả Rập", "tiếng Kurd"],
+  "tld": ".iq",
+  "phone": "+964",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "cần kiểm chứng",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Toàn bộ vùng phủ Street View chỉ có một chuyến ba lô camera (trekker) bên trong và ngay ngoài Bảo tàng Quốc gia Iraq ở Baghdad"
+ },
+ "summary": "Iraq gần như không thể nhầm vì ++toàn bộ vùng phủ chỉ nằm trong một địa điểm duy nhất++: Bảo tàng Quốc gia Iraq (Iraqi National Museum) ở Baghdad. Ảnh chụp bằng ba lô camera có chất lượng kém, thường **cháy sáng** và vệt mờ hình nhọn đặc trưng. Phần lớn ảnh ở trong nhà giữa tượng và hiện vật khảo cổ, chỉ một sân nhỏ ngoài trời có cây chà là là ngoại lệ hiếm hoi.",
+ "summary_images": ["https://www.plonkit.net/images/iraq/0_iraq_summary.png"],
+ "toolkit": ["cách chơi", "camera & xe Google", "cảnh quan & thực vật"],
+ "confusions": [],
+ "cards": [
+  {
+   "id": "IQ-001",
+   "src": ["8Q3g"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cách chơi",
+   "title": "Toàn bộ vùng phủ trong một bảo tàng",
+   "text": "Toàn bộ vùng phủ của Iraq chỉ nằm trong ++Bảo tàng Quốc gia Iraq (Iraqi National Museum)++ ở Baghdad, không có ảnh nào ngoài đường phố.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iraq/Coverage_location.png", "maps": "https://goo.gl/maps/tHuevnuaPPyfP3ST8" }]
+  },
+  {
+   "id": "IQ-002",
+   "src": ["ZqvN"],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera ba lô cháy sáng, màu kém",
+   "text": "Camera ba lô chụp Iraq gần giống thế hệ 2 (Gen 2) nhưng **ảnh cháy sáng, màu sắc kém** hơn hẳn. !!Chất lượng này đôi khi được gọi là thế hệ 1,5 (Gen 1.5)!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 2,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iraq/Trekker_mounted_on_cart.png", "maps": "https://goo.gl/maps/TYRcoYXiDN18npct5" }]
+  },
+  {
+   "id": "IQ-003",
+   "src": ["GRAo"],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Vệt mờ camera hình nhọn",
+   "text": "Vệt mờ của ba lô camera Iraq có **hình nhọn, viền rõ nét**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iraq/Bild_2022-07-01_181801364.png", "maps": "https://goo.gl/maps/2yv4UYpvhiUn7LwcA" }]
+  },
+  {
+   "id": "IQ-004",
+   "src": ["sXI8"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Sân ngoài trời trồng cây chà là",
+   "text": "Điểm duy nhất chụp ngoài trời là ++một sân nhỏ có lối đi chéo, trồng cây chà là++; đây cũng là chỗ hiếm hoi đôi khi lọt vào bản đồ các trò chơi khác.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iraq/Bild_2022-07-01_181856327.png", "maps": "https://goo.gl/maps/MHY3BKixH2BKhx3p6" }]
+  },
+  {
+   "id": "IQ-005",
+   "src": ["gZMi"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "khác",
+   "title": "Bên trong bảo tàng có tượng, bia đá",
+   "text": "Bên trong bảo tàng có **tượng, bia đá cổ** và nhiều hiện vật khảo cổ, cùng vài phòng phía sau.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iraq/Steeles.png", "maps": "https://goo.gl/maps/uN2uxkfFMPMU76np9" }]
+  }
+ ],
+ "skipped": [
+  { "src": "sW7n", "reason": "ảnh tổng hợp" }
+ ]
+}

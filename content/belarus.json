@@ -1,0 +1,119 @@
+{
+ "slug": "belarus",
+ "code": "BY",
+ "name_vi": "Belarus",
+ "name_en": "Belarus",
+ "continent": "Châu Âu",
+ "subregion": "Đông Âu",
+ "capital": "Minsk",
+ "lat": 53.7,
+ "lng": 28.0,
+ "bbox": [51.3, 23.2, 56.2, 32.7],
+ "location_vi": "Belarus là nước nội lục Đông Âu, giáp Nga ở phía đông, Ukraina ở phía nam, Ba Lan ở phía tây, Litva và Latvia ở phía bắc.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Cyrillic"],
+  "languages": ["tiếng Belarus", "tiếng Nga"],
+  "tld": ".by",
+  "phone": "+375",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "cần kiểm chứng",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Chỉ có một ba lô camera duy nhất đi trong khu phố cổ Minsk; ngoài ra chỉ có ảnh lấn biên từ nước láng giềng"
+ },
+ "summary": "Belarus trên Street View gần như chỉ có ++một ba lô camera duy nhất đi bộ trong khu phố cổ Minsk++, nên thay vì học nhiều dấu hiệu rải khắp nước, chỉ cần nhớ đúng khung cảnh này. Kiến trúc châu Âu cổ điển, tường trắng hoặc pastel, cùng **nhà thờ Chúa Thánh Thần hai tháp chuông** là các mốc nhận diện chính. Biển tên đường màu xanh lục biển, chữ Cyrillic có thể là tiếng Belarus hoặc tiếng Nga. !!Muốn chắc là Belarus chứ không phải Nga, tìm chữ cái ў hoặc і, hai chữ này không có trong tiếng Nga!!.",
+ "summary_images": ["https://www.plonkit.net/images/belarus/0_summary_belarus.png"],
+ "toolkit": ["chữ viết & ngôn ngữ", "kiến trúc & nhà cửa", "địa danh", "camera & xe Google", "biển báo", "đường sá & vỉa hè"],
+ "confusions": [
+  { "with": "RU", "how_to_tell": "Belarus dùng chung Cyrillic với Nga nhưng có thêm chữ ў và і không có trong tiếng Nga; toàn bộ vùng phủ Belarus chỉ là một ba lô camera duy nhất ở Minsk nên không có chỗ nào khác để nhầm" }
+ ],
+ "cards": [
+  {
+   "id": "BY-001",
+   "src": ["Jq87"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Chỉ có một ba lô camera ở Minsk",
+   "text": "Toàn bộ Belarus, trừ ảnh lấn biên, ++chỉ có một ba lô camera (đi bộ) duy nhất, đi trong khu phố cổ Minsk++. Camera thấp hơn xe Google thường, chủ yếu đi trên đường dành cho người đi bộ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/belarus/Coverage_map.png", "maps": "/images/belarus/Coverage_map.png" }]
+  },
+  {
+   "id": "BY-002",
+   "src": ["GrKy"],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Phố cổ với kiến trúc châu Âu cổ điển",
+   "text": "Khu vực camera đi qua là **phố cổ Minsk**, kiến trúc châu Âu cổ điển được bảo tồn tốt, tường nhà trắng hoặc pastel; hầu hết là đường đi bộ.",
+   "scope": "khu phố cổ Minsk",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/belarus/General_look.png", "maps": "https://goo.gl/maps/T2dS9DmPMAHvoG7s7" }]
+  },
+  {
+   "id": "BY-003",
+   "src": ["aHmA"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "địa danh",
+   "title": "Nhà thờ Chúa Thánh Thần hai tháp",
+   "text": "**Nhà thờ Chúa Thánh Thần** với hai tháp chuông là mốc nổi bật, thường thấy được từ xa trong ảnh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/belarus/church.png", "maps": "https://goo.gl/maps/knpeW7A115CrHQaZ9" }]
+  },
+  {
+   "id": "BY-004",
+   "src": ["JIQL"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "đường sá & vỉa hè",
+   "title": "Vỉa hè lát đá xám, một đoạn hồng",
+   "text": "Vỉa hè nơi camera đi qua chủ yếu lát **gạch xám hình chữ nhật**; có một đoạn nhỏ lát gạch **hồng nhạt** theo hoa văn riêng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/belarus/by_pavement.png", "maps": "https://goo.gl/maps/GsTiY3PefHnHorth9" }]
+  },
+  {
+   "id": "BY-005",
+   "src": ["nIJX"],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Cyrillic có ў và і riêng",
+   "text": "Biển báo dùng tiếng Belarus hoặc tiếng Nga, cả hai đều viết bằng chữ **Cyrillic**. !!Chữ cái ў và і không có trong tiếng Nga, thấy hai chữ này là chắc chắn Belarus!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 1,
+   "confusable": ["RU"],
+   "images": [{ "url": "https://www.plonkit.net/images/belarus/by_language.png", "maps": "/images/belarus/by_language.png" }]
+  },
+  {
+   "id": "BY-006",
+   "src": ["USRk"],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển tên đường xanh lục biển",
+   "text": "Biển tên đường ở trung tâm Minsk màu **xanh lục biển**, thấy gần như khắp nơi camera đi qua. Nhìn kỹ có thể đọc chữ Cyrillic **'вул'**, nghĩa là đường phố.",
+   "scope": "khu phố cổ Minsk",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/belarus/Street_signs.png", "maps": "https://goo.gl/maps/SCKDqSV1qcotwwbFA" }]
+  }
+ ],
+ "skipped": [
+  { "src": "3qDG", "reason": "ảnh tổng hợp" }
+ ]
+}

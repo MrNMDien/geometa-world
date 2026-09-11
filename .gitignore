@@ -1,0 +1,14 @@
+# may / tam
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+# du lieu gia lap cua dev server Apps Script
+tools/.dev-sheets.json
+# anh chup soat giao dien (sinh lai duoc bang tools/shoot.cjs)
+.impeccable/review/
+.impeccable/live/
+# du lieu Sheet xuat ra de chuyen sang Supabase (co ten nguoi hoc)
+migrate/
+# Vercel
+.vercel/

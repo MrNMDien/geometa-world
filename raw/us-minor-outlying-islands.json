@@ -1,0 +1,241 @@
+{
+ "slug": "us-minor-outlying-islands",
+ "title": "US Minor Outlying Islands",
+ "code": "UM-MQ",
+ "cat": [
+  "North America"
+ ],
+ "updatedAt": "2023-10-12T00:00:00.000Z",
+ "source": "plonkit.net/us-minor-outlying-islands",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying the islands",
+   "items": [
+    {
+     "id": "N38T",
+     "kind": "tip",
+     "section": "Identifying the islands",
+     "text": [
+      "The US Minor Outlying Islands are a chain of islands that are US overseas territories. As such, it is counted as **the US** for country streak purposes.",
+      "The guide will be somewhat skewed towards the Midway Atoll, as that is the only island with pinpointable coverage.",
+      "NOTE: The easiest way to locate the Midway Atoll on the map is to zoom in slightly to the west of the North Pacific Ocean map label."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_countrystreak.png",
+       "maps": "/images/us-minor-outlying-islands/midway_countrystreak.png"
+      }
+     ]
+    },
+    {
+     "id": "72r4",
+     "kind": "tip",
+     "section": "Identifying the islands",
+     "text": [
+      "The coverage on the Midway Atoll was made with a **Generation 2 camera**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_gen2.png",
+       "maps": "https://goo.gl/maps/PJEEw73taHwJb65u7"
+      }
+     ]
+    },
+    {
+     "id": "RgPj",
+     "kind": "tip",
+     "section": "Identifying the islands",
+     "text": [
+      "One of the most distinct features of the Midway atoll is the presence of multiple **albatrosses** on almost every single location."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_albatrosses.png",
+       "maps": "https://goo.gl/maps/Kakx6BbTK2Mp61HV6"
+      }
+     ]
+    },
+    {
+     "id": "ware",
+     "kind": "tip",
+     "section": "Identifying the islands",
+     "text": [
+      "A large part of the coverage on the Midway Atoll was taken on two **runways**, which are the only areas where it can be difficult to spot the albatrosses."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_runways.png",
+       "maps": "https://goo.gl/maps/hpfryhPkGfAgZqjn6"
+      }
+     ]
+    },
+    {
+     "id": "9Msy",
+     "kind": "tip",
+     "section": "Identifying the islands",
+     "text": [
+      "The islands other than the Midway Atoll can generally be characterised by three things. Firstly, the **Generation 3 trekker** coverage. Secondly, the low, **bushy** vegetation, and thirdly, the presence of numerous **birds**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_otherislands.png",
+       "maps": "https://goo.gl/maps/YALv3V46aVBbjXds8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Region-specific clues",
+   "items": [
+    {
+     "id": "9k4l",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "A **nicely paved runway** can be seen going west to east on the southern side of the Midway Atoll."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_nicerunway.png",
+       "maps": "https://goo.gl/maps/F9kQ53oULpwe9pna7"
+      }
+     ]
+    },
+    {
+     "id": "vizw",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "A **poorly paved runway** can be seen going north to south on the Midway Atoll. The pavement gets increasingly poor to the [north](https://goo.gl/maps/d45BgC8WQFuxeAE67)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_roughrunway.png",
+       "maps": "https://goo.gl/maps/9LnkL81nBAfS9Qym8"
+      }
+     ]
+    },
+    {
+     "id": "ytJi",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "On the eastern side of the Midway Atoll, you can find a **small village**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_town.png",
+       "maps": "https://goo.gl/maps/hokkxYeomeYi5MPq7"
+      }
+     ]
+    },
+    {
+     "id": "UJW5",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Southeast Island is arguably the least distinctive island in the chain. It has a small lake near the centre, and a large amount of birds in the sky."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_southeastisland.png",
+       "maps": "https://goo.gl/maps/1z9K9Q9iAftdDTTz6"
+      }
+     ]
+    },
+    {
+     "id": "KERJ",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Lisianski Island only has coverage right by the shore and can typically be recognised by the **large bushes** going around the entire island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_lisianskiisland.png",
+       "maps": "https://goo.gl/maps/F5psr4siuK3fiKR9A"
+      }
+     ]
+    },
+    {
+     "id": "FXcL",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "Laysan Island is the only island in the chain where the coverage has almost **no clouds**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_laysanisland.png",
+       "maps": "https://goo.gl/maps/cNLCGPvTvqv7LjXk8"
+      }
+     ]
+    },
+    {
+     "id": "mjUK",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "The French Frigate Shoals is a fairly long and thin island with a shabby-looking runway. The island has by far the **largest number of birds** out of all islands in the chain."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_frenchairport.png",
+       "maps": "https://goo.gl/maps/K6ZksuXBqhnuJbYs9"
+      }
+     ]
+    },
+    {
+     "id": "RIgw",
+     "kind": "tip",
+     "section": "Region-specific clues",
+     "text": [
+      "East Island is the **smallest** island in the chain. There is barely any vegetation and you can see the ocean in all directions."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_eastisland.png",
+       "maps": "https://goo.gl/maps/oMVSWipvpK1mcT3U8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "mgq8",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The western corner of the Midway Atoll runway is arguably the **most common location** on the official Geoguessr world map and may thus be worth remembering, particularly for a newer player."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_westcorner.png",
+       "maps": "https://goo.gl/maps/i9mxerD8Z3eBzGQF7"
+      }
+     ]
+    },
+    {
+     "id": "PVL3",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "Eastern Island, situated right next to the Midway Atoll, has two small areas of low-quality **tripod coverage**. It does not have any other official coverage."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_tripods.png",
+       "maps": "https://goo.gl/maps/gFcW5YXhgnCPArG6A"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

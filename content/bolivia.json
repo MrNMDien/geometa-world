@@ -1,0 +1,1433 @@
+{
+  "slug": "bolivia",
+  "code": "BO",
+  "name_vi": "Bolivia",
+  "name_en": "Bolivia",
+  "continent": "Nam Mỹ",
+  "subregion": "Nón Nam Mỹ",
+  "capital": "Sucre (thủ đô theo hiến pháp; chính phủ đặt ở La Paz)",
+  "lat": -16.7,
+  "lng": -64.7,
+  "bbox": [
+    -20.5,
+    -69.6,
+    -15.8,
+    -62.5
+  ],
+  "location_vi": "Nằm giữa lòng Nam Mỹ, không giáp biển; giáp Peru và Chile ở phía tây dọc cao nguyên Altiplano và dãy Andes, Argentina và Paraguay ở phía nam, Brazil ở phía đông và bắc. Vùng phủ Street View chỉ tập trung ở miền trung và trung-tây, quanh các thành phố lớn.",
+  "facts": {
+    "drive_side": "phải",
+    "scripts": [
+      "Latin"
+    ],
+    "languages": [
+      "tiếng Tây Ban Nha",
+      "tiếng Quechua",
+      "tiếng Aymara"
+    ],
+    "tld": ".bo",
+    "phone": "+591",
+    "hemisphere": "Nam bán cầu",
+    "plate": "Biển ngắn, nền trắng chữ xanh dương",
+    "road_lines": "Vạch giữa vàng, trắng hoặc pha trộn cả hai; vạch mép luôn màu trắng",
+    "coverage": "Chỉ có camera thế hệ 3, xe trắng không ăng-ten; vùng phủ hẹp, tập trung quanh 6 thành phố chính"
+  },
+  "summary": "Bolivia là nước không giáp biển ở trung tâm Nam Mỹ, chỉ có ảnh Street View camera thế hệ 3 với ++xe trắng không ăng-ten phủ toàn quốc++ — dấu hiệu gốc rất mạnh. Vùng phủ hẹp, gần như chỉ quanh 6 thành phố chính và vài quốc lộ nối chúng, nên học kỹ đặc điểm từng thành phố (La Paz nhiều đồi, El Alto khô bụi, Cochabamba có núi phía bắc, Oruro khô nhất, Sucre/Potosí nhiều đồi, Santa Cruz nhiệt đới) rất đáng giá. **Nhà gạch đỏ dở dang, cột gỗ cong queo và cột biển báo vuông trắng** là các dấu hiệu quốc gia đáng tin, dù vài nét giống Peru láng giềng.",
+  "summary_images": [
+    "https://www.plonkit.net/images/bolivia/0_Copy_of_Copy_of_Copy_of_Copy_of_Copy_of_Infographic__284_29.png"
+  ],
+  "toolkit": [
+    "camera & xe Google",
+    "kiến trúc & nhà cửa",
+    "cột điện",
+    "đường sá & vỉa hè",
+    "biển báo",
+    "địa hình & màu đất"
+  ],
+  "confusions": [
+    {
+      "with": "PE",
+      "how_to_tell": "Xe trắng không ăng-ten, kiến trúc gạch đỏ, trang phục truyền thống, cột biển báo và vạch hộ lan đều có nét giống Peru; phân biệt qua màu sắc ngược nhau ở hộ lan/cột biển báo, hoặc hãng Tigo không hoạt động ở Peru"
+    },
+    {
+      "with": "CL",
+      "how_to_tell": "Xe trắng không ăng-ten và vạch kẻ đường đơn giản cũng gặp ở Chile; Chile không pha trộn màu vạch giữa như Bolivia"
+    },
+    {
+      "with": "AR",
+      "how_to_tell": "Mốc cây số đen trắng nhìn xa dễ nhầm mốc Argentina, nhưng mốc Argentina luôn có số hiệu đường còn mốc Bolivia thì không; cột điện đôi hiếm khi cũng gặp ở Argentina"
+    }
+  ],
+  "cards": [
+    {
+      "id": "BO-001",
+      "src": [
+        "qrcc"
+      ],
+      "section": "nhận diện",
+      "topic": "biển số xe",
+      "title": "Biển số ngắn, chữ xanh dương",
+      "text": "Biển số Bolivia ngắn, nền **trắng chữ xanh dương**. !!Qua vệt mờ camera, chữ xanh có thể mờ tới mức biển trông như trắng trơn!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_licenceplate.png",
+          "maps": "/images/bolivia/1_licenceplate.png"
+        }
+      ]
+    },
+    {
+      "id": "BO-002",
+      "src": [
+        "jgzQ"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Chỉ có xe trắng không ăng-ten",
+      "text": "Bolivia chỉ có ảnh camera thế hệ 3 (Gen 3): ++xe Google trắng, không ăng-ten phủ toàn bộ nước++. !!Peru và Chile cũng có xe trắng không ăng-ten!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 2,
+      "confusable": [
+        "PE",
+        "CL"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_googlecar.png",
+          "maps": "https://goo.gl/maps/X9z2xwXd73tvwmSQ7"
+        }
+      ]
+    },
+    {
+      "id": "BO-003",
+      "src": [
+        "5Eqs"
+      ],
+      "section": "nhận diện",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà gạch đỏ dở dang",
+      "text": "Nhiều nhà ở Bolivia xây bằng **gạch đỏ to**, trông như chưa hoàn thiện. !!Kiểu kiến trúc này cũng phổ biến ở vài vùng của Peru!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_redbrick.png",
+          "maps": "https://goo.gl/maps/Mf5uxrCFCNQPEQWw5"
+        }
+      ]
+    },
+    {
+      "id": "BO-004",
+      "src": [
+        "wFBZ"
+      ],
+      "section": "nhận diện",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch giữa pha trộn, vạch mép trắng",
+      "text": "Vạch giữa có thể toàn **vàng**, vàng-trắng, hoặc toàn **trắng**; vạch mép luôn màu trắng. !!Chile chỉ dùng toàn trắng hoặc toàn vàng, không pha trộn; Peru đôi khi chỉ có vạch mép không vạch giữa — kiểu này rất hiếm ở Bolivia!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "CL",
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_roadlines.png",
+          "maps": "https://goo.gl/maps/cnqmpu75r6LhU9pz5"
+        }
+      ]
+    },
+    {
+      "id": "BO-005",
+      "src": [
+        "aQXK"
+      ],
+      "section": "nhận diện",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường bê tông tấm khá phổ biến",
+      "text": "Ngoài đường nhựa thường gặp, **đường bê tông tấm** cũng khá phổ biến ở Bolivia.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_concreteroads.png",
+          "maps": "https://goo.gl/maps/VpSJ5NB675vWiC4VA"
+        }
+      ]
+    },
+    {
+      "id": "BO-006",
+      "src": [
+        "rTJh"
+      ],
+      "section": "nhận diện",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường đá cuội có hàng đá thẳng",
+      "text": "Đường lát đá cuội cũng nhiều, thường có **vài hàng đá xếp thẳng** ngăn cách phần đá cuội lát lộn xộn ở giữa.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_cobblestoneroad.png",
+          "maps": "https://goo.gl/maps/qHWJvrAvTgmVTPaX8"
+        }
+      ]
+    },
+    {
+      "id": "BO-007",
+      "src": [
+        "IcXQ"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Cột biển báo vuông to, trắng",
+      "text": "Cột biển báo Bolivia thường là loại **vuông to, màu trắng**. !!Peru dùng cột kẻ sọc đen trắng kiểu vằn ngựa!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_signpost.png",
+          "maps": "https://goo.gl/maps/qfL2gmq2qiVWiv8E6"
+        }
+      ]
+    },
+    {
+      "id": "BO-008",
+      "src": [
+        "8kIo"
+      ],
+      "section": "nhận diện",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hộ lan vạch vàng-đen, vàng ngoài",
+      "text": "Hộ lan đôi khi có vạch **vàng-đen**, vạch vàng luôn nằm ở ngoài cùng. !!Peru có vạch tương tự nhưng ngược lại: vạch đen nằm ngoài cùng!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_guardrailmarking.png",
+          "maps": "https://goo.gl/maps/gHKUzNvXsCzv8jaJ6"
+        }
+      ]
+    },
+    {
+      "id": "BO-009",
+      "src": [
+        "eNja"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột bê tông lỗ ghim hoặc cột gỗ",
+      "text": "Cột điện Bolivia có hai kiểu chính: cột bê tông tròn (thường có **lỗ ghim nhỏ** gần đỉnh) và cột gỗ. Kiểu đầu cột rất đa dạng nên không nên dựa quá nhiều vào cột điện; hiếm khi gặp cả cột kiểu Argentina.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_poles.png",
+          "maps": "https://goo.gl/maps/4e96N5ehWsKUJnuWA"
+        }
+      ]
+    },
+    {
+      "id": "BO-010",
+      "src": [
+        "qTVY"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột gỗ cong queo ở miền đông",
+      "text": "Nhiều cột gỗ, nhất là ở phía đông vùng phủ Street View, ++cong queo rõ rệt++ như làm từ thân cây tại chỗ. Cột cong nhẹ có thể gặp ở nơi khác, nhưng cong nhiều kiểu này là dấu hiệu tốt cho Bolivia.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_scuffedpole.png",
+          "maps": "https://goo.gl/maps/CkCekdbSNXo6E1TF6"
+        }
+      ]
+    },
+    {
+      "id": "BO-011",
+      "src": [
+        "D81j"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Mốc km đen trắng, không số đường",
+      "text": "Mốc cây số đen trắng: phần trên màu đen ghi chữ 'Km', phần dưới trắng ghi số khoảng cách, ++không có số hiệu đường++. !!Nhìn xa dễ nhầm với mốc của Argentina, nhưng mốc Argentina luôn có số hiệu đường!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "AR"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_kmmarker.png",
+          "maps": "https://goo.gl/maps/BaXvQMB5kT2ADpf77"
+        }
+      ]
+    },
+    {
+      "id": "BO-012",
+      "src": [
+        "4FCc"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Trang phục truyền thống, váy pollera",
+      "text": "Nhiều phụ nữ Bolivia mặc **trang phục truyền thống**: mũ phớt tròn, khăn choàng nhiều màu và váy xếp ly rộng (pollera). !!Trang phục tương tự cũng gặp ở vài vùng Peru gần biên giới!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_clothes.png",
+          "maps": "https://goo.gl/maps/Nj9PrsNN3bsXP7ah8"
+        }
+      ]
+    },
+    {
+      "id": "BO-013",
+      "src": [
+        "dcL2"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Graffiti chính trị 'MAS' và 'Evo'",
+      "text": "Khi Street View chụp Bolivia, đảng cầm quyền là MAS; nhiều hình graffiti chính trị có chữ ++'MAS' và 'Evo'++ (tên cựu tổng thống Evo Morales).",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_MASandEVO.png",
+          "maps": "https://goo.gl/maps/WNrao9dSkTZ7oSCw5"
+        }
+      ]
+    },
+    {
+      "id": "BO-014",
+      "src": [
+        "dcL2"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Vật dụng sơn đen-trắng-xanh",
+      "text": "Nhiều vật dụng ngẫu nhiên còn được sơn theo màu của đảng cầm quyền: **đen, trắng và một mảng xanh dương lớn** — tổ hợp màu này là dấu hiệu tốt cho Bolivia.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_MASandEVO.png",
+          "maps": "https://goo.gl/maps/WNrao9dSkTZ7oSCw5"
+        }
+      ]
+    },
+    {
+      "id": "BO-015",
+      "src": [
+        "k1TC"
+      ],
+      "section": "nhận diện",
+      "topic": "khác",
+      "title": "Quốc kỳ thứ hai Wiphala",
+      "text": "Bolivia có **quốc kỳ thứ hai** gọi là Wiphala: tấm vải vuông ghép từ 7 màu xếp chéo. Thỉnh thoảng thấy trên trụ sở chính quyền hoặc biển dự án.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_wiphala.png",
+          "maps": "https://goo.gl/maps/wvp21xUpa1UHkHwf9"
+        }
+      ]
+    },
+    {
+      "id": "BO-016",
+      "src": [
+        "ltvb"
+      ],
+      "section": "nhận diện",
+      "topic": "thương hiệu & cửa hàng",
+      "title": "Quảng cáo hãng Tigo",
+      "text": "Ở khu vực đô thị hay thấy quảng cáo hãng viễn thông **Tigo** (logo xanh dương). !!Hãng này không hoạt động ở Peru nên rất hữu ích khi phân vân giữa hai nước, nhưng Tigo cũng có ở nhiều nước Mỹ Latinh khác!!.",
+      "scope": "khu đô thị",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_tigo.png",
+          "maps": "https://maps.app.goo.gl/hgvybMtF11nXFK4H6"
+        }
+      ]
+    },
+    {
+      "id": "BO-017",
+      "src": [
+        "EaWE"
+      ],
+      "section": "nhận diện",
+      "topic": "địa hình & màu đất",
+      "title": "Đất đá tông đỏ khi bí quá",
+      "text": "Hết cách thì nhìn màu đất đá: Bolivia thường có **tông đỏ** rõ hơn các nước Andes khác. Chỉ nên dùng khi không còn dấu hiệu nào khác, vì không chắc chắn lắm.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/1_redrocks.png",
+          "maps": "https://goo.gl/maps/KgAzAFqvBLUqthLC9"
+        }
+      ]
+    },
+    {
+      "id": "BO-018",
+      "src": [
+        "TP1D"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Vùng phủ hẹp, quanh 6 thành phố",
+      "text": "Vùng phủ Street View Bolivia rất hẹp, chỉ tập trung ở miền trung và trung-tây. Sáu thành phố chính (La Paz/El Alto, Cochabamba, Oruro, Sucre, Potosí, Santa Cruz) có ảnh cả trong ngõ nhỏ; ngoài ra chỉ có đường chính, kể cả 'đường chính' nhiều đoạn vẫn chưa trải nhựa.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_coveragemap.png",
+          "maps": "/images/bolivia/2_coveragemap.png"
+        }
+      ]
+    },
+    {
+      "id": "BO-019",
+      "src": [
+        "1ybL"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cao nguyên Altiplano cỏ búi tròn",
+      "text": "Cao nguyên Altiplano chiếm phần lớn miền tây Bolivia, phủ **đồng cỏ** từ xanh tới khô cằn; vài nơi trồng trọt được, vài nơi rất khô. Cỏ mọc thành **búi tròn** khá phổ biến. !!Địa hình nhìn chung khá bằng phẳng nhưng vẫn thấy đồi núi xung quanh!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "cao nguyên Altiplano",
+      "region_lat": -18,
+      "region_lng": -67.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_altiplano.png",
+          "maps": "https://goo.gl/maps/H5fnKKWWQggFrZDK6"
+        }
+      ]
+    },
+    {
+      "id": "BO-020",
+      "src": [
+        "KhV3"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Altiplano phía bắc xanh hơn",
+      "text": "Phần Altiplano gần El Alto và La Paz ở phía bắc thường **xanh tươi hơn**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "Altiplano phía bắc (quanh El Alto và La Paz)",
+      "region_lat": -16.5,
+      "region_lng": -68.15,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_greenaltiplano.png",
+          "maps": "https://goo.gl/maps/rbrzceWKYh31VB6W7"
+        }
+      ]
+    },
+    {
+      "id": "BO-021",
+      "src": [
+        "Z8Ei"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Altiplano phía nam khô hơn",
+      "text": "Ngược lại, nửa nam Altiplano quanh Oruro và các đường đi về hướng Chile trông **khô cằn hơn**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "Altiplano phía nam (quanh Oruro)",
+      "region_lat": -18.5,
+      "region_lng": -67.1,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_aridaltiplano.png",
+          "maps": "https://goo.gl/maps/jdqEiFzvqpYhtoFD6"
+        }
+      ]
+    },
+    {
+      "id": "BO-022",
+      "src": [
+        "EPdA"
+      ],
+      "section": "vùng",
+      "topic": "địa danh",
+      "title": "Hồ Titicaca thấy từ hai tuyến",
+      "text": "Hồ Titicaca, giáp Peru, là mặt nước lớn nhất Bolivia, nằm trong Altiplano. Thấy được từ đoạn Ruta 1 giữa Desaguadero và Guaqui (hồ luôn ở phía bắc), hoặc đoạn Ruta 2 giữa San Pablo de Tiquina và Batallas (hồ ở phía nam hoặc tây). Cảnh quanh hồ **xanh hơn hẳn** phần lớn miền tây.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "hồ Titicaca",
+      "region_lat": -16,
+      "region_lng": -69,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_laketiticaca.png",
+          "maps": "https://goo.gl/maps/bSKbaorRZJUb5kGq9"
+        }
+      ]
+    },
+    {
+      "id": "BO-023",
+      "src": [
+        "fO7D"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Dãy Andes giữa Altiplano và Amazon",
+      "text": "Bị núi cao bao quanh khắp nơi thì có thể đang ở dãy Andes, chạy chéo tây bắc-đông nam giữa Altiplano và rừng Amazon. !!Bản thân Altiplano cũng có vài ngọn núi nhỏ, đứng riêng lẻ!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "dãy Andes (Bolivia)",
+      "region_lat": -17.5,
+      "region_lng": -66.8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/Bolivia_mountains.png",
+          "maps": "https://maps.app.goo.gl/BWxtZzqV5ovoocZn7"
+        }
+      ]
+    },
+    {
+      "id": "BO-024",
+      "src": [
+        "xLWH"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Phía đông Andes xanh, nhiệt đới",
+      "text": "Phía đông dãy Andes rất **xanh và nhiệt đới**, nhiều đất nông nghiệp, nhất là quanh Santa Cruz. Địa hình khá bằng phẳng, thấy đồi lớn ở đoạn gần núi hơn. Đất thường có **màu hồng**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "phía đông dãy Andes (quanh Santa Cruz)",
+      "region_lat": -17.8,
+      "region_lng": -63.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_eastofandes.png",
+          "maps": "https://goo.gl/maps/Lc1iYM2x1EXLLZXp6"
+        }
+      ]
+    },
+    {
+      "id": "BO-025",
+      "src": [
+        "ImLA"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đường đất đỏ hồng chỉ ở Santa Cruz",
+      "text": "Trong vùng nhiệt đới này, đường chưa trải nhựa chỉ có ở quanh Santa Cruz, cũng có **đất màu hồng** đặc trưng.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "phía đông dãy Andes (quanh Santa Cruz)",
+      "region_lat": -17.8,
+      "region_lng": -63.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/2_santacruzunpaved.png",
+          "maps": "https://goo.gl/maps/kmYtQkCkTm4mEfcq6"
+        }
+      ]
+    },
+    {
+      "id": "BO-026",
+      "src": [
+        "ZO0c"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đá cuội nhiều nhất quanh Cochabamba",
+      "text": "Ngoài là dấu hiệu nhận diện cả nước, **đường lát đá cuội** tập trung nhiều nhất ở trong và đông nam Cochabamba.",
+      "scope": "cũng gặp ở Sucre, hiếm ở La Paz",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "quanh và đông nam Cochabamba",
+      "region_lat": -17.5,
+      "region_lng": -66,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cobblestone_roads_distribution.png",
+          "maps": "https://maps.app.goo.gl/nujoA76LzWnSh3d86"
+        }
+      ]
+    },
+    {
+      "id": "BO-027",
+      "src": [
+        "RDmK"
+      ],
+      "section": "vùng",
+      "topic": "địa danh",
+      "title": "La Paz và El Alto: đô thị song sinh",
+      "text": "La Paz và El Alto là ++cặp đô thị song sinh++ nằm sát nhau nhưng có vẻ ngoài rất khác nhau.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "region": "thành phố La Paz và El Alto",
+      "region_lat": -16.5,
+      "region_lng": -68.15,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_elaltolapaz.png",
+          "maps": "https://maps.app.goo.gl/KXk8Vq7X3tVJXjBQ9"
+        }
+      ]
+    },
+    {
+      "id": "BO-028",
+      "src": [
+        "WzWu"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "La Paz nhiều đồi, sườn xanh",
+      "text": "La Paz là thành phố **nhiều đồi**, nằm trong các thung lũng uốn lượn, đồi quanh thường phủ **cây xanh** — khác với sườn đồi khô ở nhiều đô thị Bolivia khác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố La Paz",
+      "region_lat": -16.5,
+      "region_lng": -68.15,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_La_Paz_hills.png",
+          "maps": "https://goo.gl/maps/EgxVH7E4xNBFb8H78"
+        }
+      ]
+    },
+    {
+      "id": "BO-029",
+      "src": [
+        "gP54"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà cao tầng chỉ ở trung tâm La Paz",
+      "text": "Trung tâm La Paz là nơi duy nhất ở Bolivia có **nhà cao tầng** (trên 10 tầng).",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố La Paz",
+      "region_lat": -16.5,
+      "region_lng": -68.15,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Downtown_La_Paz.png",
+          "maps": "https://goo.gl/maps/CSkdt4xvTtUfXXLY7"
+        }
+      ]
+    },
+    {
+      "id": "BO-030",
+      "src": [
+        "N4Rl"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Cột đá sa thạch vàng be ở La Paz",
+      "text": "Nhiều nơi ở La Paz có thể thấy **cột đá sa thạch vàng be** bị xói mòn thành hình trụ trên sườn đồi — gần như chỉ có ở La Paz trong số các thành phố lớn của Bolivia.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố La Paz",
+      "region_lat": -16.5,
+      "region_lng": -68.15,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_La_Paz_sandstone.png",
+          "maps": "https://goo.gl/maps/MJqNzn9jGtL9THyU6"
+        }
+      ]
+    },
+    {
+      "id": "BO-031",
+      "src": [
+        "K0y8"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "El Alto: cao nguyên khô, gạch dở dang",
+      "text": "El Alto nằm trên cao nguyên **bằng phẳng**, trông khô và bụi hơn La Paz, đường phố theo kiểu ô bàn cờ đều đặn hơn. Thành phố ngập tràn nhà **gạch đỏ dở dang**, nhiều khu phố có vẻ xuống cấp, hoang tàn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố El Alto",
+      "region_lat": -16.5,
+      "region_lng": -68.17,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_El_Alto_vibe.png",
+          "maps": "https://goo.gl/maps/7JkbZai57cibdKPh7"
+        }
+      ]
+    },
+    {
+      "id": "BO-032",
+      "src": [
+        "JmzU"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Vỉa hè gạch xám mép gợn ở El Alto",
+      "text": "Vỉa hè El Alto hay lát bằng **gạch xám hình chữ nhật, mép hơi gợn sóng**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố El Alto",
+      "region_lat": -16.5,
+      "region_lng": -68.17,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_El_Alto_pavement.png",
+          "maps": "https://goo.gl/maps/ay4tNhy2zJr9cnD36"
+        }
+      ]
+    },
+    {
+      "id": "BO-033",
+      "src": [
+        "RTyP"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Kiến trúc Tân Andes ở El Alto",
+      "text": "Ở El Alto đôi khi thấy kiến trúc kiểu **Tân Andes** (Neo-Andean): nhà nhiều màu sắc, mặt tiền cầu kỳ kiểu tương lai. Phong cách này gần như chỉ có ở El Alto.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố El Alto",
+      "region_lat": -16.5,
+      "region_lng": -68.17,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_El_Alto_neo_andean.png",
+          "maps": "https://goo.gl/maps/KXwqZiNaczHtnD9Y9"
+        }
+      ]
+    },
+    {
+      "id": "BO-034",
+      "src": [
+        "8Fju"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Cổng cửa sơn chuyển màu ở El Alto",
+      "text": "Cổng và cửa ở El Alto đôi khi sơn theo kiểu **chuyển màu**, thường xanh lá đậm sang nhạt, hoặc đỏ sang vàng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố El Alto",
+      "region_lat": -16.5,
+      "region_lng": -68.17,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_El_Alto_gradient_doors.png",
+          "maps": "https://goo.gl/maps/TayPWDNTakpNQXPh9"
+        }
+      ]
+    },
+    {
+      "id": "BO-035",
+      "src": [
+        "Cx1O"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Cochabamba: núi luôn ở phía bắc",
+      "text": "Cochabamba nằm trong một thung lũng bằng phẳng, hầu như luôn thấy **bức tường núi ở phía bắc** — cách nhận biết đáng tin cậy nhất cho thành phố này.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Cochabamba",
+      "region_lat": -17.39,
+      "region_lng": -66.16,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Cochabamba_mountains.png",
+          "maps": "https://goo.gl/maps/o9P3aP3vYsitozpx9"
+        }
+      ]
+    },
+    {
+      "id": "BO-036",
+      "src": [
+        "EDdZ"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Oruro: khô nhất, đồi khô ở tây",
+      "text": "Trong các thành phố lớn, Oruro nằm ở vùng **khô cằn nhất**, thường thấy một quả đồi khô ở phía tây giữa cảnh bằng phẳng hoang vắng. !!Potosí cũng khô nhưng đồi núi gập ghềnh hơn nhiều!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Oruro",
+      "region_lat": -17.98,
+      "region_lng": -67.11,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Oruro_hill_and_landscape.png",
+          "maps": "https://goo.gl/maps/GDBLxSUtQvJ7xJdy7"
+        }
+      ]
+    },
+    {
+      "id": "BO-037",
+      "src": [
+        "3bLQ"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Sucre: đồi tròn phủ cây",
+      "text": "Sucre nằm trên địa hình nhiều đồi nên đường phố lên xuống liên tục. Đặc trưng riêng là những **quả đồi tròn phủ cây** thấy ở nhiều nơi trong thành phố.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Sucre",
+      "region_lat": -19.03,
+      "region_lng": -65.26,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Sucre_hills.png",
+          "maps": "https://goo.gl/maps/j5Lkwk9Hp8PgETGz8"
+        }
+      ]
+    },
+    {
+      "id": "BO-038",
+      "src": [
+        "tbQH"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Trung tâm cổ Sucre tường trắng",
+      "text": "Trung tâm lịch sử Sucre còn giữ nhiều nhà thời thuộc địa, nhận ra qua **tường trắng, mái ngói cam** và vẻ cổ kính hơn hẳn nơi khác ở Bolivia.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Sucre",
+      "region_lat": -19.03,
+      "region_lng": -65.26,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Sucre_architecture.png",
+          "maps": "https://goo.gl/maps/eAnC1SXTuPN8qLcx8"
+        }
+      ]
+    },
+    {
+      "id": "BO-039",
+      "src": [
+        "9yGO"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Potosí: đồi trọc, khô hơn Sucre",
+      "text": "Potosí cũng nhiều đồi như Sucre, nhưng cảnh **khô cằn hơn hẳn**, đồi gần như trọc, ít cây.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Potosí",
+      "region_lat": -19.59,
+      "region_lng": -65.75,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Potosi_arid_hills.png",
+          "maps": "https://goo.gl/maps/W62YcsRKcmDm6Eaa9"
+        }
+      ]
+    },
+    {
+      "id": "BO-040",
+      "src": [
+        "hZLQ"
+      ],
+      "section": "vùng",
+      "topic": "địa danh",
+      "title": "Núi Cerro Rico khai thác trơ trọi",
+      "text": "Nhiều nơi ở Potosí thấy được **núi Cerro Rico** hình chóp khổng lồ — nổi tiếng có trữ lượng bạc lớn, bề mặt bị khai thác trơ trọi, rất dễ nhận ra qua Street View.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Potosí",
+      "region_lat": -19.59,
+      "region_lng": -65.75,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Potosi_Cerro_Rico.png",
+          "maps": "https://goo.gl/maps/F2MuVBvkGAHL2tXy7"
+        }
+      ]
+    },
+    {
+      "id": "BO-041",
+      "src": [
+        "8f7Q"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Santa Cruz: nhiệt đới bằng phẳng",
+      "text": "Santa Cruz là thành phố lớn duy nhất của Bolivia nằm trong vùng **nhiệt đới bằng phẳng**. !!Vài thị trấn nhỏ quanh đó trông gần như giống hệt, cũng có ảnh chụp trong ngõ!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Santa Cruz",
+      "region_lat": -17.78,
+      "region_lng": -63.18,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/cities_Santa_Cruz_tropical_landscape.png",
+          "maps": "https://goo.gl/maps/NCnDbCuy3NsSr3yC6"
+        }
+      ]
+    },
+    {
+      "id": "BO-042",
+      "src": [
+        "zvmK"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Ruta 1 tây El Alto, số sơn trắng",
+      "text": "Ruta 1 phía tây El Alto là đường nhựa xuyên đồng cỏ xanh, khá bằng phẳng, hay có **số sơn trắng trên mặt đường**. Gần đầu tây, sát Desaguadero và biên giới Peru, thấy được hồ Titicaca ở phía bắc. !!Dễ nhầm với Ruta 2 tây bắc El Alto, phải nhìn góc đường để phân biệt!!.",
+      "scope": "Ruta 1, tây El Alto",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Ruta_1_Tiwanaku.png",
+          "maps": "https://goo.gl/maps/nVQpcJsz9QXVHpWU7"
+        }
+      ]
+    },
+    {
+      "id": "BO-043",
+      "src": [
+        "xCqp"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "địa hình & màu đất",
+      "title": "Núi khổng lồ quanh Pongo",
+      "text": "Đoạn Ruta 3 quanh Pongo, đông bắc La Paz, nổi bật với **núi khổng lồ** thường bị mây thấp che một phần, đá màu **xám đậm** phủ nhẹ cỏ xanh.",
+      "scope": "Ruta 3, khu vực Pongo, đông bắc La Paz",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Ruta_3_epic_mountains.png",
+          "maps": "https://goo.gl/maps/WUos5kiFmmzZ52Jz5"
+        }
+      ]
+    },
+    {
+      "id": "BO-044",
+      "src": [
+        "IE29"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường Tử Thần đất đỏ, sương mù",
+      "text": "Đường N Yungas, còn gọi là 'Đường Tử Thần', là đường đất nhỏ, ngoằn ngoèo trên núi phía đông La Paz, thực vật rất nhiệt đới. Đoạn phía nam rất **sương mù**, đôi khi thấy người đi xe đạp liều lĩnh. !!Đoạn phía bắc bớt sương mù hơn, nhưng vẫn nhận ra được vì là đường đất duy nhất xuyên đồi rừng ở Bolivia!!.",
+      "scope": "đường N Yungas, đông La Paz",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Death_road.png",
+          "maps": "https://goo.gl/maps/1nnJbj2oembgAu6p8"
+        }
+      ]
+    },
+    {
+      "id": "BO-045",
+      "src": [
+        "ERwi"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Cao tốc phân làn duy nhất La Paz-Oruro",
+      "text": "Đoạn Ruta 1 và 4 giữa La Paz và Oruro là **đường cao tốc phân làn** xuyên Altiplano — đường phân làn lớn duy nhất của cả nước.",
+      "scope": "Ruta 1 và 4, giữa La Paz và Oruro",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Divided_highway_1-4.png",
+          "maps": "https://goo.gl/maps/nJ1ZYqBqrzJ6sBJx5"
+        }
+      ]
+    },
+    {
+      "id": "BO-046",
+      "src": [
+        "DNvg"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Vệt mờ vuông dọc Ruta 4",
+      "text": "Một đoạn dài Ruta 4 có **vệt mờ hình vuông** cố định ở góc trái phía trước ảnh, kéo dài từ Altiplano gần Vila Vila, qua Cochabamba, tới tận Buena Vista ở vùng Amazon bằng phẳng.",
+      "scope": "Ruta 4, từ Vila Vila qua Cochabamba tới Buena Vista",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Ruta_4_square_smudge.png",
+          "maps": "https://maps.app.goo.gl/pvH8Acnf3QFpajRp9"
+        }
+      ]
+    },
+    {
+      "id": "BO-047",
+      "src": [
+        "UDKX"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đoạn Morochata giống hệt Peru",
+      "text": "Quanh Morochata, tây bắc Cochabamba trên Ruta 25, có một đoạn phủ sóng nhỏ tách biệt !!trông giống hệt Peru!!, rất hữu ích để giữ chuỗi quốc gia. Đoạn phía tây là **núi xanh** có ruộng bậc thang và nhiều cây khuynh diệp; phía đông chuyển sang cảnh khô cằn vùng cao, vẫn giống Peru.",
+      "scope": "đường quanh Morochata, tây bắc Cochabamba, Ruta 25",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "confusable": [
+        "PE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Morochata_road.png",
+          "maps": "https://goo.gl/maps/2YQKJiUNsTEqM2sh9"
+        }
+      ]
+    },
+    {
+      "id": "BO-048",
+      "src": [
+        "VfJf"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "mặt trời & khí hậu",
+      "title": "Machacamarca-Guindal: tuyết, u ám",
+      "text": "Đoạn Ruta 1 giữa Machacamarca và Guindal băng qua vùng khô cằn, hay thấy **mảng tuyết trên đỉnh đồi**, đôi khi sát ngay đường. Trời từ nhiều mây tới âm u hoàn toàn, cho cảm giác ảm đạm.",
+      "scope": "Ruta 1, giữa Machacamarca và Guindal",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Challapata_Ruta_1.png",
+          "maps": "https://goo.gl/maps/CVmATVvvqpsKice97"
+        }
+      ]
+    },
+    {
+      "id": "BO-049",
+      "src": [
+        "sBx6"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Bắc Challapata: đường thẳng, đỡ âm u",
+      "text": "Đoạn phía bắc Challapata chạy theo hướng **bắc-tây bắc**, đường thẳng trên đất bằng, đồi ở một hoặc hai bên. Thời tiết đỡ âm u hơn, đôi khi thấy được bầu trời.",
+      "scope": "phía bắc Challapata",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_North_of_Challapata.png",
+          "maps": "https://goo.gl/maps/g2safddEZ7VrQbya7"
+        }
+      ]
+    },
+    {
+      "id": "BO-050",
+      "src": [
+        "JsPk"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "mặt trời & khí hậu",
+      "title": "Đông nam Challapata: cong, trời xám",
+      "text": "Đoạn phía đông nam Challapata **cong và nhiều đồi hơn**, trời xám xịt, thời tiết xấu hơn hẳn đoạn phía bắc.",
+      "scope": "phía đông nam Challapata",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_South_of_Challapata.png",
+          "maps": "https://goo.gl/maps/bFd3oQ2THYVMYxRw8"
+        }
+      ]
+    },
+    {
+      "id": "BO-051",
+      "src": [
+        "ykan"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Vệt màu neon lạ trên Ruta 7",
+      "text": "Đoạn Ruta 7 giữa Mairana và ngoại ô Santa Cruz có lỗi camera gây ra **vệt màu neon lạ**, thường lệch về phía bắc tuỳ góc đường. !!Lỗi này đôi khi cũng gặp quanh Santa Cruz nhưng nhẹ hơn!!.",
+      "scope": "Ruta 7, giữa Mairana và ngoại ô Santa Cruz",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Ruta_7_visual_glitch.png",
+          "maps": "https://goo.gl/maps/bEMgujAbmKz7JJrr8"
+        }
+      ]
+    },
+    {
+      "id": "BO-052",
+      "src": [
+        "a0MD"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "cảnh quan & thực vật",
+      "title": "Mataral: đồi xanh, nắng, cây thưa",
+      "text": "Vùng quanh Mataral có cảnh **đồi xanh, trời nắng**, ít mây, nhưng cây cối thưa và thấp. Chỉ giới hạn ở Ruta 7 đoạn Comarapa-Mairana và Ruta 22 tới Vallegrande; nơi khác cùng kiểu cây thường có mây nhiều hơn hoặc địa hình bằng hơn.",
+      "scope": "Ruta 7 (Comarapa–Mairana) và Ruta 22 tới Vallegrande, quanh Mataral",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Mataral_area.png",
+          "maps": "https://goo.gl/maps/tRKDrsqLVPQovyt3A"
+        }
+      ]
+    },
+    {
+      "id": "BO-053",
+      "src": [
+        "mHkr"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "cảnh quan & thực vật",
+      "title": "Mataral: xương rồng, hoa vàng",
+      "text": "Cũng ở khu Mataral, hay thấy **xương rồng lớn** ẩn trong bụi cây, cùng những cây **hoa vàng**.",
+      "scope": "khu vực Mataral",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Mataral_plants.png",
+          "maps": "https://goo.gl/maps/s9VkGCjDbssQaxvH7"
+        }
+      ]
+    },
+    {
+      "id": "BO-054",
+      "src": [
+        "sz3k"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Ruta 4 phía đông Santa Cruz",
+      "text": "Đoạn phía đông Ruta 4, phía đông Santa Cruz, chạy theo hướng đông-tây, cảnh **xanh và khá bằng phẳng**, thỉnh thoảng có đồi thấp. Đường có cả đoạn nhựa và đoạn bê tông tấm.",
+      "scope": "Ruta 4 đoạn phía đông, đông Santa Cruz",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Eastern_Ruta_4_Main.png",
+          "maps": "https://goo.gl/maps/TKxpGLbdSzm74Rpd8"
+        }
+      ]
+    },
+    {
+      "id": "BO-055",
+      "src": [
+        "Q7C9"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "mặt trời & khí hậu",
+      "title": "Ảnh hoàng hôn quanh Chaco",
+      "text": "Đoạn Ruta 5 quanh Chaco, ngay phía bắc Sucre, có ảnh chụp lúc **hoàng hôn** rất đặc trưng. Mặt đường chủ yếu bê tông, chạy qua đồi bán khô cằn.",
+      "scope": "Ruta 5, khu vực Chaco, ngay bắc Sucre",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Chaco_sunset_road.png",
+          "maps": "https://maps.app.goo.gl/yKZ25NyYiRS8ecXe7"
+        }
+      ]
+    },
+    {
+      "id": "BO-056",
+      "src": [
+        "LUMw"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Nhựa cũ, lổn nhổn tây nam Patacamaya",
+      "text": "Đoạn Ruta 4 tây nam Patacamaya băng qua đồng cỏ bán khô cằn; nhiều đoạn giữa Patacamaya và Callapa có **mặt nhựa cũ, lộ đá lổn nhổn**.",
+      "scope": "Ruta 4, tây nam Patacamaya, giữa Patacamaya và Callapa",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Ruta_4_grainy_asphalt.png",
+          "maps": "https://goo.gl/maps/vo4ZC5uEtidqqpjr5"
+        }
+      ]
+    },
+    {
+      "id": "BO-057",
+      "src": [
+        "blRX"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "địa hình & màu đất",
+      "title": "Núi lửa tuyết Nevado Sajama",
+      "text": "Ở đoạn cực tây nam Ruta 4 thường thấy núi lửa tuyết phủ đơn độc **Nevado Sajama**, không giống bất kỳ ngọn núi nào khác ở Bolivia. Thấy núi này thì chắc chắn đang ở phía nam Callapa và sông Desaguadero, dù đôi khi bị đồi che khuất. !!Nơi duy nhất khác thấy được Sajama là trong Vườn quốc gia Sajama, nhận ra qua xe Google riêng!!.",
+      "scope": "cực tây nam Ruta 4",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Sajama.png",
+          "maps": "https://goo.gl/maps/FhzWLiRgEThYUfqp7"
+        }
+      ]
+    },
+    {
+      "id": "BO-058",
+      "src": [
+        "FZk4"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "đường sá & vỉa hè",
+      "title": "Bê tông trắng sáng Tarabuco-Zudáñez",
+      "text": "Đoạn Ruta 6 giữa Tarabuco và Zudáñez lát bằng **bê tông màu rất sáng, gần như trắng** — chỉ đoạn đường này có kiểu mặt đường như vậy.",
+      "scope": "Ruta 6, giữa Tarabuco và Zudáñez",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Ruta_6_white_concrete.png",
+          "maps": "https://goo.gl/maps/URiWdT23X84Y61HS9"
+        }
+      ]
+    },
+    {
+      "id": "BO-059",
+      "src": [
+        "qsZg"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "địa hình & màu đất",
+      "title": "Sa mạc muối-núi lửa Villa Vitalina-Coipasa",
+      "text": "Giữa Villa Vitalina và Coipasa có một đoạn phủ sóng tách biệt, xe chạy qua sa mạc **cực kỳ khô cằn**, gần đầu tây nam Ruta 12, sát biên giới Chile. Gần Villa Vitalina là **ruộng muối**, gần Coipasa là đường đất với **đồi hình nón núi lửa**; cả hai đoạn hầu như không có cây cối.",
+      "scope": "giữa Villa Vitalina và Coipasa, gần biên giới Chile",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 5,
+      "confusable": [
+        "CL"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Coipasa_road.png",
+          "maps": "https://goo.gl/maps/8e9bmY6Fiih6gB5e9"
+        }
+      ]
+    },
+    {
+      "id": "BO-060",
+      "src": [
+        "caq9"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Xe riêng Vườn quốc gia Sajama",
+      "text": "Vườn quốc gia Sajama được chụp bởi xe Google riêng, có **giá nóc đen với nhiều thanh kim loại**. Đường đất quanh đây có bụi cây xù, luôn thấy được núi lửa Nevado Sajama. Xe từng đi qua làng Tomarapi nhỏ, nhận ra qua nhà **tường đất nện, mái tranh**.",
+      "scope": "Vườn quốc gia Sajama",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/bolivia/road_Sajama_car.png",
+          "maps": "https://goo.gl/maps/ogDPXucBXBxhyHhG8"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "src": "iUn8",
+      "reason": "ảnh tổng hợp"
+    },
+    {
+      "src": "RAgw",
+      "reason": "chỉ là dấu phân cách, không có nội dung"
+    },
+    {
+      "src": "4uIO",
+      "reason": "ý giới thiệu đã đưa vào summary"
+    },
+    {
+      "src": "QR5x",
+      "reason": "chỉ là dấu phân cách, không có nội dung"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "falkland-islands",
+ "code": "FK",
+ "name_vi": "Quần đảo Falkland",
+ "name_en": "Falkland Islands",
+ "continent": "Nam Mỹ",
+ "subregion": "Nam Đại Tây Dương",
+ "capital": "Stanley",
+ "lat": -51.75,
+ "lng": -59.5,
+ "bbox": [-52.4, -61.4, -51.0, -57.6],
+ "location_vi": "Quần đảo ở nam Đại Tây Dương, phía đông tỉnh Tierra del Fuego của Argentina, là lãnh thổ hải ngoại của Anh.",
+ "facts": {
+  "drive_side": "trái",
+  "scripts": ["Latin không dấu"],
+  "languages": ["tiếng Anh"],
+  "tld": ".fk",
+  "phone": "+500",
+  "hemisphere": "Nam bán cầu",
+  "plate": "cần kiểm chứng",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Chỉ có vài ba lô camera thế hệ 3, đặt trên ba đảo nhỏ phía tây, không có ảnh chụp trên đường"
+ },
+ "summary": "Quần đảo Falkland là lãnh thổ hải ngoại của Anh ở nam Đại Tây Dương; ++trong đố chuỗi quốc gia, quần đảo này được tính là Vương quốc Anh++. Vùng phủ Street View cực kỳ ít, chỉ có vài ba lô camera thế hệ 3 (Gen 3) trên ba đảo nhỏ phía tây: đảo Carcass, đảo West Point và đảo New. Vì không đi trên đường thực sự nên **không có dấu hiệu nhận diện kiểu quốc gia** để học — cách chơi thực tế là ghi nhớ hình ảnh từng điểm ba lô camera.",
+ "summary_images": ["https://www.plonkit.net/images/falkland-islands/0_summary_falklands.png"],
+ "toolkit": ["cách chơi", "cảnh quan & thực vật", "địa hình & màu đất"],
+ "confusions": [
+  { "with": "FO", "how_to_tell": "Ba lô camera ở đảo Carcass (đồng cỏ trống, thấy biển) dễ lẫn với ba lô camera Quần đảo Faroe, phải nhớ mặt đất có thể gồ ghề đá và không có núi cao như Faroe" }
+ ],
+ "cards": [
+  {
+   "id": "FK-001",
+   "src": ["6TmE"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cách chơi",
+   "title": "Tính như nước Anh trong đố chuỗi",
+   "text": "Quần đảo Falkland là lãnh thổ hải ngoại của Anh, nên ++trong đố chuỗi quốc gia được tính là Vương quốc Anh++. Vùng phủ rất hẹp: chỉ vài ba lô camera thế hệ 3 (Gen 3), đặt trên ba đảo nhỏ **đảo Carcass, đảo West Point, đảo New** ở phía tây, hoàn toàn không đi trên đường. Vì vậy không có dấu hiệu nhận diện chung, chỉ nên nhớ mặt từng điểm.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/1280px-Location_map_of_the_Falklands__E2_80_93_Alternative_version_4.svg.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Location_map_of_the_Falklands_%E2%80%93_Alternative_version_4.svg/1280px-Location_map_of_the_Falklands_%E2%80%93_Alternative_version_4.svg.png" }]
+  },
+  {
+   "id": "FK-002",
+   "src": ["YLmC"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ba lô camera đảo Carcass: đồng cỏ trống, thấy biển",
+   "text": "Ba lô camera trên đảo Carcass cho thấy **đồng cỏ trống trải**, biển hiện rõ ở xa. Mặt đất đôi khi gồ ghề đá. !!Dễ nhầm với ba lô camera Quần đảo Faroe!!.",
+   "scope": "đảo Carcass Island",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": ["FO"],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/Falklands_Carcass_Island.png", "maps": "https://goo.gl/maps/b3Dro8BA9QT1UhQr9" }]
+  },
+  {
+   "id": "FK-003",
+   "src": ["2ull"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ba lô camera đảo West Point: cỏ hơi vàng",
+   "text": "Ba lô camera trên đảo West Point cho thấy đồng cỏ trống với **cỏ hơi ngả vàng**, không thấy biển rõ như ở đảo Carcass.",
+   "scope": "đảo West Point Island",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/Falklands_West_Point_Island.png", "maps": "https://goo.gl/maps/8wZdNvZ4BWe9ewUp7" }]
+  },
+  {
+   "id": "FK-004",
+   "src": ["CyBk"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "khác",
+   "title": "Ba lô camera trên thuyền ở vịnh West Point",
+   "text": "Có một điểm chụp từ **trên thuyền** tại vịnh West Point, đồi vàng ở xa, cùng khung hình là tàu du lịch MS National Geographic Explorer đậu trong vịnh.",
+   "scope": "vịnh đảo West Point Island",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/Falklands_West_Point_Boat.png", "maps": "https://goo.gl/maps/VgNNhDfA3pJQpohR7" }]
+  },
+  {
+   "id": "FK-005",
+   "src": ["Kg1F"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Bãi cát đảo New, người áo đỏ xanh",
+   "text": "Trên đảo New có điểm ba lô camera ở **bãi biển cát**, thường thấy người mặc áo khoác đỏ và xanh đứng gần đó.",
+   "scope": "đảo New Island",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/Falklands_New_Island_Beach.png", "maps": "https://goo.gl/maps/67ENwgrMULMYYUcv6" }]
+  },
+  {
+   "id": "FK-006",
+   "src": ["oIoA"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "địa hình & màu đất",
+   "title": "Đất nâu sẫm đảo New, vệt bánh xe",
+   "text": "Điểm khác trong đất liền đảo New có **màu đất nâu sẫm**, đôi khi thấy vệt bánh xe chạy qua.",
+   "scope": "đảo New Island",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/Falklands_New_Island_Brown_Soil.png", "maps": "https://goo.gl/maps/g4c98CFw5MHgU15BA" }]
+  },
+  {
+   "id": "FK-007",
+   "src": ["CKJ1"],
+   "section": "phủ sóng đặc biệt",
+   "topic": "địa hình & màu đất",
+   "title": "Ba lô camera đảo New: vách đá dựng đứng",
+   "text": "Đảo New còn có điểm chụp **vách đá dựng đứng** rõ nét, khác hẳn các điểm đồng cỏ bằng phẳng còn lại.",
+   "scope": "đảo New Island",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/falkland-islands/Falklands_New_Island_Cliffs.png", "maps": "https://goo.gl/maps/vGxi34vi9qFJedpZ6" }]
+  }
+ ],
+ "skipped": [
+  { "src": "93Zl", "reason": "ảnh tổng hợp" }
+ ]
+}

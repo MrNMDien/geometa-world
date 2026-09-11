@@ -1,0 +1,443 @@
+{
+ "slug": "norway",
+ "code": "NO",
+ "name_vi": "Na Uy",
+ "name_en": "Norway",
+ "continent": "Châu Âu",
+ "subregion": "Bắc Âu (Scandinavia)",
+ "capital": "Oslo",
+ "lat": 64.0,
+ "lng": 11.0,
+ "bbox": [57.9, 4.5, 71.2, 31.3],
+ "location_vi": "Chiếm phần phía tây bán đảo Scandinavia, giáp Thụy Điển ở phía đông, Phần Lan và Nga ở phía đông bắc, bờ biển phía tây và nam nhìn ra Bắc Đại Tây Dương và Biển Bắc, có rất nhiều fjord ăn sâu vào đất liền.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin (có Æ, Ø, Å)"],
+  "languages": ["tiếng Na Uy", "tiếng Sámi (một số vùng phía bắc)"],
+  "tld": ".no",
+  "phone": "+47",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển dài, nền trắng, dải xanh châu Âu bên trái; biển xe thương mại (thường trên xe tải nhỏ) nền xanh lá",
+  "road_lines": "Đường nhỏ có vạch mép ngoài nét đứt dài; đường lớn vạch mép liền và vạch giữa màu vàng ánh cam; vạch thường được vẽ bằng các đốm sơn nhỏ",
+  "coverage": "Có ảnh camera thế hệ 4 'smallcam' đặt thấp, vệt mờ tròn lớn, phổ biến ở khắp Bắc Âu"
+ },
+ "summary": "Na Uy là nước núi non với rất nhiều **fjord** ăn sâu vào đất liền dọc hầu hết bờ biển. Nhà chủ yếu bằng **gỗ**, sơn đỏ, đen hoặc trắng, mái nhà truyền thống đôi khi lợp cỏ. Chữ viết có ba chữ riêng **Æ, Ø, Å**, giống một phần với Đan Mạch và Thụy Điển. Biển số dài nền trắng, xe thương mại có biển ++xanh lá — dấu hiệu khá riêng ở châu Âu++. Vạch kẻ đường lớn có màu vàng ánh cam ở giữa, còn biển báo giao thông nền trắng viền đỏ khác với nền vàng của Thụy Điển và Phần Lan.",
+ "summary_images": ["https://www.plonkit.net/images/norway/0_no_summary.png"],
+ "toolkit": ["địa hình & màu đất", "chữ viết & ngôn ngữ", "biển số xe", "biển báo", "cột điện", "kiến trúc & nhà cửa"],
+ "confusions": [
+  { "with": "SE", "how_to_tell": "Thụy Điển có địa hình đa dạng hơn (bằng, đồi, núi), vạch kẻ đường chỉ màu trắng, biển giao thông nền vàng, mái cỏ và nhà đen ít gặp hơn" },
+  { "with": "FI", "how_to_tell": "Phần Lan phần lớn bằng phẳng, biển giao thông nền vàng, vạch mép ngoài luôn nét liền" },
+  { "with": "DK", "how_to_tell": "Đan Mạch bằng phẳng gần như hoàn toàn, chữ viết cũng có Æ, Ø, Å giống Na Uy" },
+  { "with": "IS", "how_to_tell": "Iceland cũng có chữ Æ nhưng không có Ø hay Å" }
+ ],
+ "cards": [
+  {
+   "id": "NO-001", "src": ["TPpp"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Núi non, nhiều fjord",
+   "text": "Na Uy là nước **núi non**, có rất nhiều **fjord** dọc hầu hết bờ biển. !!Phần Lan và Đan Mạch chủ yếu bằng phẳng, Thụy Điển thì có cả vùng bằng, đồi và núi!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": ["FI", "DK", "SE"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_landscape.png", "maps": "https://www.google.com/maps/@62.5518285,7.6617184,3a,34.4y,282.53h,91.09t/data=!3m7!1e1!3m5!1sv5IEcPN5rPfaHRJf47kr0Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3Dv5IEcPN5rPfaHRJf47kr0Q%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D279.89542%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-002", "src": ["OjhH"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà gỗ đỏ, đen hoặc trắng",
+   "text": "Đa số nhà ở Na Uy làm bằng **gỗ**, sơn đỏ, đen hoặc trắng; nhà sơn đen ở đây nhiều hơn hẳn Thụy Điển, Phần Lan. !!Na Uy có tỷ lệ nhà trắng và nhà gỗ trong đô thị cao hơn, vì Thụy Điển và Phần Lan dùng nhiều gạch hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 2, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_architecture.png", "maps": "https://www.google.com/maps/@62.3097764,6.9385467,3a,49.8y,108.85h,92.53t/data=!3m6!1e1!3m4!1sPW4o-yfsbGXs1Ve3drgcZw!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-003", "src": ["A0UC"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển thương mại nền xanh lá",
+   "text": "Na Uy dùng biển số dài, nền trắng, dải xanh châu Âu bên trái. ++Biển xe thương mại (thường trên xe tải nhỏ) có nền xanh lá, khá riêng ở châu Âu++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_licenceplate.png", "maps": "/images/norway/no_licenceplate.png" }]
+  },
+  {
+   "id": "NO-004", "src": ["JxsR"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng ánh cam",
+   "text": "Đường nhỏ có vạch mép ngoài **nét đứt dài**; đường lớn vạch mép liền và **vạch giữa màu vàng ánh cam**. !!Thụy Điển chỉ có vạch trắng với nét đứt ngắn hơn; Phần Lan vạch mép luôn nét liền, vạch giữa có thể vàng hoặc trắng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_roadlines.png", "maps": "https://www.google.com/maps/@59.9868255,6.5664947,3a,42.8y,13.56h,76.22t/data=!3m7!1e1!3m5!1sOteIwj4-wJSQIE7ZoqX2MQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DOteIwj4-wJSQIE7ZoqX2MQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D279.01422%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-005", "src": ["zQPw"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch kẻ vẽ bằng đốm sơn nhỏ",
+   "text": "Vạch kẻ đường ở Na Uy thường được vẽ bằng **các đốm sơn nhỏ** nối lại.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_roadlinepattern.png", "maps": "https://goo.gl/maps/9xNiRBAdK8y8BLan6" }]
+  },
+  {
+   "id": "NO-006", "src": ["u4g0"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ riêng Æ, Ø, Å",
+   "text": "Tiếng Na Uy có ba chữ riêng: **Æ, Ø, Å**. !!Đan Mạch cũng dùng cả ba chữ này; Thụy Điển chỉ có Å; Iceland chỉ có Æ; Phần Lan có Å nhưng coi là chữ mượn của Thụy Điển!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": ["DK", "SE", "IS", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_language.png", "maps": "/images/norway/no_language.png" }]
+  },
+  {
+   "id": "NO-007", "src": ["0MXz"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu mảnh, phản quang hình bình hành",
+   "text": "Na Uy dùng cột tiêu mỏng, cong dạng chữ nhật, phản quang nằm trong **hình bình hành màu đen**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_bollard.png", "maps": "https://www.google.com/maps/@59.8397993,9.5389419,3a,23y,112.64h,61.22t/data=!3m6!1e1!3m4!1sTTZQaZX_4EbrAimUZps1UA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-008", "src": ["Yvvo"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu tuyết cam, phản quang giữa cột",
+   "text": "Cột tiêu chỉ tuyết ở Na Uy màu cam, phản quang trắng **khá mảnh, nằm ở giữa cột**. !!Thụy Điển có phản quang rộng hơn và cao hơn; Phần Lan đặt phản quang ở đầu cột!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_snowpole.png", "maps": "https://www.google.com/maps/@66.0846859,13.8288148,3a,23.7y,22.33h,78.15t/data=!3m6!1e1!3m4!1sIHy1FLxJSQbwLOym2zeNpg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-009", "src": ["6F9C"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu tuyết gỗ có phản quang sơn",
+   "text": "Cũng khá thường gặp cột tiêu tuyết **bằng gỗ mảnh**, phản quang được sơn trực tiếp lên cột. !!Cột gỗ cũng có ở các nước Bắc Âu khác nhưng thường không có phản quang!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_snowpolewood.png", "maps": "https://www.google.com/maps/@59.6443006,7.4602825,3a,43.4y,191.66h,72.4t/data=!3m7!1e1!3m5!1sp4MX3VFkYJoCgPca8HOjiA!2e0!5s20190901T000000!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "NO-010", "src": ["O5ze"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan có cột đỡ bằng gỗ",
+   "text": "Hộ lan ở Na Uy thường có **cột đỡ bằng gỗ**. !!Điều này không phổ biến ở Thụy Điển hay Phần Lan!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_woodenguardrailsupport.png", "maps": "https://goo.gl/maps/bgBbTqWnQyDS1wG48" }]
+  },
+  {
+   "id": "NO-011", "src": ["hWzL"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển người đi bộ 4 sọc",
+   "text": "Biển người đi bộ qua đường ở Na Uy thường có **4 sọc** và hình người vẽ đơn giản; cũng có bản 5 sọc và bản người chi tiết hơn, đội mũ. !!Phần Lan dùng 5 sọc; Thụy Điển dùng 4 sọc nhưng hình người chi tiết và không có mũ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["FI", "SE"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_pedestriansign.png", "maps": "https://www.google.com/maps/@60.3745741,5.2001785,3a,15y,314.67h,91.63t/data=!3m6!1e1!3m4!1so0tPS0sEyf9IUjIAhmbvww!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-012", "src": ["MAXX"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường vàng viền đen",
+   "text": "Biển chỉ đường ở Na Uy **nền vàng, viền đen**; số hiệu đường đặt trong hộp xanh lá (đường châu Âu, đường lớn) hoặc hộp trắng (đường nhỏ).",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_directionalsigns.png", "maps": "https://www.google.se/maps/@68.5367423,17.2160245,3a,19.9y,169.49h,94.46t/data=!3m6!1e1!3m4!1s6FAxT0UGPZXJjuwAVb66bA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-013", "src": ["HlLb"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển xanh chữ M trắng lớn",
+   "text": "Trên đường nhỏ hay gặp biển xanh có **chữ M trắng lớn**. !!Thụy Điển có biển tương tự nhưng font chữ khác, điểm giữa chữ M không chạm đáy; Phần Lan không có biển này!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": ["SE"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_msign.png", "maps": "https://goo.gl/maps/45MUScYavRFiwyPv8" }]
+  },
+  {
+   "id": "NO-014", "src": ["hUl3"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Trạm xe buýt biển xanh, xe buýt trắng",
+   "text": "Trạm xe buýt ở Na Uy thường có **biển nhỏ nền xanh, hình xe buýt trắng**. !!Thụy Điển có nhiều kiểu trạm xe buýt khác, không giống kiểu này!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["SE"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_busstop.png", "maps": "https://goo.gl/maps/bDrJQoRMETpg66FJ9" }]
+  },
+  {
+   "id": "NO-015", "src": ["0UKk"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển trắng chữ 'Sone' ở đô thị",
+   "text": "**Biển trắng ghi chữ 'Sone'**, thường kèm giới hạn tốc độ, hay gặp ở khu đô thị.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_sone.png", "maps": "https://goo.gl/maps/YvJoS6oa8Cifye6m8" }]
+  },
+  {
+   "id": "NO-016", "src": ["dZk6"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tên đường đuôi -veien, -gata",
+   "text": "Tên đường ở Na Uy hay có đuôi '**vei**' hoặc '**gate**', khi ghép liền thành -veien, -gata hoặc -gate. !!Thụy Điển dùng väg/vägen và gata/gatan (gata luôn viết tách); Đan Mạch dùng vej và gade!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["SE", "DK"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_streetnames.png", "maps": "https://www.google.com/maps/@60.3989197,5.3282393,3a,15y,61.21h,100.75t/data=!3m6!1e1!3m4!1sS3foVfd95KVJKP139aYT3w!2e0!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "NO-017", "src": ["0YsK"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển tên đường gắn giữa cột",
+   "text": "Biển tên đường ở Na Uy thường gắn **giữa đỉnh cột biển báo**. !!Ở Thụy Điển, biển tên đường thường gắn lệch sang cạnh cột biển báo hoặc cột đèn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["SE"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_streetsignattachment.png", "maps": "https://goo.gl/maps/THNC9c8sWtXr6p1t8" }]
+  },
+  {
+   "id": "NO-018", "src": ["oDKo"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển giao thông nền trắng viền đỏ",
+   "text": "Biển báo giao thông ở Na Uy **nền trắng, viền đỏ**. !!Thụy Điển và Phần Lan đều dùng nền vàng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_roadsigns.png", "maps": "https://www.google.com/maps/@59.8374188,6.8352332,3a,15y,49.42h,87.01t/data=!3m6!1e1!3m4!1s8hYnbSrPzZkAVvO0tHePTg!2e0!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "NO-019", "src": ["IYC5"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển công trình nền vàng chói",
+   "text": "Biển báo công trình đường ở Na Uy có **nền vàng rất chói**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_constructionsign.png", "maps": "https://goo.gl/maps/toq5t1P8mn5herbA8" }]
+  },
+  {
+   "id": "NO-020", "src": ["FI4P"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển nhỏ gắn bằng 4 bu-lông",
+   "text": "Biển báo cỡ nhỏ thường gắn bằng **4 bu-lông** tạo thành hình chữ nhật đứng. !!Ở khu đô thị đôi khi gặp biển có khung viền thay vì bu-lông!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_signbolt.png", "maps": "https://goo.gl/maps/pz3oQgGxuTrCqvJw5" }]
+  },
+  {
+   "id": "NO-021", "src": ["Yy1U"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua vàng trên đen",
+   "text": "Na Uy dùng biển mũi tên chỉ khúc cua **vàng trên nền đen**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_chevron.png", "maps": "https://www.google.com/maps/@60.8778279,10.5023417,3a,15y,351h,89.03t/data=!3m6!1e1!3m4!1sIgb1ZTMWKb9idWHiRLjjbw!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-022", "src": ["raUu"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển vuông trắng ghi số đường, khoảng cách",
+   "text": "Trên đường cỡ trung, hay gặp **biển vuông trắng** ghi số hiệu đường phía trên và khoảng cách tới thị trấn gần nhất. Số đường có chữ **R** hoặc **F** đứng trước; đường F hiện trên bản đồ dạng 'Fv' và khó định vị hơn, đường R không có chữ trên bản đồ nên dễ tìm hơn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_kmmarker.png", "maps": "https://www.google.com/maps/@61.8783547,5.1160063,3a,23.6y,358.76h,73.2t/data=!3m6!1e1!3m4!1sXOmH7HMlbVV8Ll5asnnKrQ!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-023", "src": ["qjon"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ có chụp kim loại đen",
+   "text": "Cột điện ở Na Uy thường bằng **gỗ**, có chụp kim loại đen nhỏ trên đỉnh. !!Chụp này cũng phổ biến ở Thụy Điển và Phần Lan!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_poles.png", "maps": "https://www.google.com/maps/@66.3338719,13.3648318,3a,63.8y,349.34h,85.8t/data=!3m7!1e1!3m5!1svCUTRjlzWXmb9RSv6DcYzw!2e0!5s20190901T000000!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "NO-024", "src": ["SSKX"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đèn bắt vào cột gỗ bằng một bu-lông to",
+   "text": "Đèn gắn trên cột gỗ ở Na Uy thường dùng **một bu-lông to duy nhất**. !!Thụy Điển và Phần Lan dùng hai bu-lông!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_lamp.png", "maps": "https://maps.app.goo.gl/mQQp65gq3iRjrtuP9" }]
+  },
+  {
+   "id": "NO-025", "src": ["jmxl"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà cổ truyền lợp mái cỏ",
+   "text": "Nhà truyền thống ở Na Uy thường có **mái lợp cỏ**. !!Kiểu mái này ít gặp hơn nhiều ở Thụy Điển và Phần Lan!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 2, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_grassroof.png", "maps": "https://www.google.com/maps/@62.3540386,6.8040252,3a,39.5y,279.37h,95.33t/data=!3m6!1e1!3m4!1sKydbqM2WzOJR5Celafsq5w!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-026", "src": ["x2Iy"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera 'smallcam' thế hệ 4",
+   "text": "Na Uy cũng có ảnh thế hệ 4 dùng camera '**smallcam**' đặt thấp, vệt mờ tròn lớn, đôi khi gần như trong suốt. !!Phần lớn Bắc Âu cũng dùng loại camera này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/europe_smallcam.png", "maps": "https://maps.app.goo.gl/c2QDwTtUuUYfKFty6" }]
+  },
+  {
+   "id": "NO-027", "src": ["HrQE"], "section": "vùng", "topic": "biển báo",
+   "title": "Số đường đầu tiên theo vùng",
+   "text": "Chữ số đầu của số hiệu quốc lộ Na Uy phụ thuộc vùng (trừ vài ngoại lệ ở đường 1-2 số). Có ít đường bắt đầu bằng số 9 ở phía bắc Kristiansand và vài đường 2 số ở cực bắc. !!Đường tỉnh bắt đầu bằng 'Fv' không theo quy tắc này!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_roadnumbers_darkmode.webp", "maps": "/images/norway/no_roadnumbers.png" }]
+  },
+  {
+   "id": "NO-028", "src": ["4foM"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển song ngữ tiếng Sámi ở miền Bắc",
+   "text": "Biển song ngữ với **tiếng Sámi** xuất hiện ở nhiều nơi miền Bắc Na Uy; nhận ra qua chữ Á, Đ và nhiều nguyên âm liền nhau, điều hiếm gặp trong tiếng Na Uy. !!Không phải biển nào ở vùng này cũng song ngữ!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "region": "miền Bắc Na Uy", "region_lat": 69.0, "region_lng": 20.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_sami.png", "maps": "https://www.google.se/maps/@69.4726669,25.5031048,3a,35.6y,332.01h,94.58t/data=!3m7!1e1!3m5!1sJ6HBFp6anRUoXm3ccJcgqA!2e0!5s20220801T000000!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-029", "src": ["HfAL"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Dương xỉ bracken ở miền Nam",
+   "text": "Loài dương xỉ **bracken** (thân cao, lá rộng) chủ yếu thấy ở miền Nam Na Uy. !!Xa hơn về phía bắc là các loài dương xỉ khác!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "miền Nam Na Uy", "region_lat": 59.5, "region_lng": 8.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_ferns.png", "maps": "https://goo.gl/maps/aUZDo5SzgFM8fB6f7" }]
+  },
+  {
+   "id": "NO-030", "src": ["FTW1"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây vân sam ở nửa phía Nam",
+   "text": "**Cây vân sam** chủ yếu thấy ở nửa phía Nam đất nước, đặc biệt vùng đông nam và quanh Trondheim.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": [],
+   "region": "miền Nam Na Uy", "region_lat": 60.5, "region_lng": 10.5,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_spruce.png", "maps": "https://www.google.se/maps/@60.8279254,10.0246924,3a,75y,170.52h,117.38t/data=!3m6!1e1!3m4!1s14aC5mfZc9_CIRYmQga6qQ!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-031", "src": ["RLu2"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây thông ở ven biển và nội địa Nam",
+   "text": "**Cây thông** phổ biến nhất ở vùng ven biển và vùng sâu trong nội địa của nửa phía Nam.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "region": "miền Nam Na Uy", "region_lat": 59.5, "region_lng": 7.5,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_pine.png", "maps": "https://goo.gl/maps/xxgwkVPFWpiB8E1J9" }]
+  },
+  {
+   "id": "NO-032", "src": ["Oub6"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây sồi ở cực Nam",
+   "text": "**Cây sồi** chủ yếu thấy ở cực Nam Na Uy.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "cực nam Na Uy", "region_lat": 58.3, "region_lng": 8.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_oak.png", "maps": "https://goo.gl/maps/xmxGejQJynBpRuFG6" }]
+  },
+  {
+   "id": "NO-033", "src": ["cISF"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây thích quanh nông trại Oslo",
+   "text": "**Cây thích** chủ yếu thấy ở miền Nam, đặc biệt vùng nông trại quanh Oslo.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "quanh Oslo", "region_lat": 59.9, "region_lng": 10.75,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_maple.png", "maps": "https://goo.gl/maps/BSYkW2RjYmJ9edUt7" }]
+  },
+  {
+   "id": "NO-034", "src": ["OM8Z"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Rêu sặc sỡ giữa Lillehammer và Oppdal",
+   "text": "**Rêu màu sặc sỡ** hay gặp ở khu vực giữa Lillehammer và Oppdal.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "giữa Lillehammer và Oppdal", "region_lat": 61.7, "region_lng": 10.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_moss.png", "maps": "https://www.google.com/maps/@61.6946414,10.1578229,3a,75y,340.59h,81.34t/data=!3m6!1e1!3m4!1sWNDPX2TUZfXNt0NG5aVZtg!2e0!7i16384!8i8192?entry=tts" }]
+  },
+  {
+   "id": "NO-035", "src": ["7dqj"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đông Nam: nông trại bằng phẳng, đồi tròn xa",
+   "text": "Vùng nông trại lớn nhất tập trung ở đông nam, quanh Oslo. Khu vực này **bằng phẳng hơn hẳn** phần còn lại đất nước, cảnh quan gợn sóng nhẹ với đồi rừng tròn ở phía xa; phía đông nam Oslo đặc biệt bằng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đông nam Na Uy, quanh Oslo", "region_lat": 59.7, "region_lng": 11.3,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_farmlandsoslo.png", "maps": "https://www.google.com/maps/@60.1254802,11.5110884,3a,75y,217.32h,82.47t/data=!3m6!1e1!3m4!1sqUvpOWxpC0-vFoMYlAQrnQ!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-036", "src": ["Leu7"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Trondheim: nông trại đồi dốc, gồ ghề",
+   "text": "Nông trại quanh Trondheim thường **rất nhiều đồi**, dốc và gồ ghề hơn hẳn vùng đông nam.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "quanh Trondheim", "region_lat": 63.4, "region_lng": 10.4,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_farmlandstrondheim.png", "maps": "https://www.google.com/maps/@63.5009821,10.8633563,3a,53.1y,75.45h,89.47t/data=!3m6!1e1!3m4!1s_bcR-sIF29AOiiqiPaJMuA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-037", "src": ["0DaH"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Nam Stavanger: ruộng cỏ, tường đá tròn",
+   "text": "Nông trại phía nam Stavanger cũng bằng phẳng nhưng ruộng **rộng, thoáng hơn**, thường có **tường đá làm từ đá tròn lớn**; ruộng chủ yếu trồng cỏ chứ không phải hoa màu.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "phía nam Stavanger (vùng Jæren)", "region_lat": 58.6, "region_lng": 5.7,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_farmlandsjaeren.png", "maps": "https://www.google.com/maps/@58.8217428,5.6169829,3a,50.2y,51.18h,85.19t/data=!3m6!1e1!3m4!1sxXHf9dCVobkYw7IwEit56g!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-038", "src": ["xAUQ"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Giữa Bergen và Trondheim: fjord sâu, núi cao",
+   "text": "Fjord có ở hầu hết bờ biển Na Uy, nhưng ++fjord sâu kèm núi cao dựng đứng phổ biến nhất ở khu vực giữa Bergen và Trondheim++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "giữa Bergen và Trondheim", "region_lat": 62.0, "region_lng": 7.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_fjordsregion.png", "maps": "https://goo.gl/maps/f27r9ZKbwo1prbdr6" }]
+  },
+  {
+   "id": "NO-039", "src": ["Iw1G"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Lofoten: núi đá nhọn, ít cây",
+   "text": "++Núi đá sắc nhọn, ít cây là đặc trưng của quần đảo Lofoten++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "quần đảo Lofoten", "region_lat": 68.15, "region_lng": 13.6,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_lofoten.png", "maps": "https://www.google.co.uk/maps/@68.0542568,13.1827848,3a,75y,251.15h,97.83t/data=!3m6!1e1!3m4!1swbt1_2ISiECCKxhIHs4ptw!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-040", "src": ["A94U"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đông Bắc: đồi gợn sóng, bạch dương nhỏ",
+   "text": "Vùng đông bắc Na Uy nhận ra qua **địa hình gợn sóng** thay vì núi cao, thực vật chủ yếu là **bạch dương nhỏ** và cỏ thành đám.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "vùng đông bắc Na Uy", "region_lat": 69.5, "region_lng": 27.5,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_rthernvegetation.png", "maps": "https://www.google.com/maps/@69.6527737,29.4505666,3a,56.8y,226.97h,82.7t/data=!3m6!1e1!3m4!1s6qeNxKJN0mAHiUrPGKZArg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-041", "src": ["hBEv"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Tây Nam: cao nguyên trơ trọi",
+   "text": "Cao nguyên **trơ trọi, không cây bụi**, thường có núi đá dọc đường, chủ yếu thấy ở vùng tây nam.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "vùng tây nam Na Uy", "region_lat": 60.8, "region_lng": 7.5,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_highlands.png", "maps": "https://www.google.com/maps/@62.0290078,8.9597392,3a,90y,228.97h,97.48t/data=!3m6!1e1!3m4!1syckq0vF9_WpurUviUOLW6Q!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-042", "src": ["xl0F"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Bờ biển Nam: đá lộ, thông và cây bụi thấp",
+   "text": "**Đá lộ ra**, điểm xuyết thông và cây bụi thấp ven biển, chủ yếu thấy ở bờ biển phía Nam.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "region": "bờ biển phía Nam Na Uy", "region_lat": 58.9, "region_lng": 6.5,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_rockycoast.png", "maps": "https://goo.gl/maps/4yQqyLD22SdCHmcR8" }]
+  },
+  {
+   "id": "NO-043", "src": ["HH6f"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cực Bắc: đồng cỏ ven biển",
+   "text": "**Đồng cỏ ven biển**, gần như không có thực vật khác, chỉ có núi thấp ở xa, thấy dọc đường ven biển cực Bắc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng bờ biển cực bắc Na Uy (quanh Hammerfest)", "region_lat": 70.66, "region_lng": 23.68,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_hammerfestlandscape.png", "maps": "https://goo.gl/maps/WqdhAsFuVP5papYW8" }]
+  },
+  {
+   "id": "NO-044", "src": ["W3mj"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Bờ biển Nam: cả làng nhà gỗ trắng",
+   "text": "Nhà gỗ **toàn màu trắng** có ở khắp Na Uy, nhưng đặc biệt phổ biến ở bờ biển phía Nam, nơi có cả làng toàn nhà kiểu này.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "bờ biển phía Nam Na Uy", "region_lat": 58.9, "region_lng": 7.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_whitehouses.png", "maps": "https://goo.gl/maps/DpaVeTLsdCztoEfX7" }]
+  },
+  {
+   "id": "NO-045", "src": ["VlO3"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Cột tiêu tuyết đen giữa Bergen-Trondheim",
+   "text": "**Cột tiêu tuyết màu đen** hay gặp nhất ở khu vực giữa Bergen và Trondheim.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "giữa Bergen và Trondheim", "region_lat": 62.0, "region_lng": 7.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_blacksnowpoles.png", "maps": "https://www.google.se/maps/@62.1751624,5.740403,3a,22.6y,284.88h,66.08t/data=!3m6!1e1!3m4!1saMg509wUU5d3_xIfi3U1-g!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NO-046", "src": ["9ScA"], "section": "vùng", "topic": "cột điện",
+   "title": "Đông Nam: tấm biển đen nhỏ trên cột",
+   "text": "**Tấm biển đen rộng, nhỏ**, ghi một dòng chữ và số, gặp ở đông nam Na Uy.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "đông nam Na Uy", "region_lat": 59.9, "region_lng": 10.8,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_osloblackplate.png", "maps": "https://goo.gl/maps/FDa3toJaisGnKUV47" }]
+  },
+  {
+   "id": "NO-047", "src": ["c3nG"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan gỉ sét ở nửa Nam bờ Tây",
+   "text": "++Hộ lan gỉ sét hầu như chỉ thấy ở vùng ven biển, đặc biệt nửa phía Nam của bờ biển phía Tây++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "nửa nam bờ biển phía Tây Na Uy", "region_lat": 60.0, "region_lng": 5.5,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_rustyguardrail.png", "maps": "https://goo.gl/maps/bmN9hZmPt5q8MPDg6" }]
+  },
+  {
+   "id": "NO-048", "src": ["9ybH"], "section": "phủ sóng đặc biệt", "topic": "cách chơi",
+   "title": "Svalbard thuộc Vương quốc Na Uy",
+   "text": "++Svalbard là quần đảo tự quản đặc biệt thuộc Vương quốc Na Uy++, nằm xa về phía bắc; nơi này có giáo trình riêng nên không tính là một vùng của Na Uy lục địa.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_svalbard.png", "maps": "/images/norway/Svalbard_in_Europe__28-mini_map_-rivers_29.svg.png" }]
+  },
+  {
+   "id": "NO-049", "src": ["NRTp"], "section": "điểm nổi bật", "topic": "cột điện",
+   "title": "Oslo: tấm biển đen hoặc đỏ khá lớn",
+   "text": "++Tấm biển đen hoặc đỏ khá lớn gắn trên cột là đặc trưng của Oslo++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Oslo", "region_lat": 59.9139, "region_lng": 10.7522,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_osloblackredplate.png", "maps": "https://goo.gl/maps/snBSas9NVqKhTa4B7" }]
+  },
+  {
+   "id": "NO-050", "src": ["8i89"], "section": "điểm nổi bật", "topic": "cột điện",
+   "title": "Stavanger: hai sọc đỏ quanh cột đèn",
+   "text": "++Hai sọc đỏ quấn quanh cột đèn là đặc trưng thường gặp ở Stavanger++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Stavanger", "region_lat": 58.97, "region_lng": 5.73,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_stavangerredstripes.png", "maps": "https://goo.gl/maps/ntdWmAVZpkQoDxhU6" }]
+  },
+  {
+   "id": "NO-051", "src": ["p8gR"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Bergen: vòi cứu hỏa xanh lá",
+   "text": "++Kiểu vòi cứu hỏa xanh lá đặc trưng này chỉ thấy ở Bergen++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Bergen", "region_lat": 60.39, "region_lng": 5.32,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_bergenfirehydrant.png", "maps": "https://goo.gl/maps/6M3wWGiub6J1Yj4E8" }]
+  },
+  {
+   "id": "NO-052", "src": ["wQZ6"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Biên giới Nga: đường ẩm ướt, u ám",
+   "text": "Dọc biên giới Nga, đường có vẻ **ẩm ướt, xanh rì**, trời thường âm u và đôi khi có sương mù; cây thấp, chủ yếu là bạch dương và thông mỏng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng biên giới Nga (đông bắc Na Uy)", "region_lat": 69.7, "region_lng": 30.0,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_russianborder.png", "maps": "https://goo.gl/maps/PQvtKwuVJVgxo3STA" }]
+  },
+  {
+   "id": "NO-053", "src": ["0l1i"], "section": "điểm nổi bật", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Nga trên biển gần Kirkenes",
+   "text": "**Tiếng Nga** đôi khi xuất hiện cùng tiếng Na Uy trên biển gần biên giới Nga, chủ yếu trên quốc lộ E6 và E105 gần Kirkenes.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Kirkenes (biên giới Nga)", "region_lat": 69.73, "region_lng": 30.05,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_russian.png", "maps": "https://goo.gl/maps/xVDBDXAGth3ziLhJ6" }]
+  },
+  {
+   "id": "NO-054", "src": ["lXDj"], "section": "điểm nổi bật", "topic": "kiến trúc & nhà cửa",
+   "title": "Røros: phố cổ nhà gỗ dày đặc",
+   "text": "++Thị trấn mỏ cổ Røros nhận ra qua kiến trúc gỗ truyền thống, nhà xây rất dày đặc sát nhau++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Røros", "region_lat": 62.5748, "region_lng": 11.3844,
+   "images": [{ "url": "https://www.plonkit.net/images/norway/no_roros.png", "maps": "https://goo.gl/maps/1N2u7FDANtvaepAi8" }]
+  }
+ ],
+ "skipped": [
+  { "src": "DC4z", "reason": "ảnh tổng hợp" },
+  { "src": "x4nu", "reason": "chỉ là lời giới thiệu cho 3 mẹo tiếp theo, không có manh mối riêng" }
+ ]
+}

@@ -1,0 +1,1087 @@
+{
+  "slug": "austria",
+  "code": "AT",
+  "name_vi": "Áo",
+  "name_en": "Austria",
+  "continent": "Châu Âu",
+  "subregion": "Trung Âu",
+  "capital": "Vienna",
+  "lat": 47.5,
+  "lng": 14.3,
+  "bbox": [
+    46.4,
+    9.5,
+    49,
+    17.2
+  ],
+  "location_vi": "Áo là nước nội lục ở trung Âu, giáp Đức và Séc ở phía bắc, Slovakia và Hungary ở phía đông, Slovenia và Ý ở phía nam, Thụy Sĩ và Liechtenstein ở phía tây.",
+  "facts": {
+    "drive_side": "phải",
+    "scripts": [
+      "Latin có dấu (Ä, Ö, Ü, ß)"
+    ],
+    "languages": [
+      "tiếng Đức"
+    ],
+    "tld": ".at",
+    "phone": "+43",
+    "hemisphere": "Bắc bán cầu",
+    "plate": "Nền trắng dài, có dải xanh châu Âu bên trái",
+    "road_lines": "cần kiểm chứng",
+    "coverage": "Chủ yếu camera thế hệ 3 và thế hệ 4 (một đoạn hiếm ở Burgenland là thế hệ 2), thế hệ 4 có cả loại camera thấp riêng"
+  },
+  "summary": "Áo là nước núi Alps nói tiếng Đức, biển số dài trắng có ++dải xanh châu Âu bên trái++ và cột tiêu trắng đầu đen. **Chevron trắng trên đỏ hoặc đỏ trên vàng**, cùng biển 'EINBAHN' cho đường một chiều, là các dấu hiệu chữ viết riêng của Áo. !!Kiến trúc Alpine, cột tiêu và ngôn ngữ đều rất giống Đức, Thụy Sĩ nên phải dựa thêm vào camera (Áo có cả thế hệ 3 lẫn 4, Đức chỉ thế hệ 4, Thụy Sĩ luôn là camera thấp) để tách ba nước!!. Miền tây và trung tâm là núi cao nhất, miền đông bằng phẳng hơn và có vườn nho.",
+  "summary_images": [
+    "https://www.plonkit.net/images/austria/transparent-at_summary_2026.png"
+  ],
+  "toolkit": [
+    "chữ viết & ngôn ngữ",
+    "biển số xe",
+    "biển báo",
+    "cột tiêu",
+    "camera & xe Google",
+    "kiến trúc & nhà cửa"
+  ],
+  "confusions": [
+    {
+      "with": "DE",
+      "how_to_tell": "Đức có kiến trúc Alpine miền nam, biển trạm xe buýt tròn và chevron đỏ-trắng giống Áo; phân biệt qua camera (Đức chỉ có thế hệ 4) và biển vào thị trấn nền vàng thay vì xanh"
+    },
+    {
+      "with": "CH",
+      "how_to_tell": "Thụy Sĩ cũng nói tiếng Đức, biển số dài trắng, nhưng không có dải xanh trên biển số và ảnh luôn là camera thấp, vệt mờ xe to hơn hẳn"
+    },
+    {
+      "with": "SI",
+      "how_to_tell": "Slovenia dùng cột tiêu giống Áo nhưng phản quang đỏ tươi hơn, và mốc đường màu trắng thay vì xanh"
+    },
+    {
+      "with": "IT",
+      "how_to_tell": "Ý có biển số dải xanh cả hai bên và ngắn hơn; tỉnh Nam Tyrol của Ý cũng nói tiếng Đức"
+    }
+  ],
+  "cards": [
+    {
+      "id": "AT-001",
+      "src": [
+        "NQvW"
+      ],
+      "section": "nhận diện",
+      "topic": "biển số xe",
+      "title": "Biển số dài, dải xanh EU bên trái",
+      "text": "Biển số Áo dài, nền trắng, có ++dải xanh châu Âu tiêu chuẩn bên trái++. !!Biển Ý cũng có dải xanh nhưng ở cả hai bên và ngắn hơn rõ; biển Thụy Sĩ dài trắng nhưng không có dải xanh!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "IT",
+        "CH"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Plates.png",
+          "maps": "/images/austria/Plates.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-002",
+      "src": [
+        "Z6SF"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu trắng, đầu đen",
+      "text": "Cột tiêu Áo **trắng, đầu đen**, phản quang đỏ sẫm hoặc xám sẫm; nhiều cột có núm nhỏ màu đen trên đỉnh. !!Slovenia và Montenegro dùng cột giống hệt nhưng phản quang đỏ tươi; Đức dùng cột trắng đơn giản, phản quang xám!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "SI",
+        "ME",
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Austria_or_Slovenia.png",
+          "maps": "https://goo.gl/maps/tosg1wLeAYBHX6B96"
+        }
+      ]
+    },
+    {
+      "id": "AT-003",
+      "src": [
+        "0Ecv"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển mũi tên cua hai kiểu màu",
+      "text": "Áo dùng hai kiểu biển mũi tên chỉ khúc cua:\n• trắng trên đỏ\n• đỏ trên vàng\n!!Đức chủ yếu dùng đỏ trên trắng, hiếm khi đỏ trên vàng!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Chevrons.png",
+          "maps": "https://goo.gl/maps/pFCg2KPnDvejzAiM7"
+        }
+      ]
+    },
+    {
+      "id": "AT-004",
+      "src": [
+        "XNJA"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột điện gỗ tròn phổ biến",
+      "text": "Loại cột điện phổ biến nhất ở Áo là **cột gỗ tròn**.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Wooden_poles.png",
+          "maps": "https://goo.gl/maps/oDFKP2MnFYQX4uCn9"
+        }
+      ]
+    },
+    {
+      "id": "AT-005",
+      "src": [
+        "3ouy"
+      ],
+      "section": "nhận diện",
+      "topic": "cảnh quan & thực vật",
+      "title": "Núi rừng, đông bắc bằng phẳng hơn",
+      "text": "Phần lớn Áo là **núi và rừng**; một số vùng phía đông và đông bắc bằng phẳng, nông nghiệp hơn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Landscape.png",
+          "maps": "https://goo.gl/maps/x6nRVi6b7ykzJGZE9"
+        }
+      ]
+    },
+    {
+      "id": "AT-006",
+      "src": [
+        "zryZ"
+      ],
+      "section": "nhận diện",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà kiểu Alpine, mái gỗ nhô ra",
+      "text": "Kiến trúc Alpine phổ biến ở Áo: tường **màu sáng**, chi tiết gỗ như ban công hay ốp gỗ tầng trên, mái gỗ sẫm màu nhô ra ngoài, đôi khi cong xuống ở đầu mái; nhà thường nhiều tầng. !!Miền nam Đức cũng có kiến trúc rất giống!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 1,
+      "level": 3,
+      "confusable": [
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Alpine_architecture.png",
+          "maps": "/images/austria/Alpine_architecture.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-007",
+      "src": [
+        "PGTR"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Tiếng Đức với Ä, Ö, Ü, ß",
+      "text": "Ngôn ngữ chính thức của Áo là **tiếng Đức**, có các chữ cái riêng Ä, Ö, Ü và ß. !!Đức và Thụy Sĩ cũng nói tiếng Đức là chính; tiếng Đức còn dùng ở miền đông Bỉ và tỉnh Nam Tyrol của Ý!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [
+        "DE",
+        "CH",
+        "BE",
+        "IT"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_language.png",
+          "maps": "/images/austria/at_language.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-008",
+      "src": [
+        "N5fI"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Phân biệt Áo-Đức-Thụy Sĩ qua camera",
+      "text": "Ba nước nói tiếng Đức tách được qua **camera**:\n• Áo chỉ có thế hệ 3 và 4 (trừ một đoạn thế hệ 2 ở Burgenland và vài ảnh ba lô camera ở khu trượt tuyết).\n• Đức chỉ có thế hệ 4.\n• Thụy Sĩ luôn là **camera thấp**, vệt mờ xe to hơn hẳn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "DE",
+        "CH"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Camera_meta.png",
+          "maps": "https://maps.app.goo.gl/JfqVTqhkVFV627Mb9"
+        }
+      ]
+    },
+    {
+      "id": "AT-009",
+      "src": [
+        "jtGs"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Camera thế hệ 4 kiểu thấp riêng",
+      "text": "Áo cũng có ảnh thế hệ 4 dùng **camera thấp**, vệt mờ tròn to có gờ nhỏ phía trước, đôi khi gần như trong suốt. !!Phần lớn Tây Âu cũng dùng loại camera này!!.",
+      "scope": "chỉ camera thế hệ 4",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/europe_smallcam.png",
+          "maps": "https://maps.app.goo.gl/rBAccQcXmU4TRHL9A"
+        }
+      ]
+    },
+    {
+      "id": "AT-010",
+      "src": [
+        "W0XX"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển chỉ đường viền xanh, font riêng",
+      "text": "Biển chỉ đường ở Áo nền trắng, **viền xanh**, dùng phông chữ riêng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Direction_signs.png",
+          "maps": "https://goo.gl/maps/m73UhLyaiyCod96m8"
+        }
+      ]
+    },
+    {
+      "id": "AT-011",
+      "src": [
+        "xfLD"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển vào thị trấn viền xanh",
+      "text": "Biển báo vào thị trấn cũng nền trắng, **viền xanh**, cùng phông chữ riêng của Áo. !!Đức dùng biển vào thị trấn nền vàng, viền đen!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Town_entrance_sign.png",
+          "maps": "https://goo.gl/maps/7kUuwDenHKPveDyeA"
+        }
+      ]
+    },
+    {
+      "id": "AT-012",
+      "src": [
+        "jkM9"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển xanh lá chỉ tiện ích địa phương",
+      "text": "Biển **xanh lá** thường thấy ở Áo, chỉ đường đến các tiện ích địa phương.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Green_signs.png",
+          "maps": "https://goo.gl/maps/dMrfFMLy3E2qFgWy6"
+        }
+      ]
+    },
+    {
+      "id": "AT-013",
+      "src": [
+        "aurF"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển người đi bộ hai vạch đứt",
+      "text": "Biển người đi bộ ở Áo không có vạch vằn ngựa vằn mà là **hai vạch ngang nét đứt**. !!Tất cả các nước láng giềng đều dùng kiểu vạch vằn thông thường!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Pedestrian_sign.png",
+          "maps": "https://goo.gl/maps/KD8s2FCpf4FNeNmZ7"
+        }
+      ]
+    },
+    {
+      "id": "AT-014",
+      "src": [
+        "KsHC"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển báo gắn bằng bốn kẹp kim loại",
+      "text": "Một số biển báo ở Áo được gắn bằng **bốn kẹp kim loại**, cách gắn này riêng có trong khu vực Trung Âu, dù nhiều biển khác vẫn gắn kiểu thường.",
+      "scope": "không phải biển nào cũng có",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/cEvVaTa.png",
+          "maps": "https://maps.app.goo.gl/fbC5ZPmR3bg1RJ3v7"
+        }
+      ]
+    },
+    {
+      "id": "AT-015",
+      "src": [
+        "zEpW"
+      ],
+      "section": "nhận diện",
+      "topic": "đường sá & vỉa hè",
+      "title": "Mốc đường xanh, số có dấu phẩy",
+      "text": "Mốc đường ở Áo **nền xanh, chữ trắng**, có một số thập phân ngăn bằng dấu phẩy, khá dễ nhận. !!Mốc đường Slovenia màu trắng; mốc Đức có viền trắng mảnh!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "SI",
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Road_marker.png",
+          "maps": "https://goo.gl/maps/rYFqVXHgxeNhhRa26"
+        }
+      ]
+    },
+    {
+      "id": "AT-016",
+      "src": [
+        "nkbT"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển trạm xe buýt vòng tròn chữ H",
+      "text": "Biển trạm xe buýt ở Áo là **vòng tròn vàng-xanh lá với chữ H**. !!Kiểu biển này khá riêng ở châu Âu, chỉ Đức có biển tương tự!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Bus_stop_signs.png",
+          "maps": "https://goo.gl/maps/zNeTc1aHj9j2EXZp9"
+        }
+      ]
+    },
+    {
+      "id": "AT-017",
+      "src": [
+        "wkwt"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển một chiều ghi chữ 'EINBAHN'",
+      "text": "Biển báo đường một chiều ở Áo ghi chữ **'EINBAHN'**, ++chỉ riêng Áo viết như vậy++. !!Đức ghi đầy đủ là 'Einbahnstraße'!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "DE"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Einbahn.png",
+          "maps": "https://goo.gl/maps/CsaBeR6SbvTfy5FT6"
+        }
+      ]
+    },
+    {
+      "id": "AT-018",
+      "src": [
+        "Aj8O"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển cấm dừng ghi 'Anfang'/'Ende'",
+      "text": "Biển cấm dừng, cấm đỗ ở Áo thường ghi thêm chữ **'Anfang'** (bắt đầu) hoặc **'Ende'** (kết thúc) trên hoặc dưới biển.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_anfangende.png",
+          "maps": "https://goo.gl/maps/g3SY4BSFbGSHmLnj7"
+        }
+      ]
+    },
+    {
+      "id": "AT-019",
+      "src": [
+        "Lxtx"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển cụt hình chữ T ngược trắng",
+      "text": "Biển báo đường cụt đơn giản ở Áo là **hình chữ T ngược màu trắng**, gần như chỉ riêng nước này có; hầu hết châu Âu dùng kiểu biển khác. !!Ảnh cũ của Thụy Sĩ cũng từng dùng kiểu này!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "CH"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_deadendsign.png",
+          "maps": "https://maps.app.goo.gl/E3YxWZE2GyiVDy1PA"
+        }
+      ]
+    },
+    {
+      "id": "AT-020",
+      "src": [
+        "qDvc"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột khí gas màu vàng",
+      "text": "Những **cột khí gas tự nhiên màu vàng**, trông giống cột báo tuyết, ++chỉ có ở Áo++.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Yellow_gas_poles.png",
+          "maps": "https://goo.gl/maps/rJYmXFH4Fz948Xp56"
+        }
+      ]
+    },
+    {
+      "id": "AT-021",
+      "src": [
+        "wOk9"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Độ cao giảm dần về phía đông",
+      "text": "Độ cao là chìa khoá để đoán vùng ở Áo: trung tâm và phía tây là **núi cao nhất**, phía đông bằng phẳng hơn (dù vẫn có đồi thoải).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Elevation_map.png",
+          "maps": "/images/austria/Elevation_map.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-022",
+      "src": [
+        "9j96"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Số hiệu cao tốc tăng dần về tây",
+      "text": "Số hiệu đường cao tốc (A-road) của Áo có xu hướng **tăng dần từ đông sang tây**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Autobahn_darkmode.png",
+          "maps": ""
+        }
+      ]
+    },
+    {
+      "id": "AT-023",
+      "src": [
+        "pdDS"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Số hiệu đường B tăng dần về tây",
+      "text": "Biển số hiệu đường cấp B (chữ trắng trong khung xanh) cũng tăng dần từ đông sang tây. !!Ngoại lệ là các số 222-230, nằm trong bang Vienna!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/B_roads.png",
+          "maps": "/images/austria/B_roads.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-024",
+      "src": [
+        "brez"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Mỗi bang có cờ hiệu riêng",
+      "text": "Mỗi bang của Áo có một **lá cờ riêng biệt**, dùng để nhận diện vùng khi thấy cờ treo trên đường.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/State_flags.png",
+          "maps": "/images/austria/State_flags.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-025",
+      "src": [
+        "3bP3"
+      ],
+      "section": "vùng",
+      "topic": "thương hiệu & cửa hàng",
+      "title": "Logo hãng xe buýt khác nhau theo bang",
+      "text": "Mỗi bang của Áo có **hãng xe buýt riêng**, logo in trên thân xe giúp đoán vùng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "region": "",
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Bus_companies.png",
+          "maps": "/images/austria/Bus_companies.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-026",
+      "src": [
+        "mNtb"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Cột trạm xe buýt vàng neon ở Vorarlberg",
+      "text": "Trạm xe buýt với **cột màu vàng neon** chỉ thấy ở bang Vorarlberg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "region": "bang Vorarlberg",
+      "region_lat": 47.24,
+      "region_lng": 9.97,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_vorarlbergbusstop.png",
+          "maps": "https://maps.app.goo.gl/7hW8gUuYARzPgGSSA"
+        }
+      ]
+    },
+    {
+      "id": "AT-027",
+      "src": [
+        "6K4Z"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Sọc vàng-trắng quanh cột ở Vorarlberg",
+      "text": "Cột điện và cột biển báo có **sọc vàng-trắng quấn quanh** là đặc trưng của bang Vorarlberg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "region": "bang Vorarlberg",
+      "region_lat": 47.24,
+      "region_lng": 9.97,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_vorarlbergsticker.png",
+          "maps": "https://maps.app.goo.gl/46k2n6YTjkFqQitR9"
+        }
+      ]
+    },
+    {
+      "id": "AT-028",
+      "src": [
+        "Wz4z"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Mốc km màu trắng ở Vorarlberg",
+      "text": "Mốc cây số **màu trắng** (khác màu xanh thường thấy) xuất hiện ở bang Vorarlberg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "bang Vorarlberg",
+      "region_lat": 47.24,
+      "region_lng": 9.97,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_vorarlbergwhitekmmarker.png",
+          "maps": "https://maps.app.goo.gl/C537ymsPULLzuFey7"
+        }
+      ]
+    },
+    {
+      "id": "AT-029",
+      "src": [
+        "Wz4z"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Mốc km trắng ở tây Salzburg",
+      "text": "Một đoạn đường ở phía tây bang Salzburg cũng có **mốc cây số màu trắng** tương tự Vorarlberg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "phía tây bang Salzburg",
+      "region_lat": 47.35,
+      "region_lng": 12.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_vorarlbergwhitekmmarker.png",
+          "maps": "https://maps.app.goo.gl/C537ymsPULLzuFey7"
+        }
+      ]
+    },
+    {
+      "id": "AT-030",
+      "src": [
+        "UnOK"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Ô vuông trắng cạnh mốc km ở Salzburg",
+      "text": "Một **ô vuông sơn trắng lớn** giữa đường thường nằm cạnh mốc cây số ở bang Salzburg.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "bang Salzburg",
+      "region_lat": 47.5,
+      "region_lng": 13.2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_salzburgkmline.png",
+          "maps": "https://maps.app.goo.gl/9YntyyukwPAwBYHH6"
+        }
+      ]
+    },
+    {
+      "id": "AT-031",
+      "src": [
+        "yHR2"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển 'Güterweg' xanh lá ở Burgenland",
+      "text": "Biển đường nông thôn **'Güterweg'** màu **xanh lá** đặc trưng cho bang Burgenland.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "bang Burgenland",
+      "region_lat": 47.5,
+      "region_lng": 16.3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_burgenlandguterwegsign.png",
+          "maps": "https://maps.app.goo.gl/zS8GnYLdfq9EFs7B8"
+        }
+      ]
+    },
+    {
+      "id": "AT-032",
+      "src": [
+        "FhCj"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển 'Güterweg' trắng viền đen ở Thượng Áo",
+      "text": "Biển **'Güterweg'** **trắng viền đen** chủ yếu thấy ở bang Thượng Áo (Upper Áo).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "bang Thượng Áo (Upper Áo)",
+      "region_lat": 48.2,
+      "region_lng": 14,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_upperaustriaguterwegsign.png",
+          "maps": "https://maps.app.goo.gl/GVXNrkTbJRPwFZrK8"
+        }
+      ]
+    },
+    {
+      "id": "AT-033",
+      "src": [
+        "byhm"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Viền biển vàng-xanh ở Hạ Áo",
+      "text": "Ở bang Hạ Áo (Lower Áo) có thể thấy biển báo với **viền vàng-xanh dương**, trùng màu cờ của bang.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "bang Hạ Áo (Lower Áo)",
+      "region_lat": 48.3,
+      "region_lng": 15.8,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_loweraustriasignborder.png",
+          "maps": "https://maps.app.goo.gl/jC96hyUxaEYcPeDK9"
+        }
+      ]
+    },
+    {
+      "id": "AT-034",
+      "src": [
+        "scuj"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Vườn nho tập trung ở miền đông",
+      "text": "Vườn nho ở Áo chỉ có ở **phần cực đông đất nước**, đặc biệt nhiều gần Vienna và quanh hồ Neusiedl.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "region": "vùng cực đông Áo (quanh Vienna và hồ Neusiedl)",
+      "region_lat": 47.8,
+      "region_lng": 16.7,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Wine_production.png",
+          "maps": "https://goo.gl/maps/NQ6D2kAEztmTmDV26"
+        }
+      ]
+    },
+    {
+      "id": "AT-035",
+      "src": [
+        "ctpi"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Phần cao nhất dãy Alps ở tây và trung",
+      "text": "Phần cao nhất của dãy Alps tại Áo nằm ở khu vực **phía tây và trung tâm** đất nước.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "region": "vùng núi Alps phía tây và trung Áo",
+      "region_lat": 47.1,
+      "region_lng": 11.5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Highest_mountains.png",
+          "maps": "https://goo.gl/maps/ym5eMj4JRKckM6Ws9"
+        }
+      ]
+    },
+    {
+      "id": "AT-036",
+      "src": [
+        "ctpi"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Núi cao nhất ở mũi đất giáp Ý",
+      "text": "Những đỉnh núi cao nhất Áo nằm ở **phần mũi đất phía tây giáp biên giới Ý** (Osttirol), có đỉnh nhọn và dáng vẻ hùng vĩ hơn hẳn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "vùng Osttirol giáp biên giới Ý",
+      "region_lat": 46.9,
+      "region_lng": 12.4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Highest_mountains.png",
+          "maps": "https://goo.gl/maps/ym5eMj4JRKckM6Ws9"
+        }
+      ]
+    },
+    {
+      "id": "AT-037",
+      "src": [
+        "0jT0"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten giấy bạc ở miền tây",
+      "text": "Kiểu **ăng-ten bọc giấy bạc** riêng biệt trên xe Google chỉ thấy ở miền tây Áo, gần biên giới Thụy Sĩ. ++Loại ăng-ten này chỉ có ở Áo++.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "region": "miền tây Áo gần biên giới Thụy Sĩ",
+      "region_lat": 47.3,
+      "region_lng": 9.8,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Conspiracy_Theorist_Driver.png",
+          "maps": "https://goo.gl/maps/K7fb6xikV5EWCPSr9"
+        }
+      ]
+    },
+    {
+      "id": "AT-038",
+      "src": [
+        "auEK"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường Vienna xanh đậm",
+      "text": "Biển tên đường ở **Vienna** là tấm xanh đậm, chữ trắng kiểu chữ chân cổ điển. Số đầu tiên trên biển cho biết **quận (district)**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "region": "thành phố Vienna",
+      "region_lat": 48.2082,
+      "region_lng": 16.3738,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/Vienna_street_signs.png",
+          "maps": "/images/austria/Vienna_street_signs.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-039",
+      "src": [
+        "whoL"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường Salzburg font riêng",
+      "text": "Biển tên đường ở **Salzburg** dùng phông chữ riêng để phân biệt với các thành phố khác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "thành phố Salzburg",
+      "region_lat": 47.8095,
+      "region_lng": 13.055,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/City_specific_street_signs.png",
+          "maps": "/images/austria/City_specific_street_signs.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-040",
+      "src": [
+        "whoL"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường Klagenfurt viền gồ ghề",
+      "text": "Biển tên đường ở **Klagenfurt** có **viền trắng không đều**, khác các thành phố khác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "thành phố Klagenfurt",
+      "region_lat": 46.6249,
+      "region_lng": 14.305,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/City_specific_street_signs.png",
+          "maps": "/images/austria/City_specific_street_signs.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-041",
+      "src": [
+        "whoL"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tên đường St. Pölten viền bo tròn",
+      "text": "Biển tên đường ở **St. Pölten** có **viền trắng bo tròn** đặc trưng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "region": "thành phố St. Pölten",
+      "region_lat": 48.2047,
+      "region_lng": 15.6256,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/City_specific_street_signs.png",
+          "maps": "/images/austria/City_specific_street_signs.png"
+        }
+      ]
+    },
+    {
+      "id": "AT-042",
+      "src": [
+        "AH8p"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Băng đỏ-trắng mảnh ở Vienna",
+      "text": "Cột ở **Vienna** có **băng dính đỏ-trắng mảnh** kiểu cờ Áo, thường 2 dải trên mỗi cột.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "thành phố Vienna",
+      "region_lat": 48.2082,
+      "region_lng": 16.3738,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_wieninnsbruck_strips.png",
+          "maps": "https://goo.gl/maps/dVqJ2FdTGpoCauBg7"
+        }
+      ]
+    },
+    {
+      "id": "AT-043",
+      "src": [
+        "AH8p"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Băng đỏ-trắng dày hơn ở Innsbruck",
+      "text": "Cột ở **Innsbruck** cũng có băng dính đỏ-trắng kiểu cờ Áo, nhưng dày hơn băng ở Vienna.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "region": "thành phố Innsbruck",
+      "region_lat": 47.2692,
+      "region_lng": 11.4041,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/at_wieninnsbruck_strips.png",
+          "maps": "https://goo.gl/maps/dVqJ2FdTGpoCauBg7"
+        }
+      ]
+    },
+    {
+      "id": "AT-044",
+      "src": [
+        "pHCf"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Hồ Constance rộng lớn ở biên giới tây",
+      "text": "**Hồ Constance** (Bodensee) là hồ lớn ở biên giới phía tây Áo, ++nhận ra qua độ rộng lớn hiếm thấy ở các hồ vùng núi khác của nước này++.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "region": "hồ Constance (Bodensee)",
+      "region_lat": 47.6,
+      "region_lng": 9.4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/austria/big_wateh.png",
+          "maps": "https://goo.gl/maps/kpSctXNSdg4ognN18"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "src": "lVqo",
+      "reason": "ảnh tổng hợp"
+    }
+  ]
+}

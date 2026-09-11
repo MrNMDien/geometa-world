@@ -1,0 +1,191 @@
+{
+ "slug": "serbia",
+ "code": "RS",
+ "name_vi": "Serbia",
+ "name_en": "Serbia",
+ "continent": "Châu Âu",
+ "subregion": "Đông Nam Âu (Balkan)",
+ "capital": "Belgrade",
+ "lat": 44.2,
+ "lng": 20.9,
+ "bbox": [42.2, 18.8, 46.2, 23.0],
+ "location_vi": "Quốc gia không giáp biển ở bán đảo Balkan, giáp Hungary ở phía bắc, Romania và Bulgaria ở phía đông, Bắc Macedonia và Kosovo ở phía nam, Montenegro, Bosnia và Herzegovina, Croatia ở phía tây.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Cyrillic", "Latin có dấu"],
+  "languages": ["tiếng Serbia"],
+  "tld": ".rs",
+  "phone": "+381",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng, dải xanh dương bên trái; biển xe nông nghiệp nền xanh lá",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Vùng phủ camera thế hệ 3 tập trung ở miền bắc (Vojvodina), quanh Belgrade và đông nam quanh Niš; Kosovo không có ảnh thế hệ 3. Camera thế hệ 4 có loại 'smallcam' gắn thấp, vệt mờ tròn lớn"
+ },
+ "summary": "Serbia là nước Balkan không giáp biển, dùng cả chữ Kirin và Latin; ++hai chữ Kirin **Ђ, Ћ** chỉ có trong tiếng Serbia++, dù nhiều chữ khác dùng chung với Bắc Macedonia. Biển số xe nền trắng có **dải xanh dương bên trái**, còn xe nông nghiệp dùng biển nền xanh lá. Cột tiêu phẳng, phản quang lệch tâm, hộ lan luôn là kiểu B-Profile. Địa hình đổi rõ theo vùng: đồng bằng Vojvodina ở miền bắc phẳng tuyệt đối, càng xuống nam càng nhiều đồi núi.",
+ "summary_images": ["https://www.plonkit.net/images/serbia/transparent-RS_Summary.png"],
+ "toolkit": ["chữ viết & ngôn ngữ", "biển số xe", "cột tiêu", "hộ lan & rào chắn", "địa hình & màu đất", "camera & xe Google"],
+ "confusions": [
+  { "with": "MK", "how_to_tell": "Bắc Macedonia không dùng hộ lan kiểu B-Profile và không có kiểu xe không ăng-ten ở thế hệ 3 như Serbia; nhưng chữ Kirin Љ, Њ, Џ thì dùng chung" },
+  { "with": "HR", "how_to_tell": "Croatia cũng dùng các chữ Latin riêng Č, Ć, Đ, Š, Ž nhưng biển số thường không có dải xanh dương bên trái" }
+ ],
+ "cards": [
+  {
+   "id": "RS-001", "src": ["qGEx"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu phẳng, phản quang lệch tâm",
+   "text": "Cột tiêu Serbia có vài kiểu, nhưng phần lớn có **phản quang lệch khỏi tâm** và mặt cột phẳng, không có độ sâu.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/bollard.png", "maps": "https://goo.gl/maps/HHzC7GHNbsHNodDm8" }]
+  },
+  {
+   "id": "RS-002", "src": ["VSVy"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan luôn kiểu B-Profile",
+   "text": "Serbia chỉ dùng ++hộ lan kiểu B-Profile++. !!Bắc Macedonia không dùng kiểu này!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["MK"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/Screenshot_2023-07-01_160306.png", "maps": "https://goo.gl/maps/Yc1Lbv5frL5g4kx17" }]
+  },
+  {
+   "id": "RS-003", "src": ["WqwF"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên khúc cua đen trên trắng",
+   "text": "Biển mũi tên chỉ khúc cua ở Serbia nền **trắng, mũi tên đen**. !!Cũng gặp ở Slovenia, Montenegro, Bắc Macedonia!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["SI","ME","MK"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/Screenshot_2023-07-01_160357.png", "maps": "https://goo.gl/maps/dSYX1E85L6sAcwwG9" }]
+  },
+  {
+   "id": "RS-004", "src": ["eWgo"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số trắng, dải xanh dương trái",
+   "text": "Biển số xe Serbia nền trắng, có **dải xanh dương bên trái**. !!Biển số Croatia và Bắc Macedonia thường không có dải xanh!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["HR","MK"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/Serbia_Plate.png", "maps": "/images/serbia/Serbia_Plate.png" }]
+  },
+  {
+   "id": "RS-005", "src": ["eWgo"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số xe nông nghiệp màu xanh lá",
+   "text": "Xe nông nghiệp như máy kéo dùng **biển số nền xanh lá**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/Serbia_Plate.png", "maps": "/images/serbia/Serbia_Plate.png" }]
+  },
+  {
+   "id": "RS-006", "src": ["6jty"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Kirin Ђ, Ћ riêng của Serbia",
+   "text": "Tiếng Serbia dùng cả chữ Kirin và Latin. ++Hai chữ Kirin **Ђ ђ, Ћ ћ** chỉ có trong tiếng Serbia++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/rs_cyrillic_fixed.png", "maps": "/images/serbia/rs_language.png" }]
+  },
+  {
+   "id": "RS-007", "src": ["6jty"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Kirin Љ, Њ, Џ dùng chung Macedonia",
+   "text": "Ba chữ Kirin **Љ љ, Њ њ, Џ џ** xuất hiện ở cả tiếng Serbia và tiếng Macedonia.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["MK"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/rs_cyrillic_fixed.png", "maps": "/images/serbia/rs_language.png" }]
+  },
+  {
+   "id": "RS-008", "src": ["C8Jw"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Latin Č Ć Đ Š Ž",
+   "text": "Khi viết bằng chữ Latin, tiếng Serbia dùng các chữ đặc biệt **Č, Ć, Đ, Š, Ž**. !!Các chữ này cũng có trong tiếng Croatia và Montenegro!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["HR","ME"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/rs_languagelatin.png", "maps": "/images/serbia/rs_languagelatin.png" }]
+  },
+  {
+   "id": "RS-009", "src": ["SDu4"], "section": "nhận diện", "topic": "khác",
+   "title": "Bốn màu xe tải theo từng vùng",
+   "text": "Serbia từng có **4 màu xe tải khác nhau** dùng riêng theo từng khu vực, có thể dùng để đoán vùng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/Truck Serbia.png", "maps": "https://maps.app.goo.gl/sWnSBLcjgBGRNiD37" }]
+  },
+  {
+   "id": "RS-010", "src": ["V8kh"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera 'smallcam' thế hệ 4 gắn thấp",
+   "text": "Serbia có kiểu ảnh thế hệ 4 gắn **thấp hơn bình thường**, vệt mờ tròn lớn nhô nhẹ phía trước (đôi khi trong suốt, khó nhận ra), phía sau có ăng-ten ngắn hoặc vệt mờ đen. !!Phần lớn vùng Balkan cũng có kiểu ảnh này!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/Smallcam Serbia.png", "maps": "https://maps.app.goo.gl/eX2AP5vfj7sT2i4e8" }]
+  },
+  {
+   "id": "RS-011", "src": ["LpbY"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe thế hệ 3 không ăng-ten",
+   "text": "Phần lớn ảnh thế hệ 3 ở Serbia do xe **không có ăng-ten** chụp. !!Hầu hết Trung và Đông Âu đều có ăng-ten ở ảnh thế hệ 3, trừ Bắc Macedonia!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["MK"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/image.png", "maps": "https://goo.gl/maps/hCMFwfkEBsVpPVss9" }]
+  },
+  {
+   "id": "RS-012", "src": ["w6kX"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại theo số đầu 1-3",
+   "text": "Mã vùng điện thoại Serbia có 2 chữ số, số đầu **từ 1 đến 3**: bắt đầu bằng 2 ở miền bắc, bằng 1 ở miền trung và đông, bằng 3 ở tây nam.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "region": "", "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/area_codes_colourized.png", "maps": "/images/serbia/area_codes_colourized.png" }]
+  },
+  {
+   "id": "RS-013", "src": ["un4M"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Vojvodina, đồng bằng phẳng tuyệt đối",
+   "text": "Vùng Vojvodina ở miền bắc, giữa biên giới Hungary và Belgrade, có ++cảnh quan nông nghiệp phẳng tuyệt đối, không một ngọn đồi nào++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 5,
+   "region": "vùng Vojvodina (miền bắc Serbia)", "region_lat": 45.4, "region_lng": 19.8, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/vojvodina.png", "maps": "https://goo.gl/maps/HJB7gpLKUKhP7cQT7" }]
+  },
+  {
+   "id": "RS-014", "src": ["kehq"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Gờ đất nhô ở Fruška Gora",
+   "text": "Một gờ đất nhô nhẹ giữa vùng đồng bằng phẳng có thể thấy ở Vườn quốc gia **Fruška Gora**, tây nam thành phố Novi Sad.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5,
+   "region": "Vườn quốc gia Fruška Gora (gần Novi Sad)", "region_lat": 45.13, "region_lng": 19.65, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/ridge.png", "maps": "https://goo.gl/maps/5wYfyg65fHuNuj949" }]
+  },
+  {
+   "id": "RS-015", "src": ["enVL"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đồi thoai thoải ở miền trung-bắc",
+   "text": "Miền trung-bắc Serbia có đặc trưng là **đồi thoai thoải, lượn nhẹ**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5,
+   "region": "miền trung-bắc Serbia", "region_lat": 44.3, "region_lng": 20.6, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/rolling.png", "maps": "https://goo.gl/maps/HYWXp5ijqEucbFTz7" }]
+  },
+  {
+   "id": "RS-016", "src": ["QMqw"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Lưu vực sông Morava đồi lớn hơn",
+   "text": "Lưu vực sông Morava ở miền nam cũng có địa hình lượn sóng nhưng **đồi và núi lớn hơn** so với miền trung-bắc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5,
+   "region": "lưu vực sông Morava (miền nam Serbia)", "region_lat": 43.3, "region_lng": 21.9, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/basin.png", "maps": "https://goo.gl/maps/J4e94gw7DFAin1Ee8" }]
+  },
+  {
+   "id": "RS-017", "src": ["RnNO"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Núi xanh tươi ở nam, đông nam",
+   "text": "Cảnh quan **núi non xanh tươi, rậm rạp** xuất hiện ở miền nam và đông nam, dọc biên giới Bulgaria và Kosovo.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5,
+   "region": "miền nam và đông nam Serbia (giáp Bulgaria, Kosovo)", "region_lat": 42.7, "region_lng": 22.2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/mountain.png", "maps": "https://goo.gl/maps/dgS7WSfnGZtK9cvx6" }]
+  },
+  {
+   "id": "RS-018", "src": ["WCh2"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Ảnh mùa thu quanh Čačak, Valjevo",
+   "text": "Ảnh camera thế hệ 3 chụp **vào mùa thu** chỉ tập trung ở khu vực phía nam Čačak và một vùng nhỏ quanh Valjevo.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5,
+   "region": "khu vực nam Čačak và quanh Valjevo", "region_lat": 44.0, "region_lng": 20.1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/fall.png", "maps": "https://goo.gl/maps/BssvgC1pp83KmsWS7" }]
+  },
+  {
+   "id": "RS-019", "src": ["8vGG"], "section": "điểm nổi bật", "topic": "camera & xe Google",
+   "title": "Xe trắng ăng-ten ngắn theo tuyến E75",
+   "text": "Một xe Google **màu trắng, ăng-ten ngắn** chỉ xuất hiện ở Novi Sad, Kovilj, quanh Belgrade, Niš và quốc lộ E75 nối các thành phố này. !!Không phải lúc nào cũng thấy được xe!!",
+   "scope": "Novi Sad, Kovilj, Belgrade, Niš và quốc lộ E75", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/rs_antenna.png", "maps": "https://goo.gl/maps/dQpeAgnPjEJHoG348" }]
+  },
+  {
+   "id": "RS-020", "src": ["yQCt"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Núi Vršac nhô giữa đồng bằng",
+   "text": "++Núi Vršac nhô hẳn lên giữa vùng đồng bằng++ phía đông thị trấn Vršac, gần biên giới Romania; phía nam chân núi có vườn nho, trên đỉnh có lâu đài Vršac.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/vrsac_mountains.png", "maps": "https://goo.gl/maps/74se7bmpkSF8wF966" }]
+  },
+  {
+   "id": "RS-021", "src": ["ajNO"], "section": "điểm nổi bật", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển song ngữ Hungary ở bắc Vojvodina",
+   "text": "Miền bắc Vojvodina có cộng đồng người Hungary chiếm đa số, nên xuất hiện ++biển song ngữ Serbia - Hungary++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/serbia/hungarian.png", "maps": "https://goo.gl/maps/LMC1Ro9E71Eyz2wg8" }]
+  }
+ ],
+ "skipped": [
+  { "src": "zDx3", "reason": "ảnh tổng hợp" },
+  { "src": "mTBk", "reason": "bản đồ vùng phủ tổng quan, đã đưa vào facts.coverage" },
+  { "src": "VetX", "reason": "tổng quan địa hình, chi tiết từng vùng đã tách thành các mẹo riêng bên dưới" }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "gibraltar",
+ "code": "GI",
+ "name_vi": "Gibraltar",
+ "name_en": "Gibraltar",
+ "continent": "Châu Âu",
+ "subregion": "Nam Âu",
+ "capital": "Gibraltar",
+ "lat": 36.14,
+ "lng": -5.35,
+ "bbox": [36.10, -5.36, 36.16, -5.33],
+ "location_vi": "Một mỏm đất nhỏ ở cực nam bán đảo Iberia, giáp Tây Ban Nha, nhìn ra eo biển Gibraltar đối diện Ma-rốc.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin"],
+  "languages": ["tiếng Anh"],
+  "tld": ".gi",
+  "phone": "+350",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển trước nền trắng, biển sau nền vàng, kiểu giống nước Anh",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Toàn bộ ảnh là camera thế hệ 3 (Gen 3), chụp vào tháng 12"
+ },
+ "summary": "Gibraltar là lãnh thổ hải ngoại Anh nhỏ bé ở cực nam bán đảo Iberia, ++tính là Vương quốc Anh khi chơi chuỗi nước++ dù lái xe bên phải và nói tiếng Anh. Cả lãnh thổ nằm dưới bóng núi đá vôi **Rock of Gibraltar**, ảnh Street View toàn bộ là camera thế hệ 3 (Gen 3) với ăng-ten dài đầu bạc rất đặc trưng, chụp vào tháng 12 nên hay thấy trang trí Giáng sinh.",
+ "summary_images": ["https://www.plonkit.net/images/gibraltar/0_summary_gibraltar.png"],
+ "toolkit": ["cách chơi", "camera & xe Google", "địa hình & màu đất", "chiều lái", "chữ viết & ngôn ngữ"],
+ "confusions": [
+  { "with": "GB", "how_to_tell": "Gibraltar lái xe bên phải còn Anh lái bên trái, dù được tính chung một nước khi chơi chuỗi quốc gia" },
+  { "with": "ES", "how_to_tell": "Ăng-ten dài đầu bạc cũng gặp ở vài nơi tại Tây Ban Nha, nhưng những nơi đó không giáp Gibraltar" },
+  { "with": "MT", "how_to_tell": "Malta cũng nói tiếng Anh và có khung cảnh Địa Trung Hải, cần nhìn núi đá Rock of Gibraltar để phân biệt" }
+ ],
+ "cards": [
+  {
+   "id": "GI-001", "src": ["H71R"], "section": "nhận diện", "topic": "cách chơi",
+   "title": "Tính là Vương quốc Anh khi chơi chuỗi",
+   "text": "Gibraltar là lãnh thổ hải ngoại Anh ở cực nam bán đảo Iberia, giáp Tây Ban Nha. ++Trong chế độ chơi theo chuỗi nước, Gibraltar được tính là Vương quốc Anh++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": ["GB", "ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/e.png", "maps": "/images/gibraltar/e.png" }]
+  },
+  {
+   "id": "GI-002", "src": ["4qh7"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Ăng-ten dài đầu bạc trên xe thế hệ 3",
+   "text": "Toàn bộ ảnh Gibraltar là **camera thế hệ 3 (Gen 3)**, xe luôn có ++ăng-ten dài, đầu bạc++ rất đặc trưng. !!Ăng-ten này cũng gặp ở vài nơi tại Tây Ban Nha không giáp Gibraltar, nhưng không nơi nào khác ở châu Âu!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 5, "level": 2, "confusable": ["ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Gibraltar_antenna.png", "maps": "https://goo.gl/maps/D13tJK1WxyoPJ9br7" }]
+  },
+  {
+   "id": "GI-003", "src": ["iBNT"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Núi đá vôi Rock of Gibraltar",
+   "text": "Toàn lãnh thổ nằm dưới bóng ++núi đá vôi Rock of Gibraltar++, nhận ra qua **đá vôi trắng lộ thiên** và hình dáng rất riêng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Rock_of_Gibraltar.png", "maps": "https://goo.gl/maps/Vx73ktwAzsPWjQDt9" }]
+  },
+  {
+   "id": "GI-004", "src": ["9WAS"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số trước trắng, sau vàng kiểu Anh",
+   "text": "Gibraltar dùng biển số **trắng ở phía trước, vàng ở phía sau**, giống kiểu nước Anh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Back_plates.png", "maps": "https://goo.gl/maps/LzCMKW3QcUGhsdDY6" }]
+  },
+  {
+   "id": "GI-005", "src": ["Qaw3"], "section": "nhận diện", "topic": "chiều lái",
+   "title": "Lái bên phải, khác nước Anh",
+   "text": "Khác với Anh, Gibraltar ++lái xe bên phải++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 1, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Driving_side.png", "maps": "https://goo.gl/maps/Rmza34UhEMZRr7zx5" }]
+  },
+  {
+   "id": "GI-006", "src": ["iUcf"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Anh giữa khung cảnh Địa Trung Hải",
+   "text": "Ngôn ngữ chính ở Gibraltar là **tiếng Anh**, khá bất ngờ giữa khung cảnh kiểu Địa Trung Hải. !!Malta cũng nói tiếng Anh và có khung cảnh Địa Trung Hải tương tự!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": ["MT"],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/English_language.png", "maps": "https://goo.gl/maps/oqP8uQhP6KzWxDMP7" }]
+  },
+  {
+   "id": "GI-007", "src": ["d95Z"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà màu pastel, cửa chớp lá sách",
+   "text": "Khu đô thị khá dày đặc, nhà màu **pastel**, có **cửa chớp lá sách** (lam gỗ ngang) thường sơn xanh lá, xanh dương hoặc nâu.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Gibraltar_architecture.png", "maps": "https://goo.gl/maps/KkqK1BdQ72ucTeVj9" }]
+  },
+  {
+   "id": "GI-008", "src": ["0Ld2"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Trang trí Giáng sinh vì ảnh chụp tháng 12",
+   "text": "Ảnh Street View chụp vào tháng 12 nên nhiều nơi vẫn còn **trang trí Giáng sinh**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Christmas_decorations2.png", "maps": "https://goo.gl/maps/bDmRN6RjJd1dnZNn7" }]
+  },
+  {
+   "id": "GI-009", "src": ["DOTU"], "section": "nhận diện", "topic": "khác",
+   "title": "Khỉ hoang dã chỉ có ở Gibraltar",
+   "text": "Gibraltar nổi tiếng với ++khỉ Barbary sống hoang dã++, nơi duy nhất ở châu Âu có khỉ sống tự nhiên ngoài trời.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/gi_monke.png", "maps": "https://www.google.com/maps/@36.1320521,-5.3457884,3a,23.1y,217.83h,71.68t/data=!3m6!1e1!3m4!1sHezPg0nSxJv39GQdNNfSKw!2e0!7i13312!8i6656?entry=ttu" }]
+  },
+  {
+   "id": "GI-010", "src": ["sCLF"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Tháp giáo đường Hồi giáo ở cực nam",
+   "text": "Gần cực nam lãnh thổ có thể thấy **tháp minaret** của giáo đường Hồi giáo Ibrahim-al-Ibrahim, giáo đường cực nam của châu Âu lục địa.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "cực nam Gibraltar", "region_lat": 36.11, "region_lng": -5.34,
+   "images": [{ "url": "https://www.plonkit.net/images/gibraltar/Mosque.png", "maps": "https://goo.gl/maps/GYuppGVwJJPAUk3Z6" }]
+  }
+ ],
+ "skipped": [
+  { "src": "gwfJ", "reason": "ảnh tổng hợp" }
+ ]
+}

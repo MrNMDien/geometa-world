@@ -1,0 +1,1276 @@
+{
+  "slug": "south-africa",
+  "code": "ZA",
+  "name_vi": "Nam Phi",
+  "name_en": "South Africa",
+  "continent": "Châu Phi",
+  "subregion": "Nam Phi",
+  "capital": "Pretoria (hành chính), Cape Town (lập pháp), Bloemfontein (tư pháp)",
+  "lat": -29,
+  "lng": 24,
+  "bbox": [
+    -34.8,
+    16.45,
+    -22.13,
+    32.95
+  ],
+  "location_vi": "Nằm ở cực nam châu Phi, bao trọn hai nước Lesotho trong lãnh thổ, giáp Namibia, Botswana, Zimbabwe, Mozambique và Eswatini; ba mặt giáp Đại Tây Dương và Ấn Độ Dương.",
+  "facts": {
+    "drive_side": "trái",
+    "scripts": [
+      "Latin không dấu"
+    ],
+    "languages": [
+      "tiếng Anh",
+      "tiếng Afrikaans",
+      "các ngôn ngữ Bantu (Zulu, Xhosa…)"
+    ],
+    "tld": ".za",
+    "phone": "+27",
+    "hemisphere": "Nam bán cầu",
+    "plate": "Mỗi tỉnh một kiểu biển riêng, thấy được cả qua vệt mờ; biển Free State ánh xanh lá nhạt, KwaZulu-Natal ánh xanh dương nhạt",
+    "road_lines": "Vạch mép vàng đơn phổ biến, vạch giữa trắng; nhiều đường lớn có vạch giữa ba vạch đặc trưng",
+    "coverage": "Camera thế hệ 2 khá phổ biến (riêng có ở châu Phi), thế hệ 4 thường (xe xanh dương) và camera nhỏ thế hệ 4; Vườn quốc gia Kruger có xe rằn ri riêng"
+  },
+  "summary": "Nam Phi **lái xe bên trái** và dùng **vạch mép vàng đơn** trên phần lớn đường, giống bốn nước láng giềng Botswana, Eswatini, Lesotho, Namibia. Cột điện phổ biến nhất có nhiều thanh ngang với sứ trắng nhỏ, nhưng mỗi tỉnh còn có kiểu cột điện riêng dùng để đoán vùng. ++Chữ cái trước số hiệu đường (N, R chỉ ở Nam Phi) là dấu hiệu chốt gần như tuyệt đối.++ Cảnh quan rất đa dạng theo tỉnh: núi đá trơ trọi ở Western Cape, xa-van khô ở Kruger phía đông bắc, đất đỏ khô cằn ở Northern Cape, và bờ biển cận nhiệt đới xanh tốt ở KwaZulu-Natal.",
+  "summary_images": [
+    "https://www.plonkit.net/images/south-africa/0_summary_281_29.png"
+  ],
+  "toolkit": [
+    "chiều lái",
+    "vạch kẻ đường",
+    "cột điện",
+    "biển báo",
+    "chữ viết & ngôn ngữ",
+    "camera & xe Google"
+  ],
+  "confusions": [
+    {
+      "with": "BW",
+      "how_to_tell": "Botswana cũng dùng vạch mép vàng đơn, biển chỉ đường xanh lá chữ vàng và biển cảnh báo tam giác tương tự; số đường bắt đầu bằng A hoặc B, không phải N/R"
+    },
+    {
+      "with": "SZ",
+      "how_to_tell": "Eswatini có vạch kẻ và biển báo tương tự Nam Phi; số đường bắt đầu bằng MR, không phải N/R"
+    },
+    {
+      "with": "LS",
+      "how_to_tell": "Lesotho có vạch kẻ, biển báo và cả núi đá trơ trọi giống Western Cape; số đường bắt đầu bằng A hoặc B, không phải N/R"
+    },
+    {
+      "with": "NA",
+      "how_to_tell": "Namibia có vạch kẻ và biển báo tương tự; số đường bắt đầu bằng A, B, C, D, M hoặc F, không phải N/R"
+    },
+    {
+      "with": "AU",
+      "how_to_tell": "Úc hầu như không dùng vạch mép vàng, và dùng biển cảnh báo hình thoi vàng thay vì tam giác đỏ-trắng"
+    },
+    {
+      "with": "NZ",
+      "how_to_tell": "New Zealand cũng dùng biển cảnh báo hình thoi vàng thay vì tam giác đỏ-trắng như Nam Phi"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ZA-001",
+      "src": [
+        "nLmo"
+      ],
+      "section": "nhận diện",
+      "topic": "chiều lái",
+      "title": "Lái xe bên trái",
+      "text": "Nam Phi **lái xe bên trái**. !!Một vài nước khác cũng lái bên trái, cần kết hợp thêm dấu hiệu khác!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Untitled_design19.png",
+          "maps": "https://goo.gl/maps/y6p5aJHV4PbdJuC96"
+        }
+      ]
+    },
+    {
+      "id": "ZA-002",
+      "src": [
+        "Btnv"
+      ],
+      "section": "nhận diện",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch mép vàng đơn",
+      "text": "Phần lớn đường ở Nam Phi có **vạch mép vàng đơn** và vạch giữa trắng. !!Botswana, Eswatini, Lesotho và Namibia cũng dùng vạch mép vàng; Úc hầu như không bao giờ có vạch mép vàng!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 1,
+      "confusable": [
+        "BW",
+        "SZ",
+        "LS",
+        "NA",
+        "AU"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Road_lines.png",
+          "maps": "https://goo.gl/maps/PZEPspfKq7MzcU5e6"
+        }
+      ]
+    },
+    {
+      "id": "ZA-003",
+      "src": [
+        "2WI6"
+      ],
+      "section": "nhận diện",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch giữa ba vạch đặc trưng",
+      "text": "Trên các đường lớn, thỉnh thoảng gặp **vạch giữa gồm ba vạch**: hai vạch liền ngoài kèm một vạch đứt trong, hoặc hai vạch trắng kèm một vạch vàng ở giữa. !!Chỉ Botswana, Eswatini, Lesotho và Namibia cũng có kiểu vạch này!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "BW",
+        "SZ",
+        "LS",
+        "NA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Centre_road_lines.png",
+          "maps": "https://goo.gl/maps/fRFunLCiewnC2WRu9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-004",
+      "src": [
+        "bF5N"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Camera thế hệ 2, riêng có ở châu Phi",
+      "text": "**Camera thế hệ 2** khá phổ biến ở Nam Phi, nhận ra qua vệt mờ tròn lớn và quầng màu loang trên bầu trời. ++Trong cả châu Phi, chỉ Nam Phi có camera thế hệ 2++.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Untitled_design20.png",
+          "maps": "https://goo.gl/maps/XqWT42XwZiJEuyMo8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-005",
+      "src": [
+        "LxHT"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "11 ngôn ngữ chính thức, tiếng Anh phổ biến nhất",
+      "text": "Nam Phi có **11 ngôn ngữ chính thức**: tiếng Anh, tiếng Afrikaans và nhiều ngôn ngữ Bantu. Tiếng Anh là ngôn ngữ chung nên xuất hiện nhiều nhất trên biển báo.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Languages.png",
+          "maps": "https://goo.gl/maps/8NC2RPaLNrtFU6KG9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-006",
+      "src": [
+        "LxHT"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Địa danh đuôi Afrikaans đặc trưng",
+      "text": "Tiếng Afrikaans (gốc Germanic, gần tiếng Hà Lan) để lại các đuôi địa danh đặc trưng như **-fontein, -kraal, -kop, -dorp, -nek, -berg/-burg**. Tuy nói nhiều ở nửa tây đất nước, tên đất theo Afrikaans lại rải khắp cả nước nên !!không dùng được để đoán vùng!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Languages.png",
+          "maps": "https://goo.gl/maps/8NC2RPaLNrtFU6KG9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-007",
+      "src": [
+        "riHx"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột điện nhiều thanh ngang, sứ trắng nhỏ",
+      "text": "Kiểu cột điện phổ biến nhất có **1 đến 5 thanh ngang** với sứ cách điện trắng nhỏ. Nam Phi còn nhiều kiểu cột khác, phần lớn chỉ thấy ở một số tỉnh nhất định.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Bird_poles.png",
+          "maps": "https://goo.gl/maps/YQM6WCLhGe9JSFjF6"
+        }
+      ]
+    },
+    {
+      "id": "ZA-008",
+      "src": [
+        "x5Nk"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển chỉ đường xanh lá, số vàng",
+      "text": "Nam Phi dùng **biển chỉ đường nền xanh lá** với số hiệu đường màu vàng. !!Lesotho, Eswatini, Botswana và Namibia cũng dùng kiểu biển này!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 1,
+      "confusable": [
+        "LS",
+        "SZ",
+        "BW",
+        "NA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Untitled_design21.png",
+          "maps": "https://goo.gl/maps/yPsAPQtb2NMuCNUn8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-009",
+      "src": [
+        "x5Nk"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Chữ cái trước số đường chốt nước",
+      "text": "Chữ cái trước số hiệu đường rất đáng tin: ++N và R chỉ có ở Nam Phi++. A và B chỉ có ở Botswana, Lesotho, Namibia (Namibia còn thêm C, D, M, F); MR chỉ có ở Eswatini.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 2,
+      "confusable": [
+        "BW",
+        "LS",
+        "NA",
+        "SZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Untitled_design21.png",
+          "maps": "https://goo.gl/maps/yPsAPQtb2NMuCNUn8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-010",
+      "src": [
+        "Hx3k"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển cảnh báo tam giác viền đỏ",
+      "text": "Nam Phi dùng **biển cảnh báo tam giác viền đỏ, nền trắng**. !!Bốn nước láng giềng phía nam châu Phi dùng biển tương tự; Úc và New Zealand lại dùng biển hình thoi màu vàng!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [
+        "BW",
+        "SZ",
+        "LS",
+        "NA",
+        "AU",
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Road_signs2.png",
+          "maps": "https://goo.gl/maps/B7vRADKR5v46k1eP9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-011",
+      "src": [
+        "Ud2I"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển mũi tên khúc cua đỏ trắng",
+      "text": "Nam Phi dùng biển mũi tên chỉ khúc cua **đỏ trắng** dưới biển chỉ đường, và cả loại nhỏ, mảnh, một mũi tên đặt ven đường. !!Loại nhỏ mảnh cũng có ở Botswana, Eswatini, Lesotho và Namibia!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "BW",
+        "SZ",
+        "LS",
+        "NA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Chevrons.png",
+          "maps": "https://www.google.com/maps/@-27.6459683,29.9637312,3a,23.6y,269.72h,92.5t/data=!3m6!1e1!3m4!1sqCbWO9PZqF6bTC1Dote2dA!2e0!7i16384!8i8192"
+        }
+      ]
+    },
+    {
+      "id": "ZA-012",
+      "src": [
+        "ShVC"
+      ],
+      "section": "nhận diện",
+      "topic": "hộ lan & rào chắn",
+      "title": "Nhà ngoại ô có tường rào cao",
+      "text": "Nhà ở khu ngoại ô các thành phố lớn thường có **tường cao, hàng rào và cổng** để chống trộm.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/round.png",
+          "maps": "https://goo.gl/maps/NQ85iFE8dDyfCu9N8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-013",
+      "src": [
+        "ulWW"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Xe thế hệ 4 màu xanh dương, ăng-ten ngắn",
+      "text": "Toàn bộ ảnh thế hệ 4 ở Nam Phi chụp bằng xe **màu xanh dương**, ăng-ten ngắn. !!Ăng-ten đôi khi bị vệt mờ che khuất!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_gen4car.png",
+          "maps": "https://maps.app.goo.gl/sBHArMggFytawrkg9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-014",
+      "src": [
+        "jfTY"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Camera nhỏ thế hệ 4 gắn thấp",
+      "text": "Nam Phi cũng có **camera thế hệ 4 gắn thấp hơn bình thường**, vệt mờ tròn khá lớn nhô nhẹ phía trước, có thể trong suốt hoàn toàn, kèm ăng-ten ngắn phía sau.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/ZA_smallcam.png",
+          "maps": "https://maps.app.goo.gl/b4CkMe1HGYo6WBX1A"
+        }
+      ]
+    },
+    {
+      "id": "ZA-015",
+      "src": [
+        "iZzK"
+      ],
+      "section": "vùng",
+      "topic": "biển số xe",
+      "title": "Mỗi tỉnh một kiểu biển số riêng",
+      "text": "Mỗi tỉnh Nam Phi có **thiết kế biển số riêng**, đôi khi thấy được cả qua vệt mờ. Biển Free State ánh **xanh lá nhạt**, biển KwaZulu-Natal ánh **xanh dương nhạt**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/ZA-map21.png",
+          "maps": "/images/south-africa/ZA-map21.png"
+        }
+      ]
+    },
+    {
+      "id": "ZA-016",
+      "src": [
+        "pE0c"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Mạng lưới quốc lộ chữ N",
+      "text": "Trên biển báo thực tế, chữ **N** luôn đứng trước số hiệu quốc lộ. Vị trí các quốc lộ N phân bố theo vùng khá rõ, có thể dùng để thu hẹp khu vực.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Map_of_the_National_Roads_of_South_Africa_with_labels.svg1.png",
+          "maps": "/images/south-africa/Map_of_the_National_Roads_of_South_Africa_with_labels.svg1.png"
+        }
+      ]
+    },
+    {
+      "id": "ZA-017",
+      "src": [
+        "OmMx"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Số hiệu đường R ba chữ số theo vùng",
+      "text": "Phần lớn đường **R với số hiệu ba chữ số** phân bố theo từng vùng địa lý riêng, dù một số đường đi qua nhiều tỉnh và các số bắt đầu bằng 100 lại rải khắp cả nước.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/ZA-map24.png",
+          "maps": "/images/south-africa/ZA-map24.png"
+        }
+      ]
+    },
+    {
+      "id": "ZA-018",
+      "src": [
+        "pn0o"
+      ],
+      "section": "vùng",
+      "topic": "tên miền & điện thoại",
+      "title": "Mã vùng điện thoại theo khu vực",
+      "text": "Số điện thoại cố định có **10 chữ số**, ba số đầu là mã vùng (luôn bắt đầu bằng 0), mã vùng phân bố theo địa lý nên chỉ cần nhớ chữ số thứ hai cũng hữu ích. !!Số di động bắt đầu 06-08, không gắn với vùng nào!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/ZA_Phone_Code_Map.png",
+          "maps": "/images/south-africa/ZA_Phone_Code_Map.png"
+        }
+      ]
+    },
+    {
+      "id": "ZA-019",
+      "src": [
+        "UxL1"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột điện hình chữ A ở Western Cape",
+      "text": "Cột điện 3 thanh xếp thành **hình chữ A**, sứ cách điện dưới gắn ở hai đầu một thanh ngang, gần như chỉ có ở Western Cape, hiếm khi lan sang tỉnh giáp ranh.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "tỉnh Western Cape",
+      "region_lat": -33.5,
+      "region_lng": 20,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/WC_A_shape_pole_tops.png",
+          "maps": "https://www.google.com/maps/@?api=1&fov=22.73829921101389&heading=332.5033709376211&map_action=pano&pano=mY8M7wVWWThD2uA690qV9A&pitch=15.910918567816381&viewpoint=-33.637241%2C18.774357#extra%5BloadMode%5D=latLng"
+        }
+      ]
+    },
+    {
+      "id": "ZA-020",
+      "src": [
+        "Prjw"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột chữ A rộng hơn ở Eastern Cape",
+      "text": "Eastern Cape có cột điện hình chữ A tương tự nhưng **rộng hơn rõ rệt**, sứ cách điện dưới gắn thẳng vào chữ A chứ không qua thanh ngang.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "tỉnh Eastern Cape",
+      "region_lat": -32.3,
+      "region_lng": 26.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/EC_Pole_hint.png",
+          "maps": "https://maps.app.goo.gl/wj6SYoDE6XeRPPUx5"
+        }
+      ]
+    },
+    {
+      "id": "ZA-021",
+      "src": [
+        "RWlO"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột đầu chĩa ba ở KwaZulu-Natal",
+      "text": "Cột điện đầu **chĩa ba (trident)** gần như chỉ có ở KwaZulu-Natal.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "tỉnh KwaZulu-Natal",
+      "region_lat": -28.5,
+      "region_lng": 30.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Kwasulu_Natal_Pole_TOp.png",
+          "maps": "https://maps.app.goo.gl/PWvuMSk6zdEQ5nZC8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-022",
+      "src": [
+        "KDMw"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột 3 sứ chĩa ngang ở các tỉnh phía bắc",
+      "text": "Cột điện có **3 sứ cách điện chĩa ngang xen kẽ** ở đỉnh chủ yếu thấy ở bốn tỉnh phía bắc: Limpopo, Gauteng, North West, Mpumalanga, đôi khi cả Northern Cape; nơi khác rất hiếm gặp.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Limpopo, Gauteng, North West, Mpumalanga",
+      "region_lat": -25,
+      "region_lng": 28.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Eswa_style_pole.png",
+          "maps": "https://www.google.com/maps/@-25.6378661,27.0436712,3a,40.2y,324.54h,97.11t/data=!3m7!1e1!3m5!1sZxwM5-tf3aj_8yPwiKUPuQ!2e0!5s20220101T000000!7i16384!8i8192"
+        }
+      ]
+    },
+    {
+      "id": "ZA-023",
+      "src": [
+        "Fho0"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột 2 thanh chéo hình '<' ở đông bắc",
+      "text": "Cột điện với 2 thanh chéo tạo hình **'<'** thấy chủ yếu ở các tỉnh đông bắc, phổ biến nhất tại Limpopo và North West.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "Limpopo và North West",
+      "region_lat": -24.5,
+      "region_lng": 27.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Triangle_poles.png",
+          "maps": "https://www.google.com/maps/@-26.0679359,30.286386,3a,42.6y,115.87h,91.81t/data=!3m6!1e1!3m4!1sx8pfEaFHq02KTijL1x6LXw!2e0!7i16384!8i8192"
+        }
+      ]
+    },
+    {
+      "id": "ZA-024",
+      "src": [
+        "D9sE"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột có cánh tay kim loại ở Mpumalanga",
+      "text": "Cột điện với **1 hoặc 2 cánh tay kim loại** đỡ sứ cách điện thường thấy nhất ở Mpumalanga.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "tỉnh Mpumalanga",
+      "region_lat": -25.5,
+      "region_lng": 30.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Mpumalanga_hooks.png",
+          "maps": "https://goo.gl/maps/3UW4CRFH8pPDD6nw5"
+        }
+      ]
+    },
+    {
+      "id": "ZA-025",
+      "src": [
+        "u08Z"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Nhãn dán đỏ vuông sau biển báo",
+      "text": "**Nhãn dán đỏ hình vuông** ở mặt sau biển báo thường gặp ở Eastern Cape và các tỉnh giáp ranh Northern Cape, Free State; North West cũng có nhưng ít hơn. !!Riêng nhãn dán đỏ sau biển mũi tên khúc cua thì thấy ở gần như mọi tỉnh!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "Eastern Cape và vùng giáp ranh",
+      "region_lat": -31.5,
+      "region_lng": 25,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_redsticker.png",
+          "maps": "https://maps.app.goo.gl/XpxZ2MQvDx3WVtoZ8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-026",
+      "src": [
+        "eJUt"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Nhãn dán trắng sau biển mũi tên",
+      "text": "**Nhãn dán trắng** ở mặt sau biển mũi tên khúc cua thường gặp ở các tỉnh Cape (Western, Eastern, Northern Cape).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "các tỉnh Cape",
+      "region_lat": -31,
+      "region_lng": 21,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_whitechevronsticker.png",
+          "maps": "https://maps.app.goo.gl/59467Xk9Nx2sNES47"
+        }
+      ]
+    },
+    {
+      "id": "ZA-027",
+      "src": [
+        "0BuS"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Mặt đường sạn hồng ở Limpopo",
+      "text": "Ở Limpopo có loại mặt đường **sạn, hơi ánh hồng**, trông khá giống đường ở bang Texas (Mỹ).",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "tỉnh Limpopo",
+      "region_lat": -23.4,
+      "region_lng": 29.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Limpopo_Pavement_Hint.png",
+          "maps": "https://maps.app.goo.gl/BK8dZY2oDg5eKJeQ9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-028",
+      "src": [
+        "Oy3D"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Tổ chim lớn trên cột ở bắc Northern Cape",
+      "text": "**Tổ chim lớn** trên đỉnh cột điện thường gặp ở phía bắc tỉnh Northern Cape.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "phía bắc tỉnh Northern Cape",
+      "region_lat": -28,
+      "region_lng": 21.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_birdsnest.png",
+          "maps": "https://maps.app.goo.gl/8X1wdjUvpif6zAmZA"
+        }
+      ]
+    },
+    {
+      "id": "ZA-029",
+      "src": [
+        "iJbI"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Nhà máy điện giữa Secunda và eMalahleni",
+      "text": "**Nhà máy điện** hay xuất hiện trên đoạn giữa thị trấn Secunda và eMalahleni, thuộc tỉnh Mpumalanga.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "giữa Secunda và eMalahleni, Mpumalanga",
+      "region_lat": -26.2,
+      "region_lng": 29.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_powerplants.png",
+          "maps": "https://maps.app.goo.gl/GCqofiNoqSbKUyTQ9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-030",
+      "src": [
+        "GgUS"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đông bắc: khô cằn, đất đỏ cam",
+      "text": "Vùng đông bắc trông khá khô và cằn cỗi, nhiều **đất màu cam hoặc đỏ**, đồi núi phủ cây bụi. !!Tuỳ mùa, cảnh có thể đổi từ khô hẳn sang xanh tốt!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "đông bắc Nam Phi",
+      "region_lat": -24.5,
+      "region_lng": 30,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_nw.png",
+          "maps": "https://www.google.com/maps/@-24.2702596,29.5504879,3a,75y,69.54h,88.17t/data=!3m6!1e1!3m4!1sz-Kl67SRWKngSrNBRuV0pA!2e0!7i16384!8i8192"
+        }
+      ]
+    },
+    {
+      "id": "ZA-031",
+      "src": [
+        "UBPX"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Núi đá trơ trọi ở Western Cape",
+      "text": "Western Cape có những dãy **núi đá trơ trọi, không cây**, sườn dốc đứng, đỉnh sắc nhọn. !!Lesotho và vùng quanh đó cũng có núi khá giống!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "LS"
+      ],
+      "region": "tỉnh Western Cape",
+      "region_lat": -33.5,
+      "region_lng": 19.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/za_wc_mountains.png",
+          "maps": "https://www.google.com/maps/@?api=1&fov=64.97781551109878&heading=289.0628013397157&map_action=pano&pano=s9KVHtMkU_ta5Jg-znPVyg&pitch=8.033117502464137&viewpoint=-33.699448%2C19.209159#extra%5BloadMode%5D=latLng"
+        }
+      ]
+    },
+    {
+      "id": "ZA-032",
+      "src": [
+        "nSzl"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Vườn nho ở Western Cape",
+      "text": "**Vườn nho** gần như chỉ có ở Western Cape, chủ yếu trong các thung lũng gần bờ biển.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "tỉnh Western Cape",
+      "region_lat": -33.9,
+      "region_lng": 18.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/ZA_vineyards_hint.png",
+          "maps": "https://goo.gl/maps/PKwtG8AJA5orUS7G8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-033",
+      "src": [
+        "nSzl"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Vườn nho quanh Upington",
+      "text": "Ngoài Western Cape, **vườn nho** cũng thường gặp quanh vùng Upington, tỉnh Northern Cape.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "vùng Upington, Northern Cape",
+      "region_lat": -28.4478,
+      "region_lng": 21.2561,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/ZA_vineyards_hint.png",
+          "maps": "https://goo.gl/maps/PKwtG8AJA5orUS7G8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-034",
+      "src": [
+        "Q1UD"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đất đỏ khô ở Northern Cape",
+      "text": "Cảnh quan khô với **đất màu đỏ** là đặc trưng thường thấy ở tỉnh Northern Cape.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "tỉnh Northern Cape",
+      "region_lat": -29,
+      "region_lng": 21.8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Indicator-template-ZA6.png",
+          "maps": "https://goo.gl/maps/67Rk6J45AvyRhTjd6"
+        }
+      ]
+    },
+    {
+      "id": "ZA-035",
+      "src": [
+        "58eY"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Ruộng mía ven biển KwaZulu-Natal",
+      "text": "**Ruộng mía** phổ biến nhất dọc bờ biển KwaZulu-Natal.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bờ biển KwaZulu-Natal",
+      "region_lat": -29.3,
+      "region_lng": 31.4,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Sugar_cane.png",
+          "maps": "https://goo.gl/maps/dhKN1dPE7cHoW25b7"
+        }
+      ]
+    },
+    {
+      "id": "ZA-036",
+      "src": [
+        "58eY"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Ruộng mía giáp Mozambique ở Mpumalanga",
+      "text": "**Ruộng mía** cũng xuất hiện ở Mpumalanga, đoạn giáp biên giới Mozambique.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "biên giới Mozambique, Mpumalanga",
+      "region_lat": -25.4,
+      "region_lng": 31.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Sugar_cane.png",
+          "maps": "https://goo.gl/maps/dhKN1dPE7cHoW25b7"
+        }
+      ]
+    },
+    {
+      "id": "ZA-037",
+      "src": [
+        "EW6K"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Thông Cook cao ở bờ đông nam",
+      "text": "**Cây thông Cook** cao đặc trưng thường thấy giữa thành phố East London và Durban, dọc bờ biển đông nam. !!Đây là cây trồng chứ không phải cây bản địa nên cũng có thể gặp ở nơi khác ven biển!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "bờ biển giữa East London và Durban",
+      "region_lat": -31.4,
+      "region_lng": 29.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Landscape_-_Cook_Pine_Trees.png",
+          "maps": "https://www.google.com/maps/@-29.8378303,30.9537532,3a,90y,240.87h,105.19t/data=!3m6!1e1!3m4!1sHVr9PQ9_2vfvOlumeAPVYw!2e0!7i13312!8i6656"
+        }
+      ]
+    },
+    {
+      "id": "ZA-038",
+      "src": [
+        "mWX6"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Rừng thông trồng phía tây Eswatini",
+      "text": "**Rừng thông trồng** phổ biến ở phía tây Eswatini (thuộc Mpumalanga), và một ít ở phía nam KwaZulu-Natal. !!Bản thân Eswatini cũng thường thấy rừng thông kiểu này!!.",
+      "scope": "cũng gặp ở phía nam KwaZulu-Natal",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [
+        "SZ"
+      ],
+      "region": "phía tây Eswatini (Mpumalanga)",
+      "region_lat": -26,
+      "region_lng": 30.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Indicator-template-ZA3.png",
+          "maps": "https://goo.gl/maps/CW7M148hyUdpk2Rf6"
+        }
+      ]
+    },
+    {
+      "id": "ZA-039",
+      "src": [
+        "wMNA"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đồi cỏ thoai thoải ven biển Western Cape",
+      "text": "**Đồi cỏ thoai thoải** thường thấy ở bờ biển Western Cape, giữa Cape Town và George, và ngay phía bắc Cape Town; thường có dãy núi cao ở phía bắc hoặc đông.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "bờ biển Western Cape, giữa Cape Town và George",
+      "region_lat": -33.94,
+      "region_lng": 20.44,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/WC_Rolling_Hills_Hint.png",
+          "maps": "https://goo.gl/maps/368voobAtdJGPF7Y9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-040",
+      "src": [
+        "p5p1"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Bằng phẳng, cận nhiệt đới gần Mozambique",
+      "text": "Vùng gần biên giới Mozambique có địa hình **rất bằng phẳng**, cây cối xanh tốt kiểu cận nhiệt đới.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "biên giới Mozambique",
+      "region_lat": -26,
+      "region_lng": 32,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Indicator-template-ZA8.png",
+          "maps": "https://goo.gl/maps/n3H8Qu5es73GTxzA7"
+        }
+      ]
+    },
+    {
+      "id": "ZA-041",
+      "src": [
+        "Z6GT"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe rằn ri trong Vườn quốc gia Kruger",
+      "text": "Vườn quốc gia Kruger, giáp biên giới Mozambique, có một chiếc xe **màu rằn ri**, gương chiếu hậu đen và giá nóc riêng. !!Công viên hiện cũng có thêm ảnh camera thế hệ 4 thường!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "Vườn quốc gia Kruger",
+      "region_lat": -24,
+      "region_lng": 31.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Kruger_car.png",
+          "maps": "https://goo.gl/maps/RJSCwLwTGv5Y6C5K8"
+        }
+      ]
+    },
+    {
+      "id": "ZA-042",
+      "src": [
+        "EHXL"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Kruger: xa-van khô, không nông nghiệp",
+      "text": "Cảnh quan trong Vườn quốc gia Kruger bằng phẳng, khí hậu **xa-van khô**, không có đất nông nghiệp, chủ yếu là cỏ và cây nhỏ rải rác trên nền đất đỏ. Nhiều ngã ba có cột chỉ đường đá đặc trưng. !!Trong công viên chủ yếu là đường đất hoặc đường nhỏ không có vạch kẻ!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "Vườn quốc gia Kruger",
+      "region_lat": -24,
+      "region_lng": 31.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Kruger_NP_Hint.png",
+          "maps": "https://goo.gl/maps/jEszFugxz6w3Qmwq5"
+        }
+      ]
+    },
+    {
+      "id": "ZA-043",
+      "src": [
+        "IPzM"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tuyến M đặc trưng ở Gqeberha",
+      "text": "Các tuyến đường đô thị lớn quanh thành phố mang chữ **M** phía trước số hiệu. Gqeberha (Port Elizabeth) có kiểu biển tuyến M riêng biệt, dễ nhận.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Gqeberha (Port Elizabeth)",
+      "region_lat": -33.9608,
+      "region_lng": 25.6022,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Infrastructure_-_Unique_Metro_Route_Signs2.png",
+          "maps": "https://goo.gl/maps/ZfbwsNaUjonKnoAY9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-044",
+      "src": [
+        "IPzM"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển tuyến M đặc trưng ở Durban",
+      "text": "Durban cũng có kiểu biển tuyến đô thị **M** riêng biệt, khác với các thành phố khác.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Durban",
+      "region_lat": -29.8587,
+      "region_lng": 31.0218,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Infrastructure_-_Unique_Metro_Route_Signs2.png",
+          "maps": "https://goo.gl/maps/C94hkSvFEopmUoJx9"
+        }
+      ]
+    },
+    {
+      "id": "ZA-045",
+      "src": [
+        "ISiU"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Đèn giao thông quấn băng phản quang ở Johannesburg",
+      "text": "Đèn giao thông và cột đèn cho người đi bộ ở Johannesburg thường quấn **ba vòng băng phản quang**.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Johannesburg",
+      "region_lat": -26.2041,
+      "region_lng": 28.0473,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Joburg_reflective_tape.png",
+          "maps": "https://goo.gl/maps/kwCwmUU86y81Cm3bA"
+        }
+      ]
+    },
+    {
+      "id": "ZA-046",
+      "src": [
+        "VsjT"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Đèn đường có bướu ở Durban",
+      "text": "Kiểu đèn đường với cần dài này hiếm gặp cả nước, nhưng ở Durban thường có thêm một **cục bướu** trên đỉnh đèn. Vẫn có thể gặp đèn kiểu thường ở đây.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Durban",
+      "region_lat": -29.8587,
+      "region_lng": 31.0218,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Durban_lamps.png",
+          "maps": "https://goo.gl/maps/RYcGypBva4v5GijT6"
+        }
+      ]
+    },
+    {
+      "id": "ZA-047",
+      "src": [
+        "7cr3"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "thương hiệu & cửa hàng",
+      "title": "Quảng cáo dịch vụ nhạy cảm dán trên cột",
+      "text": "Cột điện và công trình công cộng ở khu vực Gauteng, nhất là Johannesburg và Emalahleni, hay bị dán đầy **quảng cáo dịch vụ nhạy cảm không chính thống**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "tỉnh Gauteng (Johannesburg, Emalahleni)",
+      "region_lat": -26.03,
+      "region_lng": 28.64,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/poleads2.png",
+          "maps": "https://goo.gl/maps/XotFHYA8aVCsVsaYA"
+        }
+      ]
+    },
+    {
+      "id": "ZA-048",
+      "src": [
+        "OMTa"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "đường sá & vỉa hè",
+      "title": "R360 bắc Bokspits: nhựa ánh đỏ",
+      "text": "Đoạn đường R360 phía bắc Bokspits, sát biên giới Botswana, có **nhựa đường ánh đỏ**, cảnh khô cằn với cây bụi xám khô và cỏ vàng dài, đường chạy theo hướng bắc-nam.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "đường R360, phía bắc Bokspits",
+      "region_lat": -26.5,
+      "region_lng": 20.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/R360_northern2.png",
+          "maps": "https://goo.gl/maps/bxSKj32eNuSWk8kz6"
+        }
+      ]
+    },
+    {
+      "id": "ZA-049",
+      "src": [
+        "t7mv"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Table Mountain nổi bật cạnh Cape Town",
+      "text": "**Table Mountain** phía tây Cape Town nổi bật với đỉnh phẳng dài khoảng ba ki-lô-mét, bên cạnh là đỉnh Devil's Peak nhọn hơn, dạng kim tự tháp.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "Table Mountain, Cape Town",
+      "region_lat": -33.9628,
+      "region_lng": 18.4098,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/Cape_Town_Table_Mountain.png",
+          "maps": "https://goo.gl/maps/rQt5tssC6Q5oPSbDA"
+        }
+      ]
+    },
+    {
+      "id": "ZA-050",
+      "src": [
+        "G6kZ"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Đỉnh George's Peak nhìn từ phía bắc thành phố George",
+      "text": "Từ phía bắc thành phố George có thể thấy dãy núi thuộc khu bảo tồn Witfontein, nhiều khả năng là **đỉnh George's Peak**.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố George",
+      "region_lat": -33.9628,
+      "region_lng": 22.4569,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/south-africa/George_27s_Peak.png",
+          "maps": "https://goo.gl/maps/vsrz6WGh5qVqPGcZ9"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "src": "MhGl",
+      "reason": "ảnh tổng hợp"
+    },
+    {
+      "src": "JT1t",
+      "reason": "dấu phân cách, không có nội dung"
+    },
+    {
+      "src": "bbhT",
+      "reason": "dấu phân cách, không có nội dung"
+    },
+    {
+      "src": "boJW",
+      "reason": "dấu phân cách, không có nội dung"
+    }
+  ]
+}

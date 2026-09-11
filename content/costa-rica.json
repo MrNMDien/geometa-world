@@ -1,0 +1,653 @@
+{
+ "slug": "costa-rica",
+ "code": "CR",
+ "name_vi": "Costa Rica",
+ "name_en": "Costa Rica",
+ "continent": "Trung Mỹ & Caribe",
+ "subregion": "Trung Mỹ",
+ "capital": "San José",
+ "lat": 9.75,
+ "lng": -83.75,
+ "bbox": [8.0, -86.0, 11.3, -82.5],
+ "location_vi": "Nằm ở Trung Mỹ, giáp Nicaragua ở phía bắc, Panama ở phía đông nam, biển Caribe ở phía đông và Thái Bình Dương ở phía tây.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu (dấu accent tiếng Tây Ban Nha)"],
+  "languages": ["tiếng Tây Ban Nha"],
+  "tld": ".cr",
+  "phone": "+506",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển ngắn, nền trắng, chữ xanh dương",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Camera thế hệ 4 chụp từ xe tải trắng lớn có ăng-ten; thế hệ 3 (Gen 3) rất hiếm, chủ yếu quanh San José, bờ tây bắc và đảo Cocos"
+ },
+ "summary": "Costa Rica là nước Trung Mỹ nhiệt đới, xe chụp ảnh riêng là **xe tải trắng lớn có ăng-ten phía trước** (thế hệ 4), còn camera thế hệ 3 rất hiếm và chỉ quanh San José. Biển số nền trắng **chữ xanh dương**, biển dừng ghi 'ALTO' như vài nước láng giềng, cùng cột điện dùng sứ cách điện dài màu bạc là các dấu hiệu nhận diện chính. ++Vùng đô thị lớn quanh thủ đô San José có bảng cột điện trắng chữ đen riêng, không nơi nào khác có++. Mỗi tỉnh (Guanacaste, Alajuela, Limón…) lại có cây trồng, màu sơn cột điện và nhãn dán riêng, giúp đoán vùng khá chính xác nếu để ý kỹ.",
+ "summary_images": ["https://www.plonkit.net/images/costa-rica/cr_summary_new"],
+ "toolkit": ["camera & xe Google", "cột điện", "biển báo", "kiến trúc & nhà cửa", "cảnh quan & thực vật", "đường sá & vỉa hè"],
+ "confusions": [
+  { "with": "PA", "how_to_tell": "Panama gần như luôn che mờ hoàn toàn xe tải, viết biển dừng bằng phông dày hơn, dùng taxi vàng thay vì đỏ, và có nhiều kiểu sứ cách điện hơn hẳn Costa Rica" },
+  { "with": "CO", "how_to_tell": "Colombia hầu như luôn có dấu cộng sau biển báo nhưng dùng cột biển màu trắng, khác cột vàng thường gặp ở Costa Rica" },
+  { "with": "EC", "how_to_tell": "Xe tải Ecuador không có ăng-ten phía trước, và cột điện Ecuador dùng sứ hình UFO hoặc hình nấm thay vì sứ dài bạc" },
+  { "with": "MX", "how_to_tell": "Mexico cũng ghi biển dừng 'ALTO' và có đồng hồ điện tròn tương tự, nhưng kiến trúc, biển số và cột điện khác hẳn" },
+  { "with": "BR", "how_to_tell": "Brazil nói tiếng Bồ Đào Nha thay vì tiếng Tây Ban Nha" }
+ ],
+ "cards": [
+  {
+   "id": "CR-001", "src": ["sTF8"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe tải trắng, ăng-ten phía trước",
+   "text": "Ảnh camera thế hệ 4 (Gen 4) chụp từ **xe tải trắng lớn**, có **ăng-ten gắn phía trước**; xe khi thì hiện rõ, khi bị che mờ hoàn toàn. !!Xe ở Panama gần như luôn bị che mờ hết; xe ở Ecuador không có ăng-ten!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["PA", "EC"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/gMohL0F.png", "maps": "https://maps.app.goo.gl/468aLVF3daz21MRLA" }]
+  },
+  {
+   "id": "CR-002", "src": ["m8UD"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số trắng, chữ xanh dương",
+   "text": "Biển số thường ngắn, nền trắng với **chữ xanh dương**, nên qua vệt mờ trông hơi ngả xanh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_licence_plate_new.png", "maps": "" }]
+  },
+  {
+   "id": "CR-003", "src": ["dyRW"], "section": "nhận diện", "topic": "cảnh quan & thực vật",
+   "title": "Đồi nhiệt đới, núi lửa nhọn",
+   "text": "Costa Rica chủ yếu là **vùng nhiệt đới xanh tươi**: đồi thoải, đất nông nghiệp thấp, núi lửa nhọn chạy dọc giữa nước, và rừng mưa rậm rải rác.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_landscape", "maps": "https://maps.app.goo.gl/c13ucv5cHvSXPgC3A" }]
+  },
+  {
+   "id": "CR-004", "src": ["1FnG"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà bê tông màu pastel, rào kín",
+   "text": "Kiến trúc ít phong cách thuộc địa hơn Panama. Nhà thường **tường bê tông màu pastel**, thấp một tầng hoặc vuông hai tầng, mái tôn hoặc ngói nhựa đỏ sẫm, và thường có **rào cùng cửa sổ chấn song** kín đến mức khó thấy rõ mặt tiền.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PA"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_architecture", "maps": "https://maps.app.goo.gl/VFXBbZVEiafszaCG9" }]
+  },
+  {
+   "id": "CR-005", "src": ["iWum"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Tây Ban Nha",
+   "text": "Giống phần lớn Mỹ Latinh, Costa Rica dùng **tiếng Tây Ban Nha**. !!Brazil thì nói tiếng Bồ Đào Nha!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 1, "confusable": ["BR"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/es_language.png", "maps": "" }]
+  },
+  {
+   "id": "CR-006", "src": ["h4cR"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển dừng ghi 'ALTO'",
+   "text": "Giống Mexico, Panama và Guatemala, biển dừng ở đây ghi **'ALTO'**. !!Biển ở Panama dùng phông chữ dày hơn; phần còn lại của Mỹ Latinh nói tiếng Tây Ban Nha thì ghi 'PARE'!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["MX", "PA", "GT"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_alto_new.png", "maps": "https://maps.app.goo.gl/YtApC2YrPd543cX57" }]
+  },
+  {
+   "id": "CR-007", "src": ["gNL6"], "section": "nhận diện", "topic": "khác",
+   "title": "Taxi màu đỏ",
+   "text": "Taxi tiêu chuẩn ở Costa Rica sơn màu **đỏ**. !!Panama dùng taxi màu vàng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PA"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_red_taxi.png", "maps": "https://maps.app.goo.gl/yeBJHehQdac7LfZn7" }]
+  },
+  {
+   "id": "CR-008", "src": ["iRIo"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Sứ cách điện dài màu bạc",
+   "text": "Costa Rica dùng **sứ cách điện dài màu bạc**. !!Panama có nhiều kiểu sứ khác nhau kể cả loại dài bạc; Brazil cũng có loại dài bạc; Ecuador thì dùng sứ hình UFO và hình nấm!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": ["PA", "BR", "EC"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_insulator", "maps": "https://maps.app.goo.gl/ehuaK2hG6R942roE6" }]
+  },
+  {
+   "id": "CR-009", "src": ["4iGB"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Xà ngang thấp, sứ lệch 2-1",
+   "text": "Kiểu đầu cột phổ biến nhất có xà ngang cân nhưng số sứ lệch (**một bên một sứ, bên kia hai sứ**), xà ngang thấp hơn bình thường. !!Panama cũng có kiểu này nhưng cột ở Costa Rica thường có thêm thanh chống, hiếm gặp ở Panama!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PA"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_crossbar", "maps": "https://maps.app.goo.gl/3VPqUyZFAanvzuH18" }]
+  },
+  {
+   "id": "CR-010", "src": ["9TUK"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Sứ đơn gắn lệch bên đỉnh cột",
+   "text": "Cột có **một sứ gắn lệch sang một bên ở đỉnh cột** khá phổ biến ở Costa Rica.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_insulator2", "maps": "https://maps.app.goo.gl/qnkhAdMQsYGqH3Js8" }]
+  },
+  {
+   "id": "CR-011", "src": ["I3Ot"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đèn cột có chấm xanh",
+   "text": "Cột điện thường có đèn với **chấm xanh** ở đỉnh, giống vài nước Mỹ Latinh khác như Panama, Colombia và Brazil.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["PA", "CO", "BR"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_lamp", "maps": "https://maps.app.goo.gl/nQfwBLyBiZx6Kx8J7" }]
+  },
+  {
+   "id": "CR-012", "src": ["NRyJ"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Xà ngang mảnh bẻ góc vuông",
+   "text": "Cũng thường gặp là **xà ngang kim loại mảnh bẻ vuông góc 90 độ** hình chữ L. !!Cũng có ở Panama, Colombia, Ecuador; nhưng cột có xà ngang nói chung ít phổ biến hơn ở Panama!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": ["PA", "CO", "EC"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_tasmania_pole", "maps": "https://maps.app.goo.gl/6Q56WFqAwtnhVgzE6" }]
+  },
+  {
+   "id": "CR-013", "src": ["K2iz"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Mặt sau biển báo có dấu cộng",
+   "text": "Nhiều biển báo có **dấu cộng (+) ở mặt sau**, phổ biến nhất trên biển cảnh báo hình thoi. !!Biển ở Colombia hầu như luôn có dấu cộng nhưng dùng cột biển màu trắng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": ["CO"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/dL93E6u.png", "maps": "https://maps.app.goo.gl/wTZbeqpBnyat3Yac9" }]
+  },
+  {
+   "id": "CR-014", "src": ["KYKK"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Bảng cam dọc, 3 chấm đen",
+   "text": "Thay cho cột tiêu, Costa Rica dùng những **tấm bảng đứng màu cam** có **3 chấm đen**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_reflectors", "maps": "https://maps.app.goo.gl/zV1fN4ieRxSdBa3D9" }]
+  },
+  {
+   "id": "CR-015", "src": ["dq4a"], "section": "nhận diện", "topic": "khác",
+   "title": "Đồng hồ điện tròn, hộp kim loại lớn",
+   "text": "Đồng hồ điện hình **tròn**, thường có một hộp kim loại lớn bên cạnh. !!Đồng hồ tròn cũng gặp ở nước khác vùng Bắc Mỹ, nhất là Mexico!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": ["MX"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_electricitycounter", "maps": "https://maps.app.goo.gl/t8suMrStJwyou4Cm6" }]
+  },
+  {
+   "id": "CR-016", "src": ["gY2v"], "section": "nhận diện", "topic": "thương hiệu & cửa hàng",
+   "title": "Quảng cáo bia Imperial, chim ưng đen",
+   "text": "Quảng cáo bia Imperial với **linh vật chim ưng đen** xuất hiện khắp nơi ở Costa Rica.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_imperial", "maps": "https://maps.app.goo.gl/d4eaavoejzSmDHHm7" }]
+  },
+  {
+   "id": "CR-017", "src": ["OMhy"], "section": "vùng", "topic": "địa danh",
+   "title": "Tên tỉnh ghi trên biển hiệu",
+   "text": "Tên tỉnh đôi khi được ghi trên biển hiệu, nên đáng học thuộc vị trí từng tỉnh để dùng cho các mẹo vùng.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_provinces", "maps": "" }]
+  },
+  {
+   "id": "CR-018", "src": ["O51t"], "section": "vùng", "topic": "địa danh",
+   "title": "Mỗi tỉnh có cờ riêng",
+   "text": "Mỗi tỉnh của Costa Rica có **lá cờ tỉnh riêng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_flags", "maps": "" }]
+  },
+  {
+   "id": "CR-019", "src": ["ylQi"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại theo tỉnh",
+   "text": "Mã vùng điện thoại **khá hữu ích** để đoán tỉnh ở Costa Rica.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_areacodes", "maps": "" }]
+  },
+  {
+   "id": "CR-020", "src": ["SD0q"], "section": "vùng", "topic": "cột điện",
+   "title": "Nhãn dán cột, số đầu theo tỉnh",
+   "text": "Cột điện đôi khi dán nhãn lớn màu đen hoặc trắng ghi nhiều dòng chữ số. **Chữ số đầu tiên của dòng trên cùng** cho biết tỉnh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_polemarkings", "maps": "" }]
+  },
+  {
+   "id": "CR-021", "src": ["EymR"], "section": "vùng", "topic": "cột điện",
+   "title": "Sứ lệch 1-2 quanh San José",
+   "text": "Đầu cột có **một sứ một bên, hai sứ bên kia** (không đối xứng) thường gặp quanh San José. !!Đầu cột lệch hẳn toàn bộ sứ về một bên thì gặp khắp cả nước, không tính vào đây!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "thành phố San José và vùng lân cận", "region_lat": 9.93, "region_lng": -84.08,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_asymmetrical", "maps": "https://maps.app.goo.gl/3bFM3VjmN3jFgSmF9" }]
+  },
+  {
+   "id": "CR-022", "src": ["RSLp"], "section": "vùng", "topic": "cột điện",
+   "title": "Số ghép bằng dây thép trên cột",
+   "text": "Phụ kiện gắn trên cột ghép thành **hình số bằng dây thép** xuất hiện ở trung tâm tỉnh Alajuela và qua biên giới tỉnh Heredia.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "trung tâm tỉnh Alajuela và tỉnh Heredia", "region_lat": 10.1, "region_lng": -84.2,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_wire_numbers", "maps": "https://maps.app.goo.gl/bZN64o4KK5cXvcx18" }]
+  },
+  {
+   "id": "CR-023", "src": ["3jYU"], "section": "vùng", "topic": "cột điện",
+   "title": "Bảng trắng chữ đen ở vùng đô thị lớn",
+   "text": "**Bảng trắng chữ đen**, gắn bằng đai kim loại (đôi khi đai đã mất), là dấu hiệu riêng của Vùng đô thị lớn (Greater Metropolitan Area) quanh San José.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Vùng đô thị lớn quanh San José", "region_lat": 9.95, "region_lng": -84.1,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/1mcFZFQ.png", "maps": "https://maps.app.goo.gl/tPAbTEVarLEEiHrE7" }]
+  },
+  {
+   "id": "CR-024", "src": ["hidd"], "section": "vùng", "topic": "cột điện",
+   "title": "Mã chữ xanh dương 'P-XXXXX' ở Cartago",
+   "text": "Mã dạng **'P-XXXXX' chữ xanh dương**, có hoặc không có nền trắng, thấy ở phía tây tỉnh Cartago.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "phía tây tỉnh Cartago", "region_lat": 9.86, "region_lng": -83.92,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/1aoOncD.png", "maps": "https://maps.app.goo.gl/j9XEhBX29AWUUEVe8" }]
+  },
+  {
+   "id": "CR-025", "src": ["B7ks"], "section": "vùng", "topic": "cột điện",
+   "title": "Nhãn đen có mã QR ở nam San José",
+   "text": "Nhãn dán đen nhỏ có **mã QR ở dưới cùng** thấy quanh Corralillo, phía nam San José.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [],
+   "region": "khu vực Corralillo, nam San José", "region_lat": 9.85, "region_lng": -84.13,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_qrcode", "maps": "https://maps.app.goo.gl/Urykwp8Z3Nte3bFw7" }]
+  },
+  {
+   "id": "CR-026", "src": ["8lrg"], "section": "vùng", "topic": "cột điện",
+   "title": "Sơn vàng cao, 3 đoạn ở Puntarenas",
+   "text": "Sơn cột màu vàng, **cao và chia 3 đoạn** có số, chủ yếu ở tỉnh Puntarenas và nam tỉnh Alajuela.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Puntarenas và nam tỉnh Alajuela", "region_lat": 9.7, "region_lng": -84.6,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_yellow_three_sections", "maps": "https://maps.app.goo.gl/ELTc2CAKWag2VUoW9" }]
+  },
+  {
+   "id": "CR-027", "src": ["RSDA"], "section": "vùng", "topic": "cột điện",
+   "title": "Sơn vàng ngắn, không vạch chia ở Guanacaste",
+   "text": "Sơn cột màu vàng **ngắn hơn**, ghi hết số liền mà **không có vạch chia**, chủ yếu ở tỉnh Guanacaste và tây bắc tỉnh Alajuela.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Guanacaste và tây bắc tỉnh Alajuela", "region_lat": 10.5, "region_lng": -85.3,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_yellow_one_section", "maps": "https://maps.app.goo.gl/vWjHm7qkTNWSzyJG7" }]
+  },
+  {
+   "id": "CR-028", "src": ["FAHB"], "section": "vùng", "topic": "cột điện",
+   "title": "Sơn vàng 2 đoạn, chữ ngang ở đáy",
+   "text": "Sơn cột màu vàng chia **2 đoạn**, có **chữ nằm ngang ở đáy**, gần như chỉ có ở nam tỉnh Alajuela. !!Sơn vàng 2 đoạn nhưng không có chữ ngang ở đáy thì gặp khắp Costa Rica!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "nam tỉnh Alajuela", "region_lat": 9.6, "region_lng": -84.4,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_yellow_two_sections", "maps": "https://maps.app.goo.gl/M8WXN4vwpZYzrgybA" }]
+  },
+  {
+   "id": "CR-029", "src": ["zf4y"], "section": "vùng", "topic": "cột điện",
+   "title": "Nhãn đen chữ vàng ở tây Guanacaste",
+   "text": "Nhãn dán đen với **chữ vàng**, đặt gần đáy cột, chỉ có ở phía tây tỉnh Guanacaste và bán đảo Nicoya.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "phía tây tỉnh Guanacaste và bán đảo Nicoya", "region_lat": 10.2, "region_lng": -85.6,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_guanacastesticker", "maps": "https://maps.app.goo.gl/FR9RE7ATU6EyQWDR9" }]
+  },
+  {
+   "id": "CR-030", "src": ["gPNt"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đồng bằng Caribbean phía bắc dãy núi",
+   "text": "Phía bắc dãy núi là **đồng bằng Caribbean bằng phẳng**, nhiều nông nghiệp, đất **xám**, khá nhiều đường thẳng. Trời thường âm u nhưng đôi chỗ vẫn nắng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "đồng bằng Caribbean phía bắc", "region_lat": 10.5, "region_lng": -83.8,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_lowlands", "maps": "https://maps.app.goo.gl/fAVmFTWLTh21x1o28" }]
+  },
+  {
+   "id": "CR-031", "src": ["Hh2x"], "section": "vùng", "topic": "mặt trời & khí hậu",
+   "title": "Miền tây ảnh chụp mùa khô",
+   "text": "Nhiều ảnh chụp ở miền tây Costa Rica được chụp **vào mùa khô**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [],
+   "region": "miền tây Costa Rica", "region_lat": 10.3, "region_lng": -85.2,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_dry_coverage", "maps": "https://maps.app.goo.gl/p6RFr9D4FLsqPV7R9" }]
+  },
+  {
+   "id": "CR-032", "src": ["ATZk"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Chuối trồng nhiều nhất ở Limón",
+   "text": "Phần lớn đồn điền **chuối** nằm ở tỉnh Limón. !!Cây chuối dại hoặc trồng trong vườn thì gặp khắp cả nước!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Limón", "region_lat": 10.0, "region_lng": -83.1,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_banana", "maps": "https://maps.app.goo.gl/gZ4nJinJLaVr19EX9" }]
+  },
+  {
+   "id": "CR-033", "src": ["mSOa"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ dầu ven biển Puntarenas",
+   "text": "Phần lớn đồn điền **cọ dầu** nằm ven biển tỉnh Puntarenas, một ít ở tỉnh Limón. !!Vài cây cọ dầu lẻ tẻ, nhất là bờ đông, không thuộc đồn điền nào!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "ven biển tỉnh Puntarenas", "region_lat": 9.4, "region_lng": -84.1,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_oilpalm", "maps": "https://maps.app.goo.gl/ajvpkETCRixSzSJ19" }]
+  },
+  {
+   "id": "CR-034", "src": ["WEnx"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Dứa ở tây Limón và bắc Alajuela",
+   "text": "Đồn điền **dứa** thấy ở tây tỉnh Limón, bắc tỉnh Alajuela, và quanh thị trấn Buenos Aires (tỉnh Puntarenas).",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tây Limón, bắc Alajuela, Buenos Aires (Puntarenas)", "region_lat": 10.2, "region_lng": -83.7,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_pineapple", "maps": "https://maps.app.goo.gl/Q3FrEBTMfZwGSDRw9" }]
+  },
+  {
+   "id": "CR-035", "src": ["j1NK"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Mía trổ bông ở phía nam",
+   "text": "Đồn điền **mía** rải khắp nhiều vùng. Ở phía nam, quanh San Isidro de El General và Buenos Aires, mía có thể đang **trổ bông với chùm sợi bạc** trên ngọn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "quanh San Isidro de El General và Buenos Aires", "region_lat": 9.0, "region_lng": -83.4,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_sugarcane", "maps": "https://maps.app.goo.gl/qwFB37XXDp38a8bu8" }]
+  },
+  {
+   "id": "CR-036", "src": ["AMIc"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng lúa nam Bagaces",
+   "text": "Ruộng **lúa** chủ yếu ở phía nam thị trấn Bagaces, tỉnh Guanacaste, nhận ra qua **bờ ruộng đắp cao**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "nam Bagaces, tỉnh Guanacaste", "region_lat": 10.4, "region_lng": -85.2,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_rice", "maps": "https://maps.app.goo.gl/EkS7MBdtJFWyoxKD9" }]
+  },
+  {
+   "id": "CR-037", "src": ["Y5zz"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cà phê khắp thung lũng trung tâm",
+   "text": "Phần lớn đồn điền **cà phê** nằm khắp thung lũng trung tâm (Central Valley).",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [],
+   "region": "thung lũng trung tâm", "region_lat": 9.95, "region_lng": -84.05,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_coffee", "maps": "https://maps.app.goo.gl/NUf6t1AybWv6vf8a6" }]
+  },
+  {
+   "id": "CR-038", "src": ["gRxp"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Sắn (khoai mì) ở tây Limón",
+   "text": "Đồn điền **sắn** phổ biến nhất ở phía tây tỉnh Limón.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tây tỉnh Limón", "region_lat": 10.0, "region_lng": -83.6,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_cassava", "maps": "https://maps.app.goo.gl/C8esQ4TWibTASvkY9" }]
+  },
+  {
+   "id": "CR-039", "src": ["0aiX"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây tếch thân thẳng, lá vàng xanh",
+   "text": "Cây **tếch** thân cao thẳng, lá **tròn bóng vàng xanh**, phổ biến nhất ở tỉnh Guanacaste.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Guanacaste", "region_lat": 10.6, "region_lng": -85.4,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_teak2.png", "maps": "https://maps.app.goo.gl/tB5Y6EjRnuUgNaEEA" }]
+  },
+  {
+   "id": "CR-040", "src": ["yCjN"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây Guanacaste tán dù lớn",
+   "text": "Cây **Guanacaste** thân to, tán **hình chiếc dù lớn**, chủ yếu thấy ở chính tỉnh Guanacaste cùng tên.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Guanacaste", "region_lat": 10.5, "region_lng": -85.3,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/iio7TJD.png", "maps": "https://maps.app.goo.gl/pAxroLoufsjkjPEr6" }]
+  },
+  {
+   "id": "CR-041", "src": ["VtdW"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ Attalea lá rủ ven biển nam",
+   "text": "Cọ **Attalea** mọc chủ yếu dọc bờ biển phía nam, nhận ra qua lá **chĩa lên nhưng hơi rủ xuống**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "bờ biển phía nam", "region_lat": 8.9, "region_lng": -83.4,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_attalea", "maps": "https://maps.app.goo.gl/Sgj4yruNyc8bFLxs9" }]
+  },
+  {
+   "id": "CR-042", "src": ["64Q4"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ Macaw tán rối, thân gai",
+   "text": "Cọ **Macaw** phổ biến ở miền tây, tán lá **rối, dài, gần tròn**, thân thường có **gai**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "miền tây Costa Rica", "region_lat": 10.0, "region_lng": -84.9,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_macawpalm", "maps": "https://maps.app.goo.gl/XCutLT6GwKGaxvn28" }]
+  },
+  {
+   "id": "CR-043", "src": ["fu5H"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đá núi lửa sẫm màu",
+   "text": "**Đá núi lửa sẫm màu** gặp ở phần lớn miền trung, nhưng nhiều nhất quanh Guapiles, tỉnh Limón và núi lửa Miravalles trên ranh giới Alajuela-Guanacaste.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "quanh Guapiles, Limón và núi lửa Miravalles", "region_lat": 10.4, "region_lng": -84.5,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_volcanicrocks", "maps": "https://maps.app.goo.gl/TqCRie2DcTkN8Cus7" }]
+  },
+  {
+   "id": "CR-044", "src": ["1dUl"], "section": "vùng", "topic": "khác",
+   "title": "Taxi tam giác vàng ghi tên vùng",
+   "text": "Taxi màu đỏ có **tam giác vàng** ở hông và nóc xe, ghi tên thành phố/thị trấn cùng **mã chữ của tỉnh**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_taxis2", "maps": "" }]
+  },
+  {
+   "id": "CR-045", "src": ["AOrt"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "San José: đường dốc, nhà cao tầng",
+   "text": "San José là thủ đô và đô thị lớn nhất, nằm trong thung lũng giữa nhiều núi nên đường có **độ dốc rõ**. Nhiều khu dân cư ngoại ô và **nhà cao tầng hơn hẳn** nơi khác trong nước.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "thủ đô San José", "region_lat": 9.93, "region_lng": -84.08,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_sanjose", "maps": "https://maps.app.goo.gl/yGneUat9uSFx6GAp8" }]
+  },
+  {
+   "id": "CR-046", "src": ["7Mg2"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Hàng rào cành cây thô ở miền tây",
+   "text": "Hàng rào đơn giản ghép từ **cành hoặc khúc gỗ thô, không đều**, gặp khắp cả nước nhưng nhiều hơn hẳn ở miền tây, so với kiểu hàng cây trồng hoặc rào bê tông có gai phổ biến ở nơi khác.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [],
+   "region": "miền tây Costa Rica", "region_lat": 10.2, "region_lng": -85.0,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_driftwood", "maps": "https://maps.app.goo.gl/GciU4fkSAwS1DGNp7" }]
+  },
+  {
+   "id": "CR-047", "src": ["adoV"], "section": "vùng", "topic": "khác",
+   "title": "Kênh tưới lớn nam Bagaces, Cañas",
+   "text": "Kênh tưới tiêu **cỡ lớn** thấy ở khu vực phía nam Bagaces và Cañas, tỉnh Guanacaste.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [],
+   "region": "nam Bagaces và Cañas, tỉnh Guanacaste", "region_lat": 10.35, "region_lng": -85.15,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_canals", "maps": "https://maps.app.goo.gl/4NatDqFpgSkpBuVz9" }]
+  },
+  {
+   "id": "CR-048", "src": ["4La3"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà sàn ven biển đông bắc",
+   "text": "**Nhà dựng trên cột (nhà sàn)** chủ yếu thấy ở bờ biển đông bắc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "bờ biển đông bắc", "region_lat": 10.4, "region_lng": -83.6,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_stilt_houses", "maps": "https://maps.app.goo.gl/ja4LkAyCpKEtGHjD8" }]
+  },
+  {
+   "id": "CR-049", "src": ["4M9N"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Ăng-ten gập xuống ở phía bắc",
+   "text": "Đôi khi thấy **ăng-ten trên xe gập xuống**, chủ yếu ở phía bắc và đông bắc đất nước.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "phía bắc và đông bắc Costa Rica", "region_lat": 10.7, "region_lng": -84.8,
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_foldedantenna", "maps": "https://maps.app.goo.gl/hgL8Y9jxF2KF53ER8" }]
+  },
+  {
+   "id": "CR-050", "src": ["RsZ0"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "San José: biển tên đường xanh lá",
+   "text": "Toàn bộ San José dùng **biển tên đường màu xanh lá** với **hình chữ nhật trắng** mang biểu tượng ở giữa. Đường Calle/Avenida đánh số tăng dần từ trung tâm ra ngoài.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_sj_streetsigns", "maps": "https://maps.app.goo.gl/bGbNo2zb7GkJFRpY7" }]
+  },
+  {
+   "id": "CR-051", "src": ["Vms6"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Đường sắt hiếm, chỉ vài tuyến",
+   "text": "Costa Rica chỉ có vài tuyến **đường sắt**: quanh Vùng đô thị lớn, đi tây tới Puntarenas, và đi đông qua Turrialba tới Siquirres rồi tiếp tới Limón và Patio San Cristobal ở phía tây bắc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_train", "maps": "https://maps.app.goo.gl/f2EMsUdbuuKcBKDa9" }]
+  },
+  {
+   "id": "CR-052", "src": ["kDJo"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Cao tốc bê tông chỉ có 2 đoạn",
+   "text": "Đường mặt **bê tông** chỉ có ở đoạn phía đông Ruta Nacional 18, và đoạn đường Liên Mỹ (RN 1) chia làn từ Liberia tới chỗ giao RN 18.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_concrete_hwy", "maps": "https://maps.app.goo.gl/9EQ4uxpzM2gJ3H436" }]
+  },
+  {
+   "id": "CR-053", "src": ["zTr2"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "RN32 chia làn tới Limón",
+   "text": "Một cao tốc chia làn lớn khác là RN 32, từ chỗ giao RN 4 tới Limón trên bờ Caribbean, xuyên rừng rậm ở vùng đất thấp phía bắc bằng phẳng. !!Trừ đoạn RN 1 mặt bê tông, các cao tốc chia làn khác đều gần San José!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_rn32_divided", "maps": "https://maps.app.goo.gl/A5U47VJYYXjMmERK9" }]
+  },
+  {
+   "id": "CR-054", "src": ["jFoY"], "section": "điểm nổi bật", "topic": "cột tiêu",
+   "title": "Cột tiêu vàng giữa tim đường RN32",
+   "text": "Đoạn từ trạm thu phí 'Route 32' gần ranh giới San José - Heredia tới chỗ giao RN 4 phía tây Guapiles có **cột tiêu vàng đặt giữa vạch tim đường**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_rn32_bollards", "maps": "https://maps.app.goo.gl/9VRDXgdCedHfKA5c8" }]
+  },
+  {
+   "id": "CR-055", "src": ["Rg9U"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Xe đi kèm màu vàng ở RN2",
+   "text": "**Xe đi kèm màu vàng** với hai cửa sổ phía trước theo sau xe Google trên RN 2, đoạn từ đông Palmar Norte tới nửa đường lên Buenos Aires; đoạn này còn có **thung lũng sông** rất đặc trưng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_followcar", "maps": "https://maps.app.goo.gl/f6V4TLHmAESKuk8Z8" }]
+  },
+  {
+   "id": "CR-056", "src": ["yFUc"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Tua bin gió tập trung ở Guanacaste",
+   "text": "Tua bin gió thành cụm chủ yếu ở tỉnh Guanacaste, cũng có ở tây nam Cartago (tỉnh San José). Ở Guanacaste, gặp quanh La Fortuna, Tilarán, Santa Cruz và khá xa phía bắc Liberia.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_windturbines", "maps": "https://maps.app.goo.gl/LJmjUaYJhCFdJDSXA" }]
+  },
+  {
+   "id": "CR-057", "src": ["zp0y"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Đường đất trắng sáng, bắc Liberia",
+   "text": "Đường đất **màu trắng sáng** cho thấy rất có thể đang ở ngay phía bắc thành phố Liberia, tỉnh Guanacaste.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_liberia", "maps": "https://maps.app.goo.gl/YumyuJ7YFqJKfyfg8" }]
+  },
+  {
+   "id": "CR-058", "src": ["9Slh"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ảnh tối muộn ở San Vito",
+   "text": "Ảnh chụp **buổi tối muộn đến đêm** có ở thị trấn San Vito.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_sanvito", "maps": "https://maps.app.goo.gl/mgVBDZpijvvhgg7X7" }]
+  },
+  {
+   "id": "CR-059", "src": ["GaPT"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Tuk-tuk ở Puerto Viejo de Talamanca",
+   "text": "Có thể thấy **tuk-tuk** quanh Puerto Viejo de Talamanca (đông bắc), ít gặp hơn ở Nosara (bờ tây).",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_tuktuk", "maps": "https://maps.app.goo.gl/jE8aoiHJnRoRKQSf7" }]
+  },
+  {
+   "id": "CR-060", "src": ["sUXT"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ê-kíp quay phim, xe Toyota đen",
+   "text": "Có thể thấy chính Rainbolt hoặc **ê-kíp quay phim trên xe Toyota màu đen** quanh thị trấn La Fortuna, tỉnh Alajuela.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_rainbolt", "maps": "https://maps.app.goo.gl/PWx2dATzmRqvWeh16" }]
+  },
+  {
+   "id": "CR-061", "src": ["aI96"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Hai đoạn ba lô camera của Rainbolt",
+   "text": "Tây nam La Fortuna, gần thác Fortuna, có đoạn **ba lô camera** thế hệ 4 do Rainbolt tự đi trên đường dốc nhiều bậc thang, kết thúc ở thác nước; nhận ra qua **tóc nâu** hoặc ê-kíp quay theo. Phía tây La Fortuna, tại Puentes Colgantes Arenal (Mistico Park), có đoạn ba lô camera khác trên đường mòn nhiệt đới, do một người **tóc đen** đi.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_rainbolttrekkers", "maps": "https://maps.app.goo.gl/X7UjisCnpSHbEwD86" }]
+  },
+  {
+   "id": "CR-062", "src": ["H7Rf"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Camera thế hệ 3 rất hiếm, có ở đảo Cocos",
+   "text": "Ảnh camera thế hệ 3 (Gen 3) **rất hiếm**, chủ yếu là các đoạn ba lô camera quanh San José và bờ tây phía bắc. Ngoài ra còn có ảnh ở đảo Cocos (cách bờ 500km về phía tây nam) và một đoạn ba lô camera đi thuyền quanh đảo Caño ở bờ tây phía nam.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_coveragemap.png", "maps": "/images/costa-rica/cr_coveragemap.png" }]
+  },
+  {
+   "id": "CR-063", "src": ["nmwZ"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ba lô camera bãi biển ở bờ tây bắc",
+   "text": "**Ba lô camera chụp bãi biển** chủ yếu ở bờ tây phía bắc, cũng có ở phía tây San José và đảo Cocos.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_beach.png", "maps": "https://maps.app.goo.gl/9vRH7Wj3xRdMwLXN8#extra%5Btags%5D=Beach&extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "CR-064", "src": ["nIlI"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ba lô camera rừng chủ yếu ở miền trung",
+   "text": "Phần lớn **ba lô camera chụp rừng** ở nông thôn nằm ở miền trung Costa Rica. Đảo Cocos cũng chủ yếu là rừng nhiệt đới rậm.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_forest.png", "maps": "https://maps.app.goo.gl/TcdqTUHgzJJFLu4M8#extra%5Btags%5D=Puntarenas&extra%5Btags%5D=forest&extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "CR-065", "src": ["4854"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Ảnh đô thị: San José, Cartago, Liberia",
+   "text": "**Ảnh chụp đô thị** chủ yếu quanh San José và Cartago, ngoài ra còn ở Liberia và Filadelfia de Guanacaste.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_urban.png", "maps": "https://maps.app.goo.gl/1bNHwWwtdF9V4KSCA" }]
+  },
+  {
+   "id": "CR-066", "src": ["TnhG"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Bảo tàng Trẻ em dáng lâu đài",
+   "text": "Bảo tàng Trẻ em ở bắc San José nhận ra qua vẻ ngoài **giống lâu đài** hoành tráng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_childrensmuseum.png", "maps": "https://maps.app.goo.gl/DAnBBch9obwHcDjo8" }]
+  },
+  {
+   "id": "CR-067", "src": ["gY25"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Quanh Bảo tàng Quốc gia: nhà giàu, tháp cổ",
+   "text": "Quanh Bảo tàng Quốc gia có nhiều **nhà trông sang trọng**, cùng một tháp nhỏ kiểu **pháo đài châu Âu thời trung cổ**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_nationalmuseum.png", "maps": "https://maps.app.goo.gl/NgzLmnJ27WEVwaqX9" }]
+  },
+  {
+   "id": "CR-068", "src": ["iZh4"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Cầu đi bộ cam ở Parque de la Paz",
+   "text": "**Cầu đi bộ màu cam** bắc qua cao tốc lớn tại Parque de la Paz, đông nam San José. Công viên có ảnh ở nhiều chỗ, nhưng bản đồ chốt điểm thường chỉ dùng cây cầu này.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_orangebridge.png", "maps": "https://maps.app.goo.gl/aqLU7Cjvm58uzQQ26" }]
+  },
+  {
+   "id": "CR-069", "src": ["NyKR"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Công viên La Sabana, sân vận động Quốc gia",
+   "text": "Công viên La Sabana có nhiều **công trình thể thao**, gồm Sân vận động Quốc gia Costa Rica ở phía tây công viên.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_lasabana.png", "maps": "https://maps.app.goo.gl/fHhiqWUnR9kyT2GC7" }]
+  },
+  {
+   "id": "CR-070", "src": ["gTTP"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Đại học Costa Rica ở đông San José",
+   "text": "Đại học Costa Rica ở phía đông San José khá đông đúc, nhiều cây xanh và các toà nhà cỡ vừa rải khắp khuôn viên.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_university.png", "maps": "https://maps.app.goo.gl/wH83WqFxLrod8aZn9" }]
+  },
+  {
+   "id": "CR-071", "src": ["Gv5P"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Palacio de los Deportes ở Heredia",
+   "text": "Palacio de los Deportes, sân vận động ở Heredia (tây bắc San José), nhận ra qua dáng **vuông vức** và màu **đỏ-xanh-trắng**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_palaciodelosdeportes.png", "maps": "https://maps.app.goo.gl/XX9R3zQVz6SuzodY8" }]
+  },
+  {
+   "id": "CR-072", "src": ["zwKu"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Ba lô camera giữa đường sân bay",
+   "text": "Tại sân bay quốc tế Juan Santamaría có đoạn ba lô camera đi **giữa một con đường bốn làn lớn**; ngoài ra còn có ảnh ngay bên ngoài nhà ga.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_airport.png", "maps": "https://maps.app.goo.gl/iWgQDBd3tNwkTDgy6" }]
+  },
+  {
+   "id": "CR-073", "src": ["q9ep"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Ba lô camera rừng thông, 3 con chó theo",
+   "text": "Tại Centro Recreativo Bosque de la Hoja, ngay đông San José de la Montaña, có đoạn ba lô camera đi qua rừng thông với **ba con chó** đi theo.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_dogs.png", "maps": "https://maps.app.goo.gl/UrMYKhfDzzKMNmnw9" }]
+  },
+  {
+   "id": "CR-074", "src": ["CAr4"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Công viên Los Manantiales: mía, dứa cảnh",
+   "text": "Tại Công viên Giải trí Los Manantiales, tây nam Poás, có con đường viền bởi ruộng **mía** và cây **dứa cảnh (cornstalk dracaena)**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_losmanantiales.png", "maps": "https://maps.app.goo.gl/2TnzNGipZxnGjVov7" }]
+  },
+  {
+   "id": "CR-075", "src": ["DdPx"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Cổng gỗ cam ở đầm Fraijanes",
+   "text": "Lối vào Công viên Giải trí Laguna de Fraijanes có **cổng gỗ màu cam lớn**; công viên nằm quanh một đầm nước nhỏ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_lagunadefraijanes.png", "maps": "https://maps.app.goo.gl/Sr15C7wry1Mjbeaq5#extra%5Btags%5D=Laguna+de+Fraijanes&extra%5Btags%5D=Getable&extra%5Btags%5D=pinpointable&extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "CR-076", "src": ["GPIi"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Bảo tàng Cartago như cung điện",
+   "text": "Bảo tàng Thành phố Cartago có **mặt tiền như cung điện**, vườn cắt tỉa gọn phía trước, và đường ray xe lửa chạy ngay trên phố trước bảo tàng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_cartagomunicipalmuseum.png", "maps": "https://maps.app.goo.gl/B2Q8LqScfNSufu2K9" }]
+  },
+  {
+   "id": "CR-077", "src": ["Z9ea"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Phế tích nhà thờ Cartago",
+   "text": "**Phế tích Cartago** là tàn tích một nhà thờ Công giáo lớn gần trung tâm thành phố, thường hiện ra sớm khi phóng to bản đồ vào khu vực này.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_ruinsofcartago.png", "maps": "https://maps.app.goo.gl/9VTrJYcX51VBfP3o9" }]
+  },
+  {
+   "id": "CR-078", "src": ["0DSE"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Sân vận động tường xanh đậm ở nam Cartago",
+   "text": "Sân vận động José Rafael 'Fello' Meza Ivankovich ở nam Cartago nhận ra qua **tường màu xanh đậm** bao quanh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_cartagostadium.png", "maps": "https://maps.app.goo.gl/d9awGpdGnRUhimFt8" }]
+  },
+  {
+   "id": "CR-079", "src": ["h0O1"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Học viện Công nghệ: dãy núi nam-đông",
+   "text": "Học viện Công nghệ Costa Rica thường nhận ra qua **dãy núi** thấy được ở phía nam và phía đông.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_instituteoftechnology.png", "maps": "https://maps.app.goo.gl/7knoeXMBNeiRbhgPA#extra%5Btags%5D=Costa+Rica++IoT&extra%5Btags%5D=aigen&extra%5Btags%5D=urban&extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "CR-080", "src": ["jSmB"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Vườn thực vật Lankester: lối đi cong",
+   "text": "Cổng Vườn thực vật Lankester, đông nam Cartago, có đường đất **xuống cấp** với núi phía xa và biển tên vườn. Bên trong nhiều loại cây, lối đi có **đường cong mềm**, hầu như không đoạn nào thẳng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_jardinbotanicolankester.png", "maps": "https://maps.app.goo.gl/Bvn5JvHNr8mD8a2v7#extra%5Btags%5D=aigen&extra%5Btags%5D=jardin&extra%5Btags%5D=pinpointable&extra%5Btags%5D=urban&extra%5BloadMode%5D=latLng" }]
+  },
+  {
+   "id": "CR-081", "src": ["I7Hg"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Khu nghỉ dưỡng Punta Leona: gạch đỏ",
+   "text": "Khu nghỉ dưỡng Punta Leona, gần điểm 'Playa Mantas', có **nền gạch đỏ** hình dạng giống kiểu thường thấy ở Thổ Nhĩ Kỳ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": ["TR"],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_puntaleona.png", "maps": "https://maps.app.goo.gl/eZWpV41zGCc35zzRA" }]
+  },
+  {
+   "id": "CR-082", "src": ["2XHK"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Liberia: nhà trắng, cửa sổ khung gỗ",
+   "text": "Ảnh ở thị trấn Liberia luôn thấy được một **toà nhà trắng** với **cửa sổ vòm khung gỗ nâu**, xuất hiện trên mọi đoạn ảnh ở đây.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_liberia.png", "maps": "https://maps.app.goo.gl/y47nt9ocgaz6bVsA6" }]
+  },
+  {
+   "id": "CR-083", "src": ["J1g1"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Filadelfia de Guanacaste: gạch đỏ hình L",
+   "text": "Phần lớn ảnh ở Filadelfia de Guanacaste chụp ven một công viên, có **nền gạch đỏ xếp hình chữ L** đặc trưng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/costa-rica/cr_filadelfiadeguanacaste.png", "maps": "https://maps.app.goo.gl/cSyd3CRwTXZG3onw9" }]
+  }
+ ],
+ "skipped": [
+  { "src": "4pFe", "reason": "ảnh tổng hợp" },
+  { "src": "YwKW", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "9ktd", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "ncp7", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "w7F0", "reason": "dấu phân cách, không có nội dung" },
+  { "src": "6t5o", "reason": "chỉ là lời dẫn mục, không có manh mối riêng" }
+ ]
+}

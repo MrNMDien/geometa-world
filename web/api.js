@@ -1,0 +1,164 @@
+// Lop du lieu cua ban web (Vercel + Supabase), thay cho google.script.run cua ban Apps Script.
+// - Giao trinh: file JSON tinh trong /data (sinh boi tools/build-data.cjs).
+// - Du lieu nguoi hoc: Supabase, chi qua cac ham RPC trong supabase/schema.sql.
+// app.js van goi call('getBoot', ...) nhu cu; ham call() o day chuyen den dung cho.
+(function () {
+  const CFG = window.GEOMETA_CONFIG || {};
+  const IMG = { p: 'https://www.plonkit.net/images/resize/900/80/', d: 'https://lh3.googleusercontent.com/d/' };
+  const MAPS = 'https://maps.app.goo.gl/';
+
+  // ---------- Supabase ----------
+  async function rpc(fn, body) {
+    const res = await fetch(CFG.supabaseUrl + '/rest/v1/rpc/' + fn, {
+      method: 'POST',
+      headers: { apikey: CFG.supabaseKey, Authorization: 'Bearer ' + CFG.supabaseKey, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body || {})
+    });
+    const text = await res.text();
+    const data = text ? JSON.parse(text) : null;
+    if (!res.ok) throw new Error((data && (data.message || data.hint)) || ('Lỗi máy chủ ' + res.status));
+    return data;
+  }
+  let editsP = null;   // sua tay anh/chu (card_edits) — doc 1 lan moi phien
+  function edits() {
+    if (!editsP) {
+      editsP = fetch(CFG.supabaseUrl + '/rest/v1/card_edits?select=card_id,images,text', {
+        headers: { apikey: CFG.supabaseKey, Authorization: 'Bearer ' + CFG.supabaseKey }
+      }).then(r => r.ok ? r.json() : []).then(rows => {
+        const m = {};
+        (rows || []).forEach(r => { m[r.card_id] = { images: r.images || null, text: r.text || '' }; });
+        return m;
+      }).catch(() => ({}));
+    }
+    return editsP;
+  }
+
+  // ---------- giao trinh (JSON tinh) ----------
+  let indexP = null;
+  const chunkP = {};
+  function index() {
+    if (!indexP) indexP = fetch('data/index.json', { cache: 'no-cache' }).then(r => {
+      if (!r.ok) throw new Error('Không tải được giáo trình (' + r.status + ')');
+      return r.json();
+    });
+    return indexP;
+  }
+  async function countryCards(code) {
+    const idx = await index();
+    const name = idx.chunkOf[code];
+    if (!name) return [];
+    if (!chunkP[name]) chunkP[name] = fetch('data/' + name + '.json?v=' + idx.version).then(r => r.json());
+    return (await chunkP[name])[code] || [];
+  }
+  const codeOf = id => String(id).replace(/-\d{3}$/, '');
+
+  function expandImg(u) {
+    const s = String(u || ''), m = s.match(/^([a-z]):(.*)$/);
+    if (m && IMG[m[1]]) return IMG[m[1]] + m[2];
+    const d = s.match(/drive\.google\.com\/file\/d\/([^/]+)/) || s.match(/drive\.google\.com\/.*[?&]id=([^&]+)/);
+    return d ? 'https://drive.google.com/uc?export=view&id=' + d[1] : s;
+  }
+  function expandCard(k, ed) {
+    const e = ed[k.id];
+    const imgs = (e && e.images) ? e.images : (k.images || []);
+    return {
+      id: k.id, code: k.code, section: k.section, topic: k.topic, title: k.title,
+      text: (e && e.text) ? e.text : k.text, scope: k.scope || '', uniqueness: k.uniqueness,
+      weight: k.weight, level: k.level, region: k.region || '', rlat: k.rlat, rlng: k.rlng,
+      confusable: k.confusable || [],
+      images: imgs.map(im => {
+        const m = String(im.m || '');
+        return { url: expandImg(im.u), maps: !m ? '' : /^https?:/.test(m) ? m : MAPS + m };
+      })
+    };
+  }
+  async function profiles(codes) {
+    const idx = await index(), out = {};
+    (codes || []).forEach(c => {
+      const x = idx.countries[c];
+      if (x) out[c] = Object.assign({}, x, { summary_images: (x.summary_images || []).map(expandImg) });
+    });
+    return out;
+  }
+  async function findLesson(id) {
+    const idx = await index();
+    for (const lv of idx.levels) for (const u of lv.units) for (const l of u.lessons) if (l.id === id) return l;
+    return null;
+  }
+
+  // ---------- cac "ham may chu" ma app.js goi ----------
+  const API = {
+    async getBoot(user) {
+      const [idx, st] = await Promise.all([index(), user ? rpc('get_user_state', { p_user: user }) : null]);
+      const countries = {};
+      Object.keys(idx.countries).forEach(c => {
+        const x = idx.countries[c];
+        countries[c] = { code: c, name_vi: x.name_vi, name_en: x.name_en, continent: x.continent,
+          subregion: x.subregion, tier: x.tier, flag: x.flag, cards: x.cardCount, qf: x.qf || null };
+      });
+      return {
+        version: idx.version, levels: idx.levels, countries,
+        results: (st && st.results) || {}, dueCount: (st && st.dueCount) || 0,
+        streak: (st && st.streak) || { days: 0, today: false }, hasMaps: false
+      };
+    },
+    async getLesson(id) {
+      const lesson = await findLesson(id);
+      if (!lesson) throw new Error('Không tìm thấy bài ' + id);
+      const ed = await edits();
+      const codes = [...new Set(lesson.cards.filter(x => x[0] !== '@').map(codeOf))];
+      const byCode = {};
+      await Promise.all(codes.map(async c => { byCode[c] = await countryCards(c); }));
+      const cards = lesson.cards.map(id => {
+        if (id[0] === '@') return { id, profile: id.slice(1) };   // the gioi thieu nuoc (ban do vi tri)
+        const k = (byCode[codeOf(id)] || []).find(x => x.id === id);
+        return k ? expandCard(k, ed) : null;
+      }).filter(Boolean);
+      // bai 1 nuoc: kem MOI vung cua nuoc do de quiz doan vung du dap an
+      let allRegions = [];
+      if ((lesson.countries || []).length === 1) {
+        allRegions = [...new Set((await countryCards(lesson.countries[0])).map(k => k.region).filter(Boolean))];
+      }
+      return { lesson, cards, countries: await profiles(lesson.countries), allRegions };
+    },
+    async getCountry(code) {
+      const [ed, cards, prof] = await Promise.all([edits(), countryCards(code), profiles([code])]);
+      return { country: prof[code], cards: cards.map(k => expandCard(k, ed)) };
+    },
+    async getReview(user) {
+      const due = await rpc('get_due', { p_user: user }) || [];
+      const ed = await edits();
+      const codes = [...new Set(due.map(r => codeOf(r.card_id)))];
+      const byCode = {};
+      await Promise.all(codes.map(async c => { byCode[c] = await countryCards(c); }));
+      const cards = due.map(r => {
+        const k = (byCode[codeOf(r.card_id)] || []).find(x => x.id === r.card_id);
+        if (!k) return null;
+        const c = expandCard(k, ed);
+        c.box = r.box;
+        return c;
+      }).filter(Boolean);
+      return { cards, countries: await profiles(codes) };
+    },
+    async saveLessonResult(user, lessonId, r) {
+      const st = await rpc('save_lesson_result', {
+        p_user: user, p_lesson: lessonId, p_quiz: r.quiz || 0, p_quiz_total: r.quizTotal || 0,
+        p_sv: r.sv || 0, p_sv_total: r.svTotal || 0, p_cards: r.cards || [], p_wrong: r.wrongCards || [],
+        p_seconds: Math.round(r.seconds || 0)
+      });
+      return { result: (st.results || {})[lessonId] || null, dueCount: st.dueCount, streak: st.streak };
+    },
+    rateCard(user, cardId, result, seconds) {
+      return rpc('rate_card', { p_user: user, p_card: cardId, p_result: result, p_seconds: Math.round(seconds || 0) });
+    },
+    getLeaderboard(user) { return rpc('get_leaderboard', { p_user: user || '' }); },
+    // Street View can Google Maps API key — ban web chua bat
+    async getSvTest() { return { items: [], error: 'Chưa bật Street View.' }; },
+    async getMapsScriptUrl() { return ''; }
+  };
+
+  window.call = function (fn, ...args) {
+    if (!API[fn]) return Promise.reject(new Error('Không có chức năng ' + fn));
+    return API[fn](...args);
+  };
+})();

@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-11T13:35:10.769Z",
+  "title": "Design System: GeoMeta World",
+  "extensions": {
+    "colorMeta": {
+      "telop-yellow": {
+        "role": "primary",
+        "displayName": "Telop Yellow",
+        "canonical": "#ffd400",
+        "oklch": "oklch(88.1% 0.181 94)",
+        "tonalRamp": [
+          "oklch(15% 0.081 94)",
+          "oklch(26% 0.128 94)",
+          "oklch(38% 0.163 94)",
+          "oklch(50% 0.179 94)",
+          "oklch(62% 0.178 94)",
+          "oklch(74% 0.158 94)",
+          "oklch(85% 0.124 94)",
+          "oklch(95% 0.081 94)"
+        ]
+      },
+      "outline-red": {
+        "role": "primary",
+        "displayName": "Outline Red",
+        "canonical": "#e62e2d",
+        "oklch": "oklch(60.1% 0.219 27.1)",
+        "tonalRamp": [
+          "oklch(15% 0.098 27.1)",
+          "oklch(26% 0.155 27.1)",
+          "oklch(38% 0.197 27.1)",
+          "oklch(50% 0.217 27.1)",
+          "oklch(62% 0.215 27.1)",
+          "oklch(74% 0.191 27.1)",
+          "oklch(85% 0.151 27.1)",
+          "oklch(95% 0.098 27.1)"
+        ]
+      },
+      "hype-pink": {
+        "role": "secondary",
+        "displayName": "Hype Pink",
+        "canonical": "#ff3d8b",
+        "oklch": "oklch(67.3% 0.233 1.9)",
+        "tonalRamp": [
+          "oklch(15% 0.104 1.9)",
+          "oklch(26% 0.165 1.9)",
+          "oklch(38% 0.21 1.9)",
+          "oklch(50% 0.231 1.9)",
+          "oklch(62% 0.229 1.9)",
+          "oklch(74% 0.204 1.9)",
+          "oklch(85% 0.161 1.9)",
+          "oklch(95% 0.104 1.9)"
+        ]
+      },
+      "cue-blue": {
+        "role": "secondary",
+        "displayName": "Cue Blue",
+        "canonical": "#1f5bff",
+        "oklch": "oklch(54.8% 0.25 264.1)",
+        "tonalRamp": [
+          "oklch(15% 0.112 264.1)",
+          "oklch(26% 0.177 264.1)",
+          "oklch(38% 0.225 264.1)",
+          "oklch(50% 0.248 264.1)",
+          "oklch(62% 0.246 264.1)",
+          "oklch(74% 0.219 264.1)",
+          "oklch(85% 0.172 264.1)",
+          "oklch(95% 0.112 264.1)"
+        ]
+      },
+      "correct-green": {
+        "role": "tertiary",
+        "displayName": "Correct Green",
+        "canonical": "#19b34a",
+        "oklch": "oklch(67.1% 0.189 147.7)",
+        "tonalRamp": [
+          "oklch(15% 0.084 147.7)",
+          "oklch(26% 0.134 147.7)",
+          "oklch(38% 0.17 147.7)",
+          "oklch(50% 0.187 147.7)",
+          "oklch(62% 0.186 147.7)",
+          "oklch(74% 0.165 147.7)",
+          "oklch(85% 0.13 147.7)",
+          "oklch(95% 0.084 147.7)"
+        ]
+      },
+      "trivia-purple": {
+        "role": "tertiary",
+        "displayName": "Trivia Purple",
+        "canonical": "#7b3cff",
+        "oklch": "oklch(55.8% 0.263 289.7)",
+        "tonalRamp": [
+          "oklch(15% 0.118 289.7)",
+          "oklch(26% 0.187 289.7)",
+          "oklch(38% 0.237 289.7)",
+          "oklch(50% 0.261 289.7)",
+          "oklch(62% 0.259 289.7)",
+          "oklch(74% 0.231 289.7)",
+          "oklch(85% 0.181 289.7)",
+          "oklch(95% 0.118 289.7)"
+        ]
+      },
+      "stage-pink": {
+        "role": "tertiary",
+        "displayName": "Stage Pink",
+        "canonical": "#d81b6a",
+        "oklch": "oklch(57.6% 0.22 4.1)",
+        "tonalRamp": [
+          "oklch(15% 0.098 4.1)",
+          "oklch(26% 0.156 4.1)",
+          "oklch(38% 0.198 4.1)",
+          "oklch(50% 0.218 4.1)",
+          "oklch(62% 0.216 4.1)",
+          "oklch(74% 0.192 4.1)",
+          "oklch(85% 0.151 4.1)",
+          "oklch(95% 0.098 4.1)"
+        ]
+      },
+      "stage-green": {
+        "role": "tertiary",
+        "displayName": "Stage Green",
+        "canonical": "#0b7a33",
+        "oklch": "oklch(50.7% 0.14 148.6)",
+        "tonalRamp": [
+          "oklch(15% 0.063 148.6)",
+          "oklch(26% 0.1 148.6)",
+          "oklch(38% 0.126 148.6)",
+          "oklch(50% 0.139 148.6)",
+          "oklch(62% 0.138 148.6)",
+          "oklch(74% 0.123 148.6)",
+          "oklch(85% 0.097 148.6)",
+          "oklch(95% 0.063 148.6)"
+        ]
+      },
+      "mutter-gray": {
+        "role": "tertiary",
+        "displayName": "Mutter Gray",
+        "canonical": "#77736b",
+        "oklch": "oklch(55.7% 0.013 84.6)",
+        "tonalRamp": [
+          "oklch(15% 0.006 84.6)",
+          "oklch(26% 0.009 84.6)",
+          "oklch(38% 0.012 84.6)",
+          "oklch(50% 0.013 84.6)",
+          "oklch(62% 0.013 84.6)",
+          "oklch(74% 0.011 84.6)",
+          "oklch(85% 0.009 84.6)",
+          "oklch(95% 0.006 84.6)"
+        ]
+      },
+      "stage-ground": {
+        "role": "neutral",
+        "displayName": "Stage Ground",
+        "canonical": "#fbf7ee",
+        "oklch": "oklch(97.7% 0.013 86.8)",
+        "tonalRamp": [
+          "oklch(15% 0.006 86.8)",
+          "oklch(26% 0.009 86.8)",
+          "oklch(38% 0.011 86.8)",
+          "oklch(50% 0.013 86.8)",
+          "oklch(62% 0.012 86.8)",
+          "oklch(74% 0.011 86.8)",
+          "oklch(85% 0.009 86.8)",
+          "oklch(95% 0.006 86.8)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100% 0 89.9)",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(26% 0 89.9)",
+          "oklch(38% 0 89.9)",
+          "oklch(50% 0 89.9)",
+          "oklch(62% 0 89.9)",
+          "oklch(74% 0 89.9)",
+          "oklch(85% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#141414",
+        "oklch": "oklch(19.1% 0 89.9)",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(26% 0 89.9)",
+          "oklch(38% 0 89.9)",
+          "oklch(50% 0 89.9)",
+          "oklch(62% 0 89.9)",
+          "oklch(74% 0 89.9)",
+          "oklch(85% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#4a4640",
+        "oklch": "oklch(39.6% 0.011 78.2)",
+        "tonalRamp": [
+          "oklch(15% 0.005 78.2)",
+          "oklch(26% 0.008 78.2)",
+          "oklch(38% 0.01 78.2)",
+          "oklch(50% 0.011 78.2)",
+          "oklch(62% 0.011 78.2)",
+          "oklch(74% 0.01 78.2)",
+          "oklch(85% 0.008 78.2)",
+          "oklch(95% 0.005 78.2)"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "#6b655b",
+        "oklch": "oklch(50.9% 0.017 80.6)",
+        "tonalRamp": [
+          "oklch(15% 0.008 80.6)",
+          "oklch(26% 0.012 80.6)",
+          "oklch(38% 0.015 80.6)",
+          "oklch(50% 0.017 80.6)",
+          "oklch(62% 0.017 80.6)",
+          "oklch(74% 0.015 80.6)",
+          "oklch(85% 0.012 80.6)",
+          "oklch(95% 0.008 80.6)"
+        ]
+      },
+      "hair": {
+        "role": "neutral",
+        "displayName": "Hair",
+        "canonical": "#e4dccb",
+        "oklch": "oklch(89.6% 0.024 85.8)",
+        "tonalRamp": [
+          "oklch(15% 0.011 85.8)",
+          "oklch(26% 0.017 85.8)",
+          "oklch(38% 0.022 85.8)",
+          "oklch(50% 0.024 85.8)",
+          "oklch(62% 0.024 85.8)",
+          "oklch(74% 0.021 85.8)",
+          "oklch(85% 0.017 85.8)",
+          "oklch(95% 0.011 85.8)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#f3ecdc",
+        "oklch": "oklch(94.4% 0.023 87.2)",
+        "tonalRamp": [
+          "oklch(15% 0.01 87.2)",
+          "oklch(26% 0.016 87.2)",
+          "oklch(38% 0.02 87.2)",
+          "oklch(50% 0.022 87.2)",
+          "oklch(62% 0.022 87.2)",
+          "oklch(74% 0.02 87.2)",
+          "oklch(85% 0.016 87.2)",
+          "oklch(95% 0.01 87.2)"
+        ]
+      },
+      "chip-sand": {
+        "role": "neutral",
+        "displayName": "Chip Sand",
+        "canonical": "#f0e9d9",
+        "oklch": "oklch(93.5% 0.023 87.2)",
+        "tonalRamp": [
+          "oklch(15% 0.01 87.2)",
+          "oklch(26% 0.016 87.2)",
+          "oklch(38% 0.02 87.2)",
+          "oklch(50% 0.022 87.2)",
+          "oklch(62% 0.022 87.2)",
+          "oklch(74% 0.02 87.2)",
+          "oklch(85% 0.016 87.2)",
+          "oklch(95% 0.01 87.2)"
+        ]
+      },
+      "me-row": {
+        "role": "neutral",
+        "displayName": "Me Row",
+        "canonical": "#fff8d6",
+        "oklch": "oklch(97.6% 0.045 97.5)",
+        "tonalRamp": [
+          "oklch(15% 0.02 97.5)",
+          "oklch(26% 0.032 97.5)",
+          "oklch(38% 0.04 97.5)",
+          "oklch(50% 0.044 97.5)",
+          "oklch(62% 0.044 97.5)",
+          "oklch(74% 0.039 97.5)",
+          "oklch(85% 0.031 97.5)",
+          "oklch(95% 0.02 97.5)"
+        ]
+      },
+      "mark-green-tint": {
+        "role": "tertiary",
+        "displayName": "Decisive Mark Tint",
+        "canonical": "#c9f2d6",
+        "oklch": "oklch(92.5% 0.057 155.3)",
+        "tonalRamp": [
+          "oklch(15% 0.025 155.3)",
+          "oklch(26% 0.04 155.3)",
+          "oklch(38% 0.051 155.3)",
+          "oklch(50% 0.056 155.3)",
+          "oklch(62% 0.056 155.3)",
+          "oklch(74% 0.05 155.3)",
+          "oklch(85% 0.039 155.3)",
+          "oklch(95% 0.025 155.3)"
+        ]
+      },
+      "mark-green-ink": {
+        "role": "tertiary",
+        "displayName": "Decisive Mark Ink",
+        "canonical": "#075c24",
+        "oklch": "oklch(41.6% 0.115 148.3)",
+        "tonalRamp": [
+          "oklch(15% 0.052 148.3)",
+          "oklch(26% 0.082 148.3)",
+          "oklch(38% 0.104 148.3)",
+          "oklch(50% 0.114 148.3)",
+          "oklch(62% 0.114 148.3)",
+          "oklch(74% 0.101 148.3)",
+          "oklch(85% 0.08 148.3)",
+          "oklch(95% 0.052 148.3)"
+        ]
+      },
+      "mark-red-tint": {
+        "role": "tertiary",
+        "displayName": "Trap Mark Tint",
+        "canonical": "#ffe0df",
+        "oklch": "oklch(93.2% 0.034 20)",
+        "tonalRamp": [
+          "oklch(15% 0.015 20)",
+          "oklch(26% 0.024 20)",
+          "oklch(38% 0.031 20)",
+          "oklch(50% 0.034 20)",
+          "oklch(62% 0.034 20)",
+          "oklch(74% 0.03 20)",
+          "oklch(85% 0.024 20)",
+          "oklch(95% 0.015 20)"
+        ]
+      },
+      "mark-red-ink": {
+        "role": "tertiary",
+        "displayName": "Trap Mark Ink",
+        "canonical": "#b3181a",
+        "oklch": "oklch(49.2% 0.187 27.3)",
+        "tonalRamp": [
+          "oklch(15% 0.084 27.3)",
+          "oklch(26% 0.133 27.3)",
+          "oklch(38% 0.169 27.3)",
+          "oklch(50% 0.186 27.3)",
+          "oklch(62% 0.184 27.3)",
+          "oklch(74% 0.164 27.3)",
+          "oklch(85% 0.129 27.3)",
+          "oklch(95% 0.084 27.3)"
+        ]
+      },
+      "rare-tint": {
+        "role": "secondary",
+        "displayName": "Rare Chip Tint",
+        "canonical": "#ffe1ee",
+        "oklch": "oklch(93.8% 0.037 349.8)",
+        "tonalRamp": [
+          "oklch(15% 0.017 349.8)",
+          "oklch(26% 0.026 349.8)",
+          "oklch(38% 0.033 349.8)",
+          "oklch(50% 0.037 349.8)",
+          "oklch(62% 0.036 349.8)",
+          "oklch(74% 0.032 349.8)",
+          "oklch(85% 0.025 349.8)",
+          "oklch(95% 0.017 349.8)"
+        ]
+      },
+      "rare-ink": {
+        "role": "secondary",
+        "displayName": "Rare Chip Ink",
+        "canonical": "#b3004b",
+        "oklch": "oklch(49.1% 0.197 8.1)",
+        "tonalRamp": [
+          "oklch(15% 0.088 8.1)",
+          "oklch(26% 0.14 8.1)",
+          "oklch(38% 0.177 8.1)",
+          "oklch(50% 0.195 8.1)",
+          "oklch(62% 0.193 8.1)",
+          "oklch(74% 0.172 8.1)",
+          "oklch(85% 0.135 8.1)",
+          "oklch(95% 0.088 8.1)"
+        ]
+      },
+      "level-1": {
+        "role": "tertiary",
+        "displayName": "Level 1 Mint",
+        "canonical": "#7ee2a0",
+        "oklch": "oklch(83.4% 0.133 153.6)",
+        "tonalRamp": [
+          "oklch(15% 0.059 153.6)",
+          "oklch(26% 0.094 153.6)",
+          "oklch(38% 0.12 153.6)",
+          "oklch(50% 0.132 153.6)",
+          "oklch(62% 0.131 153.6)",
+          "oklch(74% 0.117 153.6)",
+          "oklch(85% 0.092 153.6)",
+          "oklch(95% 0.059 153.6)"
+        ]
+      },
+      "level-3": {
+        "role": "tertiary",
+        "displayName": "Level 3 Periwinkle",
+        "canonical": "#8fb2ff",
+        "oklch": "oklch(76.8% 0.118 265.1)",
+        "tonalRamp": [
+          "oklch(15% 0.053 265.1)",
+          "oklch(26% 0.083 265.1)",
+          "oklch(38% 0.106 265.1)",
+          "oklch(50% 0.117 265.1)",
+          "oklch(62% 0.116 265.1)",
+          "oklch(74% 0.103 265.1)",
+          "oklch(85% 0.081 265.1)",
+          "oklch(95% 0.053 265.1)"
+        ]
+      },
+      "level-4": {
+        "role": "tertiary",
+        "displayName": "Level 4 Bubblegum",
+        "canonical": "#ff9cc5",
+        "oklch": "oklch(80.5% 0.127 354)",
+        "tonalRamp": [
+          "oklch(15% 0.057 354)",
+          "oklch(26% 0.09 354)",
+          "oklch(38% 0.114 354)",
+          "oklch(50% 0.126 354)",
+          "oklch(62% 0.125 354)",
+          "oklch(74% 0.111 354)",
+          "oklch(85% 0.087 354)",
+          "oklch(95% 0.057 354)"
+        ]
+      },
+      "level-5": {
+        "role": "tertiary",
+        "displayName": "Level 5 Lilac",
+        "canonical": "#b99bff",
+        "oklch": "oklch(75.5% 0.143 296.6)",
+        "tonalRamp": [
+          "oklch(15% 0.064 296.6)",
+          "oklch(26% 0.101 296.6)",
+          "oklch(38% 0.129 296.6)",
+          "oklch(50% 0.142 296.6)",
+          "oklch(62% 0.141 296.6)",
+          "oklch(74% 0.125 296.6)",
+          "oklch(85% 0.098 296.6)",
+          "oklch(95% 0.064 296.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Telop",
+        "purpose": "The day's-job telop on the home stage; results and empty states scale up to clamp(56px, 8vw, 120px)."
+      },
+      "headline": {
+        "displayName": "Screen Telop",
+        "purpose": "Quiz question, verdict, leaderboard and country-name telops."
+      },
+      "title": {
+        "displayName": "Caption Telop",
+        "purpose": "Card caption over the photo edge; 1em unique, .86em rare (sz-m), .76em common (sz-s)."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Starburst counts, level tiles (22px), rank numbers (19px); tabular."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Small unoutlined in-panel headings, 17 to 19px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default copy, 16px (15px under 640px)."
+      },
+      "clue": {
+        "displayName": "Clue",
+        "purpose": "Clue explanation beside the photo, max 60ch; quiz text 19px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons (19px big), tabs, lesson titles, options at 800 weight."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Chips, burst labels, meta rows and counts at 700 weight."
+      }
+    },
+    "telopLayers": [
+      {
+        "layer": "back",
+        "value": "::before, color ink, -webkit-text-stroke .26em ink, translate(.07em, .08em); at sz-m/sz-s .17em and translate(.05em, .06em)",
+        "purpose": "Solid ink drop under the letters."
+      },
+      {
+        "layer": "middle",
+        "value": "::after, -webkit-text-stroke .15em var(--t-line); .09em at sz-m/sz-s",
+        "purpose": "Colored outline: red under yellow fill, white under every other fill."
+      },
+      {
+        "layer": "front",
+        "value": "element text, color var(--t-fill)",
+        "purpose": "The fill that carries the emotion."
+      },
+      {
+        "layer": "tones",
+        "value": "t-yellow: #ffd400 / #e62e2d; t-pink: #ff3d8b / #fff; t-blue: #1f5bff / #fff; t-green: #19b34a / #fff; t-gray: #77736b / #fff; t-purple: #7b3cff / #fff",
+        "purpose": "fill / outline pairs by meaning."
+      }
+    ],
+    "stageBackdrop": {
+      "value": "radial-gradient(circle at 20% 30%, rgba(255,255,255,.28) 1.6px, transparent 2px) 0 0 / 14px 14px, repeating-conic-gradient(from 0deg at 72% 60%, rgba(255,255,255,.09) 0 4deg, transparent 4deg 11deg), var(--stage)",
+      "variants": {
+        "s-blue": "#1f5bff",
+        "s-pink": "#d81b6a",
+        "s-purple": "#7b3cff",
+        "s-green": "#0b7a33",
+        "default": "#ff3d8b"
+      },
+      "purpose": "Halftone dots plus speed lines, only behind the one stage telop."
+    },
+    "starburst": {
+      "value": "12-point polygon, outer r 50 / inner r 38 on a 100 box, 3px ink stroke, round joins, drop-shadow(3px 3px 0 ink)",
+      "size": "96px (78px under 640px)",
+      "tones": {
+        "streak": "red star / yellow number",
+        "due": "pink / white",
+        "done": "yellow / ink",
+        "zero": "#efe7d6 / ink-soft"
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-drop",
+        "value": "4px 4px 0 #141414",
+        "purpose": "Stage panels, photos, map frames, question boxes, dialogs."
+      },
+      {
+        "name": "control-drop",
+        "value": "3px 3px 0 #141414",
+        "purpose": "Buttons, options, counters, level panel, search, next-lesson row, stickers, stamps."
+      },
+      {
+        "name": "lift",
+        "value": "5px 5px 0 #141414 + translate(-1px, -1px)",
+        "purpose": "Hover on buttons and quiz options."
+      },
+      {
+        "name": "press",
+        "value": "0 0 0 #141414 + translate(3px, 3px)",
+        "purpose": "Active state: control sinks onto its shadow."
+      },
+      {
+        "name": "burst-drop",
+        "value": "drop-shadow(3px 3px 0 #141414)",
+        "purpose": "Starburst silhouette."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline 3px solid #1f5bff, offset 3px, radius 6px",
+        "purpose": "Global :focus-visible."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The only curve (expo-out)."
+      },
+      {
+        "name": "press",
+        "value": ".12s transform, box-shadow, background",
+        "purpose": "Buttons, options."
+      },
+      {
+        "name": "snap",
+        "value": ".42s; 0% opacity 0 scale(1.35) rotate(-6deg); 60% opacity 1; 100% rest",
+        "purpose": "Entrance of event telops only; removed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "980px",
+        "purpose": "max-width: all two-column grids stack."
+      },
+      {
+        "name": "compact",
+        "value": "640px",
+        "purpose": "max-width: tabs wrap to full-width row, options/rating single column, smaller bursts and wordmark."
+      }
+    ],
+    "technicalConstraints": [
+      "No two consecutive slashes inside any string or regex in Script.html (Google's HTML service strips the rest of the line and the page goes blank); build URLs as 'https:' + SL2. Checked by node check.cjs.",
+      "Telop text goes through telop(): hyphens become U+2011 and data-t mirrors the visible text.",
+      "Flags are flagcdn images; Windows lacks flag emoji."
+    ]
+  },
+  "components": [
+    {
+      "name": "Telop",
+      "kind": "custom",
+      "refersTo": "typography.display",
+      "description": "The signature caption: Dela Gothic One fill over a colored stroke over an offset ink stroke, all drawn from data-t. Tone = meaning; one tilted telop per screen.",
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:28px;align-items:center;padding:18px;background:#fbf7ee\"><span class=\"ds-telop ds-tilt\" style=\"font-size:56px\" data-t=\"HỌC TIẾP!\">HỌC TIẾP!</span><span class=\"ds-telop ds-t-pink\" style=\"font-size:32px\" data-t=\"hiếm gặp\">hiếm gặp</span><span class=\"ds-telop ds-t-blue\" style=\"font-size:28px\" data-t=\"phổ biến\">phổ biến</span><span class=\"ds-telop ds-t-green ds-tilt\" style=\"font-size:40px\" data-t=\"CHUẨN!\">CHUẨN!</span></div>",
+      "css": ".ds-telop { position: relative; z-index: 0; isolation: isolate; display: inline-block; font-family: 'Dela Gothic One', 'Be Vietnam Pro', system-ui, sans-serif; font-weight: 400; line-height: 1.12; word-spacing: .22em; color: var(--t-fill, var(--yellow, #ffd400)); } .ds-telop::before, .ds-telop::after { content: attr(data-t); position: absolute; inset: 0; pointer-events: none; } .ds-telop::before { z-index: -2; color: var(--ink, #141414); -webkit-text-stroke: .26em var(--ink, #141414); transform: translate(.07em, .08em); } .ds-telop::after { z-index: -1; -webkit-text-stroke: .15em var(--t-line, var(--red, #e62e2d)); color: var(--t-line, var(--red, #e62e2d)); } .ds-t-pink { --t-fill: var(--pink, #ff3d8b); --t-line: #fff; } .ds-t-blue { --t-fill: var(--blue, #1f5bff); --t-line: #fff; } .ds-t-green { --t-fill: var(--green, #19b34a); --t-line: #fff; } .ds-tilt { transform: rotate(-3deg); }"
+    },
+    {
+      "name": "Stage Panel",
+      "kind": "card",
+      "refersTo": "stage-panel",
+      "description": "Halftone + speed-line slab that backs the one big telop; white copy, one big yellow action, an underlined text alternative.",
+      "html": "<section class=\"ds-stage\"><span class=\"ds-telop ds-tilt\" style=\"font-size:60px\" data-t=\"12 THẺ CHỜ ÔN!\">12 THẺ CHỜ ÔN!</span><p class=\"ds-stage-what\">Ôn trước, học sau.</p><div class=\"ds-stage-acts\"><button class=\"ds-btn ds-btn-primary ds-btn-big\">Ôn ngay</button><button class=\"ds-stage-alt\">hoặc học tiếp bài mới</button></div></section>",
+      "css": ".ds-telop { position: relative; z-index: 0; isolation: isolate; display: inline-block; font-family: 'Dela Gothic One', 'Be Vietnam Pro', system-ui, sans-serif; font-weight: 400; line-height: 1.12; word-spacing: .22em; color: var(--t-fill, var(--yellow, #ffd400)); } .ds-telop::before, .ds-telop::after { content: attr(data-t); position: absolute; inset: 0; pointer-events: none; } .ds-telop::before { z-index: -2; color: var(--ink, #141414); -webkit-text-stroke: .26em var(--ink, #141414); transform: translate(.07em, .08em); } .ds-telop::after { z-index: -1; -webkit-text-stroke: .15em var(--t-line, var(--red, #e62e2d)); color: var(--t-line, var(--red, #e62e2d)); } .ds-t-pink { --t-fill: var(--pink, #ff3d8b); --t-line: #fff; } .ds-t-blue { --t-fill: var(--blue, #1f5bff); --t-line: #fff; } .ds-t-green { --t-fill: var(--green, #19b34a); --t-line: #fff; } .ds-tilt { transform: rotate(-3deg); } .ds-stage { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 22px; padding: 40px; border: 3px solid var(--ink, #141414); border-radius: 22px; box-shadow: 4px 4px 0 var(--ink, #141414); color: #fff; background: radial-gradient(circle at 20% 30%, rgba(255,255,255,.28) 1.6px, transparent 2px) 0 0 / 14px 14px, repeating-conic-gradient(from 0deg at 72% 60%, rgba(255,255,255,.09) 0 4deg, transparent 4deg 11deg), #d81b6a; font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; } .ds-stage-what { margin: 0; font-size: 21px; font-weight: 700; } .ds-stage-acts { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; } .ds-stage-alt { color: #fff; font-weight: 700; background: none; border: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; font-family: inherit; font-size: 16px; } .ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border: 3px solid var(--ink, #141414); border-radius: 999px; background: var(--paper, #ffffff); color: var(--ink, #141414); box-shadow: 3px 3px 0 var(--ink, #141414); font: 800 16px/1.2 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; white-space: nowrap; transition: transform .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), box-shadow .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), background .12s; } .ds-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink, #141414); } .ds-btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink, #141414); } .ds-btn:focus-visible { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-btn-primary { background: var(--yellow, #ffd400); } .ds-btn-big { min-height: 60px; padding: 0 32px; font-size: 19px; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Yellow ink-outlined pill with a hard 3px drop; lifts on hover, sinks into its shadow on press. One per screen region.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Học bài này <svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border: 3px solid var(--ink, #141414); border-radius: 999px; background: var(--paper, #ffffff); color: var(--ink, #141414); box-shadow: 3px 3px 0 var(--ink, #141414); font: 800 16px/1.2 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; white-space: nowrap; transition: transform .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), box-shadow .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), background .12s; } .ds-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink, #141414); } .ds-btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink, #141414); } .ds-btn:focus-visible { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-btn-primary { background: var(--yellow, #ffd400); } .ds-ico { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Default and Accent Buttons",
+      "kind": "button",
+      "refersTo": "button-default",
+      "description": "Paper default, pink (go to quiz) and green (rated as known) variants; keyboard hint keys ride inside.",
+      "html": "<div style=\"display:flex;gap:12px;flex-wrap:wrap\"><button class=\"ds-btn\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 5l-7 7 7 7\"/></svg> Trước</button><button class=\"ds-btn ds-btn-pink\">Kiểm tra</button><button class=\"ds-btn ds-btn-green\">Thuộc rồi <span class=\"ds-kbd\">3</span></button><button class=\"ds-btn\" disabled>Tiếp</button></div>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border: 3px solid var(--ink, #141414); border-radius: 999px; background: var(--paper, #ffffff); color: var(--ink, #141414); box-shadow: 3px 3px 0 var(--ink, #141414); font: 800 16px/1.2 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; white-space: nowrap; transition: transform .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), box-shadow .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), background .12s; } .ds-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink, #141414); } .ds-btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink, #141414); } .ds-btn:focus-visible { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-btn:disabled { opacity: .35; cursor: default; transform: none; box-shadow: 3px 3px 0 var(--ink, #141414); } .ds-btn-pink { background: var(--pink, #ff3d8b); color: #fff; } .ds-btn-green { background: var(--green, #19b34a); color: #fff; } .ds-kbd { font: 700 11px/1 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; border: 2px solid currentColor; border-radius: 5px; padding: 2px 5px; opacity: .55; } .ds-ico { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Tab Track",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "One ink-outlined pill track of pill tabs; active tab is ink with yellow text; review tab carries the pink due badge.",
+      "html": "<nav class=\"ds-tabs\"><button class=\"ds-tab ds-tab-on\">Lộ trình</button><button class=\"ds-tab\">Ôn tập <span class=\"ds-badge\">12</span></button><button class=\"ds-tab\">Tra cứu</button><button class=\"ds-tab\">Xếp hạng</button></nav>",
+      "css": ".ds-tabs { display: inline-flex; gap: 6px; padding: 5px; border: 3px solid var(--ink, #141414); border-radius: 999px; background: var(--paper, #ffffff); } .ds-tab { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border: 0; border-radius: 999px; background: transparent; color: var(--ink, #141414); font: 800 16px 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; } .ds-tab:hover { background: #f3ecdc; } .ds-tab:focus-visible { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-tab-on, .ds-tab-on:hover { background: var(--ink, #141414); color: var(--yellow, #ffd400); } .ds-badge { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 99px; background: var(--pink, #ff3d8b); color: #fff; font: 800 12px/18px 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; text-align: center; border: 2px solid var(--ink, #141414); }"
+    },
+    {
+      "name": "Chips and Filter Pills",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Sand metadata chips (unique = ink/yellow, rare = pink tint) and 2px-ink filter pills whose on state is ink with yellow text.",
+      "html": "<div style=\"display:grid;gap:14px\"><div style=\"display:flex;gap:8px;flex-wrap:wrap\"><span class=\"ds-chip\">camera &amp; xe Google</span><span class=\"ds-chip ds-chip-uniq\">chỉ nước này có</span><span class=\"ds-chip ds-chip-rare\">hiếm gặp</span></div><div style=\"display:flex;gap:8px;flex-wrap:wrap\"><button class=\"ds-pill ds-pill-on\">Tất cả</button><button class=\"ds-pill\">Châu Á</button><button class=\"ds-pill\">Nam Mỹ</button></div></div>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 99px; font: 700 13px/1.4 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f0e9d9; color: #4a4640; } .ds-chip-uniq { background: var(--ink, #141414); color: var(--yellow, #ffd400); } .ds-chip-rare { background: #ffe1ee; color: #b3004b; } .ds-pill { height: 38px; padding: 0 16px; border: 2px solid var(--ink, #141414); border-radius: 99px; background: var(--paper, #ffffff); color: var(--ink, #141414); font: 700 14px 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; } .ds-pill:hover { background: #f3ecdc; } .ds-pill:focus-visible { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-pill-on, .ds-pill-on:hover { background: var(--ink, #141414); color: var(--yellow, #ffd400); }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "58px ink-outlined pill with a leading icon and control drop; focus shows the blue ring, caret is red.",
+      "html": "<label class=\"ds-search\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20.5 20.5l-4.5-4.5\"/></svg><input type=\"search\" placeholder=\"Tìm nước hoặc vùng: Brazil, Balkan, Việt Nam…\"></label>",
+      "css": ".ds-search { display: flex; align-items: center; gap: 10px; height: 58px; padding: 0 20px; border: 3px solid var(--ink, #141414); border-radius: 99px; background: var(--paper, #ffffff); box-shadow: 3px 3px 0 var(--ink, #141414); color: var(--ink, #141414); } .ds-search:focus-within { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: 600 18px 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink, #141414); caret-color: var(--red, #e62e2d); } .ds-search input::placeholder { color: #a8a194; font-weight: 500; } .ds-ico { width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Quiz Options",
+      "kind": "custom",
+      "refersTo": "quiz-option",
+      "description": "Ink-outlined answer slabs with number keys; after answering, correct goes green, the wrong pick red, the rest dim.",
+      "html": "<div class=\"ds-opts\"><button class=\"ds-opt ds-opt-wrong\"><span class=\"ds-k\">✕</span>Hàn Quốc</button><button class=\"ds-opt ds-opt-dim\"><span class=\"ds-k\">2</span>Nhật Bản</button><button class=\"ds-opt ds-opt-correct\"><span class=\"ds-k\">✓</span>Đài Loan</button><button class=\"ds-opt\"><span class=\"ds-k\">4</span>Philippines</button></div>",
+      "css": ".ds-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .ds-opt { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 16px; text-align: left; border: 3px solid var(--ink, #141414); border-radius: 16px; background: var(--paper, #ffffff); color: var(--ink, #141414); box-shadow: 3px 3px 0 var(--ink, #141414); font: 800 17px 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; transition: transform .12s var(--ease, cubic-bezier(.16, 1, .3, 1)), box-shadow .12s var(--ease, cubic-bezier(.16, 1, .3, 1)); } .ds-opt:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink, #141414); } .ds-opt:focus-visible { outline: 3px solid var(--blue, #1f5bff); outline-offset: 3px; } .ds-k { width: 26px; height: 26px; flex: none; border-radius: 7px; border: 2px solid currentColor; display: grid; place-items: center; font-size: 13px; } .ds-opt-correct { background: var(--green, #19b34a); color: #fff; } .ds-opt-wrong { background: var(--red, #e62e2d); color: #fff; } .ds-opt-dim { opacity: .45; }"
+    },
+    {
+      "name": "Starburst Counters",
+      "kind": "custom",
+      "refersTo": "typography.numeral",
+      "description": "Twelve-point stars with a solid ink drop for streak, due and done counts; muted sand when the value is zero.",
+      "html": "<div class=\"ds-bursts\"><div class=\"ds-burst-wrap\"><span class=\"ds-burst\" style=\"--b:#e62e2d;--bn:#ffd400\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><polygon points=\"50.0,0.0 59.8,13.3 75.0,6.7 76.9,23.1 93.3,25.0 86.7,40.2 100.0,50.0 86.7,59.8 93.3,75.0 76.9,76.9 75.0,93.3 59.8,86.7 50.0,100.0 40.2,86.7 25.0,93.3 23.1,76.9 6.7,75.0 13.3,59.8 0.0,50.0 13.3,40.2 6.7,25.0 23.1,23.1 25.0,6.7 40.2,13.3\"/></svg><b>1</b></span><span class=\"ds-burst-label\">ngày liên tiếp</span></div><div class=\"ds-burst-wrap\"><span class=\"ds-burst\" style=\"--b:#efe7d6;--bn:#4a4640\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><polygon points=\"50.0,0.0 59.8,13.3 75.0,6.7 76.9,23.1 93.3,25.0 86.7,40.2 100.0,50.0 86.7,59.8 93.3,75.0 76.9,76.9 75.0,93.3 59.8,86.7 50.0,100.0 40.2,86.7 25.0,93.3 23.1,76.9 6.7,75.0 13.3,59.8 0.0,50.0 13.3,40.2 6.7,25.0 23.1,23.1 25.0,6.7 40.2,13.3\"/></svg><b>0</b></span><span class=\"ds-burst-label\">thẻ cần ôn</span></div><div class=\"ds-burst-wrap\"><span class=\"ds-burst\" style=\"--b:#ffd400;--bn:#141414\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><polygon points=\"50.0,0.0 59.8,13.3 75.0,6.7 76.9,23.1 93.3,25.0 86.7,40.2 100.0,50.0 86.7,59.8 93.3,75.0 76.9,76.9 75.0,93.3 59.8,86.7 50.0,100.0 40.2,86.7 25.0,93.3 23.1,76.9 6.7,75.0 13.3,59.8 0.0,50.0 13.3,40.2 6.7,25.0 23.1,23.1 25.0,6.7 40.2,13.3\"/></svg><b>2</b></span><span class=\"ds-burst-label\">bài đã xong</span></div></div>",
+      "css": ".ds-bursts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 420px; } .ds-burst-wrap { display: grid; justify-items: center; gap: 6px; text-align: center; } .ds-burst { position: relative; width: 96px; height: 96px; display: grid; place-items: center; } .ds-burst svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(3px 3px 0 var(--ink, #141414)); } .ds-burst polygon { fill: var(--b); stroke: var(--ink, #141414); stroke-width: 3; stroke-linejoin: round; } .ds-burst b { position: relative; font: 400 30px/1 'Dela Gothic One', 'Be Vietnam Pro', system-ui, sans-serif; color: var(--bn); } .ds-burst-label { font: 700 13px/1.3 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; color: #4a4640; }"
+    },
+    {
+      "name": "Clue Text with Highlight Marks",
+      "kind": "custom",
+      "refersTo": "typography.clue",
+      "description": "The three content marks: yellow half underlay = look for, green tint = decisive, red tint = trap.",
+      "html": "<p class=\"ds-clue\">Xe Google Nhật thường <mark class=\"ds-hl-y\">đen hoặc trắng</mark>, hiếm khi có ăng‑ten. <mark class=\"ds-hl-g\">Camera đặt thấp hơn bình thường (low‑cam)</mark>: vệt mờ to hơn. <mark class=\"ds-hl-r\">Sri Lanka cũng có nhưng chỉ ở thế hệ 4</mark>.</p>",
+      "css": ".ds-clue { font: 400 18px/1.6 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink, #141414); max-width: 60ch; margin: 0; } .ds-clue mark { color: inherit; padding: 0 .12em; border-radius: 3px; } .ds-hl-y { background: linear-gradient(transparent 45%, var(--yellow, #ffd400) 45%); font-weight: 700; } .ds-hl-g { background: #c9f2d6; color: #075c24 !important; font-weight: 800; } .ds-hl-r { background: #ffe0df; color: #b3181a !important; font-weight: 800; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Telop Field",
+    "overview": "GeoMeta World is dressed as a Japanese variety-show broadcast. The Street View photo is the footage, and the clue lands on it the way a TV caption (telop) lands on a punchline: a fat display word, filled with a loud color, wrapped in a thick outline, dropped onto a solid black shadow, often tilted. Everything around that caption stays calm: warm stage-white ground, black ink rules, short Vietnamese copy. The caption shouts so the rest of the screen does not have to.\n\nThe world is sticker-flat and ink-outlined. Controls are fat pills and rounded slabs with 3px black borders and solid, blur-free offset shadows; pressing a button sinks it into its own shadow. Saturated color is reserved for three jobs: the telop fill (which carries the emotion of the moment), the stage panel behind the one big telop, and state (correct, wrong, due, current). Count badges are twelve-point starbursts, the way a game show flashes a score. Halftone dots and speed lines exist only as the backdrop of a stage panel.\n\nDensity is low and task-first: one clear next step per screen, photo-led cards, three-to-four highlighted phrases per clue. The build refuses the pastel lesson-path-of-circles default and the wall-of-text reference page.",
+    "keyCharacteristics": [
+      "One tilted, shouting telop per screen; its fill color names the feeling.",
+      "3px ink outlines on every interactive or framing element; quiet list items use a 2px hair line until touched.",
+      "Hard ink offset shadows (4px panels, 3px controls), never blurred.",
+      "Warm off-white ground (never pure white) with pure-white paper surfaces on top.",
+      "Dela Gothic One for telops, numerals and tiny section heads; Be Vietnam Pro for everything a learner reads.",
+      "Starburst counters, rotated stamps and speed-line stages as the only ornaments."
+    ],
+    "rules": [
+      {
+        "name": "The Emotion Fill Rule",
+        "body": "A telop's fill color is chosen by what the moment means, not by decoration: yellow with red outline = decisive clue or the one job to do; pink = rare clue; blue = common clue; green = correct; gray = missed; purple = trivia. Every non-yellow fill takes a white outline.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Holds Everything Rule",
+        "body": "Saturated fills (yellow, pink, blue, green, red) appear only inside a 3px ink border or as a telop wrapped in its ink underlay. A saturated shape without ink around it does not exist in this world.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Marks Rule",
+        "body": "Clue text has exactly three highlight marks, mapped from the content syntax: `**…**` = yellow half-height underlay, bold (look for this); `++…++` = green tint with dark-green text, extra bold (decisive); `!!…!!` = red tint with dark-red text, extra bold (trap or exception). No other inline color in running text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Telop Face Rule",
+        "body": "Dela Gothic One is for telops, numerals and headings of 19px or smaller. It never sets running text, buttons, chips or form input.",
+        "section": "typography"
+      },
+      {
+        "name": "The Unbreakable Hyphen Rule",
+        "body": "Telop text is always built through the `telop()` helper, which swaps every `-` for a non-breaking hyphen (U+2011) so terms like \"low-cam\" never split across caption lines, and which writes the identical string into `data-t` for the outline layers. A telop whose `data-t` differs from its visible text renders a ghost.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Shout Rule",
+        "body": "Each screen has exactly one tilted telop (rotated -3deg), and it is the thing the learner should read first. Secondary telops on the same screen (a level title, a country name) stay upright and smaller. Only event telops (today's job, a verdict, a result, an empty state) play the snap entrance.",
+        "section": "layout"
+      },
+      {
+        "name": "The Image Leads Rule",
+        "body": "When a card or question has a photo, the photo takes the wide column and the caption overlaps its bottom edge by about 0.62em; the text column never outweighs the image.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hard Shadow Rule",
+        "body": "Every shadow is a solid ink offset with zero blur: 4px for frames, 3px for controls, 5px on hover, 0 on press. A blurred or tinted shadow breaks the print illusion.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Ink Promotion Rule",
+        "body": "Quiet items (lesson rows, country tiles, card minis, confusion rows, leaderboard rows) rest with a 2px hair border and no shadow. Hover promotes the border to ink. The current or personal item (next lesson, the learner's own rank, the selected thumbnail) gets the full 3px ink border plus the control drop.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Curve Rule",
+        "body": "All motion uses `cubic-bezier(.16, 1, .3, 1)` (expo-out). Controls answer in 0.12s; the telop snap is the only entrance animation (0.42s, once, removed under reduced motion). Nothing loops.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** build every caption through `telop(text, tone + size + tilt)` so the U+2011 hyphen swap and the `data-t` outline layers stay in sync; hand-written telops in `Index.html` must repeat their text in `data-t` exactly.",
+      "**Do** pick the telop tone by meaning (yellow decisive or job, pink rare, blue common, green correct, gray missed, purple trivia) and give every non-yellow fill a white outline.",
+      "**Do** keep exactly one tilted telop per screen and reserve `snap` for event telops.",
+      "**Do** wrap every saturated fill in a 3px ink border, and use the 4px or 3px solid ink drop for depth.",
+      "**Do** put halftone dots and speed lines only on a stage panel behind its telop.",
+      "**Do** use Be Vietnam Pro for anything the learner reads for meaning, and Dela Gothic One only for telops, numerals and headings of 19px or less.",
+      "**Do** show flags as flagcdn images, never flag emoji (Windows has no flag glyphs).",
+      "**Do** build any URL string in `Script.html` as `'https:' + SL2 + host` (and inside `Index.html` scripts as `'/' + '/'`): Google's HTML service strips everything after two consecutive slashes on a line, including inside strings, and the page goes blank without an error. Run `node check.cjs` before pushing."
+    ],
+    "donts": [
+      "**Don't** place two tilted or snapping telops on one screen, or use a telop as a decorative label or kicker above other text.",
+      "**Don't** blur, spread or tint a shadow; depth is a solid ink offset or nothing.",
+      "**Don't** set body copy, buttons, chips or inputs in Dela Gothic One.",
+      "**Don't** add a fourth highlight color to clue text; the marks are yellow (look), green (decisive), red (trap).",
+      "**Don't** use pure white as the page ground; white is for surfaces sitting on the warm ground.",
+      "**Don't** use gradients anywhere except the stage backdrop and the yellow mark underlay.",
+      "**Don't** fill a telop with red; red is the outline of yellow and the color of a wrong option."
+    ]
+  }
+}

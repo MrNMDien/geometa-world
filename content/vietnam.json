@@ -1,0 +1,1486 @@
+{
+ "slug": "vietnam",
+ "code": "VN",
+ "name_vi": "Việt Nam",
+ "name_en": "Vietnam",
+ "continent": "Châu Á",
+ "subregion": "Đông Nam Á",
+ "capital": "Hà Nội",
+ "lat": 16.1,
+ "lng": 107.8,
+ "bbox": [
+  8.4,
+  102.1,
+  23.4,
+  109.5
+ ],
+ "location_vi": "Dải đất hình chữ S ở phía đông bán đảo Đông Dương, giáp Trung Quốc ở phía bắc, Lào và Campuchia ở phía tây, mặt đông và nam nhìn ra Biển Đông.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "Latin có dấu"
+  ],
+  "languages": [
+   "tiếng Việt"
+  ],
+  "tld": ".vn",
+  "phone": "+84",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng chữ đen, có cả loại dài và loại ngắn",
+  "road_lines": "Vạch giữa vàng hoặc trắng; đặc trưng là vạch giữa vàng nét đứt rất ngắn",
+  "coverage": "Phần lớn chụp từ xe máy, camera thế hệ 3 và 4; vài nơi có ảnh camera chất lượng thấp"
+ },
+ "summary": "Việt Nam là nước Đông Nam Á lái xe bên phải, dùng chữ Latin với **rất nhiều dấu thanh** và các từ thường chỉ một âm tiết. Biển báo nền vàng cam và vạch giữa vàng nét đứt rất ngắn là hai dấu hiệu riêng, ít nước khác trong vùng có. ++Dấu hiệu chốt mạnh nhất là ảnh chụp từ xe máy++, nhận ra qua vệt mờ camera hình giống khúc xương – Việt Nam có vùng phủ xe máy nhiều hơn hẳn bất kỳ nước nào khác. Cột điện có rất nhiều kiểu đầu cột khác nhau, dùng để đoán cả vùng miền bên trong nước.",
+ "summary_images": [
+  "https://www.plonkit.net/images/vietnam/0_vn_summary.png"
+ ],
+ "toolkit": [
+  "chiều lái",
+  "chữ viết & ngôn ngữ",
+  "vạch kẻ đường",
+  "biển báo",
+  "cột điện",
+  "camera & xe Google"
+ ],
+ "confusions": [
+  {
+   "with": "KH",
+   "how_to_tell": "Campuchia dùng chữ Khmer chứ không phải Latin nhiều dấu; cả hai đều lái bên phải và có mốc đường, cột điện lỗ ghim tương tự nhau"
+  },
+  {
+   "with": "TH",
+   "how_to_tell": "Thái Lan dùng chữ Thái; đường bê tông khối và mốc trắng-đỏ giống Việt Nam nên phải nhìn thêm biển báo nền vàng cam của Việt Nam"
+  },
+  {
+   "with": "PH",
+   "how_to_tell": "Philippines cũng lái bên phải và có đường bê tông khối tương tự, nhưng dùng chữ Latin không dấu"
+  },
+  {
+   "with": "LK",
+   "how_to_tell": "Sri Lanka cũng có cột điện lỗ tròn nhưng lỗ to hơn nhiều so với cột lỗ nhỏ của Việt Nam"
+  },
+  {
+   "with": "ID",
+   "how_to_tell": "Đầu cột điện hình thang ngược của Việt Nam giống kiểu thấy ở miền trung và bắc đảo Sulawesi, Indonesia"
+  }
+ ],
+ "cards": [
+  {
+   "id": "VN-001",
+   "src": [
+    "6cXr"
+   ],
+   "section": "nhận diện",
+   "topic": "chiều lái",
+   "title": "Lái xe bên phải",
+   "text": "Việt Nam **lái bên phải**. !!Ở Đông Nam Á, chỉ Campuchia và Philippines cũng lái bên phải!!, các nước còn lại lái bên trái.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 1,
+   "confusable": [
+    "KH",
+    "PH"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_drivingside.png",
+     "maps": "https://maps.app.goo.gl/TSsiZ56VDzUPiY4KA"
+    }
+   ]
+  },
+  {
+   "id": "VN-002",
+   "src": [
+    "Vre7"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số trắng, chữ đen",
+   "text": "Biển số xe Việt Nam nền **trắng chữ đen**, có cả kiểu dài và kiểu ngắn.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vietnam_plate2.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-003",
+   "src": [
+    "JEke"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Latin nhiều dấu thanh",
+   "text": "Tiếng Việt viết bằng chữ Latin nhưng có ++nhiều dấu thanh hơn bất kỳ ngôn ngữ nào khác dùng trên Street View++. Từ thường ngắn, phần lớn chỉ **một âm tiết**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_language.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-004",
+   "src": [
+    "nJ04"
+   ],
+   "section": "nhận diện",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu trắng đầu đỏ",
+   "text": "Cột tiêu phổ biến nhất là loại bê tông vuông nhỏ, sơn **trắng đầu đỏ**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_bollard.png",
+     "maps": "https://maps.app.goo.gl/RSFNpoU1cFRkC4QcA"
+    }
+   ]
+  },
+  {
+   "id": "VN-005",
+   "src": [
+    "aj5h"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Cột biển báo sọc đỏ trắng",
+   "text": "Cột biển báo thường sơn **sọc đỏ trắng** xen kẽ.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_signpost.png",
+     "maps": "https://maps.app.goo.gl/fdgRqjtRKm5V9rKj6"
+    }
+   ]
+  },
+  {
+   "id": "VN-006",
+   "src": [
+    "VjVL"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển báo nền vàng cam",
+   "text": "Biển báo Việt Nam có ++nền vàng cam++, màu **riêng của Việt Nam trong Đông Nam Á**, các nước khác không dùng màu này.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_roadsigncolour.png",
+     "maps": "https://maps.app.goo.gl/MyiPzDRyxXNf2Csx5"
+    }
+   ]
+  },
+  {
+   "id": "VN-007",
+   "src": [
+    "C6Qt"
+   ],
+   "section": "nhận diện",
+   "topic": "cột tiêu",
+   "title": "Mốc đường trắng đầu màu",
+   "text": "Mốc chỉ đường sơn trắng, đầu **màu đỏ hoặc xanh**, rất phổ biến khắp cả nước. !!Thái Lan và Campuchia cũng có mốc kiểu này!!; nếu thấy số quốc lộ và khoảng cách ghi trên mốc thì rất hữu ích để chốt vị trí.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "TH",
+    "KH"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_waystones.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-008",
+   "src": [
+    "EDRU"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển mũi tên đen vàng, trắng đỏ",
+   "text": "Biển mũi tên chỉ khúc cua ở Việt Nam là **đen trên nền vàng** hoặc **trắng trên nền đỏ**, thường chỉ có một mũi tên.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_chevron.png",
+     "maps": "https://maps.app.goo.gl/Ai9Xxi5oscnFVNJo6"
+    }
+   ]
+  },
+  {
+   "id": "VN-009",
+   "src": [
+    "BjVO"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển chỉ đường xanh viền mỏng",
+   "text": "Biển chỉ đường nền xanh, viền trắng **rất mỏng** hoặc không viền; mũi tên trắng thường chỉ theo hướng hơi lệch chứ không vuông góc.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_directionalsign.png",
+     "maps": "https://maps.app.goo.gl/voJorsHmqvf6Xfuo9"
+    }
+   ]
+  },
+  {
+   "id": "VN-010",
+   "src": [
+    "e8fi"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng nét đứt ngắn",
+   "text": "Vạch kẻ đường có cả trắng và vàng, nhưng đặc trưng nhất là ++vạch giữa màu vàng với nét đứt rất ngắn++, khác hẳn nét đứt thông thường.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_yellowmiddleline.png",
+     "maps": "https://maps.app.goo.gl/929V74SPyJ54Ff3S6"
+    }
+   ]
+  },
+  {
+   "id": "VN-011",
+   "src": [
+    "tM34"
+   ],
+   "section": "nhận diện",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường nhỏ lát khối bê tông",
+   "text": "Đường nhỏ lát bằng **khối bê tông** rất phổ biến ở Việt Nam. !!Philippines và Thái Lan cũng hay gặp kiểu đường này, Indonesia thì ít hơn!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "PH",
+    "TH",
+    "ID"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_concreteroad.png",
+     "maps": "https://maps.app.goo.gl/fAoorMZRAH6KjsfD9"
+    }
+   ]
+  },
+  {
+   "id": "VN-012",
+   "src": [
+    "FGDV"
+   ],
+   "section": "nhận diện",
+   "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan chữ A đỏ vàng",
+   "text": "Hộ lan Việt Nam dùng kiểu chữ A; mỗi tấm phản quang có **một mặt đỏ một mặt vàng**, khá dễ nhận ra.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vietnam_guardrail.png",
+     "maps": "https://maps.app.goo.gl/WEex7aesC5EPWpik7"
+    }
+   ]
+  },
+  {
+   "id": "VN-013",
+   "src": [
+    "rlN5"
+   ],
+   "section": "nhận diện",
+   "topic": "hộ lan & rào chắn",
+   "title": "Rào chắn bê tông sọc đỏ trắng",
+   "text": "Rào chắn bê tông **sọc đỏ trắng** khá thường gặp trên đường đèo núi.",
+   "scope": "đường núi",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_concretebarriers.png",
+     "maps": "https://maps.app.goo.gl/QkjJq4rXLTNLNqss5"
+    }
+   ]
+  },
+  {
+   "id": "VN-014",
+   "src": [
+    "nwf2"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện có lỗ tròn",
+   "text": "Cột điện **có lỗ tròn**, khi thì chỉ ở nửa dưới, khi thì gần hết thân cột, là kiểu rất phổ biến ở Việt Nam. !!Sri Lanka cũng có cột lỗ nhưng lỗ to hơn hẳn!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [
+    "LK"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_holeypoles.png",
+     "maps": "https://maps.app.goo.gl/fJZzSjvKLmmZS52f9"
+    }
+   ]
+  },
+  {
+   "id": "VN-015",
+   "src": [
+    "7pdd"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện lỗ ghim gần đỉnh",
+   "text": "Cột điện bê tông tròn có ngấn và **các lỗ ghim nhỏ** gần đỉnh cột. !!Kiểu cột này cũng gặp ở Campuchia và Đài Loan!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "KH",
+    "TW"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_cambopoletop.png",
+     "maps": "https://maps.app.goo.gl/mhQRGYEqaoehmkSr6"
+    }
+   ]
+  },
+  {
+   "id": "VN-016",
+   "src": [
+    "oR5n"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Đầu cột hình thang ngược",
+   "text": "Đầu cột điện hình **thang ngược** khá phổ biến ở Việt Nam. !!Kiểu đầu cột tương tự cũng thấy ở miền trung và bắc đảo Sulawesi, Indonesia!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [
+    "ID"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_trapezoidpoletop.png",
+     "maps": "https://maps.app.goo.gl/Q9jR8dr9tMVxaW217"
+    }
+   ]
+  },
+  {
+   "id": "VN-017",
+   "src": [
+    "bsQx"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện đôi",
+   "text": "Cột điện đôi, dựng thành cặp với vài kiểu khác nhau, khá thường gặp ở Việt Nam.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_doublepole.png",
+     "maps": "https://maps.app.goo.gl/fqdmiun14TsTvbvh7"
+    }
+   ]
+  },
+  {
+   "id": "VN-018",
+   "src": [
+    "ir7t"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Hộp điện xám nhạt trên cột",
+   "text": "Hộp điện màu **xám nhạt** gắn trên cột, có 1 đến 4 ô cửa sổ lõm nhỏ; phần đáy hộp có dáng **xuôi xuống** đặc trưng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_electricityboxes.png",
+     "maps": "https://maps.app.goo.gl/XAsh8DQ5TR19c3GF8"
+    }
+   ]
+  },
+  {
+   "id": "VN-019",
+   "src": [
+    "7U7D"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Vệt mờ chụp từ xe máy",
+   "text": "Việt Nam có nhiều **ảnh chụp từ xe máy**, nhận ra qua vệt mờ hình giống khúc xương, đôi khi chỉ thấy mũ bảo hiểm người lái. Có cả camera thế hệ 3 (Gen 3) và thế hệ 4 (Gen 4). ++Việt Nam có vùng phủ xe máy nhiều nhất thế giới++, gặp kiểu này ở vùng quê gần như chắc chắn đang ở Việt Nam.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_motorbike.png",
+     "maps": "https://maps.app.goo.gl/4w1ZJZyQwjFeTWgd8"
+    }
+   ]
+  },
+  {
+   "id": "VN-020",
+   "src": [
+    "kRby"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera chất lượng thấp, vệt mờ kiểu xe máy",
+   "text": "Một số khu vực có ảnh **camera chất lượng thấp** (mờ, nhoè), nhưng vệt mờ của loại này giống kiểu ảnh xe máy, không tròn to như camera chất lượng thấp ở nước khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_shitcamstep1.png",
+     "maps": "https://maps.app.goo.gl/K3aMzv7yFVPH5vqi9"
+    }
+   ]
+  },
+  {
+   "id": "VN-021",
+   "src": [
+    "NQ8Q"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Thóc lúa phơi trên đường",
+   "text": "Thỉnh thoảng thấy **thóc lúa phơi trên mặt đường**. !!Philippines cũng hay làm vậy, Thái Lan thì ít hơn!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [
+    "PH",
+    "TH"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_riceonroad.png",
+     "maps": "https://maps.app.goo.gl/YSQoTAwEqyWz38gM8"
+    }
+   ]
+  },
+  {
+   "id": "VN-022",
+   "src": [
+    "aaUK"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Địa chỉ trên biển hiệu",
+   "text": "Địa chỉ ghi trên biển hiệu, nhất là mặt tiền cửa hàng, rất phổ biến và đi theo thứ tự từ cụ thể đến khái quát: số nhà – phường/xã – quận/huyện – tỉnh/thành phố. ++Đọc được các từ hành chính này giúp chốt vị trí rất chính xác++. Các từ thường bị viết tắt, ví dụ huyện thành H., thành phố thành TP.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_address.jpeg",
+     "maps": "https://maps.app.goo.gl/jCHM3VgEr14CaEDN7"
+    }
+   ]
+  },
+  {
+   "id": "VN-023",
+   "src": [
+    "whpO"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Tên tỉnh trên bản đồ",
+   "text": "**Tên tỉnh** là phần hữu ích nhất trong địa chỉ, nên học thuộc vị trí và tên viết tắt của từng tỉnh. !!Việt Nam sáp nhập tỉnh năm 2025, nhưng phần lớn ảnh Street View vẫn thuộc về tên tỉnh cũ trước sáp nhập!!, nên cần nhớ tên tỉnh cũ mới tra được đúng trên bản đồ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_provincemap_darkmode.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-024",
+   "src": [
+    "LvjX"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại bắt đầu số 2",
+   "text": "Mã vùng điện thoại Việt Nam luôn **bắt đầu bằng số 2**, theo sau là một hoặc hai chữ số nữa, xếp gần như theo thứ tự từ bắc vào nam.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vnareacodes_map.jpg",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-025",
+   "src": [
+    "Fiwd"
+   ],
+   "section": "vùng",
+   "topic": "biển số xe",
+   "title": "Mã biển số xe theo tỉnh",
+   "text": "**Mã biển số xe** theo tỉnh, thường sơn trên thành xe tải, là một cách khác để đoán vùng miền trong nước.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vnlicencecodes_map.jpg",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-026",
+   "src": [
+    "ShRd"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Tiền tố tên địa danh theo vùng",
+   "text": "Một số **tiền tố tên địa danh** (chữ đầu tên thành phố, thị xã) chỉ xuất hiện ở một số vùng nhất định — \"cần kiểm chứng\" danh sách cụ thể từng tiền tố.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_prefixes.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "VN-027",
+   "src": [
+    "j6ch"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ruộng bằng phẳng đồng bằng Hồng",
+   "text": "Ruộng **hoàn toàn bằng phẳng, trải rộng** thường gặp nhất ở đồng bằng sông Hồng, ít gặp hơn một chút ở đồng bằng sông Cửu Long.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Hồng",
+   "region_lat": 20.5,
+   "region_lng": 106,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_redriverdeltalandscape.png",
+     "maps": "https://maps.app.goo.gl/jn4UaD7vG5uHFmaV7"
+    }
+   ]
+  },
+  {
+   "id": "VN-028",
+   "src": [
+    "nrTS"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Kênh thẳng tắp Cửu Long",
+   "text": "Đồng bằng sông Cửu Long cực kỳ bằng phẳng, nhiều nước, có vô số **kênh đào thẳng tắp** chạy dọc theo các làng dài. Vùng đông dân, ruộng phủ kín gần như mọi nơi, khí hậu nhiệt đới hơn với nhiều cây dừa và cây đầm lầy.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Cửu Long",
+   "region_lat": 10,
+   "region_lng": 105.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_mekongcanal.png",
+     "maps": "https://maps.app.goo.gl/QhNr7jTwzupb3o1f9"
+    }
+   ]
+  },
+  {
+   "id": "VN-029",
+   "src": [
+    "s59g"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Tây Nguyên đồi núi đất đỏ",
+   "text": "Tây Nguyên có phong cảnh khá riêng: đồi núi xa xa, **đất đỏ**, ruộng khô cằn hơn; thảm thực vật cũng khô hơn phần còn lại của Việt Nam tùy mùa.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Tây Nguyên",
+   "region_lat": 13,
+   "region_lng": 108.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_centralhighlands.png",
+     "maps": "https://maps.app.goo.gl/jNM4u7NZGUGzKLeD8"
+    }
+   ]
+  },
+  {
+   "id": "VN-030",
+   "src": [
+    "G0Xi"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền cao su thân quấn nhựa",
+   "text": "**Đồn điền cao su** tập trung ở các tỉnh phía bắc Thành phố Hồ Chí Minh và một phần Tây Nguyên. Cây cao su thân mảnh, đoạn thân thường được **quấn nhựa**, trồng thẳng hàng dày đặc như bàn cờ.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "các tỉnh phía bắc Thành phố Hồ Chí Minh",
+   "region_lat": 11.3,
+   "region_lng": 106.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_rubbertree.png",
+     "maps": "https://maps.app.goo.gl/jfB6Vf5VFwxNuZUi9"
+    }
+   ]
+  },
+  {
+   "id": "VN-031",
+   "src": [
+    "x4O8"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồi chè miền Bắc, ngoại lệ Lâm Đồng",
+   "text": "**Đồi chè** chủ yếu ở miền Bắc, tại vài khu vực rời rạc. !!Ngoại lệ là tỉnh Lâm Đồng ở miền Nam, có vùng chè lớn quanh thành phố Bảo Lộc!!. Cây chè nhỏ gọn, xén tỉa gọn gàng, lá xanh đậm, hay trồng theo hàng trên sườn đồi.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền Bắc",
+   "region_lat": 21.5,
+   "region_lng": 104.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_tea.png",
+     "maps": "https://maps.app.goo.gl/ZnL1JdXDiznA9Npv5"
+    }
+   ]
+  },
+  {
+   "id": "VN-032",
+   "src": [
+    "Bj0v"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng thông ba lá đông bắc",
+   "text": "**Rừng thông ba lá** mọc thành cụm trên đồi là đặc trưng của vùng cực đông bắc Việt Nam, cụ thể là tỉnh Lạng Sơn và tỉnh Quảng Ninh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Lạng Sơn và Quảng Ninh",
+   "region_lat": 21.7,
+   "region_lng": 106.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_khasipines.png",
+     "maps": "https://maps.app.goo.gl/mwgr2smCGYtG4cn49"
+    }
+   ]
+  },
+  {
+   "id": "VN-033",
+   "src": [
+    "eQWy"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thanh long quanh Phan Thiết",
+   "text": "**Trang trại thanh long** tập trung ở khu vực quanh thành phố Phan Thiết, tỉnh Bình Thuận. Quả thanh long trông giống **đầu cây lau nhà ướt lộn ngược**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Bình Thuận (khu vực Phan Thiết)",
+   "region_lat": 10.93,
+   "region_lng": 108.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_dragonfruit.png",
+     "maps": "https://maps.app.goo.gl/CNQ9fBLsc27kDvEc9"
+    }
+   ]
+  },
+  {
+   "id": "VN-034",
+   "src": [
+    "eQWy"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thanh long giáp Long An, Tiền Giang",
+   "text": "**Trang trại thanh long** còn tập trung ở vùng giáp ranh tỉnh Long An và Tiền Giang, phía đông bắc thành phố Mỹ Tho.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "giáp ranh Long An – Tiền Giang",
+   "region_lat": 10.5,
+   "region_lng": 106.3,
+   "images": []
+  },
+  {
+   "id": "VN-035",
+   "src": [
+    "RLOA"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Bờ biển khô cát đông bắc Phan Thiết",
+   "text": "Vùng ven biển đông bắc Phan Thiết có phong cảnh **khô cằn, nhiều cát**, khác hẳn cảnh Việt Nam thường thấy; một số đoạn còn khá nhiều đá.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "ven biển đông bắc Phan Thiết, tỉnh Bình Thuận",
+   "region_lat": 11.1,
+   "region_lng": 108.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_drycoast.png",
+     "maps": "https://maps.app.goo.gl/CKKPLtnwTsYXCQq18"
+    }
+   ]
+  },
+  {
+   "id": "VN-036",
+   "src": [
+    "VApw"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Tiêu leo che kín thân cây",
+   "text": "**Đồn điền tiêu** phổ biến quanh khu vực Tây Nguyên. Dây tiêu leo bám thân cây, lá rủ xuống dày đặc **che kín hoàn toàn thân cây chủ**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Tây Nguyên",
+   "region_lat": 13.5,
+   "region_lng": 108,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_pepper.png",
+     "maps": "https://maps.app.goo.gl/vNdFkvMdppiY1DSK7"
+    }
+   ]
+  },
+  {
+   "id": "VN-037",
+   "src": [
+    "dtNM"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Tua bin gió miền Nam",
+   "text": "**Tua bin gió** xuất hiện thành từng cụm, chủ yếu ở nửa phía nam đất nước – nhiều nhất quanh Đà Lạt, Buôn Ma Thuột và Pleiku, rải rác thêm ở Quảng Bình, Bình Định, ngoài khơi Thành phố Hồ Chí Minh và Quảng Trị.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền Nam (nhiều cụm rải rác)",
+   "region_lat": 12.5,
+   "region_lng": 108.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/ViN turbines.png",
+     "maps": "https://maps.app.goo.gl/7RXz6QdHnJ4uDJMN8"
+    }
+   ]
+  },
+  {
+   "id": "VN-038",
+   "src": [
+    "noS2"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái nhà chóp nhọn miền Bắc",
+   "text": "**Mái nhà có chóp nhọn mảnh** gần như chỉ thấy ở nửa phía bắc Việt Nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Bắc",
+   "region_lat": 21,
+   "region_lng": 105.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_northspires.png",
+     "maps": "https://maps.app.goo.gl/Eoj8LFYVoGrqokJJA"
+    }
+   ]
+  },
+  {
+   "id": "VN-039",
+   "src": [
+    "L5FZ"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà nhiều tầng kiểu cổ điển",
+   "text": "Nhà ở đồng bằng sông Hồng (vùng bằng phẳng, đông dân quanh Hà Nội) thường **cao nhiều tầng, dáng vuông vức**, hay có chi tiết kiểu Hy Lạp – La Mã cổ như cột trụ, tam giác trên nóc, ban công cổ điển. !!Kiểu nhà tương tự đôi khi cũng thấy quanh Thành phố Hồ Chí Minh!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Hồng",
+   "region_lat": 20.7,
+   "region_lng": 106.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_redriverdeltahouses.png",
+     "maps": "https://maps.app.goo.gl/A4a9kHK983g82bn48"
+    }
+   ]
+  },
+  {
+   "id": "VN-040",
+   "src": [
+    "bxty"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà thấp một tầng Cửu Long",
+   "text": "Nhà ở đồng bằng sông Cửu Long cũng dáng vuông, bê tông, nhưng **thấp hơn hẳn**, gần như luôn chỉ có **một tầng trệt**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Cửu Long",
+   "region_lat": 10.2,
+   "region_lng": 105.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_mekongdeltahouses.png",
+     "maps": "https://maps.app.goo.gl/a3B5uD8c5V9h8DSy5"
+    }
+   ]
+  },
+  {
+   "id": "VN-041",
+   "src": [
+    "VM9t"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà sàn truyền thống Tây Bắc",
+   "text": "**Nhà sàn truyền thống** phổ biến ở vùng Tây Bắc, thường có một hoặc nhiều đặc điểm:\n• cột chống nâng nhà lên khỏi mặt đất\n• mái lợp tôn\n• khe hở hình tam giác ở đầu hồi mái.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Tây Bắc",
+   "region_lat": 21.8,
+   "region_lng": 103.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_northwesternhouses.png",
+     "maps": "https://maps.app.goo.gl/7yupz3GRHTsfaLnw7"
+    }
+   ]
+  },
+  {
+   "id": "VN-042",
+   "src": [
+    "opQx"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Mộ đơn giữa ruộng lúa",
+   "text": "**Ngôi mộ đơn lẻ nằm giữa ruộng lúa** là hình ảnh đặc trưng của đồng bằng sông Hồng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Hồng",
+   "region_lat": 20.6,
+   "region_lng": 106.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_gravesinfields.png",
+     "maps": "https://maps.app.goo.gl/9v7EbSu8XFD5Up7j9"
+    }
+   ]
+  },
+  {
+   "id": "VN-043",
+   "src": [
+    "Rt0w"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Hàng rào tre đan ô vuông",
+   "text": "**Hàng rào gỗ hoặc tre đan ô vuông**, giống kiểu hàng rào ở đông bắc Ấn Độ, xuất hiện ở các tỉnh phía bắc Việt Nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Bắc",
+   "region_lat": 22,
+   "region_lng": 104.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_woodenfence.png",
+     "maps": "https://maps.app.goo.gl/hwvukT5HT2QcX4q7A"
+    }
+   ]
+  },
+  {
+   "id": "VN-044",
+   "src": [
+    "vhPv"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột điện lỗ to miền Bắc",
+   "text": "Cột điện có **lỗ to chạy dọc gần hết thân cột** là đặc trưng miền Bắc. !!Đừng nhầm với cột lỗ tròn thông thường, vốn chỉ có lỗ ở nửa dưới và gặp khắp cả nước!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Bắc",
+   "region_lat": 21.2,
+   "region_lng": 105.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_holeypoleregion.png",
+     "maps": "https://maps.app.goo.gl/CiQdu4omgSMkddhS7"
+    }
+   ]
+  },
+  {
+   "id": "VN-045",
+   "src": [
+    "4prs"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột điện ít lỗ ghim ở Bắc",
+   "text": "Cột điện bê tông tròn thường có nhiều lỗ ghim ở nửa trên, nhưng ở miền Bắc lại hay **rất ít lỗ hoặc không có lỗ nào**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Bắc",
+   "region_lat": 21.3,
+   "region_lng": 105.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_nopinholepole.png",
+     "maps": "https://maps.app.goo.gl/SXVWjaDqL9h1rKD67"
+    }
+   ]
+  },
+  {
+   "id": "VN-046",
+   "src": [
+    "zI3S"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đầu cột thang ngược ở trung-bắc",
+   "text": "Đầu cột hình **thang ngược** phổ biến ở miền trung và miền Bắc. !!Đầu cột thang ngược đôi khi bị lệch tâm, đừng nhầm với cột lệch tâm thông thường!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Trung và miền Bắc",
+   "region_lat": 17.5,
+   "region_lng": 106.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_trapezoidpoletopregion.png",
+     "maps": "https://maps.app.goo.gl/LuumQnwFskMD8CTHA"
+    }
+   ]
+  },
+  {
+   "id": "VN-047",
+   "src": [
+    "quea"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Ba hình thang khuyết lệch tâm",
+   "text": "Cột điện có **ba hình thang khuyết lệch tâm** xếp trên đầu cột là dấu hiệu chắc chắn đang ở miền Bắc.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Bắc",
+   "region_lat": 21.5,
+   "region_lng": 105.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_tripletrapezoidpoletopregion1.png",
+     "maps": "https://maps.app.goo.gl/aGRLMRx8KyqDui1s9"
+    }
+   ]
+  },
+  {
+   "id": "VN-048",
+   "src": [
+    "k87j"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đầu cột tam giác ở miền Nam",
+   "text": "Đầu cột hình **tam giác**, với thanh đỡ nằm dưới xà ngang, thường thấy ở miền Nam. !!Sứ cách điện ở giữa phải gắn trực tiếp vào thân cột, không qua thanh nối kim loại!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Nam",
+   "region_lat": 10.8,
+   "region_lng": 106.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_trianglepoletopregion.png",
+     "maps": "https://maps.app.goo.gl/5BX9JiQumbJdaZFPA"
+    }
+   ]
+  },
+  {
+   "id": "VN-049",
+   "src": [
+    "RmGx"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đầu cột chữ A ở miền Trung",
+   "text": "Đầu cột hình **chữ A phía trên xà ngang** là dấu hiệu của khu vực miền Trung.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Trung",
+   "region_lat": 16,
+   "region_lng": 107.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_ashapedpoletop.png",
+     "maps": "https://maps.app.goo.gl/npTjfShjf1kcH9ff9"
+    }
+   ]
+  },
+  {
+   "id": "VN-050",
+   "src": [
+    "fbiz"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Xà ngang lệch hẳn ở miền Nam",
+   "text": "Xà ngang **lệch hẳn về một bên cột**, đôi khi lệch kiểu giống cột lệch tâm của Indonesia, là đặc trưng miền Nam. !!Cột có xà nối hình thang khuyết lệch tâm thuộc nhóm khác, không tính vào đây!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [
+    "ID"
+   ],
+   "region": "miền Nam",
+   "region_lat": 10.5,
+   "region_lng": 106.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_offcentrepoletop.png",
+     "maps": "https://maps.app.goo.gl/Sidg9Q6n7LCUgUav7"
+    }
+   ]
+  },
+  {
+   "id": "VN-051",
+   "src": [
+    "KMuu"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột điện tre ở Tây Bắc",
+   "text": "**Cột điện tre mảnh** xuất hiện ở vùng nông thôn núi Tây Bắc.",
+   "scope": "vùng nông thôn",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng núi Tây Bắc",
+   "region_lat": 21.9,
+   "region_lng": 103.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_bamboopole.png",
+     "maps": "https://maps.app.goo.gl/wX7XtebqX4F9pdwU6"
+    }
+   ]
+  },
+  {
+   "id": "VN-052",
+   "src": [
+    "0tq4"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Nhãn dán đen trên cột ở Bắc",
+   "text": "Cột điện ở miền Bắc hay có **nhãn dán màu đen**. !!Kiểu nhãn này gần giống Malaysia nhưng hoa văn đơn giản hơn!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [
+    "MY"
+   ],
+   "region": "miền Bắc",
+   "region_lat": 21.4,
+   "region_lng": 105.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_blackpolesticker.png",
+     "maps": "https://maps.app.goo.gl/YwevEY1YjVAdu9tS9"
+    }
+   ]
+  },
+  {
+   "id": "VN-053",
+   "src": [
+    "rCnR"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Camera chất lượng thấp chỉ ở đồng bằng sông Hồng",
+   "text": "Ảnh **camera chất lượng thấp** ở Việt Nam chỉ xuất hiện ở vài điểm trong đồng bằng sông Hồng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng sông Hồng",
+   "region_lat": 20.9,
+   "region_lng": 106,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_shitcamregion.png",
+     "maps": "https://maps.app.goo.gl/frebji9VauTUj8jT7"
+    }
+   ]
+  },
+  {
+   "id": "VN-054",
+   "src": [
+    "fQVL"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Nhà kính quanh Đà Lạt",
+   "text": "Vùng quê quanh thành phố Đà Lạt phủ kín **nhà kính trồng rau hoa**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_dalatgreenhouses.png",
+     "maps": "https://maps.app.goo.gl/nj3ie8y3mhjiHCce8"
+    }
+   ]
+  },
+  {
+   "id": "VN-055",
+   "src": [
+    "am6o"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Núi đá sẫm Đồng Văn",
+   "text": "Công viên địa chất Đồng Văn ở cực bắc tỉnh Hà Giang có cảnh quan rất riêng: **núi đá nhọn tròn đầu**, thực vật thưa để lộ **đá màu rất sẫm**. !!Miền núi phía bắc nói chung cũng nhiều núi nhọn, nhưng lộ đá sẫm màu chỉ có ở công viên này!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_dongvankarstgeopark.png",
+     "maps": "https://maps.app.goo.gl/yqACQYVRhY7bL1na9"
+    }
+   ]
+  },
+  {
+   "id": "VN-056",
+   "src": [
+    "K108"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đảo Phú Quốc đất đỏ",
+   "text": "Đảo Phú Quốc nằm ở miền Nam, gần Campuchia, chỉ có phủ sóng thế hệ 3 (Gen 3) và nhiều **đất đỏ sẫm**. Đôi khi thấy dải núi rừng lớn ở phía đông bắc đảo.",
+   "scope": "chỉ camera thế hệ 3",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_phuquoc.png",
+     "maps": "https://maps.app.goo.gl/8dnFKWJLYGex79F1A"
+    }
+   ]
+  },
+  {
+   "id": "VN-057",
+   "src": [
+    "FORO"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đảo đá nhọn vịnh Hạ Long",
+   "text": "Trên đường ven biển vịnh Hạ Long, phía đông thành phố Hải Phòng, có thể thấy nhiều **đảo đá nhọn nhô lên từ mặt nước**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_halongbay.png",
+     "maps": "https://maps.app.goo.gl/j5Gca3PAiqM37ad49"
+    }
+   ]
+  },
+  {
+   "id": "VN-058",
+   "src": [
+    "kryK"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Núi đơn độc gần Tây Ninh",
+   "text": "Một **ngọn núi đơn độc** giữa vùng đất hoàn toàn bằng phẳng nằm ngay phía đông bắc thành phố Tây Ninh.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_tayninhmountain.png",
+     "maps": "https://maps.app.goo.gl/1p7zxDw7PNLXEuxQ9"
+    }
+   ]
+  },
+  {
+   "id": "VN-059",
+   "src": [
+    "VvpQ"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Cồn cát bán đảo Khánh Hòa",
+   "text": "Bán đảo cực bắc tỉnh Khánh Hòa nhận ra qua nhiều **cồn cát ven đường**, chủ yếu dọc đường cao tốc phân làn, có đoạn ngắn là đường nhỏ hơn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_khanhhoapeninsula.png",
+     "maps": "https://maps.app.goo.gl/phFRuBwaVpG1XZUU7"
+    }
+   ]
+  },
+  {
+   "id": "VN-060",
+   "src": [
+    "QELO"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Nhà cổ vàng Hội An",
+   "text": "Phố cổ Hội An, phía nam Đà Nẵng, nhận ra qua các **ngôi nhà cổ màu vàng**, thường có cửa và chi tiết màu nâu sẫm.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_hoian.png",
+     "maps": "https://maps.app.goo.gl/DrnpuXxwWD36zJ8BA"
+    }
+   ]
+  },
+  {
+   "id": "VN-061",
+   "src": [
+    "V5np"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Thị trấn nghỉ dưỡng Sa Pa",
+   "text": "Sa Pa là thị trấn nghỉ dưỡng trong núi phía Bắc, dày đặc cửa hàng, biển hiệu và khách sạn kiểu **cung điện**, kiến trúc pha trộn giữa phong cách châu Âu và Đông Nam Á.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_sapa.png",
+     "maps": "https://maps.app.goo.gl/NFgCpKfKumpuUWV7A"
+    }
+   ]
+  },
+  {
+   "id": "VN-062",
+   "src": [
+    "sbhF"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Kirin gần Phan Thiết",
+   "text": "Gần các khu nghỉ dưỡng phía đông thành phố Phan Thiết, nhiều biển hiệu có thêm **chữ Kirin (Nga)** bên cạnh tiếng Việt, phục vụ khách du lịch Nga.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/vietnam/vn_cyrillic.png",
+     "maps": "https://maps.app.goo.gl/73ZmBpUE8qg4N2Kw7"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "w68w",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "gv1T",
+   "reason": "chỉ là lời giới thiệu mục cột điện, không có manh mối riêng"
+  }
+ ]
+}

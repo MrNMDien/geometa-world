@@ -1,0 +1,240 @@
+{
+ "slug": "hungary",
+ "code": "HU",
+ "name_vi": "Hungary",
+ "name_en": "Hungary",
+ "continent": "Châu Âu",
+ "subregion": "Trung Âu",
+ "capital": "Budapest",
+ "lat": 47.1,
+ "lng": 19.5,
+ "bbox": [45.7, 16.1, 48.6, 22.9],
+ "location_vi": "Nằm giữa lục địa châu Âu, không giáp biển; giáp Áo và Slovenia ở phía tây, Slovakia ở phía bắc, Ukraina và Romania ở phía đông, Serbia và Croatia ở phía nam.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu"],
+  "languages": ["tiếng Hungary"],
+  "tld": ".hu",
+  "phone": "+36",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển dài, nền trắng kiểu chuẩn châu Âu, từ 2022 có thêm huy hiệu quốc gia; taxi biển vàng, xe điện mới biển xanh lá",
+  "road_lines": "Vạch kẻ đường toàn màu trắng; riêng làn xe đạp kẻ vạch vàng",
+  "coverage": "Có đủ ba thế hệ camera; phần lớn ảnh thế hệ 3 chụp vào mùa đông, khá xám xịt"
+ },
+ "summary": "Hungary là nước Trung Âu không giáp biển, lái xe bên phải, dùng ++chữ Ő và Ű chỉ riêng tiếng Hungary có++ cùng rất nhiều dấu sắc. Tên đường tận cùng bằng 'utca' hoặc 'út' là dấu hiệu chốt gần như chắc chắn. Cột điện bê tông lỗ nhỏ suốt thân, cột tiêu đen trắng phản quang đỏ, và biển báo bắt bốn bu-lông hình chữ nhật là các dấu hiệu nhận diện chính, dù cần phân biệt với vài nước Đông Âu lân cận có đặc điểm gần giống.",
+ "summary_images": ["https://www.plonkit.net/images/hungary/transparent-hu_summary_2026.png"],
+ "toolkit": ["chữ viết & ngôn ngữ", "cột điện", "biển báo", "cột tiêu", "kiến trúc & nhà cửa", "camera & xe Google"],
+ "confusions": [
+  { "with": "HR", "how_to_tell": "Cột tiêu Croatia khá giống nhưng mảnh hơn và phản quang đặt cao hơn; biển người đi bộ Croatia cũng có 5 sọc và thắt lưng" },
+  { "with": "PL", "how_to_tell": "Cột điện lỗ ở Ba Lan mảnh hơn và không có lỗ sát mặt đất" },
+  { "with": "RO", "how_to_tell": "Cột điện lỗ ở Romania thường lỗ to hơn hoặc cao hơn hẳn; Romania cũng có cộng đồng nói tiếng Hungary" },
+  { "with": "SK", "how_to_tell": "Slovakia cũng có cộng đồng nói tiếng Hungary và biển người đi bộ 5 sọc có thắt lưng" }
+ ],
+ "cards": [
+  {
+   "id": "HU-001", "src": ["A2Fx"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển dài trắng, taxi vàng, có huy hiệu",
+   "text": "Hungary dùng biển số **dài, nền trắng** kiểu chuẩn châu Âu, taxi biển vàng. Từ 2022 biển mới có thêm **huy hiệu quốc gia**. !!Xe điện mới dùng biển màu xanh lá!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/Hungary_License_Plate.png", "maps": "/images/hungary/Hungary_License_Plate.png" }]
+  },
+  {
+   "id": "HU-002", "src": ["PvaK"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu đen trắng, phản quang đỏ",
+   "text": "Cột tiêu Hungary đen trắng, hình nêm, phản quang **đỏ phía trước, trắng phía sau**; cũng có loại phản quang xanh dương. !!Cột tiêu Croatia khá giống nhưng mảnh hơn, phản quang đặt cao hơn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["HR"],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_bollard.png", "maps": "https://www.google.se/maps/@47.1765642,18.80994,3a,36.6y,183.67h,66.04t/data=!3m6!1e1!3m4!1scybzctaIto3MgG1bEOvhmw!2e0!7i16384!8i8192!5m1!1e4" }]
+  },
+  {
+   "id": "HU-003", "src": ["dM2y"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột bê tông lỗ nhỏ suốt thân",
+   "text": "Cột điện phổ biến nhất là **cột bê tông có lỗ nhỏ** chạy suốt xuống gần mặt đất; cột gỗ cũng khá thường gặp. !!Ba Lan và Romania cũng có cột lỗ: Ba Lan mảnh hơn và không lỗ sát đất; Romania lỗ to hoặc cao hơn hẳn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PL", "RO"],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_pole.png", "maps": "https://www.google.com/maps/@47.6425626,20.0330594,3a,75y,313.1h,93.94t/data=!3m6!1e1!3m4!1sKeSZXDk8-kk4EYn1mVYf3Q!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-004", "src": ["Vhaj"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua trắng nền đỏ",
+   "text": "Biển mũi tên chỉ khúc cua Hungary **trắng trên nền đỏ**; loại đen trắng cũng có nhưng ít gặp hơn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_chevron.png", "maps": "https://www.google.se/maps/@47.7241722,20.3412838,3a,15y,95.76h,79.54t/data=!3m6!1e1!3m4!1slyGHewQbh_nmuqTxRy8DxQ!2e0!7i16384!8i8192!5m1!1e4" }]
+  },
+  {
+   "id": "HU-005", "src": ["g7PT"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Nhiều dấu sắc, chữ Ő Ű riêng",
+   "text": "Tiếng Hungary có **rất nhiều dấu sắc** và dấu hai chấm trên chữ o, từ khá dài. Chữ **Ő và Ű** (dấu sắc đôi) chỉ có ở tiếng Hungary. !!Cũng có cộng đồng nói tiếng Hungary ở giữa Romania và nam Slovakia!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": ["RO", "SK"],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_language.png", "maps": "/images/hungary/hu_language.png" }]
+  },
+  {
+   "id": "HU-006", "src": ["3LxD"], "section": "nhận diện", "topic": "địa danh",
+   "title": "Tên đường tận cùng bằng 'utca'",
+   "text": "Tên đường Hungary thường tận cùng bằng từ 'utca'; đường lớn hơn dùng 'út'. ++Hai từ này chỉ có trong tiếng Hungary++, nghĩa là 'đường'.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_streetnames.png", "maps": "https://www.google.com/maps/@47.4088865,19.2121875,3a,19y,40.65h,71.88t/data=!3m6!1e1!3m4!1sW4d5IPH5I8O5KxzsIDT_KA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-007", "src": ["eBWy"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Mốc km xanh lá dọc đường",
+   "text": "Mốc km **màu xanh lá** thấy dọc hầu hết các tuyến đường. Trên cao tốc, số mốc trùng với số ghi trong ô vàng nhỏ gần lối ra.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_roadmarkers.png", "maps": "https://www.google.se/maps/@46.445648,16.8206862,3a,15y,283.14h,79.9t/data=!3m6!1e1!3m4!1sjp680M6m9bFh-AnZqortGA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-008", "src": ["N7yw"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển báo cao bất thường",
+   "text": "Cột biển báo Hungary thường **cao bất thường**, có khi cao hơn cả camera xe.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_signpostheight.png", "maps": "https://www.google.se/maps/@46.2611667,20.1438266,3a,44.9y,67.63h,84.13t/data=!3m7!1e1!3m5!1ssrwyQdFFMuFDEpPJqgp8EA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DsrwyQdFFMuFDEpPJqgp8EA%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D253.7574%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192!5m1!1e4" }]
+  },
+  {
+   "id": "HU-009", "src": ["bxAw"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển bắt 4 bu-lông hình chữ nhật",
+   "text": "Biển báo Hungary thường bắt vào cột bằng **4 bu-lông** xuyên qua biển, xếp thành hình chữ nhật đứng. !!Các nước Đông Âu khác không có kiểu này!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_signbolts.png", "maps": "https://www.google.com/maps/@47.1888879,19.9992242,3a,15y,136.29h,88.75t/data=!3m6!1e1!3m4!1sZ6BTnNfuYipblClKxGCCGw!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-010", "src": ["Tbty"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển người đi bộ 5 sọc, thắt lưng thấp",
+   "text": "Biển người đi bộ có **5 sọc**, hình người đeo **thắt lưng khá thấp**. Có loại phụ 4 sọc, người cầm túi. !!Croatia và Slovakia cũng có 5 sọc và thắt lưng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["HR", "SK"],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_pedestriansign.png", "maps": "https://www.google.se/maps/@46.2585822,20.1428534,3a,15y,219.09h,96.83t/data=!3m6!1e1!3m4!1sth50roHT_cWDrCrh27H6AQ!2e0!7i16384!8i8192!5m1!1e4" }]
+  },
+  {
+   "id": "HU-011", "src": ["s2B8"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Quốc lộ biển xanh lá, cao tốc M xanh dương",
+   "text": "Ngoài cao tốc châu Âu, đường số Hungary có hai loại: **biển xanh lá** cho quốc lộ thường, **biển xanh dương** cho cao tốc bắt đầu bằng chữ 'M'; số đường nằm trong hình khiên nhỏ.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_roadshield.png", "maps": "https://www.google.com/maps/@46.1783043,19.2914553,3a,15y,343.37h,82.02t/data=!3m6!1e1!3m4!1sIo5k5Zu1KZZqqXJO6R8mNg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-012", "src": ["XwNR"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường xanh lá hoặc xanh dương",
+   "text": "Biển chỉ đường thường **nền xanh lá, viền trắng**; trên cao tốc chữ M thì **nền xanh dương, viền trắng**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_directionalsigns.png", "maps": "https://www.google.se/maps/@47.7301932,21.6796284,3a,15y,31.07h,92.49t/data=!3m6!1e1!3m4!1sg2pvC6WhHQ60_QF-xaftGA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-013", "src": ["jEV4"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Cờ xám nhỏ trên ăng-ten xe thế hệ 3",
+   "text": "Thỉnh thoảng thấy **cờ xám nhỏ** trên ăng-ten xe camera thế hệ 3. !!Cũng gặp ở Séc, Slovakia, Romania, Bulgaria!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["CZ", "SK", "RO", "BG"],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_flagantenna.png", "maps": "https://www.google.com/maps/@47.3386871,17.6059364,3a,29.7y,222.86h,53.18t/data=!3m7!1e1!3m5!1sEffVk4ARFe5eNFUQSh1YAQ!2e0!5s20111101T000000!7i13312!8i6656" }]
+  },
+  {
+   "id": "HU-014", "src": ["1skP"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe trắng thế hệ 4 hiếm gặp",
+   "text": "Có thể hiếm khi gặp xe camera **thế hệ 4 màu trắng**. !!Cũng gặp ở nhiều nước châu Âu khác!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/Screenshot (621).png", "maps": "https://maps.app.goo.gl/MEY3GbNRCjCxHwzT6" }]
+  },
+  {
+   "id": "HU-015", "src": ["s76v"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe đen thế hệ 4 không có ăng-ten",
+   "text": "Có xe camera thế hệ 4 màu đen ++không bao giờ có ăng-ten++ ở Hungary. !!Xe đen cũng gặp ở nhiều nước châu Âu, nhưng thường có ăng-ten!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/Screenshot (623).png", "maps": "https://maps.app.goo.gl/iYsd9HXqmueobFRQ6" }]
+  },
+  {
+   "id": "HU-016", "src": ["GR8q"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Ảnh thế hệ 3 mùa đông xám xịt",
+   "text": "Phần lớn ảnh **camera thế hệ 3** chụp vào **mùa đông**, trông khá xám xịt, ảm đạm. !!Séc và Bulgaria cũng thường vậy!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["CZ", "BG"],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_winter.png", "maps": "https://www.google.com/maps/@46.6023394,17.9601003,3a,75y,286.81h,93.94t/data=!3m6!1e1!3m4!1sOG1aVQJltpKL7j1HZTfTZw!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "HU-017", "src": ["94Xz"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà đá màu sáng, mái ngói đỏ",
+   "text": "Nhà Hungary thường xây đá, sơn **màu sáng**, hầu như luôn có **mái ngói đỏ**. Nhà ngoại ô thường một tầng, nhà trung tâm cao hơn, khá cũ nhưng được giữ gìn tốt.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_houses.png", "maps": "https://maps.app.goo.gl/urinijfqvXNis87BA" }]
+  },
+  {
+   "id": "HU-018", "src": ["NJDC"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Làn xe đạp kẻ vạch vàng",
+   "text": "Vạch kẻ đường Hungary toàn màu trắng, riêng **làn xe đạp** kẻ vạch **vàng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_bicyclelanelines.png", "maps": "https://www.google.com/maps/@47.8601712,22.1052357,3a,28.9y,112.91h,82.95t/data=!3m6!1e1!3m4!1sqUuV4s6GakDRUHsiAmcOIg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-019", "src": ["1y8d"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại theo số chữ số",
+   "text": "Số điện thoại Hungary có 8 hoặc 10 chữ số. Số 8 chữ số thì **2 số đầu** là mã vùng; số 10 chữ số thì **số thứ 3-4** là mã vùng, riêng Budapest chỉ cần một số 1. !!Mã vùng có số thứ hai là 0 hoặc 1 thì không xác định vùng cụ thể!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_areacodes.png", "maps": "/images/hungary/hu_areacodes.png" }]
+  },
+  {
+   "id": "HU-020", "src": ["ktc7"], "section": "vùng", "topic": "địa danh",
+   "title": "Số hiệu quốc lộ xếp vòng quanh Budapest",
+   "text": "Chữ số đầu của **số hiệu đường** Hungary xếp thành vòng tròn quanh Budapest, nhớ được hệ thống này giúp định vị đường số dễ dàng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_roadnumbers.png", "maps": "/images/hungary/hu_roadnumbers.png" }]
+  },
+  {
+   "id": "HU-021", "src": ["zgXE"], "section": "vùng", "topic": "địa danh",
+   "title": "Tên thị trấn có tiền tố địa phương",
+   "text": "Nhiều tên thị trấn Hungary có **tiền tố địa phương** theo từng vùng, dù vẫn có ngoại lệ hiếm.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_townnameprefixes.png", "maps": "/images/hungary/hu_townnameprefixes.png" }]
+  },
+  {
+   "id": "HU-022", "src": ["xpQW"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển tên đường khung kim loại dày ở miền tây",
+   "text": "Biển tên đường có **khung kim loại dày** quanh biển thường là dấu hiệu đang ở miền tây đất nước.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [],
+   "region": "miền tây nước Hungary", "region_lat": 47.3, "region_lng": 17.0,
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_streetsignmetalframe.png", "maps": "https://www.google.com/maps/@47.5495267,17.7489717,3a,15y,295.8h,70.97t/data=!3m6!1e1!3m4!1sx_ia3S3xHwuoPu87XAlhWw!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-023", "src": ["8FCa"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển mũi tên xanh trên cột điện ở Szabolcs-Szatmár-Bereg",
+   "text": "Biển hình **mũi tên xanh dương hoặc xanh lá** gắn trên cột điện hoặc cột đèn thường là dấu hiệu của tỉnh Szabolcs-Szatmár-Bereg. !!Biển mũi tên xanh dương cũng gặp ở Dunakeszi phía bắc Budapest, nhưng gắn trên cột sơn xanh!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 4, "confusable": [],
+   "region": "tỉnh Szabolcs-Szatmár-Bereg", "region_lat": 47.9, "region_lng": 22.1,
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_bluegreenarrowstreetsignsonutilitypolesthistitleistoodamnlong.png", "maps": "https://www.google.com/maps/@47.8397175,22.6813335,3a,22.8y,292.62h,93.92t,0.24r/data=!3m6!1e1!3m4!1s4zPIS9TWj1-NOJW9S76xfg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-024", "src": ["Ad5o"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đông nam bằng phẳng, bắc tây đồi núi",
+   "text": "Đông nam Hungary rất **bằng phẳng**, gần như không đồi núi; phía bắc và phía tây chủ yếu là **đồi núi có rừng**. Núi cao nhất ở phía bắc, núi tây nam thấp hơn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "phía bắc và phía tây nước Hungary", "region_lat": 47.8, "region_lng": 19.5,
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_mountains.png", "maps": "https://www.google.com/maps/@48.0646963,20.6414962,3a,60.1y,147.76h,87.67t/data=!3m6!1e1!3m4!1s2Ebx8lUttroaf1Ua7UDqcA!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-025", "src": ["C5sq"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Hồ Balaton, hồ lớn duy nhất thấy được",
+   "text": "Hồ Balaton là ++hồ lớn duy nhất nhìn thấy trên Street View ở Hungary++, vùng quanh hồ khá đồi, xây dựng dày, nhiều khách sạn nhỏ hơn hẳn nơi khác trong nước.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "hồ Balaton", "region_lat": 46.83, "region_lng": 17.7,
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_balaton.png", "maps": "https://www.google.se/maps/@46.9060321,17.8944136,3a,90y,44.08h,85.79t/data=!3m7!1e1!3m5!1s7FzdpSfwbCur45pnmzKSVg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3D7FzdpSfwbCur45pnmzKSVg%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D3.5394573%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-026", "src": ["d5CC"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đồng cỏ hoang Puszta quanh Hortobágy",
+   "text": "Khác với đồng bằng Hungary thường được canh tác hết, vùng **Puszta** quanh Vườn quốc gia Hortobágy là **đồng cỏ hoang, ẩm ướt, tự nhiên**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Puszta, quanh Hortobágy", "region_lat": 47.58, "region_lng": 21.15,
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_puszta.png", "maps": "https://www.google.com/maps/@47.5710114,21.2631741,3a,90y,211.65h,86.51t/data=!3m6!1e1!3m4!1su8rLhnNYdP8dr0H6RyXHxg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "HU-027", "src": ["gMof"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Mười thành phố có biển tên đường riêng",
+   "text": "Mười thị trấn và thành phố lớn có **kiểu biển tên đường riêng biệt**; xem bản đồ đi kèm để tra từng nơi cụ thể.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_streetsigns.png", "maps": "/images/hungary/hu_streetsigns.png" }]
+  },
+  {
+   "id": "HU-028", "src": ["ZEB9"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Đường tuyết cạnh đường sắt, đông Tornanadaska",
+   "text": "Đoạn đường phía đông Tornanadaska, sát biên giới Slovakia, dễ nhận ra nhờ **tuyết phủ trên đường**, cùng cột tiêu và đường ray xe lửa chạy sát bên.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": ["SK"],
+   "region": "đông Tornanadaska, giáp Slovakia", "region_lat": 48.56, "region_lng": 20.80,
+   "images": [{ "url": "https://www.plonkit.net/images/hungary/hu_snowroad.png", "maps": "https://www.google.com/maps/@48.5599742,20.79239,3a,90y,249.04h,88.57t/data=!3m7!1e1!3m5!1snNJFto4Q5PSJas5S4Y6bQQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DnNJFto4Q5PSJas5S4Y6bQQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D219.59944%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656" }]
+  }
+ ],
+ "skipped": [
+  { "src": "HVKY", "reason": "ảnh tổng hợp" }
+ ]
+}

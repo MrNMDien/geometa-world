@@ -1,0 +1,1483 @@
+{
+  "slug": "israel-west-bank",
+  "code": "IL",
+  "name_vi": "Israel & Bờ Tây",
+  "name_en": "Israel & the West Bank",
+  "continent": "Châu Á",
+  "subregion": "Trung Đông",
+  "capital": "Jerusalem (địa vị đang tranh chấp)",
+  "lat": 31.5,
+  "lng": 34.9,
+  "bbox": [
+    29.4,
+    34.2,
+    33.3,
+    35.6
+  ],
+  "location_vi": "Nằm ở phía đông Địa Trung Hải, giáp Liban ở phía bắc, Syria ở đông bắc, Jordan ở phía đông, Ai Cập (qua bán đảo Sinai) ở tây nam; phía tây là bờ biển Địa Trung Hải. Bờ Tây nằm ở phía đông, giữa Israel và sông Jordan, giáp Jordan.",
+  "facts": {
+    "drive_side": "phải",
+    "scripts": [
+      "chữ Hebrew",
+      "chữ Ả Rập"
+    ],
+    "languages": [
+      "tiếng Hebrew",
+      "tiếng Ả Rập"
+    ],
+    "tld": ".il",
+    "phone": "+972",
+    "hemisphere": "Bắc bán cầu",
+    "plate": "Israel: nền vàng, dải xanh dương bên trái. Bờ Tây: nền trắng chữ xanh lá (xe công cộng đảo màu); biển vàng Israel cũng rất phổ biến ở Bờ Tây",
+    "road_lines": "Vạch mép vàng, vạch giữa trắng",
+    "coverage": "Miền nam Israel và phần lớn Bờ Tây phủ sóng thưa; có vùng camera thế hệ 4 (Gen 4) riêng, nhiều ảnh dính vết bẩn ống kính"
+  },
+  "summary": "Israel và Bờ Tây là vùng Trung Đông lái xe bên phải, dùng ++chữ Hebrew gần như chỉ nước này có++, cùng chữ Ả Rập phổ biến hơn ở Bờ Tây. Cảnh quan chuyển từ Địa Trung Hải xanh ở phía bắc sang cực kỳ khô cằn ở phía nam. Biển số **vàng** dải xanh dương và biển dừng vẽ hình **bàn tay** thay vì chữ là hai dấu hiệu chốt mạnh. Bờ Tây dùng biển số trắng chữ xanh lá riêng, nhưng biển vàng Israel cũng rất phổ biến ở đây nên phải nhìn thêm kiến trúc và xe đi kèm an ninh để phân biệt vùng.",
+  "summary_images": [
+    "https://www.plonkit.net/images/israel-west-bank/0_il_summary.png",
+    "https://www.plonkit.net/images/israel-west-bank/0_summary_west_bank.png"
+  ],
+  "toolkit": [
+    "chữ viết & ngôn ngữ",
+    "biển số xe",
+    "camera & xe Google",
+    "biển báo",
+    "cảnh quan & thực vật",
+    "kiến trúc & nhà cửa"
+  ],
+  "confusions": [
+    {
+      "with": "JO",
+      "how_to_tell": "Jordan cũng lái bên phải, vạch kẻ đường và biển số dài kiểu tương tự; phân biệt qua biển mũi tên khúc cua (Israel đen-trắng, Jordan trắng-đỏ) và màu biển số (Israel vàng, Jordan trắng)"
+    },
+    {
+      "with": "TR",
+      "how_to_tell": "Thổ Nhĩ Kỳ là nước Trung Đông khác cũng phổ biến hộ lan loại B; phân biệt qua chữ viết — Hebrew/Ả Rập ở đây so với chữ Latin nhiều dấu của Thổ Nhĩ Kỳ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "IL-001",
+      "src": [
+        "Lxx7"
+      ],
+      "section": "nhận diện",
+      "topic": "biển số xe",
+      "title": "Biển số vàng, dải xanh dương",
+      "text": "Biển số Israel nền **vàng**, có dải xanh dương bên trái. !!Kiểu này cũng rất phổ biến ở Bờ Tây!!; Jordan và UAE dùng biển trắng, Tunisia dùng biển đen.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 2,
+      "confusable": [
+        "JO",
+        "AE",
+        "TN"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_Licence_Plate.png",
+          "maps": "/images/israel-west-bank/il_Licence_Plate.png"
+        }
+      ]
+    },
+    {
+      "id": "IL-002",
+      "src": [
+        "UXde"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Xe đen ăng-ten dài (Gen 3)",
+      "text": "Phần lớn ảnh camera thế hệ 3 (Gen 3) chụp bằng xe **đen, ăng-ten dài**. Cũng gặp xe đen không ăng-ten và xe bạc ăng-ten ngắn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_car.png",
+          "maps": "https://goo.gl/maps/HKkcWapSvEt2eQqK7"
+        }
+      ]
+    },
+    {
+      "id": "IL-003",
+      "src": [
+        "26il"
+      ],
+      "section": "nhận diện",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Chữ Hebrew và chữ Ả Rập",
+      "text": "Hai ngôn ngữ chính là ++chữ Hebrew, gần như chỉ có ở Israel và Bờ Tây++, và chữ Ả Rập, đặc biệt phổ biến ở Bờ Tây.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 5,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_language.png",
+          "maps": "/images/israel-west-bank/il_language.png"
+        }
+      ]
+    },
+    {
+      "id": "IL-004",
+      "src": [
+        "cY6B"
+      ],
+      "section": "nhận diện",
+      "topic": "cảnh quan & thực vật",
+      "title": "Bắc xanh Địa Trung Hải, nam khô cằn",
+      "text": "Cảnh quan chuyển dần từ **Địa Trung Hải xanh** ở phía bắc sang **rất khô cằn** ở phía nam.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_landscape.png",
+          "maps": "https://goo.gl/maps/hhScwquZcUzWESXW9"
+        }
+      ]
+    },
+    {
+      "id": "IL-005",
+      "src": [
+        "Xg52"
+      ],
+      "section": "nhận diện",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Nhà đá sáng, dáng khối vuông",
+      "text": "Kiến trúc thường là nhà đá **màu sáng ấm**, dáng khối vuông. Nhà kiểu Địa Trung Hải mái ngói cam phổ biến hơn các nước Trung Đông khác, nhưng mái bằng vẫn rất thường gặp.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_architecture.png",
+          "maps": "https://maps.app.goo.gl/tqduKCT4yWSuyqmU9"
+        }
+      ]
+    },
+    {
+      "id": "IL-006",
+      "src": [
+        "cn98"
+      ],
+      "section": "nhận diện",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch mép vàng, vạch giữa trắng",
+      "text": "Đường thường có **vạch mép vàng**, vạch giữa trắng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [
+        "JO"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/IL_Roadlines.png",
+          "maps": "https://goo.gl/maps/xkmsD4obYzcgY9TE9"
+        }
+      ]
+    },
+    {
+      "id": "IL-007",
+      "src": [
+        "OiB7"
+      ],
+      "section": "nhận diện",
+      "topic": "đường sá & vỉa hè",
+      "title": "Bó vỉa sọc đỏ-trắng",
+      "text": "Bó vỉa hay sơn sọc: **đỏ-trắng** phổ biến nhất, đen-trắng cũng khá thường gặp; đỏ-vàng và xanh dương-trắng hiếm hơn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_kerb.png",
+          "maps": "https://goo.gl/maps/mJ43fQbgtLbgBhdA6"
+        }
+      ]
+    },
+    {
+      "id": "IL-008",
+      "src": [
+        "aDf0"
+      ],
+      "section": "nhận diện",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hộ lan loại A và loại B",
+      "text": "Cả hộ lan loại A và loại B đều phổ biến. !!Ở Trung Đông, chỉ Thổ Nhĩ Kỳ cũng dùng phổ biến hộ lan loại B!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "TR"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_guardrails.png",
+          "maps": "https://maps.app.goo.gl/PkfkPFXcEzUTqLLV7"
+        }
+      ]
+    },
+    {
+      "id": "IL-009",
+      "src": [
+        "LiS4"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển mũi tên khúc cua trắng trên đen",
+      "text": "Biển mũi tên chỉ khúc cua **trắng trên nền đen**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "JO"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/Israeli_Chevron.png",
+          "maps": "https://goo.gl/maps/z8QaiRb6dxX6qdBfA"
+        }
+      ]
+    },
+    {
+      "id": "IL-010",
+      "src": [
+        "8sED"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Mốc cây số viền đỏ/xanh lá/xanh dương",
+      "text": "Cột mốc cây số nền trắng, viền **dày màu đỏ, xanh lá hoặc xanh dương**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_kmmarker.png",
+          "maps": "https://goo.gl/maps/f9CSv2NjepEtSyuJ7"
+        }
+      ]
+    },
+    {
+      "id": "IL-011",
+      "src": [
+        "QlFr"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển dừng vẽ bàn tay",
+      "text": "Biển dừng không ghi chữ mà vẽ hình ++bàn tay++ thay cho chữ 'stop'.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_stopsign.png",
+          "maps": "https://goo.gl/maps/EMEy9HCscujaXCzz9"
+        }
+      ]
+    },
+    {
+      "id": "IL-012",
+      "src": [
+        "ik9R"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Chân cột điện sọc đen trắng",
+      "text": "Cột điện thường có phần chân sơn **sọc đen trắng**.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/IL_Stripy_Pole.png",
+          "maps": "https://goo.gl/maps/LXHfbNpdLbwJqFQbA"
+        }
+      ]
+    },
+    {
+      "id": "IL-013",
+      "src": [
+        "q6eN"
+      ],
+      "section": "nhận diện",
+      "topic": "cột điện",
+      "title": "Cột điện khung lưới mắt cáo",
+      "text": "Cột điện khung **lưới mắt cáo** rất phổ biến.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/IL_Mesh_Pole.png",
+          "maps": "https://goo.gl/maps/B5DxzkHEwCVxpCiR6"
+        }
+      ]
+    },
+    {
+      "id": "IL-014",
+      "src": [
+        "5SOq"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển cảnh báo vàng trên cột điện",
+      "text": "Biển cảnh báo **màu vàng** này thường thấy gắn trên cột điện.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_utilitypolesigns.png",
+          "maps": "https://goo.gl/maps/xvwWTaqLSTT8Hvs68"
+        }
+      ]
+    },
+    {
+      "id": "IL-015",
+      "src": [
+        "laqT"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Miền nam và Bờ Tây phủ sóng thưa",
+      "text": "Bản đồ phủ sóng cho thấy miền nam Israel và phần lớn Bờ Tây có ảnh rất thưa.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_coverage1.png",
+          "maps": "/images/israel-west-bank/ilps_coverage.png"
+        }
+      ]
+    },
+    {
+      "id": "IL-016",
+      "src": [
+        "McC9"
+      ],
+      "section": "vùng",
+      "topic": "tên miền & điện thoại",
+      "title": "Mã điện thoại theo vùng",
+      "text": "Mỗi vùng có **mã điện thoại** riêng — chỉ những mã xuất hiện trên bản đồ mã vùng mới mang tính vùng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "region": "",
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_areacodes.png",
+          "maps": "/images/israel-west-bank/ilps_areacodes.png"
+        }
+      ]
+    },
+    {
+      "id": "IL-017",
+      "src": [
+        "4Y89"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Camera thế hệ 4 chỉ ở Israel",
+      "text": "Camera thế hệ 4 (Gen 4) chỉ xuất hiện ở một số khu vực của Israel, chụp bằng xe **đen**.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_gen4.png",
+          "maps": "https://goo.gl/maps/rg94vCLJCmMKAWLe7"
+        }
+      ]
+    },
+    {
+      "id": "IL-018",
+      "src": [
+        "HUcN"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Thế hệ 4 thường dính vết bẩn ống kính",
+      "text": "Phần lớn ảnh thế hệ 4 (Gen 4) có **vết bẩn ống kính trước**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_gen4smudge.png",
+          "maps": "https://goo.gl/maps/RNk8F2LsWxDMJgVD6"
+        }
+      ]
+    },
+    {
+      "id": "IL-019",
+      "src": [
+        "dPE9"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Thế hệ 4 ống kính sạch quanh Tel Aviv",
+      "text": "Ảnh thế hệ 4 (Gen 4) **ống kính sạch** chủ yếu tìm thấy quanh Tel Aviv.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "Tel Aviv",
+      "region_lat": 32.0853,
+      "region_lng": 34.7818,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_gen4nosmudge.png",
+          "maps": "https://goo.gl/maps/MVV1iCyrao6vyc9RA"
+        }
+      ]
+    },
+    {
+      "id": "IL-020",
+      "src": [
+        "XZS5"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Miền Bắc Israel: núi và xanh",
+      "text": "**Miền Bắc Israel** thường nhiều núi và **xanh** hơn hẳn phần còn lại, hầu như luôn thấy đồi núi phủ rừng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "miền Bắc Israel",
+      "region_lat": 32.9,
+      "region_lng": 35.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_northlandscape.png",
+          "maps": "https://goo.gl/maps/eQDpMa2zBoWHzE5f7"
+        }
+      ]
+    },
+    {
+      "id": "IL-021",
+      "src": [
+        "DjZZ"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Miền Trung Israel: bằng phẳng, nhiều thành phố",
+      "text": "**Miền Trung Israel** bằng phẳng, có nhiều thành phố; đường cao tốc ở đây thường tốt hơn miền nam và miền bắc.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "miền Trung Israel",
+      "region_lat": 32.05,
+      "region_lng": 34.85,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_centrallandscape.png",
+          "maps": "https://goo.gl/maps/G6BQgcK88r3toJir6"
+        }
+      ]
+    },
+    {
+      "id": "IL-022",
+      "src": [
+        "5uEB"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Miền Nam Israel: cực kỳ khô, nhiều cát",
+      "text": "**Miền Nam Israel** cực kỳ khô và nhiều cát. !!Phía đông Bờ Tây cũng có đặc điểm này!!",
+      "scope": "cũng đúng ở phía đông Bờ Tây",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "miền Nam Israel",
+      "region_lat": 30.6,
+      "region_lng": 34.8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_southdry.png",
+          "maps": "https://goo.gl/maps/iJSjR7KCdPup1QHC7"
+        }
+      ]
+    },
+    {
+      "id": "IL-023",
+      "src": [
+        "cUXB"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Tây Jerusalem: dễ nhầm miền Bắc",
+      "text": "Khu vực **phía tây Jerusalem** dễ nhầm với miền Bắc vì cũng có đồi xanh, ruộng rẫy rải rác. !!Miền Bắc đôi khi có thung lũng bằng phẳng rộng, còn khu vực Jerusalem luôn nhiều đồi; nhà xây bằng đá Jerusalem là dấu hiệu riêng của khu vực này!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "phía tây Jerusalem",
+      "region_lat": 31.78,
+      "region_lng": 35.15,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_jerusalemlandscape.png",
+          "maps": "https://goo.gl/maps/9YnBmm9MiU9dv7YB9"
+        }
+      ]
+    },
+    {
+      "id": "IL-024",
+      "src": [
+        "yoLh"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Bờ Tây: bán khô hạn kiểu Địa Trung Hải",
+      "text": "Phần lớn **Bờ Tây** có cảnh quan Địa Trung Hải bán khô hạn: xanh hơn miền nam Israel, khô hơn miền bắc và khu vực tây Jerusalem, nhiều đồi và ít nông nghiệp hơn miền trung.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Bờ Tây (West Bank)",
+      "region_lat": 31.9,
+      "region_lng": 35.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_landscape.png",
+          "maps": "https://goo.gl/maps/3ouHpyxHgSiaJz717"
+        }
+      ]
+    },
+    {
+      "id": "IL-025",
+      "src": [
+        "l6Gd"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Đá Jerusalem phủ khắp mặt nhà",
+      "text": "Ở Jerusalem và các thành phố lân cận thuộc Bờ Tây, hầu hết nhà xây bằng ++đá Jerusalem++. !!Nhà mới có bề mặt đá nhẵn hơn hẳn nhà cũ; vài căn nhà đơn lẻ ở nơi khác cũng dùng loại đá này!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "Jerusalem",
+      "region_lat": 31.7683,
+      "region_lng": 35.2137,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_jerusalemarchitecture.png",
+          "maps": "https://goo.gl/maps/E14v1onUfVCFCYBM7"
+        }
+      ]
+    },
+    {
+      "id": "IL-026",
+      "src": [
+        "bTSZ"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đồn điền chà là gần biên giới Jordan",
+      "text": "Các đồn điền **chà là** thường thấy gần biên giới Jordan.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [
+        "JO"
+      ],
+      "region": "thung lũng sông Jordan, gần biên giới Jordan",
+      "region_lat": 32.3,
+      "region_lng": 35.55,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_palmplantation.png",
+          "maps": "https://goo.gl/maps/i1QuZXupR7k7CeW96"
+        }
+      ]
+    },
+    {
+      "id": "IL-027",
+      "src": [
+        "8ktx"
+      ],
+      "section": "vùng",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Tường đá ghép xi măng ở miền Bắc",
+      "text": "**Tường đá** ghép bằng xi măng thường thấy ở miền Bắc Israel.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "miền Bắc Israel",
+      "region_lat": 32.9,
+      "region_lng": 35.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_rockwalls.png",
+          "maps": "https://goo.gl/maps/Ano5FHMymHTTryyU9"
+        }
+      ]
+    },
+    {
+      "id": "IL-028",
+      "src": [
+        "8SBk"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Biển Chết: khô cằn bao quanh",
+      "text": "**Biển Chết** dễ nhận ra nhờ sự khô cằn bao quanh. !!Cũng nhìn thấy được từ phía Jordan và Bờ Tây!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [
+        "JO"
+      ],
+      "region": "Biển Chết (Dead Sea)",
+      "region_lat": 31.5,
+      "region_lng": 35.47,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_deadsea.png",
+          "maps": "https://goo.gl/maps/6NrREqt9Dsp3kpDR6"
+        }
+      ]
+    },
+    {
+      "id": "IL-029",
+      "src": [
+        "6r1q"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Biển Galilee: cây cối rậm rạp hơn Biển Chết",
+      "text": "Ngoài Biển Chết và Địa Trung Hải, vùng nước lớn còn lại là **biển Galilee**; cây cối quanh bờ rậm rạp hơn hẳn Biển Chết nên dễ phân biệt.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "biển Galilee (Sea of Galilee)",
+      "region_lat": 32.8,
+      "region_lng": 35.59,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_seaofgalilee.png",
+          "maps": "https://goo.gl/maps/TQr8cV9ZA8REo1NK7"
+        }
+      ]
+    },
+    {
+      "id": "IL-030",
+      "src": [
+        "vYUO"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Núi Carmel: dãy dài tây bắc–đông nam",
+      "text": "**Núi Carmel** là dãy núi dài chạy hướng tây bắc–đông nam, gần Haifa, nhận ra qua hướng và kích thước. Trên đỉnh núi cũng có ảnh, cây xanh và rõ độ cao.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "núi Carmel (Mount Carmel), gần Haifa",
+      "region_lat": 32.73,
+      "region_lng": 35.05,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_mountcarmel.png",
+          "maps": "https://www.google.com/maps/@32.7675417,35.1001021,3a,75y,245.63h,85.59t/data=!3m6!1e1!3m4!1siG_WNEx2LKzuhR-vPuhr2g!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-031",
+      "src": [
+        "LWEc"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Núi Gilboa: khô, thấy từ xa",
+      "text": "**Núi Gilboa** trông khô cằn, nhận ra được từ xa và từ nhiều hướng. Trên đỉnh núi có ảnh, cây xanh và tầm nhìn đẹp xuống thung lũng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "núi Gilboa (Mount Gilboa)",
+      "region_lat": 32.47,
+      "region_lng": 35.42,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ilps_mountgilboa.png",
+          "maps": "https://www.google.com/maps/@32.4991773,35.4864055,3a,75y,259.27h,87.06t/data=!3m7!1e1!3m5!1s410LXPfVdPpF25et87jsfQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3D410LXPfVdPpF25et87jsfQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D356.51886%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-032",
+      "src": [
+        "8gNf"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Mương tưới nhỏ quanh Beit She'an",
+      "text": "Có thể thấy các **mương tưới nhỏ** ven đường quanh khu vực Beit She'an.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "khu vực Beit She'an",
+      "region_lat": 32.4966,
+      "region_lng": 35.4989,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_irrigationchannel.png",
+          "maps": "https://goo.gl/maps/vXdgc4GqrceYKohx7"
+        }
+      ]
+    },
+    {
+      "id": "IL-033",
+      "src": [
+        "isW8"
+      ],
+      "section": "vùng",
+      "topic": "biển số xe",
+      "title": "Bờ Tây: biển trắng chữ xanh lá",
+      "text": "Biển số Bờ Tây nền **trắng chữ xanh lá** (ảnh mờ ngả xanh nhẹ); xe công cộng như taxi, xe buýt thì đảo màu — ++nền xanh lá chữ trắng++ (ảnh mờ gần như toàn xanh). !!Biển số vàng của Israel cũng rất phổ biến ở Bờ Tây!!",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "Bờ Tây (West Bank)",
+      "region_lat": 31.9,
+      "region_lng": 35.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_licenceplates2.png",
+          "maps": "https://goo.gl/maps/EmGEvYsPGHrkzRun8"
+        }
+      ]
+    },
+    {
+      "id": "IL-034",
+      "src": [
+        "jBWo"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe an ninh Suzuki trắng ở Trung-Nam Bờ Tây",
+      "text": "Nhiều đoạn ở Bờ Tây có **xe đi kèm an ninh**; loại phổ biến nhất là xe Suzuki trắng nhỏ, gặp ở miền trung và nam.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "miền Trung và Nam Bờ Tây",
+      "region_lat": 31.8,
+      "region_lng": 35.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_followcarwhite.png",
+          "maps": "https://goo.gl/maps/bdpqi69cm1efcunK8"
+        }
+      ]
+    },
+    {
+      "id": "IL-035",
+      "src": [
+        "z5QI"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe an ninh Ford xanh đậm tây bắc Bờ Tây",
+      "text": "Một loại xe đi kèm khác là **xe Ford xanh đậm nhỏ**, gặp ở phía tây bắc Bờ Tây.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "phía tây bắc Bờ Tây",
+      "region_lat": 32.1,
+      "region_lng": 35.05,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_followcardarkblue.png",
+          "maps": "https://goo.gl/maps/a38qLgKhQomdi26x5"
+        }
+      ]
+    },
+    {
+      "id": "IL-036",
+      "src": [
+        "vqbJ"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe an ninh Citroën trắng lớn quanh Jerusalem",
+      "text": "Xe đi kèm **Citroën trắng lớn**, mang biển số Bờ Tây, xuất hiện quanh khu vực Jerusalem, rõ nhất ở Bethlehem và Ramallah. !!Hông xe có chữ in đậm 'SECURITY'; ảnh loại này luôn chụp bằng xe Google đen không ăng-ten!!",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "khu vực quanh Jerusalem (Bethlehem, Ramallah)",
+      "region_lat": 31.85,
+      "region_lng": 35.2,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_followcarbigwhite.png",
+          "maps": "https://goo.gl/maps/FkHz1cDrgoL7ZUhn8"
+        }
+      ]
+    },
+    {
+      "id": "IL-037",
+      "src": [
+        "nIuy"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường 90: dài nhất, chạy bắc-nam khô cằn",
+      "text": "**Đường 90** là đường dài nhất Israel, nhận ra qua sự khô cằn kết hợp hướng chạy gần như bắc–nam. !!Cẩn thận vì đôi khi trông giống đường 31 và 40!!",
+      "scope": "Đường 90 (Road 90)",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_90.png",
+          "maps": "https://goo.gl/maps/EpTsbrLa5KGEgu8TA"
+        }
+      ]
+    },
+    {
+      "id": "IL-038",
+      "src": [
+        "qZaS"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường 90 đoạn nam: núi khô phía đông",
+      "text": "Đoạn phía nam của Đường 90 có **dãy núi khô** phía đông, thường thấy cả cây chà là.",
+      "scope": "Đường 90, đoạn phía nam",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_90south.png",
+          "maps": "https://www.google.com/maps/@29.7413908,35.007595,3a,75y,33.38h,86.1t/data=!3m7!1e1!3m5!1sdJRA9qfoAXZ-BCtZlI4anA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DdJRA9qfoAXZ-BCtZlI4anA%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D104.547134%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-039",
+      "src": [
+        "SBtu"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "đường sá & vỉa hè",
+      "title": "Đường 2: biển Địa Trung Hải phía tây",
+      "text": "**Đường 2** thường nhận ra qua biển Địa Trung Hải nhìn thấy ở phía tây đường. !!Nếu thấy núi ở phía đông, bạn đang ở đoạn giữa Haifa và Zikhron Yaakov!!",
+      "scope": "Đường 2 (Road 2)",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_road2.png",
+          "maps": "https://www.google.com/maps/@32.7498986,34.9518176,3a,75y,2.39h,88.92t/data=!3m6!1e1!3m4!1sUt4eHtL5YHnk78xsYWxAPQ!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-040",
+      "src": [
+        "D6Hi"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Núi Tavor: dáng tròn mềm",
+      "text": "**Núi Tavor**, thuộc Northern District, nhận ra qua dáng **tròn mềm**.",
+      "scope": "núi Tavor",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_mounttavor.png",
+          "maps": "https://goo.gl/maps/tphCsAKrSi5UxEyY8"
+        }
+      ]
+    },
+    {
+      "id": "IL-041",
+      "src": [
+        "pTNG"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "địa hình & màu đất",
+      "title": "Công viên quốc gia Timna: núi mọi hướng",
+      "text": "**Công viên quốc gia Timna** nhận ra qua sự khô cằn hoàn toàn kết hợp các dãy núi bao quanh **mọi hướng**.",
+      "scope": "công viên quốc gia Timna",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_timna.png",
+          "maps": "https://www.google.com/maps/@29.7883991,34.9728739,3a,90y,253.47h,91.28t/data=!3m6!1e1!3m4!1srQYeZ-dZHaU5W8yiJEZCwg!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-042",
+      "src": [
+        "YgqZ"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Núi đá cao phía đông Eilat",
+      "text": "Những **dãy núi đá cao** phía đông Eilat khiến thành phố này rất dễ nhận ra.",
+      "scope": "Eilat",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_eilatmountain.png",
+          "maps": "https://www.google.com/maps/@29.5672287,34.9657281,3a,35.6y,115.87h,90.5t/data=!3m6!1e1!3m4!1sqRUy1UVGxfGle5kVYgchbg!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-043",
+      "src": [
+        "gafP"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Núi lưng lạc đà nhận ra Kiryat Shmona",
+      "text": "Dãy núi ở cực bắc Israel có hình dáng hơi giống **lưng lạc đà**. Nếu đang trong thành phố mà thấy dãy núi này ở phía tây, đó là Kiryat Shmona.",
+      "scope": "Kiryat Shmona",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_kiryatshmona.png",
+          "maps": "https://goo.gl/maps/8sCuhVixZ8fLtng18"
+        }
+      ]
+    },
+    {
+      "id": "IL-044",
+      "src": [
+        "bhS4"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Hồ chứa lớn bắc khu Hasolelim",
+      "text": "Phía bắc khu bảo tồn rừng Hasolelim có một **hồ chứa nước lớn**.",
+      "scope": "khu bảo tồn rừng Hasolelim",
+      "uniqueness": "hiếm",
+      "weight": 1,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_hasolelim.png",
+          "maps": "https://goo.gl/maps/wfBUmAiXe5txiGBD7"
+        }
+      ]
+    },
+    {
+      "id": "IL-045",
+      "src": [
+        "hFUY"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "đường sá & vỉa hè",
+      "title": "Tel Aviv: xe đậu kín ven đường",
+      "text": "Ở Tel Aviv rất khó tìm chỗ đỗ xe nên ven đường hầu như luôn **đầy xe đậu**. !!Nếu chắc chắn đang ở Tel Aviv mà thấy còn chỗ trống, khả năng cao là ở phía bắc thành phố!!",
+      "scope": "Tel Aviv",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_telavivparking.png",
+          "maps": "https://goo.gl/maps/mp1DsLhHH8rHavBJA"
+        }
+      ]
+    },
+    {
+      "id": "IL-046",
+      "src": [
+        "rMis"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển trắng viền xanh dương ở Jerusalem",
+      "text": "Biển hình chữ nhật **trắng, viền xanh dương mảnh** này thường thấy ở Jerusalem.",
+      "scope": "Jerusalem",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_jerusalemsign.png",
+          "maps": "https://www.google.com/maps/@31.7957494,35.2077627,3a,26.4y,2.29h,100.33t/data=!3m6!1e1!3m4!1sBCMv6RJvfbwDhEBN8DmgYw!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-047",
+      "src": [
+        "NQSw"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cảnh quan & thực vật",
+      "title": "Jericho: chà là, đô thị thưa và nghèo",
+      "text": "**Jericho** thường nhận ra qua cây chà là trong khu đô thị thưa thớt, trông nghèo.",
+      "scope": "Jericho",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_jericho.png",
+          "maps": "https://goo.gl/maps/UxwfBqkZpgmhGxwd7"
+        }
+      ]
+    },
+    {
+      "id": "IL-048",
+      "src": [
+        "n3eR"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Ramallah: bồn nước đen dày đặc",
+      "text": "Ở Ramallah phần lớn nhà có nhiều **bồn nước đen** trên mái. !!Một số thành phố khác ở cả Bờ Tây lẫn Israel cũng có bồn nước đen, nhưng số lượng dày đặc trên từng mái nhà là điểm riêng của Ramallah!!",
+      "scope": "Ramallah",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_ramallahwatertanks.png",
+          "maps": "https://goo.gl/maps/PhMiK5g95CMAki9f7"
+        }
+      ]
+    },
+    {
+      "id": "IL-049",
+      "src": [
+        "x53j"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Gạch khảm xám dáng tháp ở Harish",
+      "text": "Kiểu tường **gạch khảm xám** dáng tháp chỉ có ở thành phố Harish.",
+      "scope": "Harish",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_harishhouse.png",
+          "maps": "https://www.google.com/maps/@32.4601767,35.0436309,3a,49y,41.16h,102.28t/data=!3m6!1e1!3m4!1sUQBfK4jKH-Fk2KXivzMEEA!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-050",
+      "src": [
+        "xiPx"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Đèn trắng ba nhánh ở Nahariya",
+      "text": "Đèn đường **trắng ba nhánh, bóng tròn trên đỉnh** chỉ có ở Nahariya.",
+      "scope": "Nahariya",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_nahariyalamp.png",
+          "maps": "https://www.google.com/maps/@33.0089431,35.0978896,3a,42.9y,282.97h,86.43t/data=!3m6!1e1!3m4!1sliFC5p4zZ5m5TpmI-LO5tQ!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-051",
+      "src": [
+        "BogJ"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Đèn dáng tháp Barad-dûr ở Acre",
+      "text": "Đèn đường dáng giống tháp Barad-dûr (Chúa tể những chiếc nhẫn) chỉ có ở Acre, có nhiều màu khác nhau. !!Miền Trung Israel cũng có đèn na ná, nhưng khoảng cách giữa hai 'sừng' trên đỉnh đèn giúp xác nhận là Acre!!",
+      "scope": "Acre (Akko)",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_acrelamp.png",
+          "maps": "https://goo.gl/maps/kQmEWrXhY7Eob1TZA"
+        }
+      ]
+    },
+    {
+      "id": "IL-052",
+      "src": [
+        "87Ha"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Đèn một cao một thấp ở Netivot",
+      "text": "Đèn kim loại **một cao một thấp**, dáng góc cạnh, chỉ có ở Netivot.",
+      "scope": "Netivot",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_netivotlamp.png",
+          "maps": "https://www.google.com/maps/@31.4254348,34.5960231,3a,51.9y,174.24h,91.83t/data=!3m6!1e1!3m4!1sBWkwj08SL9bIy3-gnxEnTQ!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-053",
+      "src": [
+        "TTYJ"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Chân cột xanh dương-trắng ở Eilat",
+      "text": "Cột điện sơn **xanh dương-trắng ở chân cột** chỉ có ở Eilat.",
+      "scope": "Eilat",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_eilatpole.png",
+          "maps": "https://goo.gl/maps/mEK5UDjicvFPYdLMA"
+        }
+      ]
+    },
+    {
+      "id": "IL-054",
+      "src": [
+        "5VTI"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hàng rào vàng ở Kiryat Motzkin",
+      "text": "Hàng rào và cột biển báo **màu vàng** chỉ có ở Kiryat Motzkin.",
+      "scope": "Kiryat Motzkin",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_kiryatmotzkinfence.png",
+          "maps": "https://goo.gl/maps/7a5J9PUkw8Uph9ocA"
+        }
+      ]
+    },
+    {
+      "id": "IL-055",
+      "src": [
+        "o2lV"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "hộ lan & rào chắn",
+      "title": "Hàng rào xanh dương-trắng ở Ashdod",
+      "text": "Kiểu hàng rào **xanh dương-trắng** rất hay gặp ở Ashdod.",
+      "scope": "Ashdod",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_ashdodfence.png",
+          "maps": "https://goo.gl/maps/u4uef4jWJnKak2Lc6"
+        }
+      ]
+    },
+    {
+      "id": "IL-056",
+      "src": [
+        "0SY5"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Bethlehem: số nhà hai kiểu số Ả Rập",
+      "text": "Ở Bethlehem, biển số nhà màu xanh dương ghi **số Ả Rập** ở góc trên trái và **số Ả Rập Đông** ở góc dưới phải, ngăn bằng một **gạch chéo**; biển tên đường cũng theo dáng này.",
+      "scope": "Bethlehem",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/ps_betlehemhousenumber.png",
+          "maps": "https://goo.gl/maps/8DW1NTcm7GbR5BQdA"
+        }
+      ]
+    },
+    {
+      "id": "IL-057",
+      "src": [
+        "wUDq"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Số nhà hình khóa Sol ở Rosh Haayin",
+      "text": "Biển số nhà ở Rosh Haayin màu xanh dương, có hình **khóa Sol (G-clef)** ở góc dưới trái.",
+      "scope": "Rosh Haayin",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_roshhaayinhousenumber.png",
+          "maps": "https://goo.gl/maps/CL5WbWoEM2Xox64QA"
+        }
+      ]
+    },
+    {
+      "id": "IL-058",
+      "src": [
+        "B8PX"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Cờ Israel trên số nhà ở Ness Ziona",
+      "text": "Ở Ness Ziona, biển số nhà có in **cờ Israel**.",
+      "scope": "Ness Ziona",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_nesszionahousenumber.png",
+          "maps": "https://goo.gl/maps/51TcLiNaqaY5ny3UA"
+        }
+      ]
+    },
+    {
+      "id": "IL-059",
+      "src": [
+        "algU"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Số nhà hình khiên ở Herzliya",
+      "text": "Biển số nhà **hình khiên màu xanh dương** chỉ có ở Herzliya.",
+      "scope": "Herzliya",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_herzliyahousenumber.png",
+          "maps": "https://www.google.com/maps/@32.1636082,34.8452915,3a,15y,274.43h,90.35t/data=!3m6!1e1!3m4!1sKCqd6MMHcmRKgiNpkFcDuQ!2e0!7i13312!8i6656?entry=ttu"
+        }
+      ]
+    },
+    {
+      "id": "IL-060",
+      "src": [
+        "OyOI"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Bnei Brak: cộng đồng Do Thái chính thống",
+      "text": "Bnei Brak là khu vực người Do Thái **cực kỳ chính thống**, chỉ cần nhìn cách ăn mặc tôn giáo của người đi đường là nhận ra.",
+      "scope": "Bnei Brak",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_bneibrak.png",
+          "maps": "https://goo.gl/maps/fkBXjudj1T29eJL57"
+        }
+      ]
+    },
+    {
+      "id": "IL-061",
+      "src": [
+        "ohFr"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "biển báo",
+      "title": "Biển vòng xuyến dày/khối lớn ở Raanana",
+      "text": "Biển vòng xuyến ở Raanana thường rất **dày** hoặc gắn trên một **khối lập phương lớn**.",
+      "scope": "Raanana",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_raananaroundabout.png",
+          "maps": "https://goo.gl/maps/TghQA3fPPdXUqFGu5"
+        }
+      ]
+    },
+    {
+      "id": "IL-062",
+      "src": [
+        "WRHe"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Ống khói công nghiệp bắc Netanya",
+      "text": "Những **ống khói công nghiệp cao** ven biển phía bắc Netanya có thể thấy từ rất xa.",
+      "scope": "phía bắc Netanya",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_chimneys.png",
+          "maps": "https://goo.gl/maps/B6uNbaSr1Hg4sz5A8"
+        }
+      ]
+    },
+    {
+      "id": "IL-063",
+      "src": [
+        "fagW"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "camera & xe Google",
+      "title": "Xe an ninh Hyundai xám ở Rahat",
+      "text": "Xe đi kèm **Hyundai xám** chỉ xuất hiện ở Rahat.",
+      "scope": "Rahat",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_rahatfollow.png",
+          "maps": "https://goo.gl/maps/dSofA6vuqb3CNgMh6"
+        }
+      ]
+    },
+    {
+      "id": "IL-064",
+      "src": [
+        "qG8X"
+      ],
+      "section": "phủ sóng đặc biệt",
+      "topic": "camera & xe Google",
+      "title": "Israel National Trail: ảnh ba lô camera xuyên quốc gia",
+      "text": "**Israel National Trail** xuyên suốt cả nước, là một trong những tuyến ảnh ba lô camera (trekker) dài nhất thế giới, đi qua gần như mọi kiểu địa hình — từ sa mạc đá phía nam đến rừng rậm phía bắc. Dọc đường có các vạch đánh dấu, thường màu cam-xanh dương-trắng nhưng cũng có bảng màu khác.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/israel-west-bank/il_nationaltrail.png",
+          "maps": "https://goo.gl/maps/vcj3pP9pRe7rasEN8"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "src": "TdSw",
+      "reason": "ảnh tổng hợp"
+    },
+    {
+      "src": "5n45",
+      "reason": "ảnh tổng hợp"
+    }
+  ]
+}

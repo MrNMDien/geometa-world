@@ -1,0 +1,263 @@
+{
+ "slug": "iceland",
+ "code": "IS",
+ "name_vi": "Iceland",
+ "name_en": "Iceland",
+ "continent": "Châu Âu",
+ "subregion": "Bắc Âu",
+ "capital": "Reykjavík",
+ "lat": 64.9,
+ "lng": -18.5,
+ "bbox": [63.3, -24.5, 66.6, -13.5],
+ "location_vi": "Đảo quốc ở Bắc Đại Tây Dương, giữa Greenland và Na Uy, không giáp nước nào; núi lửa và sông băng phủ khắp đảo.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu"],
+  "languages": ["tiếng Iceland"],
+  "tld": ".is",
+  "phone": "+354",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng toàn bộ, chữ xanh dương, không có dải xanh châu Âu bên trái",
+  "road_lines": "Toàn bộ vạch kẻ đường màu trắng, không có vạch vàng",
+  "coverage": "Phủ sóng khá thưa, dày nhất ở tây nam; camera thế hệ 3 là xe trắng ăng-ten dài, thế hệ 4 là xe bán tải đỏ hoặc trắng bị làm mờ khá kỹ"
+ },
+ "summary": "Iceland là đảo quốc Bắc Âu lái xe bên phải, cảnh quan ++hoang vu, gần như không cây cối++ và đất núi lửa xám đen rất riêng, không giống bất kỳ nước Bắc Âu nào khác. Cột tiêu vàng phản quang trắng phủ khắp mọi con đường nông thôn, biển báo nền vàng và biển người đi bộ 4 sọc nền vàng (chỉ Iceland có) là các dấu hiệu chốt mạnh. Vạch kẻ đường toàn trắng, không có vạch vàng như Na Uy hay Phần Lan.",
+ "summary_images": ["https://www.plonkit.net/images/iceland/0_is.png"],
+ "toolkit": ["cột tiêu", "địa hình & màu đất", "biển báo", "chữ viết & ngôn ngữ", "vạch kẻ đường", "camera & xe Google"],
+ "confusions": [
+  { "with": "FO", "how_to_tell": "Chữ ð cũng có trong tiếng Faroe" },
+  { "with": "DK", "how_to_tell": "Chữ æ cũng có trong tiếng Đan Mạch" },
+  { "with": "NO", "how_to_tell": "Na Uy cũng có vạch vàng và biển mũi tên chỉ khúc cua đen vàng tương tự" },
+  { "with": "FI", "how_to_tell": "Phần Lan cũng có vạch vàng, biển mũi tên cua màu tương tự và biển báo nền vàng" }
+ ],
+ "cards": [
+  {
+   "id": "IS-001", "src": ["0vwU"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe bán tải đỏ trắng ở thế hệ 4",
+   "text": "Ảnh camera thế hệ 4 chụp từ **xe bán tải màu đỏ hoặc trắng**, được làm mờ khá kỹ.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Iceland_cars.png", "maps": "https://maps.app.goo.gl/Wb8e89cxpxEzk7XK7" }]
+  },
+  {
+   "id": "IS-002", "src": ["bPcD"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe trắng ăng-ten dài ở thế hệ 3",
+   "text": "Xe camera thế hệ 3 ở Iceland là **xe màu trắng** có **ăng-ten dài**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Iceland_antenna.png", "maps": "https://goo.gl/maps/uRVqyeA82gvRgJtz8" }]
+  },
+  {
+   "id": "IS-003", "src": ["tHAX"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển trắng chữ xanh, không dải châu Âu",
+   "text": "Biển số Iceland **toàn trắng, chữ xanh dương**; khác phần lớn châu Âu, ++không có dải xanh châu Âu bên trái++. Chữ xanh có thể khó thấy vì ảnh bị làm mờ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/k7XBOxn.png", "maps": "/images/iceland/k7XBOxn.png" }]
+  },
+  {
+   "id": "IS-004", "src": ["Et2D"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu vàng khắp đường nông thôn",
+   "text": "Cột tiêu Iceland ++màu vàng, phản quang trắng++, cực kỳ phổ biến, gặp ở gần như mọi đoạn đường nông thôn.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Iceland_Bollard.jpg", "maps": "https://maps.app.goo.gl/8UepTkzk7BVJqkie6" }]
+  },
+  {
+   "id": "IS-005", "src": ["4Z9g"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Cảnh hoang vu không cây, đất xám núi lửa",
+   "text": "Iceland thường trông **hoang vu, không cây cối**, đất phần lớn **xám sẫm gốc núi lửa**. !!Vì không có cây, cảnh Iceland không giống bất kỳ nước Bắc Âu nào khác!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281156_29.png", "maps": "https://maps.app.goo.gl/LrsekuhwJWfW2cd1A" }]
+  },
+  {
+   "id": "IS-006", "src": ["T5Vc"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Địa hình núi lửa kỳ lạ",
+   "text": "Iceland hoạt động địa chất mạnh, địa hình gồ ghề nhiều núi; hay gặp hồ địa nhiệt, cánh đồng dung nham, thung lũng nứt tách và khối đá dựng đứng kỳ lạ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Iceland_Volcanic.png", "maps": "https://maps.app.goo.gl/ejfXoukw1Z771E8u7" }]
+  },
+  {
+   "id": "IS-007", "src": ["X4vj"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường vàng, ô số viền nét đứt",
+   "text": "Biển chỉ đường Iceland **nền vàng**, có ô trắng ghi số đường. !!Ô viền nét đứt là số đường gần đó, không phải đường đang đi!!. Biển chỉ nông trại nhỏ thường nền xanh hoặc trắng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281161_29.png", "maps": "https://maps.app.goo.gl/14XEuqwuTDTE3YV6A" }]
+  },
+  {
+   "id": "IS-008", "src": ["sZf3"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển người đi bộ 4 sọc, nền hơi vàng",
+   "text": "Biển người đi bộ Iceland có **4 sọc**, nền hơi **ánh vàng**. ++Đây là nước châu Âu duy nhất có biển người đi bộ nền vàng++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281164_29.png", "maps": "https://maps.app.goo.gl/QdxEZhKzzPGrkY5t8" }]
+  },
+  {
+   "id": "IS-009", "src": ["JmkG"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ ð þ æ riêng biệt",
+   "text": "Tiếng Iceland có vài chữ riêng: **ð, þ, æ**, cùng nguyên âm có dấu á é í ó ö ú ý. !!Chữ ð cũng có trong tiếng Faroe; chữ æ cũng có trong tiếng Đan Mạch, Na Uy, Faroe!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 1, "confusable": ["FO", "DK", "NO"],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/is_language.png", "maps": "/images/iceland/is_language.png" }]
+  },
+  {
+   "id": "IS-010", "src": ["F8Gs"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển tên đường trắng, khung kim loại mỏng",
+   "text": "Biển tên đường nền trắng chữ đen, thường có **khung kim loại mỏng**, gắn trên cột đèn hoặc đèn giao thông.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281163_29.png", "maps": "https://maps.app.goo.gl/yqxLLkuRyFTb9mkn9" }]
+  },
+  {
+   "id": "IS-011", "src": ["Z7Bu"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch kẻ đường toàn trắng, không vàng",
+   "text": "Vạch kẻ đường Iceland ++toàn màu trắng++, không có vạch vàng. !!Thấy vạch vàng ở khung cảnh Bắc Âu thì nên nghĩ đến Na Uy hoặc Phần Lan!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": ["NO", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281165_29.png", "maps": "https://maps.app.goo.gl/kkNf7AwC9TBqksUg7" }]
+  },
+  {
+   "id": "IS-012", "src": ["oi9u"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua đen vàng",
+   "text": "Biển mũi tên chỉ khúc cua Iceland **đen, mũi tên vàng**. !!Na Uy và Phần Lan có màu tương tự; Thụy Điển thì xanh dương vàng khác hẳn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["NO", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281167_29.png", "maps": "https://maps.app.goo.gl/SEQnvopeZpXqhGmTA" }]
+  },
+  {
+   "id": "IS-013", "src": ["1WGJ"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển báo nền vàng giống Thụy Điển, Phần Lan",
+   "text": "Giống Thụy Điển và Phần Lan, biển báo Iceland có **nền vàng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 2, "confusable": ["SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Screenshot__281168_29.png", "maps": "https://maps.app.goo.gl/hqQcTTprxipFxUUe9" }]
+  },
+  {
+   "id": "IS-014", "src": ["WZXG"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Phủ sóng thưa, dày nhất ở tây nam",
+   "text": "Iceland phủ sóng khá thưa; **tây nam** là vùng phủ dày nhất. Chỉ vài con đường nội địa có ảnh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/iceland_Coverage_Map.png", "maps": "/images/iceland/iceland_Coverage_Map.png" }]
+  },
+  {
+   "id": "IS-015", "src": ["C9oY"], "section": "vùng", "topic": "địa danh",
+   "title": "Số đường theo vùng, vành đai luôn là số 1",
+   "text": "Đường vành đai bao quanh cả đảo mang **số 1 duy nhất**. Chữ số đầu của các đường khác theo vùng, tăng dần từ 2 ở phía nam đến 9, xoay theo chiều kim đồng hồ quanh đảo.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Iceland-road-numbering-map.png", "maps": "/images/iceland/Iceland-road-numbering-map.png" }]
+  },
+  {
+   "id": "IS-016", "src": ["88qE"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi đỉnh bằng ở vùng Westfjords",
+   "text": "Vùng Westfjords có nhiều vịnh hẹp, bao quanh bởi núi cao vừa phải, phần lớn **đỉnh bằng phẳng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng Westfjords", "region_lat": 65.9, "region_lng": -22.0,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/WestFjords_Hint.png", "maps": "https://maps.app.goo.gl/c14fhU4MAF2g2GWS9" }]
+  },
+  {
+   "id": "IS-017", "src": ["3eR6"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Vịnh hẹp núi lởm chởm ở cực đông",
+   "text": "Cực đông đất nước cũng có nhiều vịnh hẹp, nhưng núi thường **to và lởm chởm** hơn vùng Westfjords.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng cực đông Iceland", "region_lat": 65.0, "region_lng": -14.0,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/iceland_Eastfjords_Hint.png", "maps": "https://maps.app.goo.gl/hhSekmTvQZsXuYPz7" }]
+  },
+  {
+   "id": "IS-018", "src": ["hgBk"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Thung lũng núi phía tây Akureyri",
+   "text": "Vùng núi phía tây Akureyri có nhiều thung lũng kẹp giữa các đỉnh cao, đôi khi **phủ tuyết nhẹ**, phần lớn thung lũng hướng bắc đến đông bắc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "phía tây Akureyri", "region_lat": 65.5, "region_lng": -19.0,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/North_Valleys_Hint.png", "maps": "https://maps.app.goo.gl/aAJ3RsELGf37VH8x5" }]
+  },
+  {
+   "id": "IS-019", "src": ["VW5n"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Sỏi núi lửa đen hoang vu ở nội địa",
+   "text": "Cảnh hoang vu toàn **sỏi núi lửa đen**, gần như không sự sống, đặc trưng vùng nội địa; phần lớn đường có ảnh loại này nằm ở phía đông.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "nội địa phía đông Iceland", "region_lat": 64.8, "region_lng": -16.5,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Middl_iceland_Hint.png", "maps": "https://maps.app.goo.gl/4Ds79DrMeoFedNuXA" }]
+  },
+  {
+   "id": "IS-020", "src": ["wz9a"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đồng ruộng nông trại ở tây nam",
+   "text": "Vùng nông nghiệp tây nam có **đồng ruộng bằng phẳng**, nhiều nông trại, cánh đồng và đồng cỏ. !!Núi ở vùng này khá xa, khác các vùng nông nghiệp nhỏ khác!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "tây nam nước Iceland", "region_lat": 63.9, "region_lng": -20.8,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Southwest_Agriculture_Hint.png", "maps": "https://goo.gl/maps/8g2gy99FSpnjervz8" }]
+  },
+  {
+   "id": "IS-021", "src": ["JAin"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Thung lũng rộng quanh Eiðar, núi tuyết xa",
+   "text": "Thung lũng rộng quanh Eiðar hơi đồi, có ruộng nông nghiệp, thấy **núi phủ tuyết ở xa** cả hai phía đông và tây bắc.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "thung lũng quanh Eiðar", "region_lat": 65.35, "region_lng": -14.3,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Eibar_Valley_.png", "maps": "https://maps.app.goo.gl/BgpLPVTJCTeEmrXc7" }]
+  },
+  {
+   "id": "IS-022", "src": ["gVuJ"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Thung lũng nhiều cây hiếm gặp ở Hallormsstaður",
+   "text": "Thung lũng quanh Hallormsstaður chạy hướng đông bắc-tây nam, núi thấp hai bên, **sông rộng** chảy giữa, và ++nhiều cây hơn hẳn phần còn lại của Iceland++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "thung lũng quanh Hallormsstaður", "region_lat": 65.05, "region_lng": -14.7,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Forested_Valley_Hint.png", "maps": "https://maps.app.goo.gl/Zby8BYuZvk1uHxMV7" }]
+  },
+  {
+   "id": "IS-023", "src": ["1Yf4"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi đỉnh bằng dễ thấy quanh Selfoss",
+   "text": "Khu vực quanh thị trấn Selfoss dễ nhận nhờ một **ngọn núi đỉnh bằng** đặc trưng, nhìn thấy từ xa vì địa hình xung quanh khá phẳng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "quanh thị trấn Selfoss", "region_lat": 63.93, "region_lng": -20.99,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Selfoss_Hint.png", "maps": "https://maps.app.goo.gl/MiJwbsje9i7dgLny8" }]
+  },
+  {
+   "id": "IS-024", "src": ["gEmJ"], "section": "vùng", "topic": "địa danh",
+   "title": "Reykjavík, thành phố lớn nhất, cạnh vịnh",
+   "text": "Reykjavík là thủ đô và ++thành phố lớn nhất hẳn Iceland++, khá phẳng hơi đồi, nằm phía nam một vịnh biển, đô thị rộng, cảm giác 'thành phố lớn'. !!Akureyri cũng có vài chỗ đô thị, nhưng có núi cả hai phía đông và tây!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 4, "confusable": [],
+   "region": "Reykjavík", "region_lat": 64.13, "region_lng": -21.9,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Reykjavik_Hint.png", "maps": "https://maps.app.goo.gl/ZBc1jefjLe6nT8718" }]
+  },
+  {
+   "id": "IS-025", "src": ["9uH4"], "section": "vùng", "topic": "địa danh",
+   "title": "Akureyri, thành phố lớn thứ hai, thung lũng bắc nam",
+   "text": "Akureyri là thành phố lớn thứ hai, nằm trong **thung lũng hướng bắc-nam**, ven bờ tây một vịnh, có dãy núi cả phía đông và tây.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "region": "Akureyri", "region_lat": 65.68, "region_lng": -18.1,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Seond_Biggest_City_Hint.png", "maps": "https://goo.gl/maps/HUKSLms72Jxgm4dg6" }]
+  },
+  {
+   "id": "IS-026", "src": ["CG6f"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Màu xe bán tải chia đôi đất nước",
+   "text": "Màu xe bán tải chia đôi đất nước:\n• **Đỏ**: tây nam\n• **Trắng**: đông bắc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Iceland_Car_Colours_copy.png", "maps": "/images/iceland/Iceland_Car_Colours_copy.png" }]
+  },
+  {
+   "id": "IS-027", "src": ["pJN0"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Sông băng đổ ra biển ở bờ nam",
+   "text": "Bờ nam Iceland có ++sông băng đổ tràn ra biển++ từ chỏm băng Vatnajökull, nhìn thấy rõ từ đường vành đai.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "bờ nam, sông băng Vatnajökull", "region_lat": 63.9, "region_lng": -16.9,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Glacier_Hint.png", "maps": "https://maps.app.goo.gl/UMe8kJN87e2qC12j8" }]
+  },
+  {
+   "id": "IS-028", "src": ["VkQ5"], "section": "điểm nổi bật", "topic": "đường sá & vỉa hè",
+   "title": "Rất ít quốc lộ có dải phân cách",
+   "text": "Rất ít quốc lộ Iceland có dải phân cách hoặc từ 3 làn trở lên: **đỏ đậm** trên bản đồ là đường có dải phân cách, **đỏ tươi** là đường nhiều làn. !!Ngoại lệ: trong các thành phố khác Reykjavík, và gần giao lộ, đường cũng có thể tạm có dải phân cách!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/iceland_Divided_Roads.png", "maps": "https://www.google.com/maps/@64.0590197,-21.5244127,3a,90y,243.12h,96.3t/data=!3m6!1e1!3m4!1s4UGM7eq2ldUJgs9jUcoXtw!2e0!7i13312!8i6656" }]
+  },
+  {
+   "id": "IS-029", "src": ["8Ms8"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Vách đá lởm chởm trên đảo Heimaey",
+   "text": "Đảo Heimaey dễ nhận qua **vách đá lởm chởm** nhìn xuống thị trấn Vestmannaeyjabær; vách đá tương tự cũng thấy ở các đảo ngoài khơi gần đó.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "đảo Heimaey", "region_lat": 63.44, "region_lng": -20.27,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Heimaey_Hint.png", "maps": "https://maps.app.goo.gl/HK9i9cxwY2fvV5Xw8" }]
+  },
+  {
+   "id": "IS-030", "src": ["AbV1"], "section": "điểm nổi bật", "topic": "camera & xe Google",
+   "title": "Ảnh sương mù dày quanh Bakkagerði",
+   "text": "Ảnh **sương mù rất dày** thường gặp quanh thị trấn Bakkagerði, đông bắc Iceland; có thể thấy sương từ xa.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "quanh Bakkagerði, đông bắc Iceland", "region_lat": 65.53, "region_lng": -14.0,
+   "images": [{ "url": "https://www.plonkit.net/images/iceland/Foggy_Hint.png", "maps": "https://maps.app.goo.gl/rDQqKhMmbtUYN6um7" }]
+  }
+ ],
+ "skipped": [
+  { "src": "SNDq", "reason": "ảnh tổng hợp" },
+  { "src": "tCNr", "reason": "chỉ là dấu phân cách, không có manh mối" },
+  { "src": "rxyV", "reason": "chỉ là dấu phân cách, không có manh mối" }
+ ]
+}

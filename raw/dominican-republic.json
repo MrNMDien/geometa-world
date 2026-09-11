@@ -1,0 +1,230 @@
+{
+ "slug": "dominican-republic",
+ "title": "Dominican Republic",
+ "code": "DO",
+ "cat": [
+  "North America"
+ ],
+ "updatedAt": "2024-08-06T00:00:00.000Z",
+ "source": "plonkit.net/dominican-republic",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying the Dominican Republic",
+   "items": [
+    {
+     "id": "pro1",
+     "kind": "centeredImage",
+     "section": "Identifying the Dominican Republic",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/0_Copy_of_Copy_of_Infographic__281_29.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "isVx",
+     "kind": "tip",
+     "section": "Identifying the Dominican Republic",
+     "text": [
+      "This unique car was used for all street view coverage in the Dominican Republic. It can be recognized by the two metal bars, the **thick black stripes** on them, as well as the white hood visible at the front.",
+      "NOTE: These stripes can also be found on one of the Mongolian cars, but the landscape should allow you to tell them apart.",
+      "Within the Americas, you will also see metal bars in Guatemala and Curaçao. However, they will not have thick black stripes."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/googlecar.png",
+       "maps": "https://goo.gl/maps/Hjv6G6xFYJm1F38i6"
+      }
+     ]
+    },
+    {
+     "id": "CWXA",
+     "kind": "tip",
+     "section": "Identifying the Dominican Republic",
+     "text": [
+      "Most electricity poles are **square and concrete**, with a reverse “L” shape at the top. Less commonly, round or octagonal poles are used.",
+      "NOTE: Within the Americas, only the Dominican Republic, Puerto Rico and Uruguay use square poles."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Copy_of_Copy_of_Copy_of_Copy_of_Copy_of_Copy_of_Copy_of_Small_Pin__282_29.png",
+       "maps": "https://goo.gl/maps/SQEAakBLur4gNuZZ7"
+      }
+     ]
+    },
+    {
+     "id": "FOlT",
+     "kind": "tip",
+     "section": "Identifying the Dominican Republic",
+     "text": [
+      "DR licence plates are somewhat reminiscent of New Jersey plates, being pale **yellow **at the top and **white **at the bottom.",
+      "NOTE: The Dominican Republic is the only part of Latin America, apart from Puerto Rico and Panama, where front plates are not required."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Dominican_Republic_License_Plate.png",
+       "maps": "/images/dominican-republic/Dominican_Republic_License_Plate.png"
+      }
+     ]
+    },
+    {
+     "id": "bzLa",
+     "kind": "tip",
+     "section": "Identifying the Dominican Republic",
+     "text": [
+      "Roads in the Dominican Republic are often made of this **smooth** **asphalt**, which has a noticeably darker colour than in other countries."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/smoothasphalt.png",
+       "maps": "https://goo.gl/maps/txni2UJ7bVuCJctr5"
+      }
+     ]
+    },
+    {
+     "id": "jcOp",
+     "kind": "tip",
+     "section": "Identifying the Dominican Republic",
+     "text": [
+      "Despite being located in Central America, stop signs in DR contain the South American “PARE”. Moreover, many signs are attached to **yellow signposts**.",
+      "NOTE: ‘PARE’ is also used in all of South America as well as Puerto Rico."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/pare.png",
+       "maps": "https://goo.gl/maps/KVQoyruq4fBBNfW38"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional and province-specific clues",
+   "items": [
+    {
+     "id": "DC2k",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "Street View coverage in the Dominican Republic is **very limited**. Only the capital Santo Domingo and the Northern city of Santiago de los Caballeros are covered."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/do_coveragemap.png",
+       "maps": "/images/dominican-republic/do_coveragemap.png"
+      }
+     ]
+    },
+    {
+     "id": "pfJU",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "If you have **mountains to the North**, you will always be in Santiago de los Caballeros.",
+      "NOTE: Although some parts of Santo Domingo are hilly, you will never see proper mountains like this one."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Landscape_-_Santiago_de_los_Caballeros_Mountains.png",
+       "maps": "https://goo.gl/maps/ZDTemdpYaKZamUuT8"
+      }
+     ]
+    },
+    {
+     "id": "EOjT",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "**Yellow traffic light poles** are typically found in the city of Santiago de los Caballeros.",
+      "NOTE: This only applies to traffic light poles - yellow signposts are common in both cities."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Santiago_de_los_Caballeros_Traffic_Light_Poles.png",
+       "maps": "https://goo.gl/maps/WWsdZLcU1gcUNKVp8"
+      }
+     ]
+    },
+    {
+     "id": "6BE0",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "As the capital and largest city, Santo Domingo has a **more developed downtown **area, with tall buildings and wide avenues."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Santo_Domingo_Developed.png",
+       "maps": "https://goo.gl/maps/Xhw5DminYNufNY5D9"
+      }
+     ]
+    },
+    {
+     "id": "jtB1",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "Street name signs in Santo Domingo often contain the letters **“ADN”**, a reference to the Distrito Nacional, which the city is located in."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Santo_Domingo_ADN_Signs.png",
+       "maps": "https://goo.gl/maps/4z9My5JuKB6Gmej58"
+      }
+     ]
+    },
+    {
+     "id": "ftK6",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "These **black-and-purple **pole markings are only found on poles in the Santo Domingo area."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Santo_Domingo_Striped_Poles.png",
+       "maps": "https://goo.gl/maps/sAnUmdxxFtji8Yss5"
+      }
+     ]
+    },
+    {
+     "id": "npXt",
+     "kind": "tip",
+     "section": "Regional and province-specific clues",
+     "text": [
+      "This type of landscape is found on the outskirts of Santo Domingo. It is characterised by narrow dirt tracks, whitish dirt, **dried green shrubbery** and debris next to the road."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Landscape_-_Santo_Domingo_Outskirts.png",
+       "maps": "https://goo.gl/maps/ZceTAoDBd4PGPf5g8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "2Vae",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "A small portion of the coverage in Santo Domingo was taken **late in the evening**. Similar imagery does not exist in Santiago de los Caballeros."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/dominican-republic/Santo_Domingo_Evening_Coverage.png",
+       "maps": "https://goo.gl/maps/4yninj7pG32kGhHF8"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

@@ -1,0 +1,181 @@
+{
+ "slug": "us-virgin-islands",
+ "title": "US Virgin Islands",
+ "code": "VI",
+ "cat": [
+  "North America"
+ ],
+ "updatedAt": "2025-11-09T00:00:00.000Z",
+ "source": "plonkit.net/us-virgin-islands",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying United States Virgin Islands",
+   "items": [
+    {
+     "id": "CnPS",
+     "kind": "centeredImage",
+     "section": "Identifying United States Virgin Islands",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/0_vi_summary.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "QKxC",
+     "kind": "tip",
+     "section": "Identifying United States Virgin Islands",
+     "text": [
+      "The United States Virgin Islands are a group of islands that are US overseas territories. As such, it is counted as **the US** for country streaks purposes."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_location.png",
+       "maps": "/images/us-virgin-islands/vi_location.png"
+      }
+     ]
+    },
+    {
+     "id": "abU4",
+     "kind": "tip",
+     "section": "Identifying United States Virgin Islands",
+     "text": [
+      "Car coverage on the islands will have a large, visible street view car, which will either be **red** or **white**. Details about where to find each car can be found in the region guessing section."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_cars.png",
+       "maps": "https://goo.gl/maps/6YfarA8BezMnq6L98"
+      }
+     ]
+    },
+    {
+     "id": "GTl0",
+     "kind": "tip",
+     "section": "Identifying United States Virgin Islands",
+     "text": [
+      "A **unique blend of architecture** is found on the United States Virgin Islands. The primary influences are European Renaissance, Spanish Baroque, Rococo and Victorian styles. Facades with large arches are common; as well as central plazas and courtyards."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_architecture.png",
+       "maps": "https://goo.gl/maps/Y4QVPFaPECRzMA5fA"
+      }
+     ]
+    },
+    {
+     "id": "Nfmm",
+     "kind": "tip",
+     "section": "Identifying United States Virgin Islands",
+     "text": [
+      "Owing to its former status as a Danish colony, some streets and localities still have **Danish names** (e.g. _gade_) or display bilingual signs. This is most common in the historical downtown areas."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/danish_names.png",
+       "maps": "https://maps.app.goo.gl/ENbMwXjZ5aKe5odr7"
+      }
+     ]
+    },
+    {
+     "id": "yUX7",
+     "kind": "tip",
+     "section": "Identifying United States Virgin Islands",
+     "text": [
+      "Licence plates are short, typically either having a **bright blue** or a **dark blue** design."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/usvi_licenceplates.png",
+       "maps": "/images/us-virgin-islands/usvi_licenceplates.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional clues",
+   "items": [
+    {
+     "id": "OgDE",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Primary roads on the Southern US Virgin Island of St. Croix follow a loose **grid pattern**. Main roads are angled from WSW to ENE, with intersecting roads angled from NNW to SSE. In contrast, the Northern Islands of St. John and St. Thomas have much curvier roads."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_southgrid.png",
+       "maps": "https://goo.gl/maps/BTtS23iSfgfeMy1T6"
+      }
+     ]
+    },
+    {
+     "id": "x3lV",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The United States Virgin Islands features 3 unique Google cars. The first of which is shown here. This red truck with a **red cab** can only be seen in the southern island of St Croix. This is the **most common** car that will be seen as St Croix has the most coverage."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_redcar.png",
+       "maps": "https://goo.gl/maps/d5uDu9mMyf6hg38V7"
+      }
+     ]
+    },
+    {
+     "id": "Ij8c",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A white car **without** an antenna can also be seen on St Croix, however it will be less common than the red car."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_southwhitecar.png",
+       "maps": "https://maps.app.goo.gl/xLrQa59tFdzDqweL7"
+      }
+     ]
+    },
+    {
+     "id": "hBRi",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A white car **with an antenna** can only be seen in the northern islands of St Thomas and St John. The cab is also noticeably shorter than the other two cars."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_northcar.png",
+       "maps": "https://goo.gl/maps/VfJjHzGuEzRqCqTA9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "LB6O",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "Two **boat trekkers** are found on the north coast of St Croix. The boat cannot be seen, however the trekker can be identified by the blue waters and hilly islands. The area near Buck Island National Park also has a distinct [pink tint](https://goo.gl/maps/kiRppxZK9vQVe3FA7) to the camera."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/us-virgin-islands/vi_boats.png",
+       "maps": "https://goo.gl/maps/1p7YCLvRLRpQ4yim6"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

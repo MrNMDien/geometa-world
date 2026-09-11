@@ -1,0 +1,223 @@
+{
+ "slug": "bermuda",
+ "title": "Bermuda",
+ "code": "BM",
+ "cat": [
+  "North America"
+ ],
+ "updatedAt": "2023-11-01T00:00:00.000Z",
+ "source": "plonkit.net/bermuda",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Bermuda",
+   "items": [
+    {
+     "id": "VCFb",
+     "kind": "centeredImage",
+     "section": "Identifying Bermuda",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/0_bm_summary.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "rKvn",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "Bermuda is a British overseas territory, located north of the Caribbean sea. As such, it is counted as **the United Kingdom** for country streaks purposes."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_location.png",
+       "maps": "/images/bermuda/bm_location.png"
+      }
+     ]
+    },
+    {
+     "id": "2tb7",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "Bermuda drives on the **left side** of the road."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_lefthanddrive.png",
+       "maps": "https://goo.gl/maps/6v3gTTJcpigMYPLh8"
+      }
+     ]
+    },
+    {
+     "id": "iYFp",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "Bermuda features a **black** Street View car with the entire front sides of the vehicle typically visible."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_googlecar.png",
+       "maps": "https://goo.gl/maps/i11ygQrbjMXY2DhM7"
+      }
+     ]
+    },
+    {
+     "id": "mcLU",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "The most typical look of Bermuda is somewhat dense vegetation, consisting of fairly small trees and a lot of bushes, combined with single family houses strewn across the landscape."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_generallook.png",
+       "maps": "https://goo.gl/maps/BuMojmzaEiaX8WNR9"
+      }
+     ]
+    },
+    {
+     "id": "Wp1S",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "Bermudan licence plates are all-white, fairly long, and with black digits, somewhat contained to the middle of the plate."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_licenceplate.png",
+       "maps": "/images/bermuda/bm_licenceplate.png"
+      }
+     ]
+    },
+    {
+     "id": "pS17",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "Most roads in Bermuda contain a **single solid yellow middle line** with no outer road lines."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_yellowroadline.png",
+       "maps": "https://goo.gl/maps/7JmEyBcA9tZu3bbp9"
+      }
+     ]
+    },
+    {
+     "id": "Zzvj",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "You will occasionally see these white **zig zag road lines** on Bermuda."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_zigzaglines.png",
+       "maps": "https://goo.gl/maps/BJWKZjNXHyD98rPi8"
+      }
+     ]
+    },
+    {
+     "id": "plHU",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "Most buildings on Bermuda are single family stone houses painted in **pastel colours**. They will almost always have **completely white roofs**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_architecture.png",
+       "maps": "https://goo.gl/maps/bvdVkzPJxUe6hb6b7"
+      }
+     ]
+    },
+    {
+     "id": "vCKO",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "**Palms** are very commonly found on Bermuda."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_palms.png",
+       "maps": "https://goo.gl/maps/zZoF8ML6ryHYvarw7"
+      }
+     ]
+    },
+    {
+     "id": "2FIK",
+     "kind": "tip",
+     "section": "Identifying Bermuda",
+     "text": [
+      "On Bermuda you will never be far away from the ocean, and the water will very often look **distinctly light blue**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_bluewater.png",
+       "maps": "https://goo.gl/maps/VmzYgr8D1MSUKuG9A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional clues",
+   "items": [
+    {
+     "id": "1Tff",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Hamilton is by far the largest town on Bermuda, and as such, the downtown area is distinct due to its many large, densely built **multi-floor buildings**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_downtownhamilton.png",
+       "maps": "https://goo.gl/maps/qF86PbQfiAmsMTsi6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "wEtL",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The northwestern tip of Bermuda can be recognised by the many large buildings made of **unpainted grey brick**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bm_northwestpeninsula.png",
+       "maps": "https://goo.gl/maps/dXekNBoUDpv6gQYm7"
+      }
+     ]
+    },
+    {
+     "id": "8UWt",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "A **boat trekker** can be seen on the eastern coast of Bermuda. It can be seen going around [Saint George’s Harbour](https://goo.gl/maps/U6Lze1J5ehU1tJqr9) and past [Fort St. Catherine](https://goo.gl/maps/9UciXRzs9WeyiRpv6) on the northeast tip of the island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/bermuda/bermuda_boat.png",
+       "maps": "https://goo.gl/maps/LLyY7aLLpAgTsQeMA"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

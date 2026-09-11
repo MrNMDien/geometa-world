@@ -1,0 +1,323 @@
+{
+ "slug": "us-minor-outlying-islands",
+ "code": "UM-MQ",
+ "name_vi": "Các đảo nhỏ xa của Mỹ",
+ "name_en": "United States Minor Outlying Islands",
+ "continent": "Bắc Mỹ",
+ "subregion": "Tây Bắc Thái Bình Dương, gần quần đảo Hawaii",
+ "capital": "Không có (không có dân cư thường trú, chỉ có nhân viên bảo tồn luân phiên)",
+ "lat": 28.2,
+ "lng": -177.35,
+ "bbox": [23.5, -179.5, 28.5, -163.9],
+ "location_vi": "Một chuỗi đảo san hô và bãi cạn nhỏ, gần như không người ở, rải rác giữa Bắc Thái Bình Dương ở phía tây bắc quần đảo Hawaii; xa nhất và quan trọng nhất là đảo san hô Midway.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin không dấu"],
+  "languages": ["tiếng Anh"],
+  "tld": ".um",
+  "phone": "+1",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Không có xe dân sự lưu thông, chỉ có phương tiện phục vụ nghiên cứu và bảo tồn",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Chủ yếu là đảo san hô Midway, chụp bằng camera thế hệ 2 (Gen 2); các đảo khác chỉ có ảnh ba lô máy ảnh (trekker) thế hệ 3 (Gen 3) hoặc ảnh chân máy (tripod) rời rạc"
+ },
+ "summary": "Các đảo nhỏ xa của Mỹ là lãnh thổ hải ngoại gần như không người ở, nhưng khi chơi đố theo quốc gia thì vẫn ++tính là nước Mỹ++. Gần như toàn bộ nội dung xoay quanh đảo san hô Midway, nơi duy nhất có ảnh chốt được vị trí chính xác, nhận ra ngay qua **camera thế hệ 2 (Gen 2)** và **rất nhiều chim hải âu đứng ngay trên đường**. Vài đảo hoang khác trong chuỗi (Lisianski, Laysan, chuỗi cạn Pháp…) chỉ có vài điểm ảnh rời rạc, phân biệt nhau chủ yếu qua thảm thực vật, mây và số lượng chim.",
+ "summary_images": [],
+ "toolkit": ["cách chơi", "camera & xe Google", "cảnh quan & thực vật", "đường sá & vỉa hè", "địa danh"],
+ "confusions": [],
+ "cards": [
+  {
+   "id": "UM-MQ-001",
+   "src": ["N38T"],
+   "section": "nhận diện",
+   "topic": "cách chơi",
+   "title": "Tính là nước Mỹ trong đố quốc gia",
+   "text": "Các đảo nhỏ xa của Mỹ là lãnh thổ hải ngoại, nhưng khi đoán đố **theo quốc gia** vẫn tính là ++nước Mỹ++. Gần như mọi nội dung học ở đây chỉ xoay quanh đảo san hô Midway, vì đó là nơi duy nhất có ảnh chốt được vị trí chính xác.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_countrystreak.png", "maps": "/images/us-minor-outlying-islands/midway_countrystreak.png" }
+   ]
+  },
+  {
+   "id": "UM-MQ-002",
+   "src": ["72r4"],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Toàn bộ ảnh chụp bằng camera thế hệ 2",
+   "text": "Toàn bộ ảnh Street View trên đảo san hô Midway đều được chụp bằng **camera thế hệ 2 (Gen 2)**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_gen2.png", "maps": "https://goo.gl/maps/PJEEw73taHwJb65u7" }
+   ]
+  },
+  {
+   "id": "UM-MQ-003",
+   "src": ["RgPj"],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Chim hải âu đứng khắp mọi nơi",
+   "text": "Gần như mọi vị trí trên đảo Midway đều thấy ++nhiều chim hải âu đứng ngay trên đường++, đây là dấu hiệu **rất dễ nhận** và gần như chỉ có ở đây.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_albatrosses.png", "maps": "https://goo.gl/maps/Kakx6BbTK2Mp61HV6" }
+   ]
+  },
+  {
+   "id": "UM-MQ-004",
+   "src": ["ware"],
+   "section": "nhận diện",
+   "topic": "đường sá & vỉa hè",
+   "title": "Nhiều ảnh chụp ngay trên đường băng",
+   "text": "Phần lớn ảnh trên đảo Midway được chụp ngay trên **hai đường băng**; đây cũng là chỗ hiếm hoi khó thấy chim hải âu hơn bình thường.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_runways.png", "maps": "https://goo.gl/maps/hpfryhPkGfAgZqjn6" }
+   ]
+  },
+  {
+   "id": "UM-MQ-005",
+   "src": ["9Msy"],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Ảnh ba lô máy ảnh ở các đảo khác",
+   "text": "Các đảo còn lại ngoài Midway chủ yếu chỉ có ảnh chụp bằng **ba lô máy ảnh (trekker) thế hệ 3 (Gen 3)**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": []
+  },
+  {
+   "id": "UM-MQ-006",
+   "src": ["9Msy"],
+   "section": "nhận diện",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thảm thực vật thấp, um tùm",
+   "text": "Các đảo này thường có thảm thực vật **thấp và um tùm**, khác hẳn cảnh trống trải của đường băng trên Midway.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_otherislands.png", "maps": "https://goo.gl/maps/YALv3V46aVBbjXds8" }
+   ]
+  },
+  {
+   "id": "UM-MQ-007",
+   "src": ["9Msy"],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Rất nhiều chim trên các đảo",
+   "text": "Các đảo này cũng có ++rất nhiều chim++ bay lượn và đứng khắp nơi trong ảnh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": []
+  },
+  {
+   "id": "UM-MQ-008",
+   "src": ["9k4l"],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường băng trải nhựa đẹp phía nam",
+   "text": "Phía nam đảo Midway có một **đường băng trải nhựa rất đẹp**, chạy theo hướng đông–tây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Midway (phía nam)",
+   "region_lat": 28.19,
+   "region_lng": -177.37,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_nicerunway.png", "maps": "https://goo.gl/maps/F9kQ53oULpwe9pna7" }
+   ]
+  },
+  {
+   "id": "UM-MQ-009",
+   "src": ["vizw"],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường băng xuống cấp về phía bắc",
+   "text": "Một đường băng khác chạy theo hướng bắc–nam trên đảo Midway, mặt đường ++xuống cấp dần khi đi về phía bắc++.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Midway (phía bắc)",
+   "region_lat": 28.22,
+   "region_lng": -177.36,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_roughrunway.png", "maps": "https://goo.gl/maps/9LnkL81nBAfS9Qym8" }
+   ]
+  },
+  {
+   "id": "UM-MQ-010",
+   "src": ["ytJi"],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Khu làng nhỏ phía đông Midway",
+   "text": "Phía đông đảo Midway có một **khu làng nhỏ**, còn lại từ thời căn cứ cũ trên đảo.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Midway (phía đông)",
+   "region_lat": 28.21,
+   "region_lng": -177.34,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_town.png", "maps": "https://goo.gl/maps/hokkxYeomeYi5MPq7" }
+   ]
+  },
+  {
+   "id": "UM-MQ-011",
+   "src": ["UJW5"],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Đảo Đông Nam ít đặc điểm riêng",
+   "text": "Đảo Đông Nam là đảo **ít đặc điểm nhất** trong cả chuỗi, chỉ có một hồ nhỏ ở giữa và khá nhiều chim bay trên trời.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Đông Nam (Southeast Island)",
+   "region_lat": 27.83,
+   "region_lng": -175.85,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_southeastisland.png", "maps": "https://goo.gl/maps/1z9K9Q9iAftdDTTz6" }
+   ]
+  },
+  {
+   "id": "UM-MQ-012",
+   "src": ["KERJ"],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Bụi cây lớn bao quanh đảo Lisianski",
+   "text": "Đảo Lisianski chỉ có ảnh dọc bờ biển, nhận ra qua ++vành đai bụi cây lớn bao quanh toàn bộ đảo++.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Lisianski",
+   "region_lat": 26.06,
+   "region_lng": -173.97,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_lisianskiisland.png", "maps": "https://goo.gl/maps/F5psr4siuK3fiKR9A" }
+   ]
+  },
+  {
+   "id": "UM-MQ-013",
+   "src": ["FXcL"],
+   "section": "vùng",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đảo Laysan hầu như không có mây",
+   "text": "Đảo Laysan là đảo **duy nhất trong chuỗi gần như không có mây** trên ảnh.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Laysan",
+   "region_lat": 25.77,
+   "region_lng": -171.73,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_laysanisland.png", "maps": "https://goo.gl/maps/cNLCGPvTvqv7LjXk8" }
+   ]
+  },
+  {
+   "id": "UM-MQ-014",
+   "src": ["mjUK"],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Chuỗi cạn Pháp nhiều chim nhất",
+   "text": "Chuỗi cạn Pháp là một đảo dài, hẹp, có đường băng cũ kỹ, và có ++số lượng chim nhiều nhất trong cả chuỗi đảo++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "chuỗi cạn Pháp (French Frigate Shoals)",
+   "region_lat": 23.87,
+   "region_lng": -166.28,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_frenchairport.png", "maps": "https://goo.gl/maps/K6ZksuXBqhnuJbYs9" }
+   ]
+  },
+  {
+   "id": "UM-MQ-015",
+   "src": ["RIgw"],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Đảo Đông là đảo nhỏ nhất chuỗi",
+   "text": "Đảo Đông là đảo **nhỏ nhất trong cả chuỗi**, gần như không có thực vật và nhìn thấy biển ở mọi hướng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Đông (East Island)",
+   "region_lat": 23.82,
+   "region_lng": -166.24,
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_eastisland.png", "maps": "https://goo.gl/maps/oMVSWipvpK1mcT3U8" }
+   ]
+  },
+  {
+   "id": "UM-MQ-016",
+   "src": ["mgq8"],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Góc tây đường băng Midway hay gặp",
+   "text": "Góc tây của đường băng trên đảo Midway là ++vị trí xuất hiện nhiều nhất trên bản đồ thế giới chính thức của GeoGuessr++, rất đáng nhớ với người mới chơi.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_westcorner.png", "maps": "https://goo.gl/maps/i9mxerD8Z3eBzGQF7" }
+   ]
+  },
+  {
+   "id": "UM-MQ-017",
+   "src": ["PVL3"],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Đảo Eastern chỉ có ảnh chân máy",
+   "text": "Đảo Eastern, sát ngay đảo Midway, chỉ có hai khu nhỏ với ảnh **chân máy (tripod) chất lượng thấp**, ngoài ra không có ảnh chính thức nào khác.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    { "url": "https://www.plonkit.net/images/us-minor-outlying-islands/midway_tripods.png", "maps": "https://goo.gl/maps/gFcW5YXhgnCPArG6A" }
+   ]
+  }
+ ],
+ "skipped": []
+}

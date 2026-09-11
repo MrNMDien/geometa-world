@@ -1,0 +1,238 @@
+{
+ "slug": "ireland",
+ "code": "IE",
+ "name_vi": "Ireland",
+ "name_en": "Ireland",
+ "continent": "Châu Âu",
+ "subregion": "Tây Âu",
+ "capital": "Dublin",
+ "lat": 53.4,
+ "lng": -8.0,
+ "bbox": [51.4, -10.5, 55.4, -6.0],
+ "location_vi": "Chiếm phần lớn đảo Ireland ở tây bắc châu Âu, chỉ giáp Bắc Ireland (thuộc Anh) trên đất liền; phía tây là Đại Tây Dương, phía đông là biển Ireland ngăn cách với đảo Anh.",
+ "facts": {
+  "drive_side": "trái",
+  "scripts": ["Latin"],
+  "languages": ["tiếng Anh", "tiếng Ireland (Gaelic)"],
+  "tld": ".ie",
+  "phone": "+353",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển dài, nền trắng cả trước lẫn sau, có dải xanh châu Âu bên trái (khác Anh dùng biển sau vàng)",
+  "road_lines": "Vạch trắng tiêu chuẩn; vạch mép ngoài màu vàng khá phổ biến; vạch vàng đôi ở khu đô thị báo cấm đỗ",
+  "coverage": "Có camera thế hệ 4 dạng 'smallcam' gắn thấp; một xe điện thế hệ 4 phủ phần lớn miền đông và tây bắc, nhận ra qua đuôi xe màu xám có nửa hình tròn đen"
+ },
+ "summary": "Ireland là đảo ở tây bắc châu Âu, ++lái xe bên trái giống Anh++ và chia sẻ rất nhiều đặc điểm với Anh nên phải tinh ý phân biệt. Dấu hiệu chốt Ireland gồm ++biển cảnh báo hình thoi màu vàng chỉ Ireland có++, biển song ngữ tiếng Ireland in nghiêng, và biển nhường đường ghi 'YIELD' thay vì 'GIVE WAY'. Cảnh quan chủ đạo là đồng cỏ xanh với hàng rào cây ven đường, khá giống nông thôn Anh nên cần dựa vào biển báo và chi tiết nhỏ để chốt chắc chắn.",
+ "summary_images": ["https://www.plonkit.net/images/ireland/transparent-ie_summary_2026.png"],
+ "toolkit": ["chiều lái", "biển báo", "cột điện", "kiến trúc & nhà cửa", "cảnh quan & thực vật", "camera & xe Google"],
+ "confusions": [
+  { "with": "GB", "how_to_tell": "Ireland và Anh chia sẻ rất nhiều đặc điểm (cột điện, cảnh quan, cổng); phân biệt qua biển cảnh báo hình thoi vàng, chữ 'YIELD', và biển số trắng cả hai mặt của Ireland" },
+  { "with": "MT", "how_to_tell": "Malta cũng lái bên trái và có vạch vàng đôi, nhưng cảnh quan Địa Trung Hải khác hẳn" },
+  { "with": "CY", "how_to_tell": "Síp cũng lái bên trái ở châu Âu, nhưng cảnh quan khác hẳn" },
+  { "with": "NZ", "how_to_tell": "New Zealand cũng có vạch mép ngoài màu vàng" }
+ ],
+ "cards": [
+  {
+   "id": "IE-001", "src": ["rRE9"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển trắng cả hai mặt, dải xanh châu Âu",
+   "text": "Ireland dùng biển số dài, **nền trắng cả trước lẫn sau**, có dải xanh châu Âu bên trái. !!Anh dùng biển sau màu vàng và thường không có dải xanh!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/ireland_plate.png", "maps": "/images/ireland/ireland_plate.png" }]
+  },
+  {
+   "id": "IE-002", "src": ["5CWT"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch mép ngoài màu vàng",
+   "text": "Rất hay gặp **vạch mép ngoài màu vàng** trên đường Ireland. !!Gần như không có ở Anh; New Zealand cũng có kiểu vạch này!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["GB", "NZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Yellow_dashes.png", "maps": "https://goo.gl/maps/R6q9SCVhXrUZ5T17A" }]
+  },
+  {
+   "id": "IE-003", "src": ["Iiqc"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà kem trắng, mái đen, góc xám",
+   "text": "Nhà Ireland thường **màu kem trắng, mái đen**, đôi khi có đá góc màu xám; trong thành phố hay gặp nhà liền dãy. !!Nhà gạch kiểu Anh vẫn có thể gặp ở Ireland!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/ie_architecture.png", "maps": "https://goo.gl/maps/QDkb7FL8caVC3gu16" }]
+  },
+  {
+   "id": "IE-004", "src": ["Avrb"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển cảnh báo hình thoi vàng riêng biệt",
+   "text": "++Ireland là nước châu Âu duy nhất dùng biển cảnh báo hình thoi màu vàng++. Biển bắt buộc (tròn, tam giác ngược) vẫn viền đỏ nền trắng như thường.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Diamond_road_sign.png", "maps": "https://goo.gl/maps/44KYKCAgH1bpB6h78" }]
+  },
+  {
+   "id": "IE-005", "src": ["7jug"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển song ngữ, tiếng Ireland in nghiêng",
+   "text": "Biển báo Ireland thường song ngữ: tiếng Anh chữ đứng, **tiếng Ireland in nghiêng**. Tiếng Ireland ít gặp hơn trên biển không chính thức.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Bilingual_signs.png", "maps": "https://goo.gl/maps/n3q6ZyQs1qG9cwnQ6" }]
+  },
+  {
+   "id": "IE-006", "src": ["q0Q1"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua vàng nền đen",
+   "text": "Biển mũi tên chỉ khúc cua Ireland **vàng trên nền đen**, có cả loại một và nhiều mũi tên. !!Biển của Anh thì trắng trên nền đen!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Chevrons.png", "maps": "https://goo.gl/maps/cEyCJefmy28qvEmp6" }]
+  },
+  {
+   "id": "IE-007", "src": ["liz2"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Nhãn cảnh báo cột điện không có hình người",
+   "text": "Nhãn cảnh báo vàng trên cột điện có tia sét nhưng ++không có hình người bị điện giật như ở Anh++; thường có thêm nhãn chữ nhật viền đen bên dưới.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Pole_warning_stickers.png", "maps": "https://goo.gl/maps/gyh95BsaiN2FY8xv9" }]
+  },
+  {
+   "id": "IE-008", "src": ["Xamt"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển nhường đường ghi 'YIELD'",
+   "text": "Biển nhường đường Ireland ghi chữ 'YIELD'. !!Anh ghi 'GIVE WAY'!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Yield_sign.png", "maps": "https://goo.gl/maps/rfKTi1aWZ9RJqVUR9" }]
+  },
+  {
+   "id": "IE-009", "src": ["FO2a"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu xanh lá trắng",
+   "text": "Cột tiêu **xanh lá và trắng** là dấu hiệu khá tốt cho Ireland, dù không hoàn toàn riêng biệt; đặc biệt hữu ích khi phân vân giữa Ireland và Anh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Bollards.png", "maps": "https://goo.gl/maps/P7zyLi4eEnU4MA5QA" }]
+  },
+  {
+   "id": "IE-010", "src": ["wBpf"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Cổng kim loại góc bo tròn",
+   "text": "Cổng kim loại nông thôn Ireland thường **góc bo tròn**. !!Anh thường có góc vuông; riêng Bắc Ireland cũng có góc bo tròn giống Ireland!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/ie_gate.png", "maps": "https://goo.gl/maps/7LXuTr1R1Fv6L8tg8" }]
+  },
+  {
+   "id": "IE-011", "src": ["Gvq4"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Đường nhỏ có cỏ mọc giữa (boreen)",
+   "text": "Đường nông thôn nhỏ hay có **dải cỏ mọc ở giữa**, gọi là 'boreen'. Không hoàn toàn riêng biệt nhưng khá hữu ích khi phân vân giữa Ireland và Anh.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Grassy_roads.png", "maps": "https://goo.gl/maps/pC5Ly5tyaVhKTLQ49" }]
+  },
+  {
+   "id": "IE-012", "src": ["Wp2T"], "section": "nhận diện", "topic": "chiều lái",
+   "title": "Lái xe bên trái",
+   "text": "Ireland và Anh đều ++lái xe bên trái++. !!Ở châu Âu, chỉ có thêm Malta và Síp lái bên trái, nhưng cảnh quan đủ để phân biệt!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": ["GB", "MT", "CY"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Driving_side.png", "maps": "https://goo.gl/maps/LahCpQJXEZ4uDiL97" }]
+  },
+  {
+   "id": "IE-013", "src": ["8zJQ"], "section": "nhận diện", "topic": "cảnh quan & thực vật",
+   "title": "Đồng cỏ xanh, hàng rào cây ven đường",
+   "text": "Phần lớn Ireland là **đồng cỏ xanh mướt**, có hàng rào cây (hedgerow) chia ruộng và chạy dọc đường. !!Cảnh này cũng rất phổ biến ở Anh, gần như không phân biệt được!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Hedgerow_landscape.png", "maps": "https://goo.gl/maps/tkD7tAYjEtBJspwj8" }]
+  },
+  {
+   "id": "IE-014", "src": ["Kiq5"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ có bậc thang kim loại",
+   "text": "Ireland và Anh đều dùng **cột điện gỗ**, thường có bậc thang bằng thanh kim loại mỏng bắt vào thân cột.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Utility_poles.png", "maps": "https://goo.gl/maps/E32EShL3fDBxmZaT6" }]
+  },
+  {
+   "id": "IE-015", "src": ["616V"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ có thanh ngang kim loại",
+   "text": "Ireland và Anh đôi khi có **thanh ngang kim loại** gắn trên cột gỗ. !!Thụy Điển và Phần Lan cũng hay có kiểu thanh ngang này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["GB", "SE", "FI"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Screenshot (1129).png", "maps": "" }]
+  },
+  {
+   "id": "IE-016", "src": ["Ottv"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch vàng đôi ven đường đô thị",
+   "text": "Khu đô thị hay có **vạch vàng đôi** ven đường báo cấm đỗ, giống Anh. !!Ở châu Âu gần như chỉ Malta cũng có, nhưng cảnh quan đủ để phân biệt!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 1, "level": 3, "confusable": ["GB", "MT"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Double_yellow_lines.png", "maps": "https://goo.gl/maps/QkYYbGyUuLSnwYno7" }]
+  },
+  {
+   "id": "IE-017", "src": ["koXg"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột đèn báo qua đường đen trắng, chóp vàng",
+   "text": "Biển người đi bộ khá hiếm ở Ireland (vẫn hình thoi vàng như biển khác). Thay vào đó hay thấy **cột đen trắng, chóp đèn vàng** báo qua đường. !!Anh dùng đúng loại cột này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Pedestrian_signs_2.png", "maps": "https://goo.gl/maps/tFmT81nQu7ysqwjUA" }]
+  },
+  {
+   "id": "IE-018", "src": ["VCo7"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera thế hệ 4 'smallcam' gắn thấp",
+   "text": "Ireland có camera thế hệ 4 dạng 'smallcam', gắn **thấp hơn** thường lệ, vệt mờ tròn có mấu nhỏ phía trước, đôi khi gần như trong suốt.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/europe_smallcam.png", "maps": "https://maps.app.goo.gl/JVUcFTDG2mLqfjV3A" }]
+  },
+  {
+   "id": "IE-019", "src": ["N93o"], "section": "vùng", "topic": "địa danh",
+   "title": "Tỉnh lộ 3 số theo vùng quanh Dublin",
+   "text": "Đường tỉnh lộ Ireland có số 3 chữ số; chữ số đầu cho biết vùng gần đúng, xếp ngược chiều kim đồng hồ quanh đảo bắt đầu từ Dublin. !!Đường số bắt đầu bằng 8 hoặc 9 là đường mới, không theo vùng cố định!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Ireland-road-numbers2.png", "maps": "/images/ireland/Ireland-road-numbers2.png" }]
+  },
+  {
+   "id": "IE-020", "src": ["5rT8"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại 2 chữ số theo vùng",
+   "text": "Số điện thoại Ireland bắt đầu bằng **mã vùng 2 chữ số**, nhóm theo khu vực địa lý theo chữ số đầu, khá dễ học.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/ie_phonecodes.png", "maps": "/images/ireland/ie_phonecodes.png" }]
+  },
+  {
+   "id": "IE-021", "src": ["2Zr0"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Bờ tây gồ ghề, đồi núi, cỏ vàng nâu",
+   "text": "Bờ tây Ireland gồ ghề, nhiều đồi và núi thấp, khác hẳn ruộng gọn gàng ở miền đông; cỏ thường **ngả vàng nâu**, đôi khi lộ đá.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "bờ tây nước Ireland", "region_lat": 53.8, "region_lng": -9.8,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Western_coastal_landscape.png", "maps": "https://goo.gl/maps/jUtHvy8oHmPjKKhH9" }]
+  },
+  {
+   "id": "IE-022", "src": ["wmsQ"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Đường nhỏ thế hệ 4 giữa đồi ở Donegal",
+   "text": "Đường nông thôn rất nhỏ (không vạch kẻ, đôi khi cỏ giữa đường) có ảnh **thế hệ 4** giữa vùng đồi núi thường là hạt Donegal, dù không tuyệt đối riêng biệt.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "hạt Donegal", "region_lat": 54.9, "region_lng": -8.1,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Donegal_Gen_4_roads.png", "maps": "https://goo.gl/maps/tUEtoBVM5PBvhhjEA" }]
+  },
+  {
+   "id": "IE-023", "src": ["0oal"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi Wicklow giống bờ tây, nhưng thế hệ 4",
+   "text": "Dãy núi Wicklow, ngay nam Dublin, trông khá giống núi bờ tây, khó phân biệt. !!Điểm khác: từ Wicklow không bao giờ thấy biển; đường nhỏ ở đây chủ yếu chụp thế hệ 4 thay vì thế hệ 2 như bờ tây!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "dãy núi Wicklow, nam Dublin", "region_lat": 53.0, "region_lng": -6.4,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Wicklow_mountains.png", "maps": "https://goo.gl/maps/PYWm9ScCDvN92oCXA" }]
+  },
+  {
+   "id": "IE-024", "src": ["SSZH"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Xe điện thế hệ 4 phủ miền đông, tây bắc",
+   "text": "Một xe điện camera thế hệ 4 phủ phần lớn miền đông và một phần tây bắc Ireland; nhận ra qua **đuôi xe màu xám có nửa hình tròn đen**. !!Quanh Dublin vẫn còn nhiều ảnh chụp bằng xe thế hệ 4 màu xanh dương thông thường!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "miền đông và một phần tây bắc Ireland", "region_lat": 53.3, "region_lng": -6.8,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/ireland_White_car.png", "maps": "https://goo.gl/maps/iVetM7DJyihWtmVz5" }]
+  },
+  {
+   "id": "IE-025", "src": ["k4AI"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Núi đỉnh bàn ở bắc Sligo, Leitrim",
+   "text": "Phía bắc hai hạt Sligo và Leitrim có những ngọn **núi đỉnh bàn** khá đặc trưng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "bắc hạt Sligo và Leitrim", "region_lat": 54.3, "region_lng": -8.4,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Tabletop_mountains.png", "maps": "https://goo.gl/maps/CyymPzJDjkkbP6Vs7" }]
+  },
+  {
+   "id": "IE-026", "src": ["Y78L"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Đá vôi xám lộ thiên ở Burren",
+   "text": "Khu vực quanh Vườn quốc gia Burren có địa hình **đá vôi xám lộ thiên** rất đặc trưng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Vườn quốc gia Burren", "region_lat": 53.02, "region_lng": -9.13,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Burren_National_Park.png", "maps": "https://goo.gl/maps/Qh1vjRVVm5MprBrx8" }]
+  },
+  {
+   "id": "IE-027", "src": ["R9jd"], "section": "điểm nổi bật", "topic": "địa hình & màu đất",
+   "title": "Cork đồi hơn hẳn các thành phố khác",
+   "text": "Thành phố Cork **đồi hơn hẳn** so với các thành phố lớn khác của Ireland.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "thành phố Cork", "region_lat": 51.9, "region_lng": -8.47,
+   "images": [{ "url": "https://www.plonkit.net/images/ireland/Cork_hilly_city.png", "maps": "https://goo.gl/maps/Q9rYzw2yvgpqGqGL8" }]
+  }
+ ],
+ "skipped": [
+  { "src": "ImGg", "reason": "ảnh tổng hợp" },
+  { "src": "3Jz8", "reason": "chỉ là tiêu đề chia mục, không có manh mối" },
+  { "src": "TyH4", "reason": "ghi chú tổ chức bài viết, không phải manh mối nhận diện; ý đã thể hiện qua confusable của từng thẻ" },
+  { "src": "NyZW", "reason": "chỉ là tiêu đề chia mục, không có manh mối" },
+  { "src": "DJBm", "reason": "ghi chú tổ chức bài viết, không phải manh mối nhận diện; ý đã thể hiện qua confusable của từng thẻ" }
+ ]
+}

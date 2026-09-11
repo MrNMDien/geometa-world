@@ -1,0 +1,714 @@
+{
+ "slug": "france",
+ "code": "FR",
+ "name_vi": "Pháp",
+ "name_en": "France",
+ "continent": "Châu Âu",
+ "subregion": "Tây Âu",
+ "capital": "Paris",
+ "lat": 46.6,
+ "lng": 2.5,
+ "bbox": [41.3, -5.2, 51.1, 9.6],
+ "location_vi": "Nước lớn ở Tây Âu, giáp Bỉ, Luxembourg và Đức ở phía đông bắc, Thụy Sĩ và Ý ở phía đông, Tây Ban Nha và Andorra ở phía nam qua dãy Pyrénées; phía tây giáp Đại Tây Dương, phía bắc là eo biển Manche, đông nam là Địa Trung Hải. Đảo Corsica nằm giữa Địa Trung Hải.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu"],
+  "languages": ["tiếng Pháp"],
+  "tld": ".fr",
+  "phone": "+33",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng, khổ dài, có dải xanh châu Âu ở cả hai bên, dải bên trái luôn rõ hơn dải bên phải",
+  "road_lines": "Vạch mép nét đứt dài thưa; vạch giữa đa dạng, có kiểu khối lệch và nét đứt dài chỉ riêng Pháp mới có",
+  "coverage": "Chủ yếu camera thế hệ 3 và 4, có camera thế hệ 4 kiểu 'nhỏ' gắn thấp"
+ },
+ "summary": "Pháp là nước Tây Âu lái xe bên phải, nhận diện rõ nhất qua **tiếng Pháp** – ngôn ngữ Latinh nhiều dấu như é, à, ç, và hậu tố '-ux' chỉ Pháp mới có. Biển số dài, nền trắng, có dải xanh châu Âu ở cả hai bên; cột tiêu tròn trắng đầu nhọn và cột điện bê tông kiểu bậc thang là các dấu hiệu chính khác. ++Vạch giữa gồm các khối lệch nhau (giống chữ Z nhỏ) là dấu hiệu chỉ riêng Pháp có, thấy là chốt được ngay++. Pháp có sự đa dạng vùng miền rất lớn: kiến trúc, ngôn ngữ thiểu số (Breton, xứ Basque, Occitan, Catalan, Alsace, Corsica) và màu sắc hạ tầng đường bộ đổi khác rõ theo từng vùng, từng tỉnh.",
+ "summary_images": ["https://www.plonkit.net/images/france/transparent-fr_summary_2026.png"],
+ "toolkit": ["chữ viết & ngôn ngữ", "biển số xe", "cột tiêu", "cột điện", "biển báo", "vạch kẻ đường"],
+ "confusions": [
+  { "with": "IT", "how_to_tell": "Biển số Ý cũng có hai dải xanh nhưng rõ đều nhau, biển trước ngắn hơn nhiều so với biển Pháp" },
+  { "with": "ES", "how_to_tell": "Tây Ban Nha cũng có cột điện bậc thang, đầu cột hình thoi và chevron xanh, nhưng biển báo viền đỏ dày sát mép và chevron chỉ có 2 hoặc 4 mũi tên" },
+  { "with": "GB", "how_to_tell": "Cột tiêu Scotland giống cột Pháp nhưng đầu tù chứ không nhọn; Anh cũng có vạch giữa nét đứt dài như Pháp" },
+  { "with": "BE", "how_to_tell": "Bỉ cũng nói tiếng Pháp ở phía nam nhưng không thuộc lãnh thổ Pháp, cần dựa vào biển số và biển báo để phân biệt" }
+ ],
+ "cards": [
+  {
+   "id": "FR-001", "src": ["4kQ6"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số dài, hai dải xanh hai bên",
+   "text": "Biển số hiện đại của Pháp nền **trắng**, khổ dài, có **dải xanh châu Âu ở cả hai bên**; dải bên trái rõ hơn dải bên phải. Biển cũ đôi khi thiếu dải phải, biển sau màu vàng nhưng nay rất hiếm gặp. !!Biển số Ý cũng có hai dải xanh nhưng rõ đều nhau, và biển trước ngắn hơn hẳn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["IT"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_licenceplate2.png", "maps": "/images/france/1_licenceplate2.png" }]
+  },
+  {
+   "id": "FR-002", "src": ["944S"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Pháp nhiều dấu, hậu tố '-ux'",
+   "text": "**Tiếng Pháp** là ngôn ngữ gốc Latinh, gần với Catalan, Tây Ban Nha, Ý. Có nhiều dấu: é, à/è/ù, â/ê/î/ô/û, ë/ï/ü/ÿ, chữ ghép œ, và ç có móc nhỏ. ++Hậu tố '-ux' chỉ có trong tiếng Pháp++. !!Bỉ, Luxembourg, Monaco và Thụy Sĩ cũng có cộng đồng nói tiếng Pháp!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": ["BE", "LU", "MC", "CH"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_language.png", "maps": "/images/france/1_language.png" }]
+  },
+  {
+   "id": "FR-003", "src": ["perh"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Từ 'đường phố' là 'rue'",
+   "text": "Từ tiếng Pháp chỉ đường phố là **'rue'**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_rue.png", "maps": "https://maps.app.goo.gl/VnbUTCUvYgT9kZ8A6" }]
+  },
+  {
+   "id": "FR-004", "src": ["eNYi"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu tròn trắng, đầu nhọn",
+   "text": "Cột tiêu Pháp rất đặc trưng và xuất hiện dày đặc: **cột tròn trắng, đầu nhọn**, có dải phản quang chạy vòng quanh, màu xám hoặc đỏ. Hiếm gặp loại đầu đỏ toàn bộ. !!Scotland có cột tiêu khá giống nhưng đầu tù chứ không nhọn!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Bollard.png", "maps": "https://goo.gl/maps/umpqYFC9twDST7Qw9" }]
+  },
+  {
+   "id": "FR-005", "src": ["NqvL"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu tròn hai dải phản quang lõm",
+   "text": "Một kiểu cột tiêu tròn trắng khác, có **hai dải phản quang lõm vào trong**, ++chỉ riêng Pháp có++. Cũng gặp phiên bản màu xanh lá hoặc vàng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Medium_bollard.png", "maps": "https://goo.gl/maps/c1A1Njw7qQ73kkJW7" }]
+  },
+  {
+   "id": "FR-006", "src": ["P6Wi"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu hình nêm, phản quang chữ nhật rộng",
+   "text": "Loại cột tiêu ít gặp hơn, dạng **hình nêm** với phản quang **chữ nhật rộng** cả mặt trước lẫn mặt sau, ++cũng chỉ riêng Pháp có++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Rare_bollard.png", "maps": "https://maps.app.goo.gl/xEBcYEjdsjzpcp3o7" }]
+  },
+  {
+   "id": "FR-007", "src": ["DCU8"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột bê tông bậc thang",
+   "text": "Cột điện bê tông có các **vết lõm hình bậc thang** rất phổ biến ở Pháp, cộng đồng hay gọi là cột thang hoặc cột caro. !!Loại này cũng phổ biến ở Tây Ban Nha!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": ["ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Ladder_poles.png", "maps": "https://goo.gl/maps/cYtpBcr8fPxdawT1A" }]
+  },
+  {
+   "id": "FR-008", "src": ["u1uQ"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ và cột bát giác ở nông thôn",
+   "text": "**Cột gỗ** và **cột kim loại mảnh dạng bát giác** rất thường gặp ở vùng nông thôn và thị trấn nhỏ.",
+   "scope": "vùng nông thôn, thị trấn nhỏ", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_ruralpoles.png", "maps": "https://goo.gl/maps/erhtKsTeTta2rUDV7" }]
+  },
+  {
+   "id": "FR-009", "src": ["s0La"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Biển nhỏ màu xanh trên cột điện",
+   "text": "Những **biển nhỏ hình chữ nhật màu xanh** gắn trên cột điện ++chỉ riêng Pháp có++. Thấy nhiều nhất trên cột gỗ và cột kim loại, ít gặp hơn trên cột bê tông bậc thang.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Blue_sticker_2.png", "maps": "https://goo.gl/maps/VMp1GTSbQcaBeTDs6" }]
+  },
+  {
+   "id": "FR-010", "src": ["iaMC"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đầu cột hình thoi, ba dây điện",
+   "text": "Đầu cột **hình thoi với ba dây điện**, cộng đồng gọi là 'đầu cột kiểu Pháp', thường thấy nhất trên cột bê tông bậc thang. !!Kiểu đầu cột này đi kèm cột bậc thang cũng gặp ở Tây Ban Nha!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/French_poletop.png", "maps": "https://goo.gl/maps/PZ9PsYF1UrCZpnp79" }]
+  },
+  {
+   "id": "FR-011", "src": ["Bn7U"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đầu cột kiểu Pháp có sứ cách điện trên đỉnh",
+   "text": "Một biến thể của đầu cột kiểu Pháp có **sứ cách điện đặt trên đỉnh**, trông giống hình mũi tên, ++chỉ riêng Pháp có++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Top_insulators.png", "maps": "https://goo.gl/maps/WdyXfGYQxHqsiQqC6" }]
+  },
+  {
+   "id": "FR-012", "src": ["n2Xh"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera thế hệ 4 kiểu 'nhỏ', gắn thấp",
+   "text": "Pháp có phủ sóng thế hệ 4 kiểu **gắn thấp hơn bình thường**, vệt mờ tròn khá lớn kèm chỗ nhô nhỏ phía trước, đôi khi gần như trong suốt nên dễ bỏ sót. !!Phần lớn Tây Âu cũng có loại camera thế hệ 4 kiểu nhỏ này!!.",
+   "scope": "chỉ camera thế hệ 4", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/europe_smallcam.png", "maps": "https://maps.app.goo.gl/uyojMchccLMa8U8t6" }]
+  },
+  {
+   "id": "FR-013", "src": ["AuxP"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển vàng nhỏ ghi số đường bắt đầu bằng 'D'",
+   "text": "Biển vàng nhỏ ghi **số hiệu đường**, thường bắt đầu bằng chữ **'D'**, ++chỉ riêng Pháp có++. Hay gắn phía trên biển chỉ đường hoặc biển vào thị trấn.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_roadnumber.png", "maps": "https://maps.app.goo.gl/sQeNFx6mXEGLx3j86" }]
+  },
+  {
+   "id": "FR-014", "src": ["NqvK"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường hình mũi tên viền đen",
+   "text": "Biển chỉ đường Pháp thường **nền trắng, viền đen** lệch vào trong, dáng như mũi tên với viền dày dần về phía đầu nhọn. Đường cao tốc thì nền xanh dương hoặc xanh lá; địa danh nhỏ hay điểm tham quan thường viết chữ nghiêng.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Directional_signs.jpg", "maps": "https://goo.gl/maps/tdNYjKvMZPRJXZg78" }]
+  },
+  {
+   "id": "FR-015", "src": ["4OYB"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển vào thị trấn viền đỏ mảnh",
+   "text": "Biển vào thị trấn ở Pháp có **viền đỏ** với một đường viền trắng mảnh phía trong.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Town_entrance.png", "maps": "https://goo.gl/maps/YWkLYRWa3pcMtu789" }]
+  },
+  {
+   "id": "FR-016", "src": ["b14O"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển báo viền đỏ mảnh, có bảng phụ trắng",
+   "text": "Biển báo giao thông Pháp viền **đỏ mảnh** kèm viền trắng nhỏ phía trong; hay có bảng phụ trắng chữ đen gắn bên dưới. !!Tây Ban Nha có viền đỏ dày, chạy sát tận mép biển!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Signs_border.png", "maps": "https://goo.gl/maps/pnQwdiMHtJpuUDaG9" }]
+  },
+  {
+   "id": "FR-017", "src": ["yTq3"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển báo dẹt",
+   "text": "Nhiều biển báo ở Pháp cắm trên **cột dẹt** (mặt cắt bẹt) chứ không tròn. !!Ở châu Âu, chỉ Bồ Đào Nha, Tây Ban Nha và Andorra cũng dùng cột dẹt kiểu này!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PT", "ES", "AD"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Flat_signpost.png", "maps": "https://goo.gl/maps/d9muYRu2aLkPH5Kv7" }]
+  },
+  {
+   "id": "FR-018", "src": ["NtOc"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển báo cắm cột rất thấp",
+   "text": "Rất thường gặp ở Pháp là biển báo cắm trên **cột đặc biệt thấp**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_lowsign.png", "maps": "https://maps.app.goo.gl/mKexktLfg1VQqgvb6" }]
+  },
+  {
+   "id": "FR-019", "src": ["gORW"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên cua nền xanh, mũi tên trắng",
+   "text": "Biển mũi tên chỉ khúc cua ở Pháp **nền xanh dương, mũi tên trắng**, số lượng mũi tên có thể từ 1 đến 5. !!Tây Ban Nha là nước châu Âu duy nhất khác dùng tông màu này, nhưng chỉ có 2 hoặc 4 mũi tên!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["ES"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Chevrons.png", "maps": "https://maps.app.goo.gl/mk6n3dm6p4PE86q48" }]
+  },
+  {
+   "id": "FR-020", "src": ["CNdg"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển người đi bộ 5 sọc, đầu tách rời",
+   "text": "Biển người đi bộ qua đường ở Pháp có **5 sọc**, phần đầu người hình vẽ tách rời khỏi thân, viền trắng như các biển báo khác của Pháp. Hiếm hơn có kiểu 2 nét đứt thay vì sọc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Pedestrian.png", "maps": "https://goo.gl/maps/prEdCDWA62epYPyCA" }]
+  },
+  {
+   "id": "FR-021", "src": ["IaD0"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột mốc km nửa vòng tròn vàng/đỏ",
+   "text": "Cột mốc km ở Pháp thường có **nửa vòng tròn vàng hoặc đỏ** trên nền chữ nhật trắng, dạng trụ đá hoặc biển phẳng, đặt song song hoặc vuông góc với đường. Đường cao tốc lớn có mốc **vuông đỉnh đỏ**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_kmmarker.png", "maps": "https://goo.gl/maps/3xifwCz3xmSHZ1k26" }]
+  },
+  {
+   "id": "FR-022", "src": ["vSP7"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch mép nét đứt dài, thưa",
+   "text": "Đường điển hình ở Pháp có **vạch mép nét đứt dài, thưa** ở hai bên.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Lines_dashes.png", "maps": "https://goo.gl/maps/GtpsmS7Ao4h9NuJF6" }]
+  },
+  {
+   "id": "FR-023", "src": ["pf4x"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch giữa kiểu khối lệch",
+   "text": "Vạch giữa với mỗi nét đứt gồm **hai khối lệch nhau** (nhìn giống chữ Z nhỏ) ++chỉ riêng Pháp có++. Không quá phổ biến, nhưng thấy là chốt được ngay.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Middle_Z_line.png", "maps": "https://goo.gl/maps/zzcBKhejqtdVreGG7" }]
+  },
+  {
+   "id": "FR-024", "src": ["RaDU"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch giữa nét đứt dài bất thường",
+   "text": "Vạch giữa có **nét đứt dài hơn bình thường** là một dấu hiệu tốt cho Pháp. !!Nét đứt dài kiểu này cũng phổ biến ở Anh!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Long_dashes.png", "maps": "https://goo.gl/maps/89ntZMYdGQCgAQkD9" }]
+  },
+  {
+   "id": "FR-025", "src": ["TAw8"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Mũi tên báo hết đoạn được vượt",
+   "text": "Mũi tên trên mặt đường báo hiệu **hết đoạn được vượt xe** chỉ có ở vài nước châu Âu. Ở Pháp, đoạn này có các nét đứt giữa xếp rất sát nhau. !!Tây Ban Nha, Bồ Đào Nha và Romania cũng có kiểu mũi tên này; ở Anh mũi tên lại chỉ về làn trái!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["ES", "PT", "RO", "GB"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_roadarrow.png", "maps": "https://maps.app.goo.gl/MpAPF7ZXVU595uCf9" }]
+  },
+  {
+   "id": "FR-026", "src": ["Eqaj"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan kiểu A, ít khi có phản quang",
+   "text": "Pháp dùng hộ lan kiểu A, thường **không có phản quang**. Hiếm khi gặp hộ lan mỏng kiểu B (chuẩn của Séc và Slovakia). !!Hộ lan Tây Ban Nha, Andorra và Bỉ dùng phản quang màu vàng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["CZ", "SK", "ES", "AD", "BE"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/Guardrail.png", "maps": "https://goo.gl/maps/TFGWHPxgLCYYuk1D8" }]
+  },
+  {
+   "id": "FR-027", "src": ["mVDK"], "section": "nhận diện", "topic": "khác",
+   "title": "Cọc chữ nhật màu cờ Áo ven đường",
+   "text": "Một số đoạn đường có cọc **hình chữ nhật** sơn màu theo lá cờ Áo (đỏ-trắng-đỏ) cắm ven đường, ++không thấy ở nước nào khác++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_flagmarker.png", "maps": "https://maps.app.goo.gl/HFRqV1WC2uSVXbXB9" }]
+  },
+  {
+   "id": "FR-028", "src": ["pP2z"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà đá, mái ngói cam kiểu gable",
+   "text": "Kiến trúc Pháp phổ biến là **nhà xây đá**, không sơn hoặc sơn màu xám/vàng nhạt, mái đơn giản kiểu hai dốc lợp **ngói cam**, ít hơn là đá đen. Nhà phố hay san sát nhau dọc đường. !!Kiến trúc từng vùng của Pháp rất khác nhau nên đừng bất ngờ khi gặp kiểu nhà khác hẳn mô tả này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_architecture.jpg", "maps": "https://maps.app.goo.gl/WjJyqpxBLoZRDgFB6" }]
+  },
+  {
+   "id": "FR-029", "src": ["rdKk"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Biển số nhà xanh, chữ chân serif",
+   "text": "Biển số nhà ở Pháp thường **màu xanh dương**, chữ kiểu chân serif hơi cách điệu. Hữu ích để phân biệt với Ý, nước gần như không dùng biển số nhà xanh. !!Kiểu biển này cũng khá giống ở nhiều nước láng giềng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["IT"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_housenumber.png", "maps": "https://maps.app.goo.gl/LyW7w21VXLXNNYo59" }]
+  },
+  {
+   "id": "FR-030", "src": ["WdcG"], "section": "nhận diện", "topic": "thương hiệu & cửa hàng",
+   "title": "Xe hãng Peugeot, Renault, Citroën",
+   "text": "Ba hãng xe Pháp **Peugeot, Renault và 'Citroën'** chiếm gần một nửa số xe lưu thông trong nước. !!Các hãng này cũng phổ biến ở những nước láng giềng nói tiếng Pháp!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/1_carbrands.png", "maps": "https://maps.app.goo.gl/1aHukoU97HsumS7W6" }]
+  },
+  {
+   "id": "FR-031", "src": ["etqG"], "section": "vùng", "topic": "địa danh",
+   "title": "13 vùng và 96 tỉnh của Pháp",
+   "text": "Pháp chia thành **13 vùng** (region) và **96 tỉnh** (department) – đơn vị hành chính chính hiện trên Google Maps. Tên tỉnh thường lấy theo đặc điểm địa lý, huy hiệu tỉnh có thể xuất hiện trên nhiều loại hạ tầng đường bộ.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_divisions.png", "maps": "/images/france/2_divisions.png" }]
+  },
+  {
+   "id": "FR-032", "src": ["RkYB"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã điện thoại: hai vòng quay khác hướng",
+   "text": "Số điện thoại Pháp có 10 chữ số, hai cặp số đầu là mã vùng:\n• 01 là Île-de-France, 02-05 tăng dần theo **chiều kim đồng hồ** từ tây bắc\n• 2X ở cực bắc, tăng dần theo **chiều ngược kim đồng hồ**; riêng 9X vừa ở tây bắc vừa ở đông nam.\n!!Số bắt đầu bằng 06-09 không mang tính vùng miền!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_areacodes.png", "maps": "/images/france/2_areacodes.png" }]
+  },
+  {
+   "id": "FR-033", "src": ["3Q5x"], "section": "vùng", "topic": "địa danh",
+   "title": "Số tỉnh xếp theo bảng chữ cái",
+   "text": "Mỗi tỉnh có một **số hiệu**, xếp gần theo thứ tự bảng chữ cái. Hai chữ số đầu của mã bưu điện 5 số chính là số hiệu tỉnh. ++Số hiệu này cũng in trong dải xanh bên phải của biển số xe++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_postcodes.png", "maps": "/images/france/2_postcodes.png" }]
+  },
+  {
+   "id": "FR-034", "src": ["lVS8"], "section": "vùng", "topic": "địa danh",
+   "title": "Huy hiệu tỉnh trên hạ tầng đường bộ",
+   "text": "Phần lớn các tỉnh có **huy hiệu riêng**, hay xuất hiện trên trạm xe buýt, cột mốc km, biển chỉ đường và mặt sau biển báo. Không cần học thuộc hết ngay, nhưng biết mặt huy hiệu sẽ giúp quét ảnh nhanh hơn.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_departmentlogo2.png", "maps": "https://maps.app.goo.gl/WpDZN53v4x41gsPNA" }]
+  },
+  {
+   "id": "FR-035", "src": ["k4sk"], "section": "vùng", "topic": "địa danh",
+   "title": "Cờ Occitanie: thánh giá Occitan, sọc dọc",
+   "text": "Logo **đỏ-vàng** với thánh giá Occitan và các sọc dọc là cờ chính thức của **vùng Occitanie**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "vùng Occitanie",
+   "region_lat": 43.9, "region_lng": 2.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_occitanielogo.png", "maps": "https://maps.app.goo.gl/qgrMg2CSWwfUN5rm6" }]
+  },
+  {
+   "id": "FR-036", "src": ["A0j5"], "section": "vùng", "topic": "địa danh",
+   "title": "Cờ sọc ngang đỏ-vàng của Pyrénées-Orientales",
+   "text": "Cờ **sọc ngang đỏ-vàng** kiểu Senyera là huy hiệu của tỉnh **Pyrénées-Orientales**, hay thấy trong huy hiệu trên biển tên đường. !!Vùng Provence có cờ khá giống nhưng sọc dọc thay vì ngang!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "tỉnh Pyrénées-Orientales",
+   "region_lat": 42.6, "region_lng": 2.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_senyera.png", "maps": "https://maps.app.goo.gl/5qaCyZZqpYspFmzk9" }]
+  },
+  {
+   "id": "FR-037", "src": ["Ducm"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đường ngả màu đỏ tía giữa Paris và Dijon",
+   "text": "Mặt đường ngả **màu đỏ, tía hoặc hạt dẻ** rõ rệt thường thấy trong khu vực giữa Paris và Dijon, trùng với vùng lịch sử **Bourgogne** (nơi cho tên loại màu đỏ này). !!Normandy là ngoại lệ đáng chú ý; ánh sáng cũng có thể khiến đường thường trông ngả đỏ nên cần cẩn thận!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [], "region": "vùng Bourgogne (giữa Paris và Dijon)",
+   "region_lat": 47.3, "region_lng": 4.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_redroad.png", "maps": "https://maps.app.goo.gl/3jAQjLHr34BMS78w5" }]
+  },
+  {
+   "id": "FR-038", "src": ["rGE0"], "section": "vùng", "topic": "biển báo",
+   "title": "Cột và mặt sau biển báo xanh đậm",
+   "text": "**Cột và mặt sau biển báo màu xanh đậm** thường thấy nhất ở vùng Bretagne. !!Cũng gặp quanh Paris và vài vùng phía nam, nhưng hiếm khi thấy màu này ở nơi khác trên cả nước!!.",
+   "scope": "cũng gặp quanh Paris và vài vùng phía nam", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "vùng Bretagne",
+   "region_lat": 48.2, "region_lng": -2.9,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_darkgreenposts.png", "maps": "https://maps.app.goo.gl/czHGmieVsioQJUds7" }]
+  },
+  {
+   "id": "FR-039", "src": ["xp6R"], "section": "vùng", "topic": "biển báo",
+   "title": "Mặt sau biển báo dán tem xanh lá ở Eure-et-Loir",
+   "text": "Mặt sau biển báo ở tỉnh **Eure-et-Loir** có thể có một **tem xanh lá** hình huy hiệu tỉnh, thường gắn trên nền xanh đậm mà cột không cùng màu.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "tỉnh Eure-et-Loir",
+   "region_lat": 48.4, "region_lng": 1.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_eureetloirsticker.png", "maps": "https://maps.app.goo.gl/xjYTeyohJA2hZcDn7" }]
+  },
+  {
+   "id": "FR-040", "src": ["6TPW"], "section": "vùng", "topic": "địa danh",
+   "title": "Đường D có số thập phân ở Eure-et-Loir",
+   "text": "Cũng ở tỉnh Eure-et-Loir, đường cấp D hay có **số thập phân** dạng D134.10, D121.9. !!Kiểu số này hiếm gặp ở các tỉnh khác!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "tỉnh Eure-et-Loir",
+   "region_lat": 48.4, "region_lng": 1.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/decimal_d_roads.png", "maps": "https://maps.app.goo.gl/SZXadF3gcokT3BFG7" }]
+  },
+  {
+   "id": "FR-041", "src": ["zDEN"], "section": "vùng", "topic": "biển báo",
+   "title": "Mặt sau biển báo xám xanh, cột xanh đậm",
+   "text": "Mặt sau biển báo **màu xám xanh** trên cột **xanh đậm hơn** xuất hiện ở Bretagne (tỉnh Côtes-d'Armor và nửa đông tỉnh Ille-et-Vilaine). !!Cũng gặp ở tỉnh Pyrénées-Atlantiques, và hiếm hơn nữa gần dãy Alps!!.",
+   "scope": "cũng gặp ở Pyrénées-Atlantiques, hiếm gần dãy Alps", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "vùng Bretagne (Côtes-d'Armor)",
+   "region_lat": 48.5, "region_lng": -2.8,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_darkdarker.png", "maps": "https://maps.app.goo.gl/mXGHJ2YhWhBLm5YM9" }]
+  },
+  {
+   "id": "FR-042", "src": ["NnH1"], "section": "vùng", "topic": "biển báo",
+   "title": "Cột xanh đậm, mặt biển xanh nhạt ở Pas-de-Calais",
+   "text": "Ở tỉnh Pas-de-Calais, biển báo có thể có **cột xanh đậm** đi kèm mặt biển **xanh nhạt hơn** (từ xanh matcha đến xanh ngọc). Huy hiệu tỉnh, hình tam giác xanh lá-xanh dương, đôi khi xuất hiện trên mặt biển. !!Dưới ánh sáng nhất định dễ nhầm với kiểu biển xám xanh của vùng khác!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "tỉnh Pas-de-Calais",
+   "region_lat": 50.5, "region_lng": 2.3,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_pasdecalaissignback.png", "maps": "https://maps.app.goo.gl/d6oVe7ou6biKMSgEA" }]
+  },
+  {
+   "id": "FR-043", "src": ["jkin"], "section": "vùng", "topic": "biển báo",
+   "title": "Cột và mặt biển báo màu nâu ở Seine-et-Marne",
+   "text": "Biển báo có cả **cột và mặt biển sơn nâu** thường gặp nhất ở tỉnh **Seine-et-Marne**, hiếm hơn ở Ille-et-Vilaine. Đáng tin hơn khi cột có tiết diện vuông, dù cột tròn cũng khá phổ biến.",
+   "scope": "hiếm gặp thêm ở Ille-et-Vilaine", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [], "region": "tỉnh Seine-et-Marne",
+   "region_lat": 48.6, "region_lng": 2.9,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_brownbacks.png", "maps": "https://maps.app.goo.gl/E1Yw5VJGRTPYe6KfA" }]
+  },
+  {
+   "id": "FR-044", "src": ["Wop3"], "section": "vùng", "topic": "biển báo",
+   "title": "Phụ kiện biển chỉ đường màu đỏ tía ở Haute-Garonne",
+   "text": "Biển chỉ đường ở tỉnh **Haute-Garonne** hay có **phụ kiện, họa tiết màu đỏ tía**, đôi khi đi kèm cột màu vàng.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "tỉnh Haute-Garonne",
+   "region_lat": 43.4, "region_lng": 1.2,
+   "images": [{ "url": "https://www.plonkit.net/images/france/hautegaronne_fixations.png", "maps": "https://maps.app.goo.gl/gWd9mTKWHXRToEW7A" }]
+  },
+  {
+   "id": "FR-045", "src": ["drHI"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển vào-ra thị trấn gộp làm một ở Marne",
+   "text": "Ở tỉnh **Marne**, biển vào và ra thị trấn thường **gộp chung thành một khối dày** thay vì tách riêng như phần lớn nơi khác.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "tỉnh Marne",
+   "region_lat": 49.0, "region_lng": 4.4,
+   "images": [{ "url": "https://www.plonkit.net/images/france/marne_town_entry_signs.png", "maps": "https://maps.app.goo.gl/bAApSMi2kLERnX8w5" }]
+  },
+  {
+   "id": "FR-046", "src": ["4ocl"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển tên đường ghi cả tên thành phố quanh Paris",
+   "text": "Biển tên đường trong **vùng đô thị Paris** thường ghi thêm **tên thành phố**, kiểu dáng hiện đại, nhiều tên đặt theo sông (đặc biệt sông Seine và Marne). !!Kiểu biển này cũng rải rác xuất hiện ở nơi khác nên cần kết hợp thêm manh mối!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "vùng đô thị Paris",
+   "region_lat": 48.86, "region_lng": 2.35,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_parismetrostreetsign.png", "maps": "https://maps.app.goo.gl/RPUvFUx1aT6K6uWx6" }]
+  },
+  {
+   "id": "FR-047", "src": ["F1Hp"], "section": "vùng", "topic": "hộ lan & rào chắn",
+   "title": "Rào chắn đá hình khối trên đảo Corsica",
+   "text": "Rào chắn dạng **khối đá** xây bằng vữa thường gặp trên **đảo Corsica**, tuy không phải chỉ có ở đây; đáng cân nhắc khi thấy cảnh quan kiểu Địa Trung Hải hợp lý. !!Loại rào đá đỉnh bo tròn thì không có ở Corsica!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [], "region": "đảo Corsica",
+   "region_lat": 42.2, "region_lng": 9.1,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_corsicastoneguardrail.png", "maps": "https://maps.app.goo.gl/9BoPNXbPVFB5WWyK8" }]
+  },
+  {
+   "id": "FR-048", "src": ["xk28"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi cao ở đông nam, đồng bằng ở bắc-tây",
+   "text": "Núi cao nhất Pháp tập trung ở **đông nam** và dọc **biên giới Tây Ban Nha**. Phía bắc và bờ biển phía tây khá bằng phẳng hoặc thoải, nửa phía nam nhìn chung nhiều đồi hơn.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_topography.png", "maps": "/images/france/2_topography.png" }]
+  },
+  {
+   "id": "FR-049", "src": ["nPXX"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đường quê rào cây rậm che khuất tầm nhìn",
+   "text": "Đường nông thôn bị **hàng rào cây rậm che khuất tầm nhìn**, gợi nhớ quần đảo Anh, chủ yếu thấy ở tây bắc, đặc biệt vùng **Normandy**. !!Bản thân hàng rào cây không đủ để chốt vùng này vì khá phổ biến khắp cả nước!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "vùng Normandy",
+   "region_lat": 49.1, "region_lng": 0.3,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_westernvibe.png", "maps": "https://www.google.com/maps/@49.4908887,-1.7382795,3a,75y,86.36h,89.64t/data=!3m6!1e1!3m4!1sKAPjt_gsDfbBQ4yk8HWxHQ!2e0!7i16384!8i8192?coh=205409&entry=ttu" }]
+  },
+  {
+   "id": "FR-050", "src": ["VVMi"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Thông biển ven đường ở bờ nam",
+   "text": "**Thông biển** (tán tròn cao) hay được trồng dọc đường đô thị ở **bờ biển phía nam**. !!Cũng có thể gặp xa tới tận Nantes ở phía bắc hơn!!.",
+   "scope": "cũng gặp xa tới Nantes", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "bờ biển phía nam",
+   "region_lat": 43.3, "region_lng": 6.0,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_stonepine.png", "maps": "https://maps.app.goo.gl/chNWU9f52THVoPVv5" }]
+  },
+  {
+   "id": "FR-051", "src": ["Xe70"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Rừng thông biển bằng phẳng ở Gironde-Landes",
+   "text": "Rừng toàn **thông biển** (loài pinus pinaster) mọc trên địa hình **bằng phẳng** là đặc trưng của tỉnh Gironde và Landes ở tây nam, khác với những nơi khác có loại thông này thường không bằng phẳng như vậy.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "vùng Gironde và Landes (tây nam)",
+   "region_lat": 44.3, "region_lng": -0.8,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_bordeauxpine.png", "maps": "https://maps.app.goo.gl/84vVwwUmVne23Fzr9" }]
+  },
+  {
+   "id": "FR-052", "src": ["jPuX"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Vườn nho quanh Bordeaux",
+   "text": "Pháp là nước sản xuất rượu vang lớn thứ hai thế giới, **vườn nho** tập trung nhiều nhất quanh **Bordeaux**. !!Cũng nổi tiếng ở bờ biển phía nam, vùng Champagne (đông Paris), thung lũng Loire, Alsace và Corsica!!.",
+   "scope": "cũng có ở bờ nam, Champagne, thung lũng Loire, Alsace, Corsica", "uniqueness": "phổ biến", "weight": 1, "level": 5, "confusable": [], "region": "vùng quanh Bordeaux",
+   "region_lat": 44.84, "region_lng": -0.3,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_vineyards2.png", "maps": "https://goo.gl/maps/nqicyNPLKLJtcvYA8" }]
+  },
+  {
+   "id": "FR-053", "src": ["AUP3"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Hoa hướng dương quanh Toulouse",
+   "text": "**Hoa hướng dương** chủ yếu thấy ở tây nam nước Pháp, đặc biệt quanh **Toulouse**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "vùng Toulouse (tây nam)",
+   "region_lat": 43.6, "region_lng": 1.44,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_sunflower.png", "maps": "https://maps.app.goo.gl/3TLm2DdgtPTrg8zp9" }]
+  },
+  {
+   "id": "FR-054", "src": ["xsxc"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Tua-bin gió tập trung ở miền bắc",
+   "text": "**Tua-bin gió** phổ biến hơn hẳn ở **miền bắc** nước Pháp so với các vùng khác.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "miền bắc nước Pháp",
+   "region_lat": 50.0, "region_lng": 3.0,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_windfarms.png", "maps": "https://maps.app.goo.gl/8xQMrVkAAUmZpuj87" }]
+  },
+  {
+   "id": "FR-055", "src": ["EDtV"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Mái đá đen chủ yếu ở tây bắc",
+   "text": "**Mái lợp đá đen** chủ yếu thấy ở **tây bắc** nước Pháp, ranh giới thô là sông Loire. !!Cũng gặp gần biên giới Bỉ, vùng nam-trung và dãy Pyrénées, nên hữu ích khi phân vân giữa Alps và Pyrénées!!.",
+   "scope": "cũng gặp gần Bỉ, nam-trung, Pyrénées", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [], "region": "tây bắc nước Pháp (ranh giới sông Loire)",
+   "region_lat": 47.6, "region_lng": -0.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_blackroofs.png", "maps": "https://maps.app.goo.gl/omNZqBqdkk1VFCqc8" }]
+  },
+  {
+   "id": "FR-056", "src": ["eWQD"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc Bretagne: mái đen, ống khói cạnh tường",
+   "text": "**Bretagne** có kiến trúc riêng biệt và nhất quán: ngoài mái đen còn có **ống khói ở cạnh tường**, tường **đá đen phiến**, đá ốp quanh cửa ra vào và cửa sổ. Tường nhà thường màu rất nhạt hoặc để đá mộc.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [], "region": "vùng Bretagne",
+   "region_lat": 48.2, "region_lng": -2.9,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_brittanyhouses.png", "maps": "https://maps.app.goo.gl/MKXiqrkp1hexfbF2A" }]
+  },
+  {
+   "id": "FR-057", "src": ["HNgr"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Mái ngói tròn xếp lớp ở miền nam",
+   "text": "Mái nhà ở **miền nam** nước Pháp thường lợp **ngói tròn xếp chồng lên nhau**, màu sắc khá đa dạng.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [], "region": "miền nam nước Pháp",
+   "region_lat": 43.8, "region_lng": 3.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_southerntiles.png", "maps": "https://maps.app.goo.gl/GEHbHrDCuapV2SnY6" }]
+  },
+  {
+   "id": "FR-058", "src": ["aoTH"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà gạch đỏ sẫm kiểu Flemish gần biên giới Bỉ",
+   "text": "Dãy nhà **gạch đỏ sẫm**, giống kiến trúc Flemish của Bỉ, tập trung gần **biên giới Bỉ**. Từng viên gạch có thể được tô viền vữa trắng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["BE"], "region": "vùng biên giới Bỉ (miền bắc)",
+   "region_lat": 50.4, "region_lng": 3.2,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_belgianbrick.png", "maps": "https://maps.app.goo.gl/tswYUJbkrArzGoAWA" }]
+  },
+  {
+   "id": "FR-059", "src": ["kpiu"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Gạch cam sáng ở phố cổ Toulouse",
+   "text": "Trong và quanh **Toulouse**, nhất là khu phố cổ, thường gặp nhà xây **gạch cam sáng**, kèm chi tiết kiểu Địa Trung Hải như cửa chớp gỗ. Gạch sáng màu hơn hẳn so với gạch đỏ sẫm gần biên giới Bỉ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "thành phố Toulouse",
+   "region_lat": 43.6, "region_lng": 1.44,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_toulousebrick.png", "maps": "https://maps.app.goo.gl/hhjLkXuWSPbdJRu86" }]
+  },
+  {
+   "id": "FR-060", "src": ["SEfx"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Tường đá kem-cam pha gạch đỏ quanh Paris",
+   "text": "Tường xây bằng **đá kem đến cam** không đều, gắn vữa, thường có thêm chi tiết **gạch đỏ**, thấy ở các thị trấn bao quanh Paris. !!Bản thân thành phố Paris thường không có kiểu kiến trúc này!!.",
+   "scope": "không gồm nội đô Paris", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "vùng ven đô Paris",
+   "region_lat": 48.9, "region_lng": 2.4,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_pariswalls.png", "maps": "https://maps.app.goo.gl/5ZcHutQrofqSYLMt9" }]
+  },
+  {
+   "id": "FR-061", "src": ["l4nF"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc kiểu Monaco dọc Côte d'Azur",
+   "text": "Côte d'Azur (French Riviera) có nhiều nét giống Monaco: khu nhà giàu trồng **cọ**, nhà nhiều tầng màu sáng với **ban công rộng**. Cả bờ biển phía nam còn lại và thành phố Bastia trên Corsica cũng có nét tương tự. !!Một số thành phố ở đây cũng có ảnh chụp từ thuyền trong bến cảng, giống Monaco!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["MC"], "region": "Côte d'Azur (French Riviera)",
+   "region_lat": 43.55, "region_lng": 7.0,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_rivieraarchitecture.png", "maps": "https://maps.app.goo.gl/Ax66PMfa8ZmQEv6W8" }]
+  },
+  {
+   "id": "FR-062", "src": ["8uNz"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà trắng khung gỗ màu ở vùng Basque",
+   "text": "**Nhà trắng với khung gỗ màu** (thường đỏ) là đặc trưng kiến trúc xứ Basque, lan rộng ra ngoài cả vùng nói tiếng Basque. Màu khung gỗ đồng nhất với cửa chớp và cổng. !!Kiểu nhà này cũng phổ biến ở miền bắc Tây Ban Nha, nhưng khung gỗ thường không sơn màu!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["ES"], "region": "vùng xứ Basque (tây nam)",
+   "region_lat": 43.3, "region_lng": -1.3,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_basquehouse.png", "maps": "https://maps.app.goo.gl/6sm9myV5DMRYQkFB9" }]
+  },
+  {
+   "id": "FR-063", "src": ["WVZz"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc vùng núi Alps: nền sáng, nhiều gỗ",
+   "text": "Kiến trúc kiểu núi Alps, dễ nhận qua **nền nhà màu sáng** và nhiều chi tiết **gỗ**, thấy ở dãy Alps. !!Nhà kiểu tương tự cũng gặp ở khu du lịch dãy Pyrénées!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [], "region": "dãy Alps",
+   "region_lat": 45.5, "region_lng": 6.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_alpinehouse.png", "maps": "https://maps.app.goo.gl/TsN4aX28dS7d64Yv6" }]
+  },
+  {
+   "id": "FR-064", "src": ["BzxF"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Khung gỗ và mái vảy cá kiểu Đức ở Alsace",
+   "text": "Nhiều chi tiết kiến trúc kiểu Đức tập trung ở Alsace: **khung gỗ lộ trên tường**, mái hông kiểu nửa hồi, và mái lợp **ngói vảy cá**. !!Các chi tiết này đôi khi cũng lẻ tẻ xuất hiện ở nơi khác của Pháp, nên đáng tin nhất khi đi cùng nhau!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["DE"], "region": "vùng Alsace",
+   "region_lat": 48.3, "region_lng": 7.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_germanhouse.png", "maps": "https://maps.app.goo.gl/GMP2woXDjc6DjmZd8" }]
+  },
+  {
+   "id": "FR-065", "src": ["7oyS"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Breton giống tiếng Wales",
+   "text": "**Tiếng Breton** là ngôn ngữ Celt, hình dạng gần giống tiếng Wales, hay dùng chữ **d, k, w** và chữ **ñ** không có trong tiếng Pháp. Gặp trên bán đảo Bretagne, biển song ngữ xa tới Rennes, hiếm hơn tới Nantes. Từ chỉ đường phố là 'straed'.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "bán đảo Bretagne",
+   "region_lat": 48.3, "region_lng": -3.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_breton.png", "maps": "https://maps.app.goo.gl/YgHD9amVX34xxhvM9" }]
+  },
+  {
+   "id": "FR-066", "src": ["VYms"], "section": "vùng", "topic": "địa danh",
+   "title": "Thị trấn tiền tố 'Plou-' ở tây bắc Bretagne",
+   "text": "Các thị trấn có tiền tố **'Plou-'** tập trung ở **tây bắc Bretagne**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "tây bắc Bretagne",
+   "region_lat": 48.55, "region_lng": -4.3,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_plouprefix.png", "maps": "https://maps.app.goo.gl/tExyyWJtNjY8k91ZA" }]
+  },
+  {
+   "id": "FR-067", "src": ["OE0N"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Phương ngữ Alsatian gốc Đức ở Alsace",
+   "text": "**Alsatian**, một phương ngữ tiếng Đức, thỉnh thoảng xuất hiện ở vùng **Alsace** – nơi từng đổi chủ quyền 4 lần trong lịch sử cận đại. Biển song ngữ thường dùng biến thể của 'gasse' hoặc 'strasse'. !!Tên đường mang gốc Đức cũng tập trung ở vùng này dù không đều đặn!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "vùng Alsace",
+   "region_lat": 48.3, "region_lng": 7.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_alsatian.png", "maps": "https://maps.app.goo.gl/Qa4s4mfdHVBXNTmB6" }]
+  },
+  {
+   "id": "FR-068", "src": ["AXar"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Occitan trên biển ở miền nam",
+   "text": "**Occitan** là ngôn ngữ Latinh gần với Catalan, xuất hiện rải rác ở **miền nam** Pháp, phổ biến nhất trên biển tên đường ở thành phố lớn, hiếm khi trên biển vào thị trấn. Mỗi phương ngữ có từ chỉ đường phố riêng, gần giống 'carrer' của Catalan – ví dụ 'carrièra' ở Toulouse, 'carriero' ở Avignon.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [], "region": "miền nam nước Pháp",
+   "region_lat": 43.8, "region_lng": 2.0,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_occitan.png", "maps": "https://maps.app.goo.gl/7kySpCfhAo36m7H38" }]
+  },
+  {
+   "id": "FR-069", "src": ["2v01"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Basque, chữ mảnh trên biển chỉ đường",
+   "text": "Biển song ngữ tiếng Basque – một ngôn ngữ biệt lập – tập trung ở nửa tây tỉnh Pyrénées-Atlantiques, giáp vùng nói Basque của Tây Ban Nha. Hay dùng chữ **K, X, Z**. Trên biển chỉ đường, chữ Basque dùng **phông chữ mảnh hơn**, ++là điểm riêng so với mọi ngôn ngữ thiểu số khác ở Pháp++. Từ chỉ đường phố là 'karrika', khác 'kalea' bên phía Tây Ban Nha.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "tây xứ Basque (tỉnh Pyrénées-Atlantiques)",
+   "region_lat": 43.3, "region_lng": -1.2,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_basque.png", "maps": "https://maps.app.goo.gl/djTQjuaBroWeQ8Ai7" }]
+  },
+  {
+   "id": "FR-070", "src": ["rDFi"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Corsican gần tiếng Ý",
+   "text": "Trên đảo Corsica có thể gặp biển song ngữ **tiếng Corsican**, ngôn ngữ Latinh mang nhiều nét tiếng Ý, từ hầu như luôn tận cùng bằng nguyên âm. Đuôi **u/iu/ju** (đổi từ o/io) rất thường gặp; tên địa danh cũng thường có gốc Ý.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": ["IT"], "region": "đảo Corsica",
+   "region_lat": 42.2, "region_lng": 9.1,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_corsican.png", "maps": "https://maps.app.goo.gl/RMQvtnxBJDARMh16A" }]
+  },
+  {
+   "id": "FR-071", "src": ["LYka"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Catalan ở Pyrénées-Orientales",
+   "text": "Tỉnh cực nam **Pyrénées-Orientales**, còn gọi là Catalunya Nord, dùng **tiếng Catalan** trên nhiều loại biển hiệu. Ngôn ngữ này gần cả tiếng Tây Ban Nha lẫn tiếng Pháp, chữ **ç** xuất hiện nhiều hơn hẳn so với tiếng Pháp. Từ chỉ đường phố là 'carrer'.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": ["ES"], "region": "tỉnh Pyrénées-Orientales",
+   "region_lat": 42.6, "region_lng": 2.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_catalan.png", "maps": "https://maps.app.goo.gl/GtgpNxrxyW4hRtwB7" }]
+  },
+  {
+   "id": "FR-072", "src": ["AUpF"], "section": "vùng", "topic": "địa danh",
+   "title": "Hậu tố tên địa danh phổ biến",
+   "text": "Biết một số **hậu tố tên địa danh** thường gặp rất hữu ích để đoán vùng, dù vẫn có ngoại lệ hiếm.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_majortoponyms.png", "maps": "/images/france/2_majortoponyms.png" }]
+  },
+  {
+   "id": "FR-073", "src": ["cqw6"], "section": "vùng", "topic": "địa danh",
+   "title": "Tên thành phố kèm tên sông '-sur-...'",
+   "text": "Nhiều thành phố Pháp mang tên **con sông chảy qua**, theo mẫu '-sur-[tên sông]'; trên biển hiệu, 'sur' hay viết tắt thành 'ˢ/'. ++Tên thành phố có '-sur-mer' hoặc '-plage' (bãi biển) chỉ xuất hiện ở vùng ven biển++.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 5, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_rivertoponyms.webp", "maps": "" }]
+  },
+  {
+   "id": "FR-074", "src": ["0HXZ"], "section": "vùng", "topic": "địa danh",
+   "title": "Réunion, tỉnh hải ngoại ngoài khơi Madagascar",
+   "text": "**Réunion** là tỉnh và vùng hải ngoại của Pháp, nằm phía đông Madagascar. ++Vẫn tính là một phần nước Pháp khi chơi kiểu đoán chuỗi quốc gia++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "đảo Réunion (ngoài khơi Madagascar)",
+   "region_lat": -21.1, "region_lng": 55.5,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_reunion.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/D%C3%A9partement_974_in_France_%28zoom%29.svg/1920px-D%C3%A9partement_974_in_France_%28zoom%29.svg.png" }]
+  },
+  {
+   "id": "FR-075", "src": ["wDHB"], "section": "vùng", "topic": "địa danh",
+   "title": "Saint-Pierre và Miquelon, nam Newfoundland",
+   "text": "**Saint-Pierre và Miquelon** là vùng lãnh thổ tự quản hải ngoại của Pháp, nằm phía nam Newfoundland (Canada). ++Vẫn tính là một phần nước Pháp khi đoán chuỗi quốc gia++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "quần đảo Saint-Pierre và Miquelon",
+   "region_lat": 46.9, "region_lng": -56.3,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_sp_and_m.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Saint_Pierre_and_Miquelon_in_France.svg/1920px-Saint_Pierre_and_Miquelon_in_France.svg.png" }]
+  },
+  {
+   "id": "FR-076", "src": ["Izqw"], "section": "vùng", "topic": "địa danh",
+   "title": "Martinique, tỉnh hải ngoại vùng Caribe",
+   "text": "**Martinique** là tỉnh và vùng hải ngoại của Pháp ở phía đông vùng Caribe. ++Vẫn tính là một phần nước Pháp khi đoán chuỗi quốc gia++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "region": "đảo Martinique (Caribe)",
+   "region_lat": 14.6, "region_lng": -61.0,
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_martinique.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Martinique_in_France_2016.svg/1920px-Martinique_in_France_2016.svg.png" }]
+  },
+  {
+   "id": "FR-077", "src": ["7CKN"], "section": "điểm nổi bật", "topic": "kiến trúc & nhà cửa",
+   "title": "Mái Mansard trên đại lộ Paris",
+   "text": "**Mái Mansard** – mái đá đen dốc đứng có cửa sổ áp mái – là nét kiến trúc rất thường gặp ở Paris. Không phải chỉ riêng Paris có, nhưng dày đặc và trên đại lộ rộng thì là dấu hiệu tốt.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_mansardroof.png", "maps": "https://maps.app.goo.gl/TaCdLhmAvics8DSC8" }]
+  },
+  {
+   "id": "FR-078", "src": ["KFEi"], "section": "điểm nổi bật", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà màu sắc rực rỡ trên đảo Belle-Île-en-Mer",
+   "text": "Trên đảo **Belle-Île-en-Mer** thuộc Bretagne, nhà mang kiểu Bretagne nhưng có **mặt tiền và viền màu sắc sặc sỡ**, hơi giống nhà ở Bồ Đào Nha. !!Cả đảo chỉ có ảnh camera thế hệ 2, màu thường bị đẩy quá đậm!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_belleileenmer.png", "maps": "https://maps.app.goo.gl/CezovGkgqbkHQHYh7" }]
+  },
+  {
+   "id": "FR-079", "src": ["DwIX"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng oải hương ở đông nam",
+   "text": "**Ruộng oải hương** thấy ở đông nam nước Pháp; khi chưa nở trông chỉ như những **bụi cây xám nhỏ**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_lavender.png", "maps": "https://maps.app.goo.gl/eVL47kFAdWScLUZW6" }]
+  },
+  {
+   "id": "FR-080", "src": ["YfZM"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng muối ven bờ Đại Tây Dương",
+   "text": "**Ruộng muối** – các rãnh ngập nước có dải cỏ ở giữa – nằm dọc bờ Đại Tây Dương, rõ nhất quanh Guérande, Noirmoutier, Île de Ré và Île d'Oléron.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/salt_farms_new.png", "maps": "https://maps.app.goo.gl/rXGjRyJyCZPEZpck8" }]
+  },
+  {
+   "id": "FR-081", "src": ["ZUqh"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường Paris xanh lá-xanh dương, đỉnh vòm",
+   "text": "Paris dùng biển tên đường kiểu **xanh lá và xanh dương đậm**, có đỉnh vòm cong. !!Dạng biển chữ nhật đơn giản hơn thì gặp ở các thị trấn lân cận, hiếm khi ở thành phố khác!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_parisstreetsign.png", "maps": "https://maps.app.goo.gl/6KGEWJviVjvT5ko48" }]
+  },
+  {
+   "id": "FR-082", "src": ["mcDH"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường Lyon: bốn bu-lông góc",
+   "text": "Biển tên đường Lyon có **bốn bu-lông ở bốn góc** và viền trắng bên trong liền mạch, khoét khấc quanh số quận (arrondissement) và từng bu-lông. !!Ra ngoài trung tâm Lyon, biển sẽ ghi tên khu ngoại ô thay vì tên Lyon!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_lyonstreetsign.png", "maps": "https://maps.app.goo.gl/VsJPa6JDv4VSGxVPA" }]
+  },
+  {
+   "id": "FR-083", "src": ["o8dK"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường Marseille: huy hiệu chữ thập",
+   "text": "Biển tên đường **Marseille** thường có **huy hiệu hình chữ thập kiểu Hy Lạp**. Viền trắng thường bị **ngắt quãng** ở phía trên, kể cả khi không có huy hiệu.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_marseillestreetsign.png", "maps": "https://maps.app.goo.gl/kGnq1YeuB8RAqYRUA" }]
+  },
+  {
+   "id": "FR-084", "src": ["MGk9"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển nhỏ ghi 'Arrᵗ' ở Bordeaux",
+   "text": "Những bảng nhỏ ghi **'Arrᵗ'** gắn tách riêng xuất hiện ở **Bordeaux**, dù thành phố này không thực sự chia thành các quận (arrondissement).",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/2_bordeauxstreetsign.png", "maps": "https://maps.app.goo.gl/7ZGmvriE7d6HjQeg9" }]
+  },
+  {
+   "id": "FR-085", "src": ["umtN"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường Montpellier: chữ 'M' xanh",
+   "text": "Biển tên đường **Montpellier** thường có chữ **'M' màu xanh dương** trên nền trắng ở góc trên bên trái.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_montpelierstreetsign.png", "maps": "https://maps.app.goo.gl/uZza5xJMWbcXqqGy8" }]
+  },
+  {
+   "id": "FR-086", "src": ["CIlO"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường Lille có hoa diên vĩ đỏ",
+   "text": "Biển tên đường với hình **hoa diên vĩ đỏ nghiêng** (fleur-de-lis) ++chỉ có ở Lille++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_lillestreetsign.png", "maps": "https://maps.app.goo.gl/FbNBLiEjba5hZGtF9" }]
+  },
+  {
+   "id": "FR-087", "src": ["d3xx"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Cột biển báo đỏ rượu vang ở ngoại ô Bordeaux",
+   "text": "Ở ngoại ô **Bordeaux**, có thể gặp cột biển báo vuông sơn **màu đỏ rượu vang**, đặt theo tên loại rượu vang nổi tiếng vùng này. !!Cột màu đỏ không phải chỉ riêng Bordeaux mới có nên cần dùng thận trọng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_bordeauxpost.png", "maps": "https://maps.app.goo.gl/f839jNczobuXdAhk6" }]
+  },
+  {
+   "id": "FR-088", "src": ["CuZO"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Cột biển báo xanh dương trên Côte d'Azur",
+   "text": "Trên Côte d'Azur, cột biển báo giao thông thường được sơn **xanh dương**; riêng thị trấn Cagnes-sur-mer (phía tây Nice) sơn màu **xanh nhạt hơn**. !!Cột xanh dương cũng gặp rải rác nơi khác, kể cả Bretagne, nên cần nhìn thêm cảnh quan xung quanh!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_rivierapost.png", "maps": "https://maps.app.goo.gl/e8uNBX7tU8FBJUmC9" }]
+  },
+  {
+   "id": "FR-089", "src": ["L753"], "section": "điểm nổi bật", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan mỏng kiểu B trên cao tốc miền bắc",
+   "text": "Hộ lan **mỏng kiểu B** (chuẩn của Séc, Slovakia) đôi khi xuất hiện trên các **cao tốc ở nửa bắc** nước Pháp, thường quanh trục Le Mans, Tours, Paris, Reims, Metz. !!Trên các đoạn này, hộ lan kiểu B vẫn có thể là thiểu số, và một số đoạn cao tốc bất kỳ có thể không có hộ lan nào!!.",
+   "scope": "chủ yếu trên cao tốc", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": ["CZ", "SK"],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_thinB.png", "maps": "https://maps.app.goo.gl/DqGSsufKztEWDKQc9" }]
+  },
+  {
+   "id": "FR-090", "src": ["1rIs"], "section": "điểm nổi bật", "topic": "camera & xe Google",
+   "title": "Cờ gắn trên ăng-ten ở camera thế hệ 3",
+   "text": "Hiếm khi thấy một lá **cờ nhỏ gắn trên ăng-ten** trong ảnh camera thế hệ 3. !!Màu cờ này chỉ riêng Pháp có; học được khu vực phân bố của từng màu cờ sẽ giúp chốt vị trí rất chính xác!!.",
+   "scope": "chỉ camera thế hệ 3", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/france/3_gen3antenna.jpeg", "maps": "/images/france/3_gen3antenna.jpeg" }]
+  }
+ ],
+ "skipped": [
+  { "src": "pavV", "reason": "ảnh tổng hợp" },
+  { "src": "oeBc", "reason": "chỉ là dòng phân cách" },
+  { "src": "aVBL", "reason": "chỉ là dòng phân cách" },
+  { "src": "majR", "reason": "chỉ là dòng phân cách" },
+  { "src": "zCks", "reason": "chỉ là dòng phân cách" },
+  { "src": "aTsX", "reason": "chỉ là dòng phân cách" },
+  { "src": "XTPv", "reason": "chỉ là danh sách tổng hợp giới thiệu, nội dung từng ngôn ngữ đã tách vào các thẻ vùng riêng (Breton, Alsatian, Occitan, Basque, Corsican, Catalan)" },
+  { "src": "aay7", "reason": "chỉ là lời giới thiệu chung, nội dung cụ thể đã có ở các thẻ biển tên đường Paris/Lyon/Marseille" }
+ ]
+}

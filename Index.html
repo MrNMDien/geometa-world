@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <base target="_top">
+  <script>
+    // Che do sang/toi: lua chon da luu, chua chon thi theo may
+    (function () {
+      var t = null; try { t = localStorage.getItem('geometa_theme'); } catch (e) {}
+      var sys = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', t === 'dark' || (!t && sys) ? 'dark' : 'light');
+    })();
+    // Phong chu nap bang JS (ghep '/' + '/') de khong co hai gach cheo lien nhau trong trang.
+    (function () {
+      var p = 'https:' + '/' + '/', h = document.head;
+      [['preconnect', p + 'fonts.googleapis.com'], ['preconnect', p + 'fonts.gstatic.com'],
+       ['stylesheet', p + 'fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Dela+Gothic+One&display=swap']]
+        .forEach(function (x) { var l = document.createElement('link'); l.rel = x[0]; l.href = x[1]; if (x[0] === 'preconnect') l.crossOrigin = ''; h.appendChild(l); });
+    })();
+  </script>
+  <?!= include('Style'); ?>
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand telop t-yellow" data-t="GeoMeta" onclick="switchTab('path')" aria-label="GeoMeta World, về lộ trình">GeoMeta</button>
+    <nav class="tabs" aria-label="Chuyển mục">
+      <button class="tab-btn" data-tab="path" onclick="switchTab('path')">Lộ trình</button>
+      <button class="tab-btn" data-tab="review" onclick="switchTab('review')">Ôn tập <span class="badge num" id="dueBadge"></span></button>
+      <button class="tab-btn" data-tab="lookup" onclick="switchTab('lookup')">Tra cứu</button>
+      <button class="tab-btn" data-tab="rank" onclick="switchTab('rank')">Xếp hạng</button>
+    </nav>
+    <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" aria-label="Đổi giao diện sáng/tối"></button>
+    <button class="info-btn" onclick="showAbout()" aria-label="Giới thiệu và nguồn nội dung" title="Giới thiệu · nguồn Plonk It">
+      <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+    </button>
+    <button class="user-chip" onclick="askName(true)" title="Đổi tên người học">
+      <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      <span id="userName">…</span>
+    </button>
+  </header>
+
+  <main class="app">
+    <section class="view" id="view-path"><div class="loading">Đang tải…</div></section>
+    <section class="view" id="view-lesson"></section>
+    <section class="view" id="view-review"></section>
+    <section class="view" id="view-lookup"></section>
+    <section class="view" id="view-rank"></section>
+  </main>
+
+  <div class="welcome" id="nameModal" hidden>
+    <div class="welcome-box stage s-blue" role="dialog" aria-modal="true" aria-labelledby="welcomeT">
+      <span class="telop t-yellow tilt" id="welcomeT" data-t="CHÀO BẠN!">CHÀO BẠN!</span>
+      <p>Gõ tên để app nhớ tiến độ của riêng bạn.</p>
+      <form onsubmit="event.preventDefault(); saveName();">
+        <input type="text" id="nameInput" maxlength="40" placeholder="Tên bạn" autocomplete="off" aria-label="Tên của bạn">
+        <button class="btn primary big" type="submit">Vào học</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="welcome" id="aboutModal" hidden onclick="if (event.target === this) closeAbout()">
+    <div class="about-box" id="aboutBox" role="dialog" aria-modal="true" aria-labelledby="aboutT"></div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden onclick="this.hidden = true"></div>
+
+  <?!= include('Script'); ?>
+</body>
+</html>

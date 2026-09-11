@@ -1,0 +1,456 @@
+{
+ "slug": "netherlands",
+ "code": "NL",
+ "name_vi": "Hà Lan",
+ "name_en": "Netherlands",
+ "continent": "Châu Âu",
+ "subregion": "Tây Âu",
+ "capital": "Amsterdam (trụ sở chính phủ đặt tại The Hague)",
+ "lat": 52.25,
+ "lng": 5.75,
+ "bbox": [50.75, 3.35, 53.55, 7.22],
+ "location_vi": "Nằm ở tây bắc châu Âu, giáp Biển Bắc ở phía tây và bắc, giáp Đức ở phía đông, giáp Bỉ ở phía nam. Phần lớn lãnh thổ là đất thấp, nhiều nơi ở hoặc dưới mực nước biển.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin"],
+  "languages": ["tiếng Hà Lan", "tiếng Frisia (ở Friesland)"],
+  "tld": ".nl",
+  "phone": "+31",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển dài, nền vàng, dải xanh châu Âu bên trái; taxi biển xanh dương",
+  "road_lines": "Vạch trắng như đa số châu Âu, vạch mép ngoài thường nét đứt; hiếm khi có vạch giữa màu xanh lá",
+  "coverage": "Có ảnh camera thế hệ 4 'smallcam' đặt thấp, vệt mờ tròn lớn; đôi khi gặp lỗi camera thế hệ 4 lộ đuôi xe Google màu đen"
+ },
+ "summary": "Hà Lan nổi bật với ++địa hình cực kỳ bằng phẳng, nhiều nơi ở hoặc dưới mực nước biển++, chằng chịt kênh rạch và đê điều. Biển số xe **dài, nền vàng** là dấu hiệu hiếm ở châu Âu, chỉ vài nước khác có kiểu tương tự. Đường sá được quy hoạch gọn gàng, có làn xe đạp màu hồng đỏ, đường lát gạch và gờ giảm tốc sọc trắng rất đặc trưng; gần như không có cột điện kiểu đường phố là một dấu hiệu riêng khác. Nhà liền kề và kiến trúc gạch đỏ nâu phổ biến khắp cả nước, còn cối xay gió xuất hiện cả kiểu cũ lẫn tuabin gió hiện đại.",
+ "summary_images": ["https://www.plonkit.net/images/netherlands/0_Netherlands_summary_graphic.png"],
+ "toolkit": ["biển số xe", "cột điện", "địa hình & màu đất", "đường sá & vỉa hè", "biển báo", "kiến trúc & nhà cửa"],
+ "confusions": [
+  { "with": "LU", "how_to_tell": "Luxembourg cũng có biển số vàng, nhưng ít khả năng gặp trong ảnh cùng khu vực với Hà Lan" },
+  { "with": "GB", "how_to_tell": "Anh chỉ có biển sau màu vàng và thường không có dải xanh châu Âu bên trái" },
+  { "with": "BE", "how_to_tell": "Bỉ cũng nói tiếng Hà Lan ở vùng Flanders, có cột điện phổ biến hơn và biển tên đường nhiều màu, hay ghi kèm tên đô thị" },
+  { "with": "DK", "how_to_tell": "Đan Mạch cũng có kiến trúc gạch tương tự và cho phép biển vàng trên xe thương mại" },
+  { "with": "PL", "how_to_tell": "Ba Lan cũng khá phổ biến kiểu đường nông thôn trồng hàng cây hai bên" },
+  { "with": "FR", "how_to_tell": "Pháp có cột tiêu tròn đầu nhọn với dải đỏ quấn hết quanh cột, khác cột tiêu Hà Lan" }
+ ],
+ "cards": [
+  {
+   "id": "NL-001", "src": ["SU02"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số dài, nền vàng",
+   "text": "Hà Lan dùng **biển số dài, nền vàng** kèm dải xanh châu Âu bên trái; taxi biển xanh dương. !!Ở châu Âu chỉ Luxembourg và Anh cũng có biển vàng, ảnh cũ ở Pháp và xe thương mại Đan Mạch đôi khi cũng có biển vàng!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["LU", "GB", "FR", "DK"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Netherlands_plate.png", "maps": "/images/netherlands/Netherlands_plate.png" }]
+  },
+  {
+   "id": "NL-002", "src": ["Awqc"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Hà Lan nhiều nguyên âm đôi",
+   "text": "Tiếng Hà Lan thuộc nhóm ngôn ngữ German, có nhiều **nguyên âm đôi**, cụm chữ quen thuộc là 'ij', 'ieuw', 'oe'; chữ '**IJ**' viết hoa cả hai ký tự là nét riêng của tiếng này. !!Vùng Flanders phía bắc Bỉ cũng dùng tiếng Hà Lan!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": ["BE"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/nl_language.png", "maps": "/images/netherlands/nl_language.png" }]
+  },
+  {
+   "id": "NL-003", "src": ["R6It"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu trắng, phản quang đỏ",
+   "text": "Cột tiêu phổ biến ở Hà Lan **trắng, phản quang đỏ**. !!Hiếm khi gặp loại tròn đầu nhọn kiểu Pháp, nhưng dải đỏ không quấn hết quanh cột như ở Pháp!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": ["FR"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Dutch_bollard.png", "maps": "https://goo.gl/maps/x8RkQr3mT4Q6H5pG6" }]
+  },
+  {
+   "id": "NL-004", "src": ["qzbi"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Hầu như không có cột điện",
+   "text": "++Hà Lan hầu như không có cột điện kiểu đường phố++, chỉ thấy đường dây điện cao thế lớn. !!Bỉ vẫn khá phổ biến dùng cột điện!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": ["BE"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Lack_of_utility_poles.png", "maps": "https://goo.gl/maps/QyQkNvZxF6immhQp7" }]
+  },
+  {
+   "id": "NL-005", "src": ["BWFN"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Địa hình cực kỳ bằng phẳng",
+   "text": "Hà Lan ++cực kỳ bằng phẳng++, phần lớn chỉ chênh vài mét, nhiều nơi là đất lấn biển ở hoặc dưới mực nước biển. !!Ngoại lệ là nam Limburg và vùng Veluwe có đồi thấp!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Flat_landscape.png", "maps": "https://goo.gl/maps/YSfJxTNe16fTG5B4A" }]
+  },
+  {
+   "id": "NL-006", "src": ["8MuM"], "section": "nhận diện", "topic": "cảnh quan & thực vật",
+   "title": "Kênh rạch, đê điều dày đặc",
+   "text": "Hà Lan có rất nhiều **kênh rạch và mương nước** ven đường; đê, đập và cầu xuất hiện thường xuyên vì quản lý nước là phần quan trọng của hạ tầng.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Water_landscape.png", "maps": "https://goo.gl/maps/uqiRncfL4wFvLTJ56" }]
+  },
+  {
+   "id": "NL-007", "src": ["Hj6A"], "section": "nhận diện", "topic": "cảnh quan & thực vật",
+   "title": "Đường nông thôn trồng hàng cây",
+   "text": "Nhiều đường nông thôn được **trồng hàng cây hai bên**. !!Ba Lan cũng khá phổ biến kiểu đường này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["PL"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Tree-lined_roads_2.png", "maps": "https://goo.gl/maps/YfTitjNAmk1NQcm97" }]
+  },
+  {
+   "id": "NL-008", "src": ["KgeR"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Quy hoạch đô thị gọn gàng",
+   "text": "Hà Lan quy hoạch đô thị rất kỹ, đường sá **gọn gàng, bảo trì tốt**; khu dân cư mới thường quy hoạch tổng thể với nhiều **nhà liền kề**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Urban_planning.png", "maps": "https://goo.gl/maps/exPDu6pKSnyTqf1v8" }]
+  },
+  {
+   "id": "NL-009", "src": ["ymqD"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch trắng, hiếm gặp vạch xanh",
+   "text": "Như đa số châu Âu, Hà Lan dùng **vạch kẻ đường màu trắng**, vạch mép ngoài thường nét đứt. !!Hiếm khi có vạch giữa màu xanh lá độc đáo!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Road_lines.png", "maps": "https://goo.gl/maps/WMNmjt7FP5rHDDdUA" }]
+  },
+  {
+   "id": "NL-010", "src": ["JnCa"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Làn xe đạp màu hồng đỏ",
+   "text": "Nhiều đường có ++làn xe đạp riêng, thường màu hồng đỏ++; xe đạp là phương tiện rất phổ biến nên luôn thấy người đi xe đạp trên đường.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Bicycle_path_2.png", "maps": "https://goo.gl/maps/iRsaXy19rs7sZCBQA" }]
+  },
+  {
+   "id": "NL-011", "src": ["bLrf"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Đường lát gạch phổ biến",
+   "text": "**Đường lát gạch** khá phổ biến ở cả nông thôn lẫn đô thị Hà Lan, với một kiểu hoa văn gạch đặc biệt thường gặp.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Brick_roads.png", "maps": "https://goo.gl/maps/GQMqzaurD6mHzoqA9" }]
+  },
+  {
+   "id": "NL-012", "src": ["HYcL"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Vỉa hè gạch vuông xám so le",
+   "text": "Vỉa hè Hà Lan thường lát **gạch vuông xám, xếp so le**; khu phố cổ đôi khi có vỉa hè gạch nhỏ hơn.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Sidewalks.png", "maps": "https://goo.gl/maps/ymYJ3mCFQUPYgNcd7" }]
+  },
+  {
+   "id": "NL-013", "src": ["xQ7P"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Gờ giảm tốc vạch trắng dài-ngắn",
+   "text": "Gờ giảm tốc ở Hà Lan có **vạch cảnh báo trắng xen kẽ dài-ngắn**, gặp trên cả đường gạch lẫn đường nhựa.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Speed_bump.png", "maps": "https://goo.gl/maps/mT3GjNSRvQ2NPihX7" }]
+  },
+  {
+   "id": "NL-014", "src": ["36OP"], "section": "nhận diện", "topic": "đường sá & vỉa hè",
+   "title": "Dải gạch rung ven đường nông thôn",
+   "text": "++Nhiều đường nông thôn có dải gạch gồ ghề (dải rung) ở hai bên, khá riêng của Hà Lan++, rất hữu ích để nhận ra nước này ở vòng chơi hẻo lánh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Rumble_strip_v2.png", "maps": "https://goo.gl/maps/gE7BEhtiWJTNb72F7" }]
+  },
+  {
+   "id": "NL-015", "src": ["eSJE"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển tên đường xanh chữ trắng",
+   "text": "Biển tên đường Hà Lan hầu như luôn **nền xanh dương, chữ trắng**; hiếm khi thấy biển vàng, trắng hoặc xanh lá. !!Biển ở Bỉ có nhiều màu và thường ghi kèm tên đô thị, điều hiếm gặp ở Hà Lan!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["BE"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Street_sign.png", "maps": "https://goo.gl/maps/MaWxHPk5LrcR6m1JA" }]
+  },
+  {
+   "id": "NL-016", "src": ["eSJE"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ 'straat' nghĩa là đường",
+   "text": "Tiếng Hà Lan gọi đường là '**straat**', ngoài ra còn có đuôi -weg, -laan, -pad, -plein. !!Biển ghi 'fietspad' chỉ có nghĩa là đường xe đạp, không phải tên địa danh!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Street_sign.png", "maps": "https://goo.gl/maps/MaWxHPk5LrcR6m1JA" }]
+  },
+  {
+   "id": "NL-017", "src": ["B3Dg"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường xanh, biển xe đạp viền đỏ",
+   "text": "Biển chỉ đường ở Hà Lan **nền xanh dương chữ trắng**; biển dành cho xe đạp thì **nền trắng viền đỏ**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Direction_signs.png", "maps": "https://www.google.com/maps/@52.4952465,5.0704956,3a,37.7y,90.59h,106.8t,0.51r/data=!3m6!1e1!3m4!1s81rwpbd8HyoQjIMLTVsYbQ!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NL-018", "src": ["nqei"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển vào thị trấn màu xanh, ghi 'gemeente'",
+   "text": "Biển vào thị trấn ở Hà Lan **nền xanh dương**, đôi khi thiết kế cầu kỳ có khung và biển phụ. Biển thường ghi tên đô thị (gemeente) sau chữ 'gem', nhiều đô thị đặt tên theo thị trấn lớn gần đó, giúp đoán vùng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Town_sign.png", "maps": "https://www.google.com/maps/@52.1089484,5.7102493,3a,38.7y,17.09h,84.08t/data=!3m6!1e1!3m4!1sKTsgIL7ZIEJoEgGG1x9NEg!2e0!7i16384!8i8192" }]
+  },
+  {
+   "id": "NL-019", "src": ["HxdF"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột mốc xanh, hộp số đường màu",
+   "text": "Cột mốc đường Hà Lan **nền xanh lá**, số đường nằm trong hộp nhỏ: ++hộp đỏ và chữ 'A' là cao tốc, hộp vàng và chữ 'N' là đường tỉnh++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Road_marker.png", "maps": "https://goo.gl/maps/7bUsdJo6LBGCGzfN9" }]
+  },
+  {
+   "id": "NL-020", "src": ["Cw0P"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Mặt sau biển báo có viền lộ ra",
+   "text": "++Mép biển báo Hà Lan gập ra sau tạo viền lộ rõ khi nhìn từ phía sau, đôi khi vẫn giữ màu mặt trước — đặc điểm riêng và ổn định của nước này++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/nl_signedges.png", "maps": "https://maps.app.goo.gl/WVmEYLL4GXgzj4va9" }]
+  },
+  {
+   "id": "NL-021", "src": ["ChWn"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển báo có vạch sọc",
+   "text": "Nhiều cột biển báo Hà Lan có **vạch sọc đen-trắng hoặc xanh dương-trắng**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Pole_markings.png", "maps": "https://goo.gl/maps/PvsqLY5QxNmkySQ16" }]
+  },
+  {
+   "id": "NL-022", "src": ["xEO9"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển vàng to trên đảo giao thông",
+   "text": "Biển báo trên đảo giao thông thường gắn trên **cột màu vàng to bản**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Yellow_signposts.png", "maps": "https://goo.gl/maps/HmGUfwkdPKUS4zLQ9" }]
+  },
+  {
+   "id": "NL-023", "src": ["dIs0"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Rào chắn có sọc đặc trưng",
+   "text": "Một số đường, nhất là vùng nông thôn, có **rào chắn kẻ sọc** khá đặc trưng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Dutch_road_barrier.png", "maps": "https://goo.gl/maps/LPW1woZLx9Q9p4v69" }]
+  },
+  {
+   "id": "NL-024", "src": ["vamQ"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà gạch đỏ nâu, mái ngói cam",
+   "text": "**Kiến trúc gạch** rất phổ biến, tường màu đỏ nâu, mái ngói màu cam hoặc xám đậm. !!Đan Mạch và Bỉ cũng có kiến trúc gạch tương tự!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 2, "confusable": ["DK", "BE"],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Brick_architecture.png", "maps": "https://goo.gl/maps/2PhhGDhvVpNRAud46" }]
+  },
+  {
+   "id": "NL-025", "src": ["CVMV"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà liền kề chiếm gần nửa số nhà",
+   "text": "**Nhà liền kề** rất phổ biến ở Hà Lan, chiếm gần một nửa tổng số nhà ở — tỷ lệ cao hơn hẳn phần lớn nước châu Âu khác.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Row_houses.png", "maps": "https://goo.gl/maps/TdPLJxWQ6gi9npW47" }]
+  },
+  {
+   "id": "NL-026", "src": ["NyGc"], "section": "nhận diện", "topic": "cảnh quan & thực vật",
+   "title": "Cối xay gió truyền thống và hiện đại",
+   "text": "**Cối xay gió** kiểu cũ (xay nước, xay lúa) lẫn tuabin gió hiện đại đều khá phổ biến ở Hà Lan.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Windmills.png", "maps": "https://goo.gl/maps/KADMGYAZivi5cpuE9" }]
+  },
+  {
+   "id": "NL-027", "src": ["58qC"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Lỗi camera lộ đuôi xe đen",
+   "text": "Một số ảnh thế hệ 4 bị lỗi vệt mờ, để lộ **đuôi xe Google màu đen**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Black_car_glitch.png", "maps": "https://goo.gl/maps/3Kmbe5adzr5RxfAPA" }]
+  },
+  {
+   "id": "NL-028", "src": ["lZws"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera 'smallcam' thế hệ 4",
+   "text": "Hà Lan cũng có ảnh thế hệ 4 dùng camera '**smallcam**' đặt thấp, vệt mờ tròn lớn kèm gờ nhỏ phía trước, đôi khi gần như trong suốt. !!Phần lớn Tây Âu cũng dùng loại camera này!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/europe_smallcam.png", "maps": "https://maps.app.goo.gl/u2DBkgBC4a5RnqF18" }]
+  },
+  {
+   "id": "NL-029", "src": ["hcMa"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại theo khu vực",
+   "text": "Số điện thoại cố định Hà Lan có ++mã vùng 3-4 số theo khu vực địa lý++, trừ các mã bắt đầu bằng 07 và hai mã 02. !!Số di động luôn bắt đầu bằng 06, không trùng mã vùng cố định nào!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 3, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Area_codes_of_the_Netherlands.png", "maps": "/images/netherlands/Area_codes_of_the_Netherlands.png" }]
+  },
+  {
+   "id": "NL-030", "src": ["PKNI"], "section": "vùng", "topic": "biển báo",
+   "title": "Cột mốc trăm mét theo kiểu từng tỉnh",
+   "text": "Một số cột mốc trăm mét trên đường tỉnh (hộp số vàng) có **thiết kế riêng theo từng tỉnh**, số khác dùng mẫu chung toàn quốc. Đường cao tốc (hộp đỏ) luôn cùng một kiểu. Cột tiêu đôi khi có **tem số ki-lô-mét** cũng chỉ xuất hiện ở vài vùng nhất định.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [], "region": "",
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Hectometer_roads_with_attribution.png", "maps": "/images/netherlands/Hectometer_roads_with_attribution.png" }]
+  },
+  {
+   "id": "NL-031", "src": ["IMIN"], "section": "vùng", "topic": "địa danh",
+   "title": "Cờ tỉnh Friesland hay xuất hiện",
+   "text": "Trong số các cờ tỉnh Hà Lan (vốn hiếm gặp ngoài đời), ++cờ tỉnh Friesland là một trong hai loại thường thấy nhất++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Friesland", "region_lat": 53.16, "region_lng": 5.78,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Regional_flags_darkmode.png", "maps": "/images/netherlands/Regional_flags.png" }]
+  },
+  {
+   "id": "NL-032", "src": ["IMIN"], "section": "vùng", "topic": "địa danh",
+   "title": "Cờ tỉnh Noord-Brabant hay xuất hiện",
+   "text": "++Cờ tỉnh Noord-Brabant cũng là một trong số ít cờ tỉnh Hà Lan thường thấy ngoài đời++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Noord-Brabant", "region_lat": 51.56, "region_lng": 5.09,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Regional_flags_darkmode.png", "maps": "/images/netherlands/Regional_flags.png" }]
+  },
+  {
+   "id": "NL-033", "src": ["IMIN"], "section": "vùng", "topic": "địa danh",
+   "title": "Cờ không chính thức vùng Achterhoek",
+   "text": "Ở phía đông tỉnh Gelderland, đôi khi thấy **cờ không chính thức nhưng rất phổ biến của vùng văn hoá Achterhoek**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Achterhoek (phía đông Gelderland)", "region_lat": 52.0, "region_lng": 6.5,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Regional_flags_darkmode.png", "maps": "/images/netherlands/Regional_flags.png" }]
+  },
+  {
+   "id": "NL-034", "src": ["Jaik"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Friesland: biển vào thị trấn song ngữ",
+   "text": "Ở tỉnh Friesland, tiếng Frisia dùng khá phổ biến: nhiều **biển vào thị trấn ghi tên song ngữ**, một số tên đường có đuôi riêng '-wei' hoặc '-strjitte'.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Friesland", "region_lat": 53.16, "region_lng": 5.78,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Frisian_language.png", "maps": "https://goo.gl/maps/VhnjVZbvU6y7UHp57" }]
+  },
+  {
+   "id": "NL-035", "src": ["Jaik"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Friesland: nguyên âm có dấu mũ",
+   "text": "Tiếng Frisia có các nguyên âm mang **dấu mũ**: Â, Ê, Ô, Û — tiếng Hà Lan chuẩn không có các chữ này (trừ từ mượn), và chữ Y cũng xuất hiện nhiều hơn hẳn.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Friesland", "region_lat": 53.16, "region_lng": 5.78,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Frisian_language.png", "maps": "https://goo.gl/maps/VhnjVZbvU6y7UHp57" }]
+  },
+  {
+   "id": "NL-036", "src": ["r0hh"], "section": "vùng", "topic": "khác",
+   "title": "Limburg: tem trắng dọc trên cột đèn",
+   "text": "Cột đèn đường ở Limburg thường có **tem trắng dài, xếp dọc, 3-4 chữ số**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Limburg", "region_lat": 50.93, "region_lng": 5.86,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/nl_limburgstreetlightsticker.png", "maps": "https://maps.app.goo.gl/VAXna2ekKmvC6QCP7" }]
+  },
+  {
+   "id": "NL-037", "src": ["15kd"], "section": "vùng", "topic": "khác",
+   "title": "Noord-Brabant: tem trắng ngang trên cột đèn",
+   "text": "Tương tự Limburg, Noord-Brabant cũng có tem trắng trên cột đèn đường, nhưng !!xếp ngang và chỉ có 1-2 chữ số!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Noord-Brabant", "region_lat": 51.56, "region_lng": 5.09,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/nl_nbstreetlightsticker.png", "maps": "https://maps.app.goo.gl/34dHXax9uT9FSa3Y8" }]
+  },
+  {
+   "id": "NL-038", "src": ["5Rdh"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Tây và Bắc: cảnh quan đất lấn biển",
+   "text": "Phần lớn miền Tây và miền Bắc Hà Lan ở ngang hoặc dưới mực nước biển, tạo nên cảnh quan **đất lấn biển (polder)**: đầm lầy, chằng chịt mương nước nhỏ.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "miền Tây và miền Bắc Hà Lan", "region_lat": 52.6, "region_lng": 5.0,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Polder_landscape.png", "maps": "https://goo.gl/maps/h2WLheRg28ZdoU7C6" }]
+  },
+  {
+   "id": "NL-039", "src": ["keUQ"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Nam và Đông: đồng ruộng châu Âu điển hình",
+   "text": "Ngược lại, miền Nam và miền Đông có cảnh **đồng ruộng châu Âu điển hình**, vẫn có mương nước nhưng ít cảm giác đầm lầy hơn.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "region": "miền Nam và miền Đông Hà Lan", "region_lat": 51.6, "region_lng": 5.8,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/South_and_Eastern_landscape.png", "maps": "https://goo.gl/maps/KbrXqrG16nmXQziS9" }]
+  },
+  {
+   "id": "NL-040", "src": ["KAD1"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Nam Limburg có đồi thấp",
+   "text": "!!Dù cả nước rất bằng phẳng, riêng Nam Limburg lại có đồi thấp!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Nam Limburg (tỉnh Limburg)", "region_lat": 50.85, "region_lng": 5.85,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Limburg_hills.png", "maps": "https://goo.gl/maps/xCxLmLzo4mYqNHfe9" }]
+  },
+  {
+   "id": "NL-041", "src": ["FPtB"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Veluwe: rừng rậm bất thường",
+   "text": "++Vùng Veluwe có rừng rậm hiếm thấy ở Hà Lan++, gồm rừng già, đất hoang hoặc đất cát, trông khác hẳn phần còn lại của đất nước.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng Veluwe (Gelderland)", "region_lat": 52.15, "region_lng": 5.85,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Veluwe.png", "maps": "https://goo.gl/maps/oyccR5kBgJgQwpHu5" }]
+  },
+  {
+   "id": "NL-042", "src": ["TXoh"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Flevoland: đường thẳng, đất lấn biển mới",
+   "text": "Flevoland gần như toàn bộ là **đất lấn biển giữa thế kỷ 20**: đường cực thẳng, ruộng lớn, nhiều tuabin gió, khu đô thị không có nhà cổ. !!Ngoại lệ là thị trấn Urk, từng là đảo trước khi bị bao quanh bởi đất lấn biển!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "tỉnh Flevoland", "region_lat": 52.53, "region_lng": 5.6,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Flevoland.png", "maps": "https://goo.gl/maps/gDJj6zpa5QbMJBuy9" }]
+  },
+  {
+   "id": "NL-043", "src": ["OL78"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Bờ Biển Bắc nhiều đụn cát",
+   "text": "Phần lớn bờ Biển Bắc của Hà Lan có **đụn cát** chạy dọc bờ.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": [],
+   "region": "bờ biển Biển Bắc (phía tây Hà Lan)", "region_lat": 52.3, "region_lng": 4.55,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Dunes.png", "maps": "https://goo.gl/maps/72VDXX3bz4cWucZh8" }]
+  },
+  {
+   "id": "NL-044", "src": ["TIzw"], "section": "vùng", "topic": "địa danh",
+   "title": "Quần đảo Wadden ở tây bắc",
+   "text": "Các đảo ở tây bắc gọi là **quần đảo Wadden**, là điểm du lịch nổi tiếng nên đôi khi thấy rõ trong ảnh street view; bờ tây bắc của các đảo có nhiều đụn cát.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "quần đảo Wadden", "region_lat": 53.35, "region_lng": 5.5,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Wadden_Islands.png", "maps": "https://goo.gl/maps/PbFwfjTLEzVemfJF7" }]
+  },
+  {
+   "id": "NL-045", "src": ["ZZh6"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Miền Bắc: nông trại mái rất to",
+   "text": "Nông trại ở miền Bắc Hà Lan thường có **mái nhà rất lớn**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "miền Bắc Hà Lan", "region_lat": 53.1, "region_lng": 6.5,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Northern_farm_roofs.png", "maps": "https://goo.gl/maps/YvvrppJE3va9qSGK7" }]
+  },
+  {
+   "id": "NL-046", "src": ["SWmB"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Miền Nam: cửa chớp cuốn phổ biến hơn",
+   "text": "**Cửa chớp cuốn** ở cửa sổ nhà phổ biến hơn ở nửa miền Nam Hà Lan. !!Vẫn có thể gặp ở miền Bắc nên chỉ nên dùng làm gợi ý phụ!!.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 5, "confusable": [],
+   "region": "miền Nam Hà Lan", "region_lat": 51.4, "region_lng": 5.3,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Rolling_shutters.png", "maps": "https://goo.gl/maps/xVjTBS5VJaju9X8r6" }]
+  },
+  {
+   "id": "NL-047", "src": ["PQs0"], "section": "phủ sóng đặc biệt", "topic": "cách chơi",
+   "title": "Curaçao tính là Hà Lan khi đoán chuỗi nước",
+   "text": "++Curaçao là nước cấu thành thuộc Vương quốc Hà Lan, nằm ở Caribe, phía bắc Venezuela++, nên khi chơi thể loại đoán chuỗi quốc gia thì nó được tính là Hà Lan dù cách xa về địa lý.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Curacao_in_its_region.svg.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Curacao_in_its_region.svg/1920px-Curacao_in_its_region.svg.png" }]
+  },
+  {
+   "id": "NL-048", "src": ["ABWw"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Amsterdam: biển đường ghi thêm quận",
+   "text": "++Biển tên đường ở Amsterdam ghi thêm tên quận bằng cỡ chữ nhỏ hơn bên dưới tên đường++. !!Kiểu này hiếm gặp ở nơi khác tại Hà Lan!!.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Amsterdam", "region_lat": 52.3676, "region_lng": 4.9041,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Amsterdam_street_sign.png", "maps": "https://goo.gl/maps/Zr994hrmEmv4YoFc9" }]
+  },
+  {
+   "id": "NL-049", "src": ["FqgZ"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Oegstgeest: biển chữ vàng nền đỏ khó đọc",
+   "text": "++Đô thị Oegstgeest, gần Leiden, dùng biển tên đường chữ vàng nền đỏ rất khó đọc, chỉ riêng nơi này có kiểu này++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Oegstgeest (gần Leiden)", "region_lat": 52.187, "region_lng": 4.478,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Ugliest Street Signs Hint.png", "maps": "https://maps.app.goo.gl/D2E6nPytxoSRDb5W6" }]
+  },
+  {
+   "id": "NL-050", "src": ["kG3k"], "section": "điểm nổi bật", "topic": "kiến trúc & nhà cửa",
+   "title": "Zaanstreek: nhà gỗ xanh đen, mái nhọn",
+   "text": "Nhà ở vùng Zaanstreek, phía bắc Amsterdam, thường có **chi tiết gỗ sơn xanh lá hoặc đen, viền trắng**, đôi khi có **chóp mái nhọn sơn trắng**.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "vùng Zaanstreek", "region_lat": 52.47, "region_lng": 4.82,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Zaanstreek_architecture.png", "maps": "https://goo.gl/maps/3czvsfrcMTLujVEN7" }]
+  },
+  {
+   "id": "NL-051", "src": ["qfv9"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Đê Afsluitdijk: đường thẳng tắp qua biển",
+   "text": "++Đê Afsluitdijk là con đường nhân tạo nối Noord-Holland và Friesland++, chạy thẳng theo hướng tây nam - đông bắc, nước ở phía đông nam, đê ở phía tây bắc.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 5, "confusable": [],
+   "region": "đê Afsluitdijk (giữa Noord-Holland và Friesland)", "region_lat": 53.06, "region_lng": 5.29,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Afsluitdijk.png", "maps": "https://goo.gl/maps/fD6w35NQ92SrFod5A" }]
+  },
+  {
+   "id": "NL-052", "src": ["ANbj"], "section": "điểm nổi bật", "topic": "khác",
+   "title": "Westland: nhà kính phủ kín đất",
+   "text": "Ở đô thị Westland, tây nam The Hague, **nhà kính trồng rau** phủ kín gần hết diện tích đất.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "Westland (gần The Hague)", "region_lat": 52.0, "region_lng": 4.25,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Westland_Greenhouses.png", "maps": "https://goo.gl/maps/QTfEob3QKgUJabgd7" }]
+  },
+  {
+   "id": "NL-053", "src": ["KiZn"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Camera đi bộ tóc nâu ở De Hoge Veluwe",
+   "text": "Ở phía nam vùng Veluwe, trong công viên quốc gia De Hoge Veluwe, có đoạn ảnh ba lô camera (trekker) nhận ra qua **mái tóc nâu** của nhân viên Google.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Veluwe_trekker.png", "maps": "https://goo.gl/maps/PLHbeWgwdhzkZmWm6" }]
+  },
+  {
+   "id": "NL-054", "src": ["IYay"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Cảng Rotterdam: bồn chứa nhiên liệu",
+   "text": "Cảng Rotterdam là một trong những cảng lớn nhất thế giới, kéo dài từ trung tâm thành phố ra tới bờ Biển Bắc. Thấy nhiều hoạt động công nghiệp cùng **bồn chứa nhiên liệu tròn lớn** thì khả năng cao đang ở khu cảng này. !!Amsterdam và Delfzijl cũng có cảng lớn với bồn chứa tương tự!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 5, "confusable": [],
+   "region": "cảng Rotterdam", "region_lat": 51.9, "region_lng": 4.28,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Rotterdam_harbour.png", "maps": "https://goo.gl/maps/U5RFabWMgTHHEfTw8" }]
+  },
+  {
+   "id": "NL-055", "src": ["9wTg"], "section": "điểm nổi bật", "topic": "chữ viết & ngôn ngữ",
+   "title": "Lelystad: tên đường theo khu + số",
+   "text": "Nhiều đường ở Lelystad được đặt tên theo **khu dân cư kèm theo số**, thay vì tên riêng; một số tên khu này hiện trên bản đồ Google.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "Lelystad (tỉnh Flevoland)", "region_lat": 52.5185, "region_lng": 5.4714,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Lelystad_street_names.png", "maps": "https://goo.gl/maps/K7C3T5TbKH8bZF528" }]
+  },
+  {
+   "id": "NL-056", "src": ["oG0B"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Baarle: thị trấn có vùng đất Bỉ xen kẽ",
+   "text": "Baarle, ở miền Nam Hà Lan, có nhiều **vùng đất thuộc Bỉ nằm xen kẽ trong thị trấn**; đôi khi thấy vạch phân ranh trên vỉa hè hoặc cờ Hà Lan và Bỉ treo cùng nhau.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": ["BE"],
+   "region": "Baarle (miền Nam Hà Lan)", "region_lat": 51.44, "region_lng": 4.93,
+   "images": [{ "url": "https://www.plonkit.net/images/netherlands/Baarle.png", "maps": "https://goo.gl/maps/o1NmpjhqsCZ7CWHN8" }]
+  }
+ ],
+ "skipped": [
+  { "src": "1ydF", "reason": "ảnh tổng hợp" }
+ ]
+}

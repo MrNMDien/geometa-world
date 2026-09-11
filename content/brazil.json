@@ -1,0 +1,2569 @@
+{
+ "slug": "brazil",
+ "code": "BR",
+ "name_vi": "Brazil",
+ "name_en": "Brazil",
+ "continent": "Nam Mỹ",
+ "subregion": "Nam Mỹ (chiếm gần nửa diện tích lục địa)",
+ "capital": "Brasília",
+ "lat": -10,
+ "lng": -55,
+ "bbox": [
+  -33.8,
+  -74,
+  5.3,
+  -34.7
+ ],
+ "location_vi": "Nước lớn nhất Nam Mỹ, chiếm gần nửa diện tích lục địa, giáp hầu hết các nước Nam Mỹ khác (trừ Chile và Ecuador), phía đông là Đại Tây Dương. Phía tây bắc là rừng Amazon rộng lớn, phía đông là dải bờ biển đông dân.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "Latin có dấu"
+  ],
+  "languages": [
+   "tiếng Bồ Đào Nha"
+  ],
+  "tld": ".br",
+  "phone": "+55",
+  "hemisphere": "Nam bán cầu (một phần nhỏ phía bắc nằm ở Bắc bán cầu)",
+  "plate": "Nền trắng có dải xanh dương trên đỉnh (từ năm 2018); biển đỏ cho xe thương mại",
+  "road_lines": "Vạch giữa vàng đôi, vạch mép trắng là kiểu phổ biến nhất; đôi khi gặp vạch giữa vàng nét đứt đơn",
+  "coverage": "Tập trung ở nửa phía đông đất nước; vùng Amazon phía tây chỉ có ảnh rải rác dọc vài trục đường chính"
+ },
+ "summary": "Brazil là nước duy nhất ở Nam Mỹ nói **tiếng Bồ Đào Nha** thay vì tiếng Tây Ban Nha, và có **đất màu đỏ** ở phần lớn lãnh thổ. Biển số nền trắng có dải xanh dương trên đỉnh, vạch giữa vàng đôi kèm vạch mép trắng, cột điện kiểu thang có bậc ngang ở phần dưới là các dấu hiệu nhận diện chính. ++Vì đất nước rất lớn, gần như mọi mảng cột điện, đèn đường, sứ cách điện đều đổi kiểu theo từng bang++, nên đây là chìa khoá để đoán vùng chính xác bên trong Brazil.",
+ "summary_images": [],
+ "toolkit": [
+  "biển số xe",
+  "chữ viết & ngôn ngữ",
+  "địa hình & màu đất",
+  "cột điện",
+  "camera & xe Google",
+  "cảnh quan & thực vật"
+ ],
+ "confusions": [
+  {
+   "with": "PY",
+   "how_to_tell": "Paraguay cũng có cột điện kiểu thang, mặt sau biển báo sơn đen và đất đỏ giống Brazil, cần dựa thêm biển số hoặc vạch kẻ đường để phân biệt"
+  },
+  {
+   "with": "EC",
+   "how_to_tell": "Ăng-ten ngắn cuộn chéo ở camera thế hệ 3 cũng gặp ở Ecuador"
+  },
+  {
+   "with": "CO",
+   "how_to_tell": "Ăng-ten ngắn cuộn chéo ở camera thế hệ 3 cũng gặp ở Colombia"
+  },
+  {
+   "with": "MX",
+   "how_to_tell": "Ăng-ten ngắn cuộn chéo ở camera thế hệ 3 cũng gặp ở Mexico"
+  },
+  {
+   "with": "PE",
+   "how_to_tell": "Camera 'smallcam' thế hệ 4 trong Nam Mỹ chỉ có thêm ở Peru"
+  },
+  {
+   "with": "AR",
+   "how_to_tell": "Camera 'smallcam' thế hệ 4 trong Nam Mỹ chỉ có thêm ở Argentina"
+  },
+  {
+   "with": "UY",
+   "how_to_tell": "Miền nam bang Rio Grande do Sul có cảnh quan đồng cỏ hơi giống Uruguay"
+  }
+ ],
+ "cards": [
+  {
+   "id": "BR-001",
+   "src": [
+    "1lVl"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển trắng, dải xanh dương trên đỉnh",
+   "text": "Từ 2018, biển số Brazil là **nền trắng có dải xanh dương** ở đỉnh. Trước đó chỉ có biển trắng. Xe thương mại vẫn dùng biển đỏ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Brazil_License_Plate.png",
+     "maps": "/images/brazil/Brazil_License_Plate.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-002",
+   "src": [
+    "nX3d"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Tiếng Bồ Đào Nha, không phải Tây Ban Nha",
+   "text": "Brazil nói **tiếng Bồ Đào Nha**, khác với hầu hết Nam Mỹ dùng tiếng Tây Ban Nha. So với Tây Ban Nha, chữ Bồ Đào Nha dùng **-ão thay vì -ón**, -ch/-lh thay vì -ll, -nh thay vì -ñ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Portuguese.png",
+     "maps": "/images/brazil/Portuguese.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-003",
+   "src": [
+    "oNlC"
+   ],
+   "section": "nhận diện",
+   "topic": "địa hình & màu đất",
+   "title": "Đất đỏ ở phần lớn lãnh thổ",
+   "text": "Phần lớn đất Brazil có màu **đỏ**, từ hồng nhạt quanh Mato Grosso tới đỏ thẫm gần sông Paraná. !!Đông Bắc và phần lớn Rio Grande do Sul thường KHÔNG có đất đỏ!!. Paraguay và tỉnh Misiones của Argentina cũng có đất đỏ tương tự.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 2,
+   "confusable": [
+    "PY",
+    "AR"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/soil.png",
+     "maps": "https://goo.gl/maps/f7ioYhJZuhKPRrFa6"
+    }
+   ]
+  },
+  {
+   "id": "BR-004",
+   "src": [
+    "YM9a"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột kiểu thang, bậc ngang phần dưới",
+   "text": "Cột điện phổ biến nhất Brazil trông hơi giống **cái thang** ở phần dưới: hình chữ nhật, có các thanh ngang dài chạy dọc phần dưới, lỗ ghim nhỏ gần đỉnh. !!Paraguay dùng cột khá giống!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 2,
+   "confusable": [
+    "PY"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/ladders.png",
+     "maps": "https://www.google.com/maps/@-24.9571126,-53.4509432,3a,90y,210.01h,106.39t/data=!3m6!1e1!3m4!1s5lhJHp3bn7bMpsWZg81SCA!2e0!7i16384!8i8192"
+    }
+   ]
+  },
+  {
+   "id": "BR-005",
+   "src": [
+    "dpxG"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Mặt sau biển báo sơn đen",
+   "text": "Phần lớn biển báo Brazil có **mặt sau sơn đen**. !!Paraguay cũng hay làm vậy!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "PY"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Black_sign_back.png",
+     "maps": "https://goo.gl/maps/143MAmoWube3G7rt6"
+    }
+   ]
+  },
+  {
+   "id": "BR-006",
+   "src": [
+    "e3Yr"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Cột mốc xanh ghi số đường và km",
+   "text": "Hai bên đường Brazil hay có **cột mốc màu xanh dương** ghi số hiệu đường và số km.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/blue.png",
+     "maps": "https://goo.gl/maps/Deg85umMeQ4MGHzn8"
+    }
+   ]
+  },
+  {
+   "id": "BR-007",
+   "src": [
+    "N06x"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển mũi tên cua nền đen, mũi tên vàng",
+   "text": "Brazil dùng biển mũi tên chỉ khúc cua **nền đen, mũi tên vàng** – ngược màu so với hầu hết Nam Mỹ (nền vàng, mũi tên đen).",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Untitled_design32.png",
+     "maps": "https://goo.gl/maps/MKFEtgz85v7epbvv7"
+    }
+   ]
+  },
+  {
+   "id": "BR-008",
+   "src": [
+    "2B6I"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch giữa vàng đôi, vạch mép trắng",
+   "text": "Đường Brazil thường có **vạch giữa vàng đôi**, vạch mép trắng. Đôi khi gặp vạch giữa vàng nét đứt đơn.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/doubleyellow.png",
+     "maps": "https://goo.gl/maps/NLfa3R3x6HeYKjPi6"
+    }
+   ]
+  },
+  {
+   "id": "BR-009",
+   "src": [
+    "8AoE"
+   ],
+   "section": "nhận diện",
+   "topic": "đường sá & vỉa hè",
+   "title": "Bó vỉa sơn trắng",
+   "text": "Đường Brazil hay có **bó vỉa sơn trắng**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/whitekerbs.png",
+     "maps": "https://goo.gl/maps/S1CB98FhhmfFSwMz6"
+    }
+   ]
+  },
+  {
+   "id": "BR-010",
+   "src": [
+    "rdVZ"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái ngói cam",
+   "text": "Nhiều nhà ở Brazil có **mái ngói màu cam**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/redtile.png",
+     "maps": "https://goo.gl/maps/KcYzQgBDhLRRpNAC6"
+    }
+   ]
+  },
+  {
+   "id": "BR-011",
+   "src": [
+    "Cwjn"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Chảo vệ tinh trong suốt",
+   "text": "**Chảo vệ tinh trong suốt** khá phổ biến ở Brazil. ++Trong Mỹ Latinh, kiểu chảo này gần như chỉ Brazil có++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/transparentdish.png",
+     "maps": "https://goo.gl/maps/K7nxFxHKUmx418Ec7"
+    }
+   ]
+  },
+  {
+   "id": "BR-012",
+   "src": [
+    "oot8"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Bồn nước xanh dương hiệu Fortlev",
+   "text": "**Bồn nước màu xanh dương** hiệu Fortlev hay thấy trên mái nhà Brazil.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/watertanks.png",
+     "maps": "https://goo.gl/maps/Yx7jVHxygB8Mquoj9"
+    }
+   ]
+  },
+  {
+   "id": "BR-013",
+   "src": [
+    "y0J7"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera thế hệ 3: ăng-ten cuộn hoặc không",
+   "text": "Camera thế hệ 3 (Gen 3) của Brazil là xe **trắng**, có hai kiểu: **ăng-ten ngắn cuốn chéo**, hoặc không ăng-ten. Màu xe không phải lúc nào cũng thấy được. !!Kiểu ăng-ten cuộn chéo cũng gặp ở Ecuador, Colombia, Mexico!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "EC",
+    "CO",
+    "MX"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/gen3.png",
+     "maps": "/images/brazil/gen3.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-014",
+   "src": [
+    "l5MR"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Thế hệ 4: xanh dương, trắng dải xanh, hoặc trắng",
+   "text": "Camera thế hệ 4 (Gen 4) ở Brazil có mặt trước xe nhìn rõ, ba màu: **xanh dương**, **trắng có dải xanh dương**, hoặc **trắng trơn**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/gen4.png",
+     "maps": "/images/brazil/gen4.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-015",
+   "src": [
+    "bnN1"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera 'smallcam' gắn thấp, vệt mờ tròn lớn",
+   "text": "Brazil còn có camera 'smallcam' thế hệ 4: gắn **thấp hơn** thế hệ 4 thường, vệt mờ **hình tròn lớn** kèm một chỗ lồi nhỏ phía trước. !!Trong Nam Mỹ, chỉ Brazil, Peru và Argentina có kiểu camera này!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "PE",
+    "AR"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Smallcam_Brazil.png",
+     "maps": "https://maps.app.goo.gl/ZDE2DDVr5TS4zGn77"
+    }
+   ]
+  },
+  {
+   "id": "BR-016",
+   "src": [
+    "YNbb"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Phủ sóng tập trung ở nửa phía Đông",
+   "text": "Phần lớn vùng phủ Street View của Brazil nằm ở **nửa phía đông**, còn rừng Amazon phía tây chỉ có ảnh rải rác. Nên hình dung trước vị trí vài trục đường ở nửa tây để tránh chấm quá xa khi gặp vòng chơi trong Amazon.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_coverage.png",
+     "maps": "/images/brazil/br_coverage.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-017",
+   "src": [
+    "otjB"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Mã vùng điện thoại (DDD) theo bang",
+   "text": "Số điện thoại Brazil hay có **mã vùng (DDD)**, thường viết trong ngoặc. Mã vùng nhóm theo chữ số đầu; ++mã vùng tận cùng bằng số 1 luôn ở các thành phố lớn hoặc thủ phủ bang++.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Brasil_-_C_C3_B3digos_de__C3_A1rea_DDD.png",
+     "maps": "/images/brazil/Brasil_-_C_C3_B3digos_de__C3_A1rea_DDD.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-018",
+   "src": [
+    "avhC"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Mã hai chữ cái viết tắt tên bang",
+   "text": "Mỗi bang Brazil có **mã hai chữ cái** riêng, hay xuất hiện trên số hiệu đường bang ở cột mốc km.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/State_acronyms.png",
+     "maps": "/images/brazil/State_acronyms.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-019",
+   "src": [
+    "sjAl"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Mã bưu chính (CEP) trên biển tên đường",
+   "text": "Mã bưu chính (CEP) hay in trên **biển tên đường** ở Brazil (đôi khi khó đọc). Hai số đầu chỉ một vùng/bang, đánh số **ngược chiều kim đồng hồ từ São Paulo**, kết thúc ở Rio Grande do Sul.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/cepcodes.png",
+     "maps": "/images/brazil/cepcodes.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-020",
+   "src": [
+    "cZMu"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đông Bắc: đất khô, cây bụi, cây mọng nước",
+   "text": "Đông Bắc Brazil (vùng Caatinga) nhận ra qua **đất khô, cây bụi và cây mọng nước**. Vào mùa mưa, cây bụi vẫn nhận ra được dù trông xanh hơn bình thường.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "vùng Đông Bắc Brazil (Caatinga)",
+   "region_lat": -8.5,
+   "region_lng": -39.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/caatinga.png",
+     "maps": "https://goo.gl/maps/j1cCqLxKWXdAenr68"
+    }
+   ]
+  },
+  {
+   "id": "BR-021",
+   "src": [
+    "BuMI"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng Amazon: rừng rậm hoặc đồi cỏ thưa cây",
+   "text": "Rừng Amazon chiếm 40% diện tích Brazil. Ít đường đi qua, nhưng những đường có thường xuyên phần lớn xuyên qua **rừng rậm đa dạng** hoặc **đồi cỏ thưa cây**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "rừng Amazon (Brazil)",
+   "region_lat": -5,
+   "region_lng": -63,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/amazon.png",
+     "maps": "https://goo.gl/maps/eiS8scMBj8Z6nHmm8"
+    }
+   ]
+  },
+  {
+   "id": "BR-022",
+   "src": [
+    "aYGO"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Acre: đồi cỏ nhỏ, đường leo qua đồi",
+   "text": "Bang Acre có cảnh quan riêng: **đồi cỏ nhỏ**, cây mọc thưa; đường ở đây thường **leo qua đồi** thay vì vòng tránh như phần lớn Brazil.",
+   "scope": "cảnh quan tương tự cũng gặp gần Marabá, bang Pará",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Acre",
+   "region_lat": -9,
+   "region_lng": -70,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/acre.png",
+     "maps": "https://goo.gl/maps/zaUQ57C3VCLVxVaQ6"
+    }
+   ]
+  },
+  {
+   "id": "BR-023",
+   "src": [
+    "rQrQ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Roraima: đồng cỏ mở, núi xa, cỏ thưa mọc chùm",
+   "text": "Vùng nông thôn Roraima chủ yếu là **đồng cỏ mở** với núi lớn ở xa; cỏ ở đây mảnh và **mọc thành chùm** khá đặc trưng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Roraima",
+   "region_lat": 2,
+   "region_lng": -61.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/roraima.png",
+     "maps": "https://goo.gl/maps/smpdyVYMrkq5Grpo9"
+    }
+   ]
+  },
+  {
+   "id": "BR-024",
+   "src": [
+    "vUCq"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rio Grande do Sul: đồi hoặc đồng cỏ xanh mướt",
+   "text": "Rio Grande do Sul có cảnh quan **đồi hoặc bằng phẳng, đồng cỏ xanh mướt**. !!Khu vực phía nam bang trông khá giống Uruguay!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "UY"
+   ],
+   "region": "bang Rio Grande do Sul",
+   "region_lat": -30,
+   "region_lng": -53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/rgds.png",
+     "maps": "https://goo.gl/maps/9pPmBGwKYkAT1YPa8"
+    }
+   ]
+  },
+  {
+   "id": "BR-025",
+   "src": [
+    "ejN1"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Minas Gerais, Rio de Janeiro: đồi cỏ thoai thoải",
+   "text": "Ba bang Minas Gerais, Rio de Janeiro và Espírito Santo hay có **đồi cỏ thoai thoải, nhấp nhô**.",
+   "scope": "cũng gặp ở bang Rio de Janeiro và Espírito Santo",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Minas Gerais",
+   "region_lat": -18.5,
+   "region_lng": -44.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/hills.png",
+     "maps": "https://goo.gl/maps/LMwyZYBwooy6FpDU6"
+    }
+   ]
+  },
+  {
+   "id": "BR-026",
+   "src": [
+    "OvbB"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Espírito Santo: núi đá lộ thiên",
+   "text": "Espírito Santo và vùng lân cận hay có núi lớn với **đá lộ thiên**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Espírito Santo",
+   "region_lat": -19.8,
+   "region_lng": -40.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/exposed_rock_mountains.png",
+     "maps": "https://goo.gl/maps/4B5ZLWBPwyEMtQhdA"
+    }
+   ]
+  },
+  {
+   "id": "BR-027",
+   "src": [
+    "JlDz"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông Paraná: cành ngang, lá chỉ ở đầu cành",
+   "text": "Cây **thông Paraná** có cành mọc ngang dài, lá chỉ tập trung ở đầu cành. Mọc chủ yếu ở các bang miền nam: Paraná, Santa Catarina, Rio Grande do Sul.",
+   "scope": "cũng gặp ở Santa Catarina và Rio Grande do Sul",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Paraná",
+   "region_lat": -24.5,
+   "region_lng": -51.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/paranapine.png",
+     "maps": "https://goo.gl/maps/DRkDJASiJ3va7ejTA"
+    }
+   ]
+  },
+  {
+   "id": "BR-028",
+   "src": [
+    "FOZn"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Dừa thân mảnh, cao, phổ biến ven biển Đông Bắc",
+   "text": "Cây dừa lá dài, **thân mảnh và rất cao**, phổ biến khắp các bang Đông Bắc, đôi khi thấy xa hơn về phía tây hoặc nam dọc bờ biển. !!Cây dừa mọc khắp thế giới, không riêng Brazil!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Đông Bắc Brazil",
+   "region_lat": -7,
+   "region_lng": -37,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/coconut.png",
+     "maps": "https://goo.gl/maps/YwF2QH3JNL23XGAu9"
+    }
+   ]
+  },
+  {
+   "id": "BR-029",
+   "src": [
+    "X9sq"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cọ Carnaúba: lá hình quạt, gốc gai",
+   "text": "Cọ Carnaúba có **lá hình quạt** ngắn nhưng chắc, thân nhẵn phía trên và có gai phía dưới. Thường thấy ở Ceará, Piauí, Rio Grande do Norte, và quanh thị trấn Xique Xique ở Bahia.",
+   "scope": "cũng gặp quanh Xique Xique, bang Bahia",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Ceará",
+   "region_lat": -5,
+   "region_lng": -39.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Carnauba_2.png",
+     "maps": "https://goo.gl/maps/akhtASxxFEmjphJZ6"
+    }
+   ]
+  },
+  {
+   "id": "BR-030",
+   "src": [
+    "xH0Y"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cọ Babassu: lá to gồm nhiều lá chét",
+   "text": "Cọ Babassu có **lá to, nhiều lá chét khoẻ**, thân cao thấp tuỳ cây. Có khắp rừng Amazon, hiếm khi thấy dọc bờ biển phía đông.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "rừng Amazon (Brazil)",
+   "region_lat": -5,
+   "region_lng": -63,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/babassu.png",
+     "maps": "https://goo.gl/maps/BpwS7ZX9JGf2GL9JA"
+    }
+   ]
+  },
+  {
+   "id": "BR-031",
+   "src": [
+    "j038"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cọ Açai: lá chét rủ xuống, thân rất mảnh",
+   "text": "Cọ Açai có **lá chét rủ xuống** và thân rất mảnh, thấy nhiều nhất quanh Belém nhưng rải khắp Amazon. Một loài phụ nhìn tương tự hiếm khi gặp dọc bờ đông từ Santa Catarina tới Bahia.",
+   "scope": "loài phụ tương tự hiếm gặp từ Santa Catarina đến Bahia",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Belém",
+   "region_lat": -1.46,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/acai.png",
+     "maps": "https://goo.gl/maps/dWhR34GopEFGbvy6A"
+    }
+   ]
+  },
+  {
+   "id": "BR-032",
+   "src": [
+    "OGxZ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cọ Moriche: lá hình quạt tròn, lá dưới héo rủ",
+   "text": "Cọ Moriche có **lá hình quạt tròn**, lá dưới thường **héo và rủ xuống**. Phổ biến ở Roraima, Amazonas, Tocantins, Goiás và các bang Amazon, đôi khi gặp xa hơn. !!Cũng rất phổ biến ở phần Amazon của Colombia và Peru!!.",
+   "scope": "cũng phổ biến ở Amazonas, Tocantins, Goiás",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "CO",
+    "PE"
+   ],
+   "region": "bang Roraima",
+   "region_lat": 2,
+   "region_lng": -61.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Moriche_2.png",
+     "maps": "https://goo.gl/maps/FC3kSKvyyNo8TXbN6"
+    }
+   ]
+  },
+  {
+   "id": "BR-033",
+   "src": [
+    "dEAg"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cọ Macaw: lá mảnh, ngọn nhọn như mũi giáo",
+   "text": "Cọ Macaw có **lá mảnh** hơn các loại cọ khác, ngọn thường **nhọn như mũi giáo**. Phổ biến quanh Mato Grosso do Sul, bắc Tocantins và quanh Belo Horizonte; nên dùng thận trọng, một cây lẻ ít đáng tin hơn một cụm nhiều cây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Mato Grosso do Sul",
+   "region_lat": -20.4,
+   "region_lng": -54.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/macaw_palm2.png",
+     "maps": "https://maps.app.goo.gl/ghbJ2ceJgfSR27cV9"
+    }
+   ]
+  },
+  {
+   "id": "BR-034",
+   "src": [
+    "yPwJ"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây thân dài, nhiều lá, phổ biến ở Ceará",
+   "text": "Loài cây **thân dài**, nhiều lá mọc thẳng lên, rất phổ biến ở Ceará, Rio Grande do Norte và Paraíba. Mùa khô vẫn nhận ra được thân dài dù rụng lá.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Ceará",
+   "region_lat": -5,
+   "region_lng": -39.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/longstems.png",
+     "maps": "https://goo.gl/maps/seDoq4e2crD3ipmB6"
+    }
+   ]
+  },
+  {
+   "id": "BR-035",
+   "src": [
+    "ipTk"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cỏ rất cao ở miền trung đất nước",
+   "text": "**Cỏ mọc rất cao** hay thấy ở miền trung Brazil, nổi bật nhất ở Tocantins, Goiás, Bahia và Minas Gerais.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Tocantins",
+   "region_lat": -10.25,
+   "region_lng": -48.25,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/tocantins_grass.png",
+     "maps": "https://goo.gl/maps/SfuMeJGXe3neKS6B6"
+    }
+   ]
+  },
+  {
+   "id": "BR-036",
+   "src": [
+    "Dz8D"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Bạch đàn: cây rất cao, trồng thành đồn điền",
+   "text": "**Bạch đàn (eucalyptus)** trưởng thành là cây rất cao, trồng thành đồn điền lớn hoặc nhỏ khắp Brazil, tập trung nhiều nhất ở **miền Nam**, ngoài ra có đồn điền lớn ở Amapá.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/trees2.png",
+     "maps": "https://goo.gl/maps/rzfG527SvLMXiGHg9"
+    }
+   ]
+  },
+  {
+   "id": "BR-037",
+   "src": [
+    "iILP"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Mía đường trồng nhiều nhất ở São Paulo",
+   "text": "**Mía đường** trồng nhiều nhất ở bang São Paulo, cũng phổ biến ở Paraná, Mato Grosso do Sul và các bang Đông Bắc ven biển.",
+   "scope": "cũng phổ biến ở Paraná, Mato Grosso do Sul, các bang Đông Bắc ven biển",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang São Paulo",
+   "region_lat": -22.2,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/brazil_sugarcane2.png",
+     "maps": "https://goo.gl/maps/GH5p7d7mwu5Xe1Xp6"
+    }
+   ]
+  },
+  {
+   "id": "BR-038",
+   "src": [
+    "xjGP"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đậu nành: cây nhỏ lá xanh, nhiều nhất Mato Grosso",
+   "text": "**Đậu nành** là cây nhỏ, nhiều lá, trồng dưới đất; phổ biến nhất ở Mato Grosso, Paraná và Goiás.",
+   "scope": "cũng phổ biến ở Paraná, Goiás",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Mato Grosso",
+   "region_lat": -13,
+   "region_lng": -56,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/soybeanas.png",
+     "maps": "https://goo.gl/maps/tLkPUoSYFJ1BPvqK7"
+    }
+   ]
+  },
+  {
+   "id": "BR-039",
+   "src": [
+    "6UVb"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cà phê: nhiều nhất ở Minas Gerais",
+   "text": "**Cà phê** trồng nhiều nhất ở Minas Gerais, cũng thấy ở Espírito Santo và đông bắc São Paulo.",
+   "scope": "cũng có ở Espírito Santo, đông bắc São Paulo",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Minas Gerais",
+   "region_lat": -18.5,
+   "region_lng": -44.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/coffee.png",
+     "maps": "https://goo.gl/maps/jYJPP4CsJxtdcinz6"
+    }
+   ]
+  },
+  {
+   "id": "BR-040",
+   "src": [
+    "ySa0"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột tròn bê tông phổ biến nhất ở São Paulo",
+   "text": "Bên cạnh cột thang, **cột tròn bê tông** khá phổ biến ở miền nam Brazil, nhất là São Paulo. Trung tâm các thành phố lớn (bất kể bang nào) cũng thường dùng loại cột tròn này.",
+   "scope": "trung tâm thành phố lớn nói chung cũng hay dùng cột tròn",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "bang São Paulo",
+   "region_lat": -22.2,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Brazil_Round_Poles_2.png",
+     "maps": "/images/brazil/Brazil_Round_Poles_2.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-041",
+   "src": [
+    "X2iV"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột gỗ phổ biến ở Rio Grande do Sul",
+   "text": "**Cột điện gỗ** phổ biến nhất ở các bang Rio Grande do Sul, Roraima, Amazonas và Rio de Janeiro.",
+   "scope": "cũng phổ biến ở Roraima, Amazonas, Rio de Janeiro",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio Grande do Sul",
+   "region_lat": -30,
+   "region_lng": -53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Brazil_Pole_Wooden.png",
+     "maps": "/images/brazil/Brazil_Pole_Wooden.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-042",
+   "src": [
+    "PvkL"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Thanh chống nối xà ngang với thân cột",
+   "text": "Cột điện Brazil hay có **thanh chống** nối xà ngang với thân cột; tần suất này khác nhau nhiều giữa các bang, hiếm nhất ở vùng Đông Bắc. Chỉ áp dụng cho cột có xà ngang.",
+   "scope": "hiếm gặp ở vùng Đông Bắc",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_polesupport.png",
+     "maps": "/images/brazil/br_polesupport.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-043",
+   "src": [
+    "P82L"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Thanh chống đơn: nhiều nhất ở Tocantins",
+   "text": "Cột có **một thanh chống duy nhất** phổ biến nhất ở Tocantins, Santa Catarina và Minas Gerais.",
+   "scope": "cũng phổ biến ở Santa Catarina, Minas Gerais",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Tocantins",
+   "region_lat": -10.25,
+   "region_lng": -48.25,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Brazil_Single_support.png",
+     "maps": "https://maps.app.goo.gl/WcwMBFNxV42o1Rs26"
+    }
+   ]
+  },
+  {
+   "id": "BR-044",
+   "src": [
+    "GWCv"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Mã cột vàng, chữ đen, bắt đầu bằng chữ cái",
+   "text": "Mã định danh cột điện ở Bahia và Pernambuco là **sơn vàng dài** với mã đen, bắt đầu bằng một **chữ cái**.",
+   "scope": "cũng có ở Pernambuco",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Bahia",
+   "region_lat": -12.5,
+   "region_lng": -41.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/BA_and_PE_Code.png",
+     "maps": "https://goo.gl/maps/F1YUU4dL2MCrDFVK9"
+    }
+   ]
+  },
+  {
+   "id": "BR-045",
+   "src": [
+    "iKjV"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Goiás: mã cột sơn vàng bắt đầu bằng số",
+   "text": "Cột điện ở Goiás cũng dùng sơn vàng dài mã đen giống Bahia/Pernambuco, nhưng **luôn bắt đầu bằng số**. Đôi khi có thêm mã vàng trên nền đen, dạng sơn hoặc bảng gắn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Goiás",
+   "region_lat": -16.68,
+   "region_lng": -49.25,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/GO_code.png",
+     "maps": "https://goo.gl/maps/M2cYpviU5PsZ9S8c8"
+    }
+   ]
+  },
+  {
+   "id": "BR-046",
+   "src": [
+    "PA88"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Bảng nhỏ vàng/cam buộc dây kẽm vào cột",
+   "text": "Một **bảng nhỏ màu vàng hoặc cam** buộc vào cột bằng dây kim loại mảnh hoặc dây rút thấy ở Rio Grande do Norte và Pernambuco; ở Pernambuco bảng thường gắn **cao hơn** trên cột.",
+   "scope": "cũng ở Pernambuco, gắn cao hơn trên cột",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio Grande do Norte",
+   "region_lat": -5.79,
+   "region_lng": -37,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/RN_code.png",
+     "maps": "https://goo.gl/maps/fCRXbKrzDHWLN9KG9"
+    }
+   ]
+  },
+  {
+   "id": "BR-047",
+   "src": [
+    "zZ1A"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Paraná: mã cột sơn đen, chữ vàng hoặc trắng",
+   "text": "Mã định danh cột điện ở Paraná thường là **sơn đen**, chữ sơn vàng hoặc trắng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Paraná",
+   "region_lat": -24.5,
+   "region_lng": -51.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Parana_pole_paint_id.png",
+     "maps": "https://goo.gl/maps/GAgiqiwUX5veFbYz7"
+    }
+   ]
+  },
+  {
+   "id": "BR-048",
+   "src": [
+    "kO6H"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Maranhão: bảng nhỏ màu be gắn chìm vào cột",
+   "text": "Phần lớn cột điện ở Maranhão có một **bảng nhỏ màu be** ghi số, gắn chìm vào bề mặt cột. Hiếm hơn ở Pará và Piauí.",
+   "scope": "hiếm hơn ở Pará, Piauí",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Maranhão",
+   "region_lat": -5,
+   "region_lng": -45,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/ma_pole_code_2.png",
+     "maps": "https://goo.gl/maps/m1C4VJGayQW7W9S46"
+    }
+   ]
+  },
+  {
+   "id": "BR-049",
+   "src": [
+    "UO4B"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Paraná: cột giao lộ sơn tên đường",
+   "text": "Ở Paraná, cột điện tại giao lộ đôi khi được **sơn tên đường** trực tiếp lên thân cột. Có thể lan sang Santa Catarina hoặc Rio Grande do Sul nếu ở đó dùng cột thang.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Paraná",
+   "region_lat": -24.5,
+   "region_lng": -51.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/Parana_streets.png",
+     "maps": "https://goo.gl/maps/d5MturZ4SJ5ujasA8"
+    }
+   ]
+  },
+  {
+   "id": "BR-050",
+   "src": [
+    "6v5Y"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "São Paulo: xà ngang lệch, thanh chống tới giữa",
+   "text": "Kiểu đầu cột phổ biến nhất ở São Paulo có **xà ngang không đối xứng** và một **thanh chống** vươn tới giữa đoạn dài của xà. Cũng hay gặp ở Rio Grande do Sul, Rio de Janeiro, Mato Grosso do Sul.",
+   "scope": "cũng hay gặp ở Rio Grande do Sul, Rio de Janeiro, Mato Grosso do Sul",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang São Paulo",
+   "region_lat": -22.2,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_saopaulopoletop.png",
+     "maps": "https://maps.app.goo.gl/oxhdz83wNttza3gE6"
+    }
+   ]
+  },
+  {
+   "id": "BR-051",
+   "src": [
+    "u4vX"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Xà ngang lệch không thanh chống: chỉ Ceará, Rondônia",
+   "text": "++Xà ngang không đối xứng và KHÔNG có thanh chống chỉ thấy ở Ceará và Rondônia++. Ở Ceará xà thường bằng bê tông; biến thể xà kim loại ở Rondônia hiếm hơn.",
+   "scope": "biến thể xà kim loại hiếm hơn ở Rondônia",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Ceará",
+   "region_lat": -5,
+   "region_lng": -39.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_cearapoletop.png",
+     "maps": "https://maps.app.goo.gl/zLxbd5F1YkDpmMjX8"
+    }
+   ]
+  },
+  {
+   "id": "BR-052",
+   "src": [
+    "VBQt"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đỉnh cột hình zigzag: chỉ Ceará, Roraima",
+   "text": "++Kiểu cột có thanh đỉnh hình zigzag đặt trên xà ngang phẳng chỉ có ở Ceará và Roraima++, cột này thường to hơn cột điện thường.",
+   "scope": "cũng có ở Roraima",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Ceará",
+   "region_lat": -5,
+   "region_lng": -39.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_ceararoraimapole.png",
+     "maps": "https://maps.app.goo.gl/yy5oCChLroCqjbJo8"
+    }
+   ]
+  },
+  {
+   "id": "BR-053",
+   "src": [
+    "CZb8"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột 'bút chì' đỉnh côn nhẵn ở Rio de Janeiro",
+   "text": "Cột có đỉnh **hình côn nhẵn** như bút chì phổ biến ở bang Rio de Janeiro, hiếm ở Brasília và Manaus.",
+   "scope": "hiếm gặp ở Brasília, Manaus",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio de Janeiro",
+   "region_lat": -22,
+   "region_lng": -42.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_riopencilpole.png",
+     "maps": "https://goo.gl/maps/uisPPRi6mRFnvw7H7"
+    }
+   ]
+  },
+  {
+   "id": "BR-054",
+   "src": [
+    "mIAJ"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột hình chữ Gamma có hộp điện ở đầu",
+   "text": "Cột **hình chữ Gamma (Γ)** có hộp điện ở đầu thanh phổ biến nhất ở bang Rio de Janeiro và các thành phố Belém, Salvador, Fortaleza, Maceió. Biến thể thanh ngắn hơn chỉ có ở Belém.",
+   "scope": "cũng gặp ở Belém, Salvador, Fortaleza, Maceió",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio de Janeiro",
+   "region_lat": -22,
+   "region_lng": -42.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_gammabox.png",
+     "maps": "https://maps.app.goo.gl/ujnYHRLBugsqHxyEA"
+    }
+   ]
+  },
+  {
+   "id": "BR-055",
+   "src": [
+    "OfZt"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đồng hồ điện gắn trên cột ở Cuiabá, Macapá, Pará",
+   "text": "**Đồng hồ đo điện** gắn trên cột hay gặp ở Cuiabá, Macapá và các thành phố lớn của bang Pará; có thể là một hoặc nhiều ngăn đồng hồ.",
+   "scope": "cũng ở Macapá, các thành phố lớn bang Pará",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Cuiabá",
+   "region_lat": -15.6,
+   "region_lng": -56.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_counteronpole.png",
+     "maps": "https://maps.app.goo.gl/gTrFCY5J37z1UA1t7"
+    }
+   ]
+  },
+  {
+   "id": "BR-056",
+   "src": [
+    "r5UP"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ ngang xen kẽ ở Mato Grosso, nam Acre",
+   "text": "Cột có một sứ trên đỉnh cùng các sứ ngang **xen kẽ** thấy ở Mato Grosso và phía nam Acre, rất hiếm ở Rio Grande do Sul.",
+   "scope": "rất hiếm ở Rio Grande do Sul",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Mato Grosso",
+   "region_lat": -13,
+   "region_lng": -56,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/mtacpole.png",
+     "maps": "https://goo.gl/maps/eG9RWoaHFbD3WEfbA"
+    }
+   ]
+  },
+  {
+   "id": "BR-057",
+   "src": [
+    "vAH9"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ hình nấm nâu: chỉ Pernambuco",
+   "text": "++Sứ cách điện hình **nấm màu nâu** chỉ thấy ở Pernambuco++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Pernambuco",
+   "region_lat": -8.05,
+   "region_lng": -37.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/brown_mushroom.png",
+     "maps": "https://goo.gl/maps/S7u7ymZnyNeSdGyg8"
+    }
+   ]
+  },
+  {
+   "id": "BR-058",
+   "src": [
+    "XgcO"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ hình nấm trắng: Bahia, hiếm ở Brasília",
+   "text": "Sứ cách điện hình **nấm trắng** thấy ở Bahia, hiếm hơn ở Brasília.",
+   "scope": "hiếm gặp ở Brasília",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Bahia",
+   "region_lat": -12.5,
+   "region_lng": -41.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/ba_insulators.png",
+     "maps": "https://goo.gl/maps/kxqR6mL7iUiWT1U76"
+    }
+   ]
+  },
+  {
+   "id": "BR-059",
+   "src": [
+    "5T9U"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ trong suốt: Alagoas và Santa Catarina",
+   "text": "Sứ cách điện **trong suốt** chủ yếu ở Alagoas (Đông Bắc) và Santa Catarina (miền Nam); hiếm gặp ở Sergipe, Ceará, Brasília.",
+   "scope": "hiếm gặp ở Sergipe, Ceará, Brasília",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Alagoas",
+   "region_lat": -9.65,
+   "region_lng": -35.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/transparent1.png",
+     "maps": "https://goo.gl/maps/p4kR8JTcuwQ1MVyCA"
+    }
+   ]
+  },
+  {
+   "id": "BR-060",
+   "src": [
+    "3Oaz"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ hình cuộn chỉ: Rio de Janeiro, Espírito Santo",
+   "text": "Sứ có hình dáng như **cuộn chỉ** chủ yếu ở Rio de Janeiro và Espírito Santo, cũng từng thấy ở Ceará.",
+   "scope": "cũng từng thấy ở Ceará",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio de Janeiro",
+   "region_lat": -22,
+   "region_lng": -42.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/thread.png",
+     "maps": "https://goo.gl/maps/hPt9Ju4NRda1TK9K6"
+    }
+   ]
+  },
+  {
+   "id": "BR-061",
+   "src": [
+    "nqxg"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ dài mảnh bất thường: Ceará",
+   "text": "Sứ cách điện ở Ceará đôi khi **dài và mảnh** khác thường; cũng gặp ở Goiás nhưng hiếm.",
+   "scope": "hiếm gặp ở Goiás",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Ceará",
+   "region_lat": -5,
+   "region_lng": -39.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/skinny.png",
+     "maps": "https://goo.gl/maps/ramjW1hBrNb3Dmvb6"
+    }
+   ]
+  },
+  {
+   "id": "BR-062",
+   "src": [
+    "z5v9"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ nằm ngang: phổ biến ở Pará",
+   "text": "Cột có **sứ cách điện nằm ngang** khá phổ biến ở Pará, ít hơn ở Mato Grosso; hiếm ở Acre, Amapá, Tocantins, Santa Catarina, Rio Grande do Sul.",
+   "scope": "ít gặp hơn ở Mato Grosso",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Pará",
+   "region_lat": -4,
+   "region_lng": -53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/para_pole.png",
+     "maps": "https://goo.gl/maps/VmQ6UGEKDSsfdMuc8"
+    }
+   ]
+  },
+  {
+   "id": "BR-063",
+   "src": [
+    "DS2b"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ xám dài: phổ biến ở nhiều bang",
+   "text": "**Sứ xám dài** (không nằm ngang) phổ biến nhất ở Pará, Mato Grosso, Tocantins, Bahia, Mato Grosso do Sul, Paraná và Santa Catarina; hiếm hơn ở một số bang khác.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Pará",
+   "region_lat": -4,
+   "region_lng": -53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/longinsulators.png",
+     "maps": "https://goo.gl/maps/GfSdbRv2X3a4EEmZA"
+    }
+   ]
+  },
+  {
+   "id": "BR-064",
+   "src": [
+    "CDnw"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ UFO đen hình chân vạc: Maranhão",
+   "text": "Cột có **hai sứ đen hình đĩa bay** xếp thành hình chân vạc là kiểu riêng ở Maranhão, dù bản thân loại sứ này gặp ở nhiều bang khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Maranhão",
+   "region_lat": -5,
+   "region_lng": -45,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/mainsulators.png",
+     "maps": "https://maps.app.goo.gl/96QsZZGhxJTZEXdr7"
+    }
+   ]
+  },
+  {
+   "id": "BR-065",
+   "src": [
+    "UEBs"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ 'cây kẹo mút' hình cầu treo trên thanh",
+   "text": "Sứ hình **cầu hoặc nón treo trên một thanh** phía trên xà, giống cây kẹo mút, rất phổ biến ở Rio Grande do Norte, Paraíba, Pernambuco, hiếm hơn ở Sergipe.",
+   "scope": "cũng phổ biến ở Paraíba, Pernambuco",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio Grande do Norte",
+   "region_lat": -5.79,
+   "region_lng": -37,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/lollipop.png",
+     "maps": "https://goo.gl/maps/RzqyWeStn32fysfd8"
+    }
+   ]
+  },
+  {
+   "id": "BR-066",
+   "src": [
+    "JTd6"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Sứ nâu sẫm, đế xám: chỉ ở miền Nam",
+   "text": "Sứ **màu nâu sẫm, đế xám** gần như chỉ thấy ở Santa Catarina và Rio Grande do Sul.",
+   "scope": "cũng ở Rio Grande do Sul",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Santa Catarina",
+   "region_lat": -27.3,
+   "region_lng": -50.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/dark.png",
+     "maps": "https://goo.gl/maps/Wnfj29hYgHQyXyqF9"
+    }
+   ]
+  },
+  {
+   "id": "BR-067",
+   "src": [
+    "XAyk"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác bê tông trước nhà: Acre, Rondônia",
+   "text": "Brazil hay dùng thùng rác kim loại trước nhà, nhưng ở Acre và Rondônia phổ biến hơn là thùng **bê tông**.",
+   "scope": "cũng ở Rondônia",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Acre",
+   "region_lat": -9,
+   "region_lng": -70,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/concrete_bins.png",
+     "maps": "https://maps.app.goo.gl/nC9UK3828x2ovmmy7"
+    }
+   ]
+  },
+  {
+   "id": "BR-068",
+   "src": [
+    "zcD0"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Đèn đường hai phần: Minas Gerais, Goiás",
+   "text": "Đèn đường **gồm hai phần** hay gặp ở Minas Gerais và Goiás; cũng thấy ở Rio Grande do Norte, Ceará, Rio Grande do Sul và Đặc khu Liên bang.",
+   "scope": "cũng gặp ở Rio Grande do Norte, Ceará, Rio Grande do Sul, Đặc khu Liên bang",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Minas Gerais",
+   "region_lat": -18.5,
+   "region_lng": -44.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_twopartlamp.png",
+     "maps": "https://goo.gl/maps/QmBTbXv9EbS8KVCg9"
+    }
+   ]
+  },
+  {
+   "id": "BR-069",
+   "src": [
+    "s2pM"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Đèn không cần tay đỡ: đô thị bắc Paraná",
+   "text": "Đèn đường không có **tay đỡ** hay gặp ở khu đô thị phía bắc Paraná, phong cách trái ngược nhau: hoặc nhựa công nghiệp sặc sỡ, hoặc kiểu cầu kỳ trang trí. Cả hai kiểu tập trung nhiều nhất ở tây bắc Paraná.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Paraná",
+   "region_lat": -23.5,
+   "region_lng": -52,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/PRLamps2.png",
+     "maps": "https://goo.gl/maps/NV56XDz9w8mX5gy19"
+    }
+   ]
+  },
+  {
+   "id": "BR-070",
+   "src": [
+    "aO5N"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Tay đèn gắn thẳng vào cột ở nhiều bang",
+   "text": "Ở Mato Grosso, Mato Grosso do Sul, Pará, Amapá, Rio Grande do Norte, Pernambuco và Santa Catarina, phần lớn cột có **tay đèn gắn thẳng vào cột** thay vì qua một tấm bản lề như thường thấy ở nơi khác.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Mato Grosso",
+   "region_lat": -13,
+   "region_lng": -56,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/br_mtmslamps.png",
+     "maps": "https://goo.gl/maps/8VWUFbJQQtn6SnTa7"
+    }
+   ]
+  },
+  {
+   "id": "BR-071",
+   "src": [
+    "XPWf"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Roraima: đèn đường đổi màu theo từng thành phố",
+   "text": "Đèn đường Roraima cùng kiểu dáng nhưng **đổi màu theo thành phố**: Boa Vista, Normandia, Mucajaí đèn đỏ; Rorainópolis đèn xanh dương; Pacaraima, Iracema đèn xanh lá; Caracaraí đèn vàng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Roraima",
+   "region_lat": 2.82,
+   "region_lng": -60.67,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/roraima_lamps.png",
+     "maps": "https://goo.gl/maps/kYzkP7x6CZTbjiXr8"
+    }
+   ]
+  },
+  {
+   "id": "BR-072",
+   "src": [
+    "NGXo"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Ceará: tay đèn cầu kỳ, sặc sỡ",
+   "text": "Đèn đường ở Ceará hay có **tay đèn cầu kỳ, nhiều màu**, dù là đèn cột riêng hay gắn vào cột điện; đôi khi ghi cả tên thị trấn trên tay đèn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Ceará",
+   "region_lat": -5,
+   "region_lng": -39.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/ceara_lamps.png",
+     "maps": "https://goo.gl/maps/MckB245goyAT61DeA"
+    }
+   ]
+  },
+  {
+   "id": "BR-073",
+   "src": [
+    "BAUZ"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "São Paulo: nhiều đường cao tốc phân làn nhất",
+   "text": "Bang São Paulo có **nhiều đường cao tốc phân làn** hơn hẳn bất kỳ bang nào khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang São Paulo",
+   "region_lat": -22.2,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/brazil_highways.png",
+     "maps": "/images/brazil/brazil_highways.png"
+    }
+   ]
+  },
+  {
+   "id": "BR-074",
+   "src": [
+    "zJtI"
+   ],
+   "section": "vùng",
+   "topic": "tên miền & điện thoại",
+   "title": "Số điện thoại dưới cột mốc km ở São Paulo",
+   "text": "Ở São Paulo, đôi khi thấy **số điện thoại** in ngay dưới cột mốc km.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang São Paulo",
+   "region_lat": -22.2,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/SPphone.png",
+     "maps": "https://goo.gl/maps/AAJf669hRUgGftPMA"
+    }
+   ]
+  },
+  {
+   "id": "BR-075",
+   "src": [
+    "3Pyz"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đá cuội: Đông Bắc, Rio Grande do Sul",
+   "text": "**Vỉa hè lát đá cuội** phổ biến nhất ở vùng Đông Bắc và ở Rio Grande do Sul.",
+   "scope": "cũng phổ biến ở Rio Grande do Sul",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng Đông Bắc Brazil",
+   "region_lat": -7,
+   "region_lng": -37,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/NEroads.png",
+     "maps": "https://goo.gl/maps/7do2nnCEtUs9K8oVA"
+    }
+   ]
+  },
+  {
+   "id": "BR-076",
+   "src": [
+    "IcSJ"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Gạch lục giác trên đường: Santa Catarina, Minas Gerais",
+   "text": "Đường lát **gạch bê tông lục giác** có ở khắp Brazil, nhưng phổ biến hơn ở Santa Catarina và Minas Gerais.",
+   "scope": "và bang Minas Gerais",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Santa Catarina",
+   "region_lat": -27.3,
+   "region_lng": -50.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/scroads.png",
+     "maps": "https://goo.gl/maps/nbrVUdWPtQ1px9JW6"
+    }
+   ]
+  },
+  {
+   "id": "BR-077",
+   "src": [
+    "fnGk"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường gạch đỏ ở Acre",
+   "text": "Một số đường ở Acre lát bằng **gạch đỏ**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Acre",
+   "region_lat": -9,
+   "region_lng": -70,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/acreroad.png",
+     "maps": "https://goo.gl/maps/CKLk3b2yvemvhmh9A"
+    }
+   ]
+  },
+  {
+   "id": "BR-078",
+   "src": [
+    "XwFc"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đá cuội ngẫu nhiên: đông nam Rio Grande do Sul",
+   "text": "Đường lát đá cuội với **kích thước đá ngẫu nhiên** phổ biến nhất ở đông nam Rio Grande do Sul và Minas Gerais.",
+   "scope": "và bang Minas Gerais",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đông nam bang Rio Grande do Sul",
+   "region_lat": -31,
+   "region_lng": -52,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/anarchy.png",
+     "maps": "https://goo.gl/maps/dUYVByAv63qgdgTT9"
+    }
+   ]
+  },
+  {
+   "id": "BR-079",
+   "src": [
+    "m0g3"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đá vuông không đều: tây Rio Grande do Sul",
+   "text": "Đường lát đá **gần vuông nhưng không đều** thấy ở phía tây Rio Grande do Sul và phía tây Santa Catarina; đất ở đây thường rất sẫm màu. !!Cùng kiểu đường này cũng có ở tỉnh Misiones, Argentina!!.",
+   "scope": "và phía tây bang Santa Catarina",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "AR"
+   ],
+   "region": "phía tây bang Rio Grande do Sul",
+   "region_lat": -28,
+   "region_lng": -54.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/unevensquare.png",
+     "maps": "https://goo.gl/maps/HPn3zs2Y5SLbNztx5"
+    }
+   ]
+  },
+  {
+   "id": "BR-080",
+   "src": [
+    "PCLq"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Vỉa hè gạch nâu ở Rio Grande do Sul",
+   "text": "Vỉa hè **gạch màu nâu** (xếp lởm chởm hoặc vuông vắn) hay gặp ở Rio Grande do Sul, đôi khi ở Santa Catarina.",
+   "scope": "đôi khi cũng ở Santa Catarina",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Rio Grande do Sul",
+   "region_lat": -30,
+   "region_lng": -53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/rgds_pavement.png",
+     "maps": "https://goo.gl/maps/pa7Ly6M1wtZA4GPj8"
+    }
+   ]
+  },
+  {
+   "id": "BR-081",
+   "src": [
+    "kfSE"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc kiểu Đức ở Santa Catarina",
+   "text": "Nhà cửa ở các bang miền Nam, nhất là Santa Catarina, đôi khi mang **phong cách châu Âu** (thường phảng phất kiểu Đức).",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Santa Catarina",
+   "region_lat": -27.3,
+   "region_lng": -50.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/european.png",
+     "maps": "https://goo.gl/maps/bQcUQcVNugZzETYz5"
+    }
+   ]
+  },
+  {
+   "id": "BR-082",
+   "src": [
+    "qiaH"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà sàn gỗ phổ biến ở Acre",
+   "text": "**Nhà sàn gỗ** rất phổ biến ở bang Acre; hiếm hơn ở vùng đất thấp Amazonas và Pará.",
+   "scope": "hiếm hơn ở Amazonas, Pará",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Acre",
+   "region_lat": -9,
+   "region_lng": -70,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/houses.png",
+     "maps": "https://goo.gl/maps/KZQUzyJ1KygjdGXG6"
+    }
+   ]
+  },
+  {
+   "id": "BR-083",
+   "src": [
+    "kmTs"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Sỏi đỏ ven đường ở Piauí",
+   "text": "Nhiều đường ở Piauí có **sỏi màu đỏ** rải ven đường, đôi khi tràn cả lên lề nhựa. !!Cũng có thể gặp sỏi đỏ ở nơi khác, nên dùng thận trọng!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Piauí",
+   "region_lat": -7,
+   "region_lng": -43,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/piauiroad.png",
+     "maps": "https://goo.gl/maps/TNgnZM7sdfKtnUg89"
+    }
+   ]
+  },
+  {
+   "id": "BR-084",
+   "src": [
+    "6VbT"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Amapá: camera thế hệ 4 luôn lem góc phải",
+   "text": "Toàn bộ vùng phủ camera thế hệ 4 ở Amapá có **vệt lem ở góc phải phía trước** ảnh, và luôn là xe **trắng có dải xanh dương**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Amapá",
+   "region_lat": 1,
+   "region_lng": -52,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/amapasmudge.png",
+     "maps": "https://goo.gl/maps/tLuoeuV2xauC5Uoc7"
+    }
+   ]
+  },
+  {
+   "id": "BR-085",
+   "src": [
+    "JkSy"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Tổ chim João-de-Barro hình cầu trên cột",
+   "text": "Những khối hình **cầu** trên đỉnh cột điện là tổ chim João-de-Barro, phổ biến khắp miền Nam Brazil.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 4,
+   "confusable": [],
+   "region": "miền Nam Brazil",
+   "region_lat": -27,
+   "region_lng": -51,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/joao.png",
+     "maps": "https://goo.gl/maps/zWwzhZYRw5ZKL8297"
+    }
+   ]
+  },
+  {
+   "id": "BR-086",
+   "src": [
+    "BSvK"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Uiramuta (Roraima): núi khô có nhiều nếp gấp",
+   "text": "Vùng quanh thị trấn Uiramuta, phía bắc Roraima, có cảnh quan riêng: khô cằn, núi lớn với nhiều **nếp gấp** rõ rệt.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Uiramuta (bang Roraima)",
+   "region_lat": 4.6,
+   "region_lng": -60.18,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/roraimafolded.png",
+     "maps": "https://goo.gl/maps/FNvyMySmwt4HWnUU9"
+    }
+   ]
+  },
+  {
+   "id": "BR-087",
+   "src": [
+    "kq8r"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Ven biển Rio Grande do Sul: đầm lầy hiếm gặp",
+   "text": "Vùng ven biển Rio Grande do Sul là **đầm lầy bằng phẳng**, kiểu địa hình khá hiếm gặp ở Brazil.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng ven biển bang Rio Grande do Sul",
+   "region_lat": -31.5,
+   "region_lng": -51.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/coastalrgds.png",
+     "maps": "https://goo.gl/maps/XqQWffwdN9wiZQYH7"
+    }
+   ]
+  },
+  {
+   "id": "BR-088",
+   "src": [
+    "vMha"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đường 364 ở Acre: đường leo đồi như tàu lượn",
+   "text": "Đường 364 qua Acre rất dễ nhận: đường **leo lên xuống theo đồi** như tàu lượn thay vì vòng tránh. Thường vắng xe, chủ yếu chụp bởi xe xanh dương thế hệ 4.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đường 364 (bang Acre)",
+   "region_lat": -9.5,
+   "region_lng": -68.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/acre364.png",
+     "maps": "https://maps.app.goo.gl/L12WdwhfbuRrW8dB6"
+    }
+   ]
+  },
+  {
+   "id": "BR-089",
+   "src": [
+    "B0KY"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đường Amazonas-319: xuyên rừng, đất cam sáng",
+   "text": "Đường Amazonas-319 xuyên qua rừng Amazon, cảnh quan **xanh tươi nhiệt đới**, mặt đường phần lớn chưa trải nhựa với **đất cam sáng**; gần Manaus thì đã trải nhựa. Cột thang hoặc cột gỗ chạy dọc suốt tuyến, chụp bởi xe xanh dương thế hệ 4.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đường Amazonas-319",
+   "region_lat": -6.8,
+   "region_lng": -61.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/amazon319.png",
+     "maps": "https://goo.gl/maps/SbhHdZNnQw6tWps3A"
+    }
+   ]
+  },
+  {
+   "id": "BR-090",
+   "src": [
+    "CeyJ"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "BR-163 qua Pará: đồi, cong, khô, hay mù",
+   "text": "Đoạn BR-163 qua bang Pará thường **đồi núi, cong, khô** và đôi khi mù bụi, thực vật Amazon đa dạng. Nhiều xe tải chở hàng qua lại; phía bắc chụp bởi xe xanh dương thế hệ 4, phía nam bởi camera 'smallcam'.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đoạn BR-163 qua bang Pará",
+   "region_lat": -6,
+   "region_lng": -55,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/para163.png",
+     "maps": "https://goo.gl/maps/n5PLrNd8pqfyNt266"
+    }
+   ]
+  },
+  {
+   "id": "BR-091",
+   "src": [
+    "MfEn"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "São Paulo: mã cột sơn vàng hình vuông",
+   "text": "São Paulo dùng mã cột điện sơn **vàng, dạng vuông**: ba chữ cái ở trên (chỉ đô thị trong bang, hiếm khi đọc được) rồi hai số, một vạch đen, và bốn số nữa.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "bang São Paulo",
+   "region_lat": -22.2,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/saopauloyellow.png",
+     "maps": "https://goo.gl/maps/j8e7bCncUhMrV61XA"
+    }
+   ]
+  },
+  {
+   "id": "BR-092",
+   "src": [
+    "AThg"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "biển báo",
+   "title": "Campo Grande, Joinville: biển tên đường dạng tem quấn cột",
+   "text": "Ở Campo Grande và Joinville, biển tên đường tại giao lộ là **miếng tem dán quấn quanh cột**. Biển ở Campo Grande thường có thêm thông tin và **sọc đỏ vàng**.",
+   "scope": "và Joinville",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Campo Grande",
+   "region_lat": -20.44,
+   "region_lng": -54.65,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/pole_wrapped.png",
+     "maps": "https://goo.gl/maps/bP6rWChW4MMmzJS18"
+    }
+   ]
+  },
+  {
+   "id": "BR-093",
+   "src": [
+    "2DzR"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Rio de Janeiro: đèn đường cong toàn bộ tay đèn",
+   "text": "Đèn đường ở thành phố Rio de Janeiro có **toàn bộ tay đèn uốn cong**, kiểu này không thấy ở nơi khác.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "thành phố Rio de Janeiro",
+   "region_lat": -22.9,
+   "region_lng": -43.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/riocurved.png",
+     "maps": "https://goo.gl/maps/b6vqNHVc4YrsdBqT9"
+    }
+   ]
+  },
+  {
+   "id": "BR-094",
+   "src": [
+    "5M2t"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Teresina: đèn xanh dương, tay cam",
+   "text": "Đèn đường Teresina thường **màu xanh dương với tay đèn màu cam**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Teresina",
+   "region_lat": -5.09,
+   "region_lng": -42.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/teresina.png",
+     "maps": "https://goo.gl/maps/kb3zrqgYoCsy73xz7"
+    }
+   ]
+  },
+  {
+   "id": "BR-095",
+   "src": [
+    "WTWV"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Belém: đầu đèn màu cam",
+   "text": "Đầu đèn đường ở Belém thường **màu cam**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Belém",
+   "region_lat": -1.46,
+   "region_lng": -48.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/belemorange.png",
+     "maps": "https://goo.gl/maps/6jT48exBoqaGENbk8"
+    }
+   ]
+  },
+  {
+   "id": "BR-096",
+   "src": [
+    "gsKs"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Cuiabá: đèn xanh lá nhạt, cột nhiều đồng hồ điện",
+   "text": "Đèn đường Cuiabá thường **màu xanh lá nhạt**; đây cũng là một trong số ít thành phố có cột gắn nhiều đồng hồ điện, có khi 6-12 cái trên một cột.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Cuiabá",
+   "region_lat": -15.6,
+   "region_lng": -56.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/cuiaba.png",
+     "maps": "https://goo.gl/maps/1jnXMgChb33T5RJE7"
+    }
+   ]
+  },
+  {
+   "id": "BR-097",
+   "src": [
+    "90g6"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Belo Horizonte, Uberaba: bảng số trắng trên đèn",
+   "text": "Ở camera thế hệ 4, đèn đường tại Belo Horizonte và Uberaba đôi khi có một **bảng trắng đánh số** gắn kèm. Ở Belo Horizonte số bắt đầu bằng 0 hoặc 1, ở Uberaba bắt đầu bằng 1 hoặc 2.",
+   "scope": "và Uberaba",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Belo Horizonte",
+   "region_lat": -19.92,
+   "region_lng": -43.94,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/belouber.png",
+     "maps": "https://goo.gl/maps/qSjNMZ1XS3ZnrQP46"
+    }
+   ]
+  },
+  {
+   "id": "BR-098",
+   "src": [
+    "H1T8"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Caxias do Sul: cột đèn zigzag, đầu vàng",
+   "text": "Đèn đường ở Caxias do Sul thường có **cột uốn hình zigzag** và đầu đèn **màu vàng**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Caxias do Sul",
+   "region_lat": -29.17,
+   "region_lng": -51.18,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/caxiaslamps.png",
+     "maps": "https://goo.gl/maps/4Wm5b9TQP7ioozsH9"
+    }
+   ]
+  },
+  {
+   "id": "BR-099",
+   "src": [
+    "wqhj"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "Đảo Santa Catarina (Florianópolis): cột trắng sọc xanh đỏ",
+   "text": "Cột điện trên đảo Santa Catarina (Florianópolis) sơn **trắng với sọc xanh dương và đỏ**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Santa Catarina (Florianópolis)",
+   "region_lat": -27.6,
+   "region_lng": -48.55,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/florianopolis.png",
+     "maps": "https://maps.app.goo.gl/Lewkj9Gk3BZRGeo56"
+    }
+   ]
+  },
+  {
+   "id": "BR-100",
+   "src": [
+    "n1ox"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Alagoas: vết nứt ghép ảnh ở camera thế hệ 3",
+   "text": "Ảnh camera thế hệ 3 ở Alagoas hay có **vết nứt ghép ảnh (rift)** nhìn thấy được.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bang Alagoas",
+   "region_lat": -9.65,
+   "region_lng": -35.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/alagoas.png",
+     "maps": "https://goo.gl/maps/mYF2DQyC48f62Dk76"
+    }
+   ]
+  },
+  {
+   "id": "BR-101",
+   "src": [
+    "GV3p"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Ba lô camera đi thuyền trên sông Madeira, Aripuanã",
+   "text": "Một đoạn ba lô camera (trekker) kết hợp **đi thuyền** và đi bộ trên và gần sông Madeira, Aripuanã, phía nam đường 319; đi qua rừng rậm và các bản làng nhỏ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "sông Madeira và Aripuanã (phía nam đường 319)",
+   "region_lat": -7.5,
+   "region_lng": -61,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/boat.png",
+     "maps": "https://goo.gl/maps/brfp9Ew56tvHeEsv8"
+    }
+   ]
+  },
+  {
+   "id": "BR-102",
+   "src": [
+    "ctHo"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Vườn quốc gia Lençóis Maranhenses: cồn cát, xe tải trắng",
+   "text": "Vườn quốc gia ở đông bắc Maranhão nổi tiếng với **cồn cát** xen hồ nước, có cả đoạn ba lô camera đi bộ và xe tải chuyên dụng **trắng, thùng đen**. Cảnh quan đổi từ bãi biển tới đầm cát.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Vườn quốc gia Lençóis Maranhenses",
+   "region_lat": -2.5,
+   "region_lng": -43,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/maranhaopark.png",
+     "maps": "https://goo.gl/maps/5qFfYA4fFpVuyUzP8"
+    }
+   ]
+  },
+  {
+   "id": "BR-103",
+   "src": [
+    "Jc9u"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Đảo Fernando de Noronha: xe buggy trắng, đá lộ lớn",
+   "text": "Đảo Fernando de Noronha nằm cách đất liền khoảng 340km về phía đông bắc bang Rio Grande do Norte, có ảnh chính thức chụp bởi một chiếc **xe buggy màu trắng** thấy rõ phần đầu xe. Đảo có thực vật giống phần đất liền gần nhất và nhiều **đá lộ lớn**; ngoài ra còn có ảnh chụp từ thuyền quanh đảo.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Fernando de Noronha",
+   "region_lat": -3.85,
+   "region_lng": -32.42,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/brazil/ilha.png",
+     "maps": "https://www.google.com.au/maps/@-3.845899,-32.4116046,2a,75y,238.14h,44.56t/data=!3m7!1e1!3m5!1ssbaAFPNxsj86OT_bbw-Fmg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DsbaAFPNxsj86OT_bbw-Fmg%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D124.53145%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "2ryW",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "3jxg",
+   "reason": "bản đồ độ cao tổng quan, không phải manh mối quan sát trực tiếp"
+  },
+  {
+   "src": "iZdW",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "G2Mo",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "SJKz",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "1vQa",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "ggEx",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "r88n",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "FQMP",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "Gv9x",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "NfkN",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "CFrY",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "vX5M",
+   "reason": "dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "6Qbh",
+   "reason": "chỉ là lời giới thiệu mục trekker/xe riêng, không có manh mối riêng"
+  }
+ ]
+}

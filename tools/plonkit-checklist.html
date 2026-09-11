@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist lưu Plonk It</title>
+<style>
+  :root { --bg:#111418; --panel:#1a1f26; --line:#2a313b; --text:#e6e9ee; --muted:#8b95a3; --good:#34c77b; --warn:#f2b233; --bad:#ff5c6c; --accent:#4f8cff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui, "Segoe UI", sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .muted { color: var(--muted); }
+  .steps { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:16px 0; }
+  .steps ol { margin:6px 0 0; padding-left:20px; }
+  .steps li { margin:4px 0; }
+  kbd { background:#262d37; border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; font-size:12px; }
+  code { background:#262d37; padding:1px 5px; border-radius:4px; font-size:12px; }
+  .bar { position:sticky; top:0; z-index:2; background:var(--bg); padding:12px 0; border-bottom:1px solid var(--line); display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  button, label.btn { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:9px 14px; font:inherit; font-weight:600; cursor:pointer; }
+  button.secondary, label.btn { background:#262d37; color:var(--text); border:1px solid var(--line); }
+  button:disabled { opacity:.5; cursor:default; }
+  .progress { flex:1; min-width:200px; }
+  .track { height:8px; background:#262d37; border-radius:4px; overflow:hidden; margin-top:4px; }
+  .fill { height:100%; background:var(--good); width:0; transition:width .3s; }
+  h2 { font-size:15px; margin:22px 0 8px; color:var(--muted); font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:6px; }
+  .row { display:flex; align-items:center; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:7px 10px; }
+  .row a { color:var(--text); text-decoration:none; flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .row a:hover { text-decoration:underline; }
+  .dot { width:10px; height:10px; border-radius:50%; background:#3a4350; flex:none; }
+  .row.opened .dot { background:var(--warn); }
+  .row.saved { border-color:#1f5a3c; }
+  .row.saved .dot { background:var(--good); }
+  .row.broken .dot { background:var(--bad); }
+  .legend { display:flex; gap:14px; font-size:12px; }
+  .legend span { display:flex; align-items:center; gap:5px; }
+  #report { margin-top:10px; font-size:13px; }
+  #report .bad { color:var(--bad); }
+  input[type=file] { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lưu 138 trang Plonk It</h1>
+  <div class="muted">Lưu vào thư mục <code>D:\Claude\Geogeussr\plonkit-raw\</code>, sau đó Claude xử lý toàn bộ trong một lượt.</div>
+
+  <div class="steps">
+    <b>Lần đầu (1 lần duy nhất)</b>
+    <ol>
+      <li>Bấm <b>Mở trang tiếp theo</b>, rồi bấm <kbd>Ctrl</kbd>+<kbd>S</kbd> trên trang Plonk It vừa mở.</li>
+      <li>Trong hộp lưu: chọn thư mục <code>plonkit-raw</code>, mục <i>Save as type</i> chọn <b>Webpage, HTML Only</b> (Trang web, chỉ HTML), rồi bấm Save.</li>
+    </ol>
+    <b>Các trang sau</b> (Chrome nhớ sẵn thư mục và kiểu lưu):
+    <ol>
+      <li>Bấm <b>Mở trang tiếp theo</b>, rồi <kbd>Ctrl</kbd>+<kbd>S</kbd>, rồi <kbd>Enter</kbd>, rồi <kbd>Ctrl</kbd>+<kbd>W</kbd> để đóng tab.</li>
+      <li>Thỉnh thoảng bấm <b>Kiểm tra thư mục</b> để xem trang nào đã lưu đúng (chấm xanh) hay bị lỗi (chấm đỏ).</li>
+    </ol>
+  </div>
+
+  <div class="bar">
+    <button id="nextBtn">▶ Mở trang tiếp theo</button>
+    <label class="btn" for="dirPick">📁 Kiểm tra thư mục</label>
+    <input type="file" id="dirPick" webkitdirectory multiple>
+    <div class="progress">
+      <div><b id="savedCount">0</b> / <span id="total">0</span> đã lưu đúng · <span id="openedCount">0</span> đã mở</div>
+      <div class="track"><div class="fill" id="fill"></div></div>
+    </div>
+  </div>
+  <div class="legend muted" style="margin-top:8px">
+    <span><i class="dot"></i>chưa mở</span>
+    <span><i class="dot" style="background:var(--warn)"></i>đã mở, chưa kiểm</span>
+    <span><i class="dot" style="background:var(--good)"></i>đã lưu đúng</span>
+    <span><i class="dot" style="background:var(--bad)"></i>file lỗi, cần lưu lại</span>
+  </div>
+  <div id="report"></div>
+  <div id="list"></div>
+</div>
+
+<script>
+const GUIDES = [{"title":"United States of America","slug":"united-states","code":"US","cat":["North America"]},{"title":"Botswana","slug":"botswana","code":"BW","cat":["Africa"]},{"title":"Egypt","slug":"egypt","code":"EG","cat":["Africa"]},{"title":"Eswatini","slug":"eswatini","code":"SZ","cat":["Africa"]},{"title":"Ghana","slug":"ghana","code":"GH","cat":["Africa"]},{"title":"Kenya","slug":"kenya","code":"KE","cat":["Africa"]},{"title":"Lesotho","slug":"lesotho","code":"LS","cat":["Africa"]},{"title":"Madagascar","slug":"madagascar","code":"MG","cat":["Africa"]},{"title":"Mali","slug":"mali","code":"ML","cat":["Africa"]},{"title":"Namibia","slug":"namibia","code":"NA","cat":["Africa"]},{"title":"Reunion","slug":"reunion","code":"RE","cat":["Africa"]},{"title":"São Tomé and Príncipe","slug":"sao-tome-and-principe","code":"ST","cat":["Africa"]},{"title":"Senegal","slug":"senegal","code":"SN","cat":["Africa"]},{"title":"South Africa","slug":"south-africa","code":"ZA","cat":["Africa"]},{"title":"Tanzania","slug":"tanzania","code":"TZ","cat":["Africa"]},{"title":"Tunisia","slug":"tunisia","code":"TN","cat":["Africa"]},{"title":"Nigeria","slug":"nigeria","code":"NG","cat":["Africa"]},{"title":"Uganda","slug":"uganda","code":"UG","cat":["Africa"]},{"title":"Antarctica","slug":"antarctica","code":"AQ","cat":["Antarctica"]},{"title":"South Georgia & Sandwich Islands","slug":"south-georgia-sandwich-islands","code":"GS","cat":["South America","Antarctica"]},{"title":"American Samoa","slug":"american-samoa","code":"AS","cat":["Oceania"]},{"title":"Christmas Island","slug":"christmas-island","code":"CX","cat":["Oceania"]},{"title":"Cocos Islands","slug":"cocos-islands","code":"CC","cat":["Oceania"]},{"title":"Guam","slug":"guam","code":"GU","cat":["Oceania"]},{"title":"Northern Mariana Islands","slug":"northern-mariana-islands","code":"MP","cat":["Oceania"]},{"title":"Australia","slug":"australia","code":"AU","cat":["Oceania"]},{"title":"Pitcairn Islands","slug":"pitcairn-islands","code":"PN","cat":["Oceania"]},{"title":"Vanuatu","slug":"vanuatu","code":"VU","cat":["Oceania"]},{"title":"New Zealand","slug":"new-zealand","code":"NZ","cat":["Oceania"]},{"title":"Argentina","slug":"argentina","code":"AR","cat":["South America"]},{"title":"Bolivia","slug":"bolivia","code":"BO","cat":["South America"]},{"title":"Chile","slug":"chile","code":"CL","cat":["South America"]},{"title":"Brazil","slug":"brazil","code":"BR","cat":["South America"]},{"title":"Curaçao","slug":"curacao","code":"CW","cat":["South America"]},{"title":"Colombia","slug":"colombia","code":"CO","cat":["South America"]},{"title":"Falkland Islands","slug":"falkland-islands","code":"FK","cat":["South America"]},{"title":"Ecuador","slug":"ecuador","code":"EC","cat":["South America"]},{"title":"Peru","slug":"peru","code":"PE","cat":["South America"]},{"title":"Uruguay","slug":"uruguay","code":"UY","cat":["South America"]},{"title":"Bermuda","slug":"bermuda","code":"BM","cat":["North America"]},{"title":"Alaska","slug":"alaska","code":"US-AK","cat":["North America"]},{"title":"Dominican Republic","slug":"dominican-republic","code":"DO","cat":["North America"]},{"title":"Costa Rica","slug":"costa-rica","code":"CR","cat":["North America"]},{"title":"Martinique","slug":"martinique","code":"MQ","cat":["North America"]},{"title":"Guatemala","slug":"guatemala","code":"GT","cat":["North America"]},{"title":"Hawaii","slug":"hawaii","code":"US-HI","cat":["North America"]},{"title":"Puerto Rico","slug":"puerto-rico","code":"PR","cat":["North America"]},{"title":"Saint Pierre and Miquelon","slug":"saint-pierre-and-miquelon","code":"PM","cat":["North America"]},{"title":"US Minor Outlying Islands","slug":"us-minor-outlying-islands","code":"UM-MQ","cat":["North America"]},{"title":"Panama","slug":"panama","code":"PA","cat":["North America"]},{"title":"Canada","slug":"canada","code":"CA","cat":["North America"]},{"title":"US Virgin Islands","slug":"us-virgin-islands","code":"VI","cat":["North America"]},{"title":"Greenland","slug":"greenland","code":"GL","cat":["North America"]},{"title":"British Indian Ocean Territory","slug":"british-indian-ocean-territory","code":"IO","cat":["Asia"]},{"title":"Bhutan","slug":"bhutan","code":"BT","cat":["Asia"]},{"title":"China","slug":"china","code":"CN","cat":["Asia"]},{"title":"Bangladesh","slug":"bangladesh","code":"BD","cat":["Asia"]},{"title":"Iraq","slug":"iraq","code":"IQ","cat":["Asia"]},{"title":"Cambodia","slug":"cambodia","code":"KH","cat":["Asia"]},{"title":"Hong Kong","slug":"hong-kong","code":"HK","cat":["Asia"]},{"title":"Jordan","slug":"jordan","code":"JO","cat":["Asia"]},{"title":"Laos","slug":"laos","code":"LA","cat":["Asia"]},{"title":"Israel & the West Bank","slug":"israel-west-bank","code":"IL","cat":["Asia"]},{"title":"Kazakhstan","slug":"kazakhstan","code":"KZ","cat":["Asia"]},{"title":"Japan","slug":"japan","code":"JP","cat":["Asia"]},{"title":"Kyrgyzstan","slug":"kyrgyzstan","code":"KG","cat":["Asia"]},{"title":"Macau","slug":"macau","code":"MO","cat":["Asia"]},{"title":"Malaysia","slug":"malaysia","code":"MY","cat":["Asia"]},{"title":"Singapore","slug":"singapore","code":"SG","cat":["Asia"]},{"title":"Pakistan","slug":"pakistan","code":"PK","cat":["Asia"]},{"title":"South Korea","slug":"south-korea","code":"KR","cat":["Asia"]},{"title":"Qatar","slug":"qatar","code":"QA","cat":["Asia"]},{"title":"Philippines","slug":"philippines","code":"PH","cat":["Asia"]},{"title":"Sri Lanka","slug":"sri-lanka","code":"LK","cat":["Asia"]},{"title":"Mongolia","slug":"mongolia","code":"MN","cat":["Asia"]},{"title":"Oman","slug":"oman","code":"OM","cat":["Asia"]},{"title":"United Arab Emirates","slug":"united-arab-emirates","code":"AE","cat":["Asia"]},{"title":"Nepal","slug":"nepal","code":"NP","cat":["Asia"]},{"title":"Taiwan","slug":"taiwan","code":"TW","cat":["Asia"]},{"title":"Turkey","slug":"turkey","code":"TR","cat":["Europe","Asia"]},{"title":"Thailand","slug":"thailand","code":"TH","cat":["Asia"]},{"title":"Andorra","slug":"andorra","code":"AD","cat":["Europe"]},{"title":"Belarus","slug":"belarus","code":"BY","cat":["Europe"]},{"title":"Azores","slug":"azores","code":"PT-AZ","cat":["Europe"]},{"title":"Albania","slug":"albania","code":"AL","cat":["Europe"]},{"title":"Austria","slug":"austria","code":"AT","cat":["Europe"]},{"title":"Croatia","slug":"croatia","code":"HR","cat":["Europe"]},{"title":"Bulgaria","slug":"bulgaria","code":"BG","cat":["Europe"]},{"title":"Denmark","slug":"denmark","code":"DK","cat":["Europe"]},{"title":"Estonia","slug":"estonia","code":"EE","cat":["Europe"]},{"title":"Czechia","slug":"czechia","code":"CZ","cat":["Europe"]},{"title":"Faroe Islands","slug":"faroe-islands","code":"FO","cat":["Europe"]},{"title":"Gibraltar","slug":"gibraltar","code":"GI","cat":["Europe"]},{"title":"Finland","slug":"finland","code":"FI","cat":["Europe"]},{"title":"Hungary","slug":"hungary","code":"HU","cat":["Europe"]},{"title":"Greece","slug":"greece","code":"GR","cat":["Europe"]},{"title":"Iceland","slug":"iceland","code":"IS","cat":["Europe"]},{"title":"Germany","slug":"germany","code":"DE","cat":["Europe"]},{"title":"France","slug":"france","code":"FR","cat":["Europe"]},{"title":"Cyprus","slug":"cyprus","code":"CY","cat":["Europe","Asia"]},{"title":"Isle of Man","slug":"isle-of-man","code":"IM","cat":["Europe"]},{"title":"Ireland","slug":"ireland","code":"IE","cat":["Europe"]},{"title":"Jersey","slug":"jersey","code":"JE","cat":["Europe"]},{"title":"Latvia","slug":"latvia","code":"LV","cat":["Europe"]},{"title":"Liechtenstein","slug":"liechtenstein","code":"LI","cat":["Europe"]},{"title":"Lithuania","slug":"lithuania","code":"LT","cat":["Europe"]},{"title":"Luxembourg","slug":"luxembourg","code":"LU","cat":["Europe"]},{"title":"Italy","slug":"italy","code":"IT","cat":["Europe"]},{"title":"Monaco","slug":"monaco","code":"MC","cat":["Europe"]},{"title":"Malta","slug":"malta","code":"MT","cat":["Europe"]},{"title":"Montenegro","slug":"montenegro","code":"ME","cat":["Europe"]},{"title":"Madeira","slug":"madeira","code":"PT-MA","cat":["Europe"]},{"title":"North Macedonia","slug":"north-macedonia","code":"MK","cat":["Europe"]},{"title":"Poland","slug":"poland","code":"PL","cat":["Europe"]},{"title":"Netherlands","slug":"netherlands","code":"NL","cat":["Europe"]},{"title":"Portugal","slug":"portugal","code":"PT","cat":["Europe"]},{"title":"Norway","slug":"norway","code":"NO","cat":["Europe"]},{"title":"India","slug":"india","code":"IN","cat":["Asia"]},{"title":"Mexico","slug":"mexico","code":"MX","cat":["North America"]},{"title":"San Marino","slug":"san-marino","code":"SM","cat":["Europe"]},{"title":"Serbia","slug":"serbia","code":"RS","cat":["Europe"]},{"title":"Romania","slug":"romania","code":"RO","cat":["Europe"]},{"title":"Slovenia","slug":"slovenia","code":"SI","cat":["Europe"]},{"title":"Svalbard","slug":"svalbard","code":"SJ","cat":["Europe"]},{"title":"Slovakia","slug":"slovakia","code":"SK","cat":["Europe"]},{"title":"Switzerland","slug":"switzerland","code":"CH","cat":["Europe"]},{"title":"Ukraine","slug":"ukraine","code":"UA","cat":["Europe"]},{"title":"Russia","slug":"russia","code":"RU","cat":["Europe"]},{"title":"United Kingdom","slug":"united-kingdom","code":"GB","cat":["Europe"]},{"title":"Spain","slug":"spain","code":"ES","cat":["Europe"]},{"title":"Sweden","slug":"sweden","code":"SE","cat":["Europe"]},{"title":"Spillover countries","slug":"spillover-countries","code":"XX-SPILLS","cat":["General Guide"]},{"title":"Indonesia","slug":"indonesia","code":"ID","cat":["Asia"]},{"title":"Beginner's Guide to Geoguessr","slug":"beginners-guide","code":"XX-BEGINNERS","cat":["General Guide"]},{"title":"Belgium","slug":"belgium","code":"BE","cat":["Europe"]},{"title":"Rwanda","slug":"rwanda","code":"RW","cat":["Africa"]},{"title":"Lebanon","slug":"lebanon","code":"LB","cat":["Asia"]},{"title":"Vietnam","slug":"vietnam","code":"VN","cat":["Asia"]}];
+const CAT_VI = {
+  'General Guide': 'Hướng dẫn chung', 'Europe': 'Châu Âu', 'Asia': 'Châu Á', 'Africa': 'Châu Phi',
+  'North America': 'Bắc Mỹ', 'South America': 'Nam Mỹ', 'Oceania': 'Châu Đại Dương', 'Antarctica': 'Nam Cực'
+};
+const ORDER = ['General Guide', 'Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania', 'Antarctica'];
+const BASE = 'https:' + '//www.plonkit.net/';
+
+function load(key) { try { return new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch (e) { return new Set(); } }
+function save(key, set) { try { localStorage.setItem(key, JSON.stringify([...set])); } catch (e) {} }
+const opened = load('pk_opened'), saved = load('pk_saved'), broken = new Set();
+
+function render() {
+  const list = document.getElementById('list');
+  list.innerHTML = '';
+  ORDER.forEach(cat => {
+    const items = GUIDES.filter(g => g.cat[0] === cat).sort((a, b) => a.title.localeCompare(b.title));
+    if (!items.length) return;
+    const done = items.filter(g => saved.has(g.slug)).length;
+    const h = document.createElement('h2');
+    h.textContent = `${CAT_VI[cat]} · ${done}/${items.length}`;
+    list.appendChild(h);
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    items.forEach(g => {
+      const row = document.createElement('div');
+      row.className = 'row' + (saved.has(g.slug) ? ' saved' : broken.has(g.slug) ? ' broken' : opened.has(g.slug) ? ' opened' : '');
+      row.innerHTML = `<i class="dot"></i><a href="${BASE + g.slug}" target="_blank" rel="noopener">${g.title}</a>`;
+      row.querySelector('a').addEventListener('click', () => { opened.add(g.slug); save('pk_opened', opened); render(); });
+      grid.appendChild(row);
+    });
+    list.appendChild(grid);
+  });
+  document.getElementById('total').textContent = GUIDES.length;
+  document.getElementById('savedCount').textContent = saved.size;
+  document.getElementById('openedCount').textContent = opened.size;
+  document.getElementById('fill').style.width = (saved.size / GUIDES.length * 100) + '%';
+  const next = nextGuide();
+  const btn = document.getElementById('nextBtn');
+  btn.disabled = !next;
+  btn.textContent = next ? `▶ Mở trang tiếp theo: ${next.title}` : '✓ Đã mở hết';
+}
+
+function nextGuide() {
+  for (const cat of ORDER) {
+    const g = GUIDES.filter(x => x.cat[0] === cat).sort((a, b) => a.title.localeCompare(b.title))
+      .find(x => !saved.has(x.slug) && !opened.has(x.slug));
+    if (g) return g;
+  }
+  return null;
+}
+
+document.getElementById('nextBtn').addEventListener('click', () => {
+  const g = nextGuide();
+  if (!g) return;
+  window.open(BASE + g.slug, '_blank', 'noopener');
+  opened.add(g.slug); save('pk_opened', opened); render();
+});
+
+// Doc file trong thu muc: file hop le phai co khoi __PRELOADED_DATA__ va dung slug.
+document.getElementById('dirPick').addEventListener('change', async e => {
+  const files = [...e.target.files].filter(f => /\.html?$/i.test(f.name));
+  const report = document.getElementById('report');
+  report.textContent = 'Đang đọc ' + files.length + ' file...';
+  const known = new Set(GUIDES.map(g => g.slug));
+  const bad = [];
+  saved.clear(); broken.clear();
+  for (const f of files) {
+    const text = await f.text();
+    const m = text.match(/<script id="__PRELOADED_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+    let slug = null;
+    try { slug = m && JSON.parse(m[1]).data.public.slug; } catch (err) {}
+    if (slug && known.has(slug)) saved.add(slug);
+    else bad.push(f.name);
+  }
+  // trang da mo nhung khong co file hop le -> danh dau do
+  opened.forEach(s => { if (!saved.has(s)) broken.add(s); });
+  save('pk_saved', saved);
+  report.innerHTML = `Đọc ${files.length} file: <b>${saved.size}</b> trang hợp lệ.` +
+    (bad.length ? ` <span class="bad">${bad.length} file không đọc được dữ liệu (lưu lại bằng "Webpage, HTML Only"): ${bad.slice(0, 8).join(', ')}${bad.length > 8 ? '…' : ''}</span>` : '');
+  e.target.value = '';
+  render();
+});
+
+render();
+</script>
+</body>
+</html>

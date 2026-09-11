@@ -1,0 +1,47 @@
+{
+ "slug": "svalbard",
+ "code": "SJ",
+ "name_vi": "Svalbard",
+ "name_en": "Svalbard",
+ "continent": "Châu Âu",
+ "subregion": "Bắc Âu (Bắc Cực)",
+ "capital": "Longyearbyen",
+ "lat": 78.2,
+ "lng": 15.6,
+ "bbox": [76.4, 10.4, 80.85, 33.5],
+ "location_vi": "Quần đảo ở Bắc Băng Dương thuộc chủ quyền Na Uy, nằm giữa lục địa Na Uy và Bắc Cực, phía đông giáp biển Barents.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu"],
+  "languages": ["tiếng Na Uy", "tiếng Nga (ở Barentsburg)"],
+  "tld": ".sj",
+  "phone": "+47",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền đen, chữ vàng",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Trời thường âm u, xám xịt; có đoạn chụp bằng máy kiểu ba lô đi bộ và chụp từ thuyền"
+ },
+ "summary": "Svalbard là quần đảo Bắc Cực thuộc chủ quyền Na Uy; ++trong chế độ đoán chuỗi quốc gia, Svalbard được tính là Na Uy++. Cảnh quan đặc trưng là **núi trọc không cây cối**, chỉ có rêu và cỏ, trời thường âm u. Biển số xe nền đen chữ vàng là dấu hiệu riêng dễ nhận ra. Ba khu dân cư chính có thể phân biệt qua kiến trúc: Longyearbyen nhà hộp đơn giản, Pyramiden bỏ hoang kiểu Soviet, Barentsburg nhà nhiều màu trên sườn đồi.",
+ "summary_images": ["https://www.plonkit.net/images/svalbard/0_summary_svalbard.png"],
+ "toolkit": ["cách chơi", "cảnh quan & thực vật", "biển số xe", "chữ viết & ngôn ngữ", "kiến trúc & nhà cửa"],
+ "confusions": [],
+ "cards": [
+  { "id": "SJ-001", "src": ["TJmr"], "section": "nhận diện", "topic": "cách chơi", "title": "Tính là Na Uy khi chơi theo nước", "text": "Svalbard là quần đảo Bắc Băng Dương thuộc chủ quyền Na Uy. ++Ở chế độ đoán chuỗi quốc gia, Svalbard được tính là Na Uy++.", "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Svalbard_in_Europe__28-mini_map_-rivers_29.svg.png", "maps": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Svalbard_in_Europe_%28-mini_map_-rivers%29.svg/1947px-Svalbard_in_Europe_%28-mini_map_-rivers%29.svg.png" }] },
+  { "id": "SJ-002", "src": ["V6YU"], "section": "nhận diện", "topic": "biển số xe", "title": "Biển số đen chữ vàng", "text": "Biển số xe ở Svalbard thường **nền đen, chữ vàng**.", "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/svalbard_licenceplate.png", "maps": "/images/svalbard/svalbard_licenceplate.png" }] },
+  { "id": "SJ-003", "src": ["pmRN"], "section": "nhận diện", "topic": "cảnh quan & thực vật", "title": "Núi trọc, trời âm u", "text": "Cảnh quan chung là **núi trọc, không cây cối**; thảm thực vật chủ yếu là rêu và cỏ. Trời cũng thường **âm u, xám xịt**.", "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 1, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/image.png", "maps": "https://goo.gl/maps/ZNCur2AKSqRa6fX79" }] },
+  { "id": "SJ-004", "src": ["Hxz3"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ", "title": "Chữ Nga đôi khi xuất hiện trên biển", "text": "Đôi khi có thể thấy **chữ Nga** trên biển báo.", "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/svalbard_russian.png", "maps": "https://www.google.co.uk/maps/@78.0652745,14.209516,3a,20.3y,279.31h,93.68t/data=!3m7!1e1!3m5!1sv7UE4xPKZmEqDVm4ZtNTjw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3Dv7UE4xPKZmEqDVm4ZtNTjw%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D190.49907%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656?entry=ttu" }] },
+  { "id": "SJ-005", "src": ["igav"], "section": "vùng", "topic": "kiến trúc & nhà cửa", "title": "Longyearbyen nhà hộp đơn giản", "text": "Longyearbyen là khu dân cư lớn nhất Svalbard, nhiều nhà dạng **hộp vuông vức, đơn giản**.", "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": [], "region": "thị trấn Longyearbyen", "region_lat": 78.22, "region_lng": 15.63, "images": [{ "url": "https://www.plonkit.net/images/svalbard/Longyearbyen.png", "maps": "https://goo.gl/maps/7w1UJdYJ3d9L5Cgr8" }] },
+  { "id": "SJ-006", "src": ["ywbM"], "section": "vùng", "topic": "kiến trúc & nhà cửa", "title": "Pyramiden bỏ hoang kiểu Soviet", "text": "Pyramiden có cảm giác **bỏ hoang** hơn Longyearbyen, với các khối nhà chung cư nhiều tầng **kiểu Soviet** và gần như không có người. Phía xa có thể thấy các ngọn núi hình chóp, đúng như tên gọi.", "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "thị trấn bỏ hoang Pyramiden", "region_lat": 78.6559, "region_lng": 16.3389, "images": [{ "url": "https://www.plonkit.net/images/svalbard/Pyramiden.png", "maps": "https://goo.gl/maps/sSvva4XqadVvQpYH8" }] },
+  { "id": "SJ-007", "src": ["pqGg"], "section": "vùng", "topic": "kiến trúc & nhà cửa", "title": "Barentsburg nhà nhiều màu trên đồi", "text": "Trong ba thị trấn, Barentsburg có cảm giác **hoang vắng nhất**. Các khối chung cư **nhiều màu** nằm gần đỉnh đồi, ảnh cũng âm u hơn Longyearbyen hay Pyramiden.", "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "region": "thị trấn Barentsburg", "region_lat": 78.0648, "region_lng": 14.234, "images": [{ "url": "https://www.plonkit.net/images/svalbard/Barentsburg.png", "maps": "https://goo.gl/maps/kEVChpQ91ctSeeu46" }] },
+  { "id": "SJ-008", "src": ["B7RJ"], "section": "điểm nổi bật", "topic": "địa danh", "title": "Đường núi hồ đông nam Longyearbyen", "text": "Đoạn đường này ở đông nam Longyearbyen, nhận ra qua **núi trọc hai bên đường** và **hồ nước** dẫn tới chân núi; đôi khi có một gương cầu nhỏ màu đen bên trái.", "scope": "đông nam Longyearbyen", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Longyearbyen_Road.png", "maps": "https://goo.gl/maps/SEo84AgAu4EjP62a7" }] },
+  { "id": "SJ-009", "src": ["ZiYY"], "section": "điểm nổi bật", "topic": "địa danh", "title": "Máy đeo bám xe đỏ ở đường sân bay", "text": "Máy quay kiểu ba lô đi bộ bám vào một **xe màu đỏ** đi lên con dốc quanh co, phía nam sân bay Svalbard. !!Nếu không thấy xe, dãy núi đặc trưng ở phía đông bắc cũng giúp nhận ra vị trí này!!.", "scope": "phía nam sân bay Svalbard", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Airport_Road.png", "maps": "https://goo.gl/maps/UvnMUBrC7f39A1nK8" }] },
+  { "id": "SJ-010", "src": ["ujEh"], "section": "điểm nổi bật", "topic": "khác", "title": "Tàu lớn ở vườn quốc gia tây bắc", "text": "**Tàu lớn** này xuất hiện quanh Vườn quốc gia tây bắc Spitsbergen. Càng về phía đông, ảnh càng muộn hơn, có chỗ tối hẳn.", "scope": "vườn quốc gia tây bắc Spitsbergen", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/National_Park_Boat.png", "maps": "https://goo.gl/maps/fQbd5vYDLottV77H6" }] },
+  { "id": "SJ-011", "src": ["0LmF"], "section": "điểm nổi bật", "topic": "khác", "title": "Thuyền sàn gỗ", "text": "Thuyền có **sàn gỗ** này xuất hiện ở một vài nơi trên Svalbard.", "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Wooden_Boat.png", "maps": "https://goo.gl/maps/ZpJw9Vg35N1SMnrGA" }] },
+  { "id": "SJ-012", "src": ["76Dm"], "section": "điểm nổi bật", "topic": "khác", "title": "Thuyền đỏ nhỏ, người áo đỏ", "text": "**Thuyền nhỏ màu đỏ** chở người mặc **áo khoác đỏ** xuất hiện ở phía tây bắc.", "scope": "tây bắc Svalbard", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Small_Red_Boat.png", "maps": "https://goo.gl/maps/5WtkE4KeG5oMdAri7" }] },
+  { "id": "SJ-013", "src": ["OD81"], "section": "điểm nổi bật", "topic": "khác", "title": "Thuyền sàn đen ở Isfjorden", "text": "Thuyền **sàn đen** này xuất hiện ở vịnh Isfjorden, giữa Barentsburg và Grumant.", "scope": "vịnh Isfjorden", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Isfjorden_Boat.png", "maps": "https://goo.gl/maps/1vWX9vQ7i6g1Fknt7" }] },
+  { "id": "SJ-014", "src": ["oo8W"], "section": "điểm nổi bật", "topic": "khác", "title": "Thuyền cabin nghiêng, đông Pyramiden", "text": "Thuyền này xuất hiện phía đông Pyramiden, nhận ra qua **mặt trước cabin lái nghiêng**.", "scope": "phía đông Pyramiden", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [], "images": [{ "url": "https://www.plonkit.net/images/svalbard/Pyramiden_Boat.png", "maps": "https://goo.gl/maps/H9NyBnHKgLSPoQQDA" }] }
+ ],
+ "skipped": [
+  { "src": "8qqE", "reason": "ảnh tổng hợp" }
+ ]
+}

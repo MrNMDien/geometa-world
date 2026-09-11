@@ -1,0 +1,319 @@
+{
+ "slug": "antarctica",
+ "title": "Antarctica",
+ "code": "AQ",
+ "cat": [
+  "Antarctica"
+ ],
+ "updatedAt": "2024-02-28T00:00:00.000Z",
+ "source": "plonkit.net/antarctica",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Antarctica",
+   "items": [
+    {
+     "id": "aEOi",
+     "kind": "centeredImage",
+     "section": "Identifying Antarctica",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/0_aq_summary.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "sUvL",
+     "kind": "tip",
+     "section": "Identifying Antarctica",
+     "text": [
+      "Most of Antarctica is covered in **snow and ice**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_snow.png",
+       "maps": "https://goo.gl/maps/WdvUjKikrvCAbKnTA"
+      }
+     ]
+    },
+    {
+     "id": "cZIY",
+     "kind": "tip",
+     "section": "Identifying Antarctica",
+     "text": [
+      "The soil will always be **dark**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_darksoil.png",
+       "maps": "https://goo.gl/maps/rX871TMMebN15wqg9"
+      }
+     ]
+    },
+    {
+     "id": "MJ6N",
+     "kind": "tip",
+     "section": "Identifying Antarctica",
+     "text": [
+      "**Penguins** can be found on parts of the coverage.",
+      "NOTE: This is mostly useful to exclude coverage in the Arctics."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_pingwings.png",
+       "maps": "https://goo.gl/maps/aAvFMEQ8jfkek3M88"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional clues",
+   "items": [
+    {
+     "id": "M09G",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Half Moon Island was covered by a **tripod**. It can also be recognized by the numerous other people in red jackets."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_halfmoonisland.png",
+       "maps": "https://goo.gl/maps/FSAzovZcXiTLsyHL6"
+      }
+     ]
+    },
+    {
+     "id": "5eul",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The **Deception Island Bay** can be recognized by the blue and white ship in the bay, and the abandoned equipment on the beach."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_deceptionisland.png",
+       "maps": "https://goo.gl/maps/Gj7cPhS9x5U15ugp6"
+      }
+     ]
+    },
+    {
+     "id": "LHa5",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The trekker can be seen **walking in a line **on Deception Island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_deceptionislandconga.png",
+       "maps": "https://goo.gl/maps/swvB96kQYetBxFwy8"
+      }
+     ]
+    },
+    {
+     "id": "H2qs",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A beach with **black sand** and many penguins can be seen on Deception Island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_deceptionislanddarkbeach.png",
+       "maps": "https://goo.gl/maps/sqvn11NCvto2voh6A"
+      }
+     ]
+    },
+    {
+     "id": "z5y4",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Cuverville Island can be recognised by the overcast weather combined with the coastline to the **northwest**. You’ll also see a decent number of penguins, particularly [toward the east](https://goo.gl/maps/EVEBMqPQCrBaeptV6)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_cuvervilleisland.png",
+       "maps": "https://goo.gl/maps/MM4jjEUWScfLfeaRA"
+      }
+     ]
+    },
+    {
+     "id": "Xp1t",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Danco Island can be recognised by the **beautiful sunset coverage** over a snowy fjord."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_dancoisland.png",
+       "maps": "https://goo.gl/maps/gBuhotZS2bQfrf3K7"
+      }
+     ]
+    },
+    {
+     "id": "DonF",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Petermann Island can be recognized by the layer of snow with patches of **exposed rocks**, and the overexposed camera."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_petermannisland.png",
+       "maps": "https://goo.gl/maps/WUnCLoJWf27e4EUv8"
+      }
+     ]
+    },
+    {
+     "id": "267M",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The coverage at the western tip of Ross Island can typically be recognised by the extremely dark, and mostly barren, **rocky soil**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_rossisland.png",
+       "maps": "https://goo.gl/maps/q1ELtwJAtkANiymK8"
+      }
+     ]
+    },
+    {
+     "id": "xy6q",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A tripod featuring the exterior and [interior](https://goo.gl/maps/s9oJFd4Q8Vuretn89) of a small wooden cabin with a **grey metal roof **can be found south of the eastern tip of Ross Island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_rossislandcabin.png",
+       "maps": "https://goo.gl/maps/uPXAtuGAxSUEUy9k6"
+      }
+     ]
+    },
+    {
+     "id": "H9Ii",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "McMurdo Station is the largest research station on Antarctica, and can be recognized by the **dark brown soil**, **many buildings**, American infrastructure and sunset coverage.",
+      "NOTE: A lot of the coverage around McMurdo Station has the sun setting in the south, which shouldn’t lead you to guess in the northern hemisphere."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_mcmurdo.png",
+       "maps": "https://goo.gl/maps/v1NYrq3KVTwiQoSH6"
+      }
+     ]
+    },
+    {
+     "id": "zOhv",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "You can also find tripod coverage inside [several](https://goo.gl/maps/Pa8CQWgr7CmcTBvt7) [buildings](https://goo.gl/maps/JLbjTgt5ibVGp7SF8) at McMurdo Station."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_mcmurdotripods.png",
+       "maps": "https://goo.gl/maps/HcARGup685XbAc4FA"
+      }
+     ]
+    },
+    {
+     "id": "WeDn",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "On the eastern side of McMurdo Station you can find a small wooden cabin, having a [tripod going inside](https://goo.gl/maps/LfHyR3gHdYmXM7TBA)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_mcmurdohut.png",
+       "maps": "https://goo.gl/maps/NizvjKX7WiCXrc2VA"
+      }
+     ]
+    },
+    {
+     "id": "6UVj",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Southeast of McMurdo station, the trekker can be seen walking on a layer of ice around **various machinery**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_icetrekker.png",
+       "maps": "https://goo.gl/maps/hTguZarvbp4eNazB7"
+      }
+     ]
+    },
+    {
+     "id": "ppwM",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The trekker can be seen walking through a fantastical landscape consisting of many **desolate valleys** on mainland Antarctica, west of Ross Island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_mainlandvalleys.png",
+       "maps": "https://goo.gl/maps/p1n1tgcGbNEa3J5fA"
+      }
+     ]
+    },
+    {
+     "id": "Vkbp",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A **vast, snowy landscape **with spread out hills can be seen south of McMurdo station."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_blackisland.png",
+       "maps": "https://goo.gl/maps/3w5rtf8c1hvmRAZo9"
+      }
+     ]
+    },
+    {
+     "id": "gvxD",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The tripod at the **south pole** can be recognized by numerous countries’ flags around the tripod, and a sign with ‘Geographic South Pole’ written on it.",
+      "This location is often on community-made world maps for a better scoring range."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_southpole.png",
+       "maps": "https://goo.gl/maps/bPnDUuJDiiSAtmoY6"
+      }
+     ]
+    },
+    {
+     "id": "J7ki",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "The South Pole Observatory has tripod coverage going around and inside of it."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/antarctica/aq_southpoleobservatory.png",
+       "maps": "https://goo.gl/maps/tubFheZLxov1FxXz9"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

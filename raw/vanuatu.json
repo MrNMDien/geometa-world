@@ -1,0 +1,190 @@
+{
+ "slug": "vanuatu",
+ "title": "Vanuatu",
+ "code": "VU",
+ "cat": [
+  "Oceania"
+ ],
+ "updatedAt": "2025-04-08T00:00:00.000Z",
+ "source": "plonkit.net/vanuatu",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Vanuatu",
+   "items": [
+    {
+     "id": "7fLU",
+     "kind": "centeredImage",
+     "section": "Identifying Vanuatu",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/0_summary_vanuatu.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "BJP0",
+     "kind": "tip",
+     "section": "Identifying Vanuatu",
+     "text": [
+      "Vanuatu is an island nation located in the Pacific Ocean, northeast of Brisbane between the Solomon Islands, New Caledonia and Fiji."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/vanuatu_locator.png",
+       "maps": "/images/vanuatu/vanuatu_locator.png"
+      }
+     ]
+    },
+    {
+     "id": "Bssm",
+     "kind": "tip",
+     "section": "Identifying Vanuatu",
+     "text": [
+      "All coverage in Vanuatu was taken with a **Generation 3 trekker**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/vu_trekker.png",
+       "maps": "https://maps.app.goo.gl/MXbHWAVxi6XCVG6T9"
+      }
+     ]
+    },
+    {
+     "id": "G1Ko",
+     "kind": "tip",
+     "section": "Identifying Vanuatu",
+     "text": [
+      "The coverage was taken on a volcanic island, and as such you will often see **dark volcanic soil**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/vu_soil.png",
+       "maps": "https://maps.app.goo.gl/iF2z775sCKFQC32C7"
+      }
+     ]
+    },
+    {
+     "id": "2S4i",
+     "kind": "tip",
+     "section": "Identifying Vanuatu",
+     "text": [
+      "Vanuatu is a tropical island chain, with a significant part of the coverage being taken in a **dense tropical forest**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/vu_tropical.png",
+       "maps": "https://maps.app.goo.gl/n1F9nneDAhLeEjvy6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional clues",
+   "items": [
+    {
+     "id": "HJp5",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Although Vanuatu consists of 13 primary islands, only **Ambrym Island** has coverage. Look for the ‘Port Vato’ label on the map, north of Port Vila, to find the island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/vu_coverage.png",
+       "maps": "/images/vanuatu/vu_coverage.png"
+      }
+     ]
+    },
+    {
+     "id": "8ppR",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "This unique **volcano** trekker can be found in the middle of the island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/Volcano.png",
+       "maps": "https://goo.gl/maps/TUdAm2qNf4gVrSXaA"
+      }
+     ]
+    },
+    {
+     "id": "pVls",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A distinct plateau with **dark brown soil** and **patchy grass** is seen east of the volcano."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/Plateau.png",
+       "maps": "https://goo.gl/maps/XtQPKEUtEh6N8ZEGA"
+      }
+     ]
+    },
+    {
+     "id": "ees3",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Tropical plants and many **ferns** can be seen in this jungle further to the east. A man with a **red cap** is also seen with the trekker."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/Jungle.png",
+       "maps": "https://goo.gl/maps/SwFibjUdmAbs2qoN7"
+      }
+     ]
+    },
+    {
+     "id": "g0KZ",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "A beach with **black sand** can be seen on the east side of the island."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/Beach.png",
+       "maps": "https://goo.gl/maps/V4XG6xGXdyLNzJd99"
+      }
+     ]
+    },
+    {
+     "id": "wjW2",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "This dirt road with **tire tracks** and slightly purple soil can be seen east of the beach."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/Dirt_Road.png",
+       "maps": "https://goo.gl/maps/Tv2MdcJnNgLrmzAt6"
+      }
+     ]
+    },
+    {
+     "id": "DTRR",
+     "kind": "tip",
+     "section": "Regional clues",
+     "text": [
+      "Endu Pahakol, the only village with coverage on Ambrym Island, can be recognized by the small **thatched huts** and dark soil."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/vanuatu/Village.png",
+       "maps": "https://goo.gl/maps/TGSzVWFb2dnVy1wn8"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

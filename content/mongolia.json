@@ -1,0 +1,2331 @@
+{
+ "slug": "mongolia",
+ "code": "MN",
+ "name_vi": "Mông Cổ",
+ "name_en": "Mongolia",
+ "continent": "Châu Á",
+ "subregion": "Đông Á",
+ "capital": "Ulaanbaatar",
+ "lat": 46.8,
+ "lng": 103.8,
+ "bbox": [
+  41.5,
+  87.7,
+  52.2,
+  120
+ ],
+ "location_vi": "Quốc gia nằm sâu trong lục địa Đông Á, không giáp biển, kẹp giữa Nga ở phía bắc và Trung Quốc ở phía nam, đông và tây.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "chữ Kirin (Cyrillic)",
+   "chữ Mông Cổ truyền thống"
+  ],
+  "languages": [
+   "tiếng Mông Cổ"
+  ],
+  "tld": ".mn",
+  "phone": "+976",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Nền trắng, có đốm đỏ nhỏ bên trái từ biểu tượng Soyombo",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Rất thưa, chủ yếu dọc quốc lộ và quanh thị trấn lớn, dày nhất quanh Ulaanbaatar; gần như toàn bộ ảnh chụp từ xe bán tải có lều trên nóc"
+ },
+ "summary": "Mông Cổ là nước không giáp biển ở Đông Á, hầu như luôn có **xe bán tải chụp ảnh xuất hiện rõ trong khung hình**, kèm lều trên nóc và gương chiếu hậu đỏ. Chữ Kirin (Cyrillic) có hai chữ cái Ɵ, Ү riêng và cảnh quan là thảo nguyên trống trải gần như không cây. ++Vùng phủ Street View rất thưa, chỉ tập trung dọc vài quốc lộ và quanh thủ đô Ulaanbaatar++, nên việc nhớ tuyến đường, thị trấn và kiểu xe (lều, ống thở, dây đai giá nóc) theo từng vùng là chìa khóa để đoán đúng vị trí.",
+ "summary_images": [
+  "https://www.plonkit.net/images/mongolia/0_mn.png"
+ ],
+ "toolkit": [
+  "camera & xe Google",
+  "cảnh quan & thực vật",
+  "chữ viết & ngôn ngữ",
+  "cột điện",
+  "địa hình & màu đất",
+  "kiến trúc & nhà cửa"
+ ],
+ "confusions": [
+  {
+   "with": "KG",
+   "how_to_tell": "Chữ Kirin của Kyrgyzstan cũng có Ɵ và Ү, nhưng Kyrgyzstan không có xe bán tải lều đỏ đặc trưng của Mông Cổ"
+  },
+  {
+   "with": "KZ",
+   "how_to_tell": "Chữ Kirin của Kazakhstan cũng có Ɵ và Ү; phân biệt bằng cảnh quan, biển số và xe chụp ảnh khác hẳn"
+  },
+  {
+   "with": "RU",
+   "how_to_tell": "Hạ tầng cột gỗ chân đá, đèn trắng chịu ảnh hưởng Nga rõ rệt; rừng quanh Bugant trông khá giống Nga, cần dựa vào xe và biển số để phân biệt"
+  }
+ ],
+ "cards": [
+  {
+   "id": "MN-001",
+   "src": [
+    "000d"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số trắng, đốm đỏ Soyombo",
+   "text": "Biển số Mông Cổ nền **trắng**, có một chấm **đỏ nhỏ bên trái** lấy từ biểu tượng Soyombo trên quốc kỳ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._licenceplate.jpeg",
+     "maps": "/images/mongolia/1._licenceplate.jpeg"
+    }
+   ]
+  },
+  {
+   "id": "MN-002",
+   "src": [
+    "DNBa"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Kirin có Ɵ, Ү và nguyên âm đôi",
+   "text": "Mông Cổ chủ yếu dùng **chữ Kirin (Cyrillic)**, thỉnh thoảng thấy chữ Latin hoặc chữ Mông Cổ truyền thống viết dọc. Kirin Mông Cổ có hai chữ Ɵ và Ү không có trong tiếng Nga, và hay dùng **nguyên âm đôi** như aa, ӨӨ, ЭЭ. !!Hai chữ Ɵ và Ү cũng có trong tiếng Kyrgyz và Kazakh!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 1,
+   "confusable": [
+    "KG",
+    "KZ"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._language.png",
+     "maps": "/images/mongolia/1._language.png"
+    }
+   ]
+  },
+  {
+   "id": "MN-003",
+   "src": [
+    "qUOB"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Xe bán tải với lều, gương đỏ, ống thở",
+   "text": "Toàn bộ ảnh Mông Cổ chụp bằng **xe bán tải cỡ lớn**, thường có **lều cắm trại trên nóc, gương chiếu hậu màu đỏ**, ống thở và giá nóc. ++Xe luôn xuất hiện rõ trong khung hình nên rất dễ dùng để nhận diện++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._cars.png",
+     "maps": "https://www.google.com/maps/@47.9471,107.454371,3a,133.2y,6.4h,64.16t/data=!3m4!1e1!3m2!1swkaW-DRHfDyiYfvRFHZbsA!2e0"
+    }
+   ]
+  },
+  {
+   "id": "MN-004",
+   "src": [
+    "dntg"
+   ],
+   "section": "nhận diện",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thảo nguyên trống trải, gần như không cây",
+   "text": "Mông Cổ chủ yếu là **thảo nguyên trống trải hoặc sa mạc**, ++gần như không có cây++. Đồi núi gồ ghề, sông và hồ cũng thường gặp; vài nơi có rừng nhưng không phổ biến.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._landscapes.png",
+     "maps": "https://goo.gl/maps/L1szF87VMQ4nhju7A"
+    }
+   ]
+  },
+  {
+   "id": "MN-005",
+   "src": [
+    "U3HS"
+   ],
+   "section": "nhận diện",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu hình chai bowling, vạch đỏ",
+   "text": "Mông Cổ có ++cột tiêu trắng hình chai bowling, hai vạch đỏ quanh đầu cột, kiểu này chỉ riêng nước này có++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._bollard.png",
+     "maps": "https://goo.gl/maps/8QWwFTRm3GdMW1i36"
+    }
+   ]
+  },
+  {
+   "id": "MN-006",
+   "src": [
+    "2q6G"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột gỗ chân đá, đèn trắng kiểu Nga",
+   "text": "Hạ tầng Mông Cổ chịu ảnh hưởng rõ từ Nga: **cột gỗ có khối đá đỡ chân**, đèn đường màu trắng và biển người đi bộ ba vạch khá quen thuộc. !!Mỗi thị trấn lại có kiểu cột đèn riêng, đáng học từng nơi!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "RU"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._infrastructure.png",
+     "maps": "https://goo.gl/maps/9PQz4ZE2JqpcadDz9"
+    }
+   ]
+  },
+  {
+   "id": "MN-007",
+   "src": [
+    "2q6G"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển dừng chữ 'ЗОГС'",
+   "text": "Biển báo dừng ghi chữ **'ЗОГС'** ++chỉ riêng Mông Cổ dùng++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._infrastructure.png",
+     "maps": "https://goo.gl/maps/9PQz4ZE2JqpcadDz9"
+    }
+   ]
+  },
+  {
+   "id": "MN-008",
+   "src": [
+    "LCSK"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ngõ đất, hàng rào gỗ quanh khu dân cư",
+   "text": "Khu dân cư Mông Cổ thường ngăn nhau bằng **ngõ đất** và **hàng rào gỗ**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._neighbourhoods.png",
+     "maps": "https://www.google.com/maps/@47.47954,101.438107,3a,113.4y,255.6h,89.69t/data=!3m4!1e1!3m2!1sH9-UgAdcCf7ANOqQ_nfLxQ!2e0"
+    }
+   ]
+  },
+  {
+   "id": "MN-009",
+   "src": [
+    "ITbP"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Lều tròn du mục (ger) khắp nơi",
+   "text": "**Lều tròn màu trắng (ger)** là nhà ở truyền thống của các gia đình du mục, thấy khắp Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 1,
+   "confusable": [
+    "KZ",
+    "KG"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/1._yurts.png",
+     "maps": "https://goo.gl/maps/7tFEYEJ3yBdYER3C9"
+    }
+   ]
+  },
+  {
+   "id": "MN-010",
+   "src": [
+    "cIAF"
+   ],
+   "section": "nhận diện",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đàn gia súc lớn ven đường",
+   "text": "Rất hay gặp **đàn gia súc lớn** ven đường ở Mông Cổ: ngựa, bò yak, bò, cừu, dê, lạc đà.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/kKnwJLa.png",
+     "maps": "https://www.google.com/maps/@50.5179715,100.1170732,2a,90y,228.4h,86.41t/data=!3m6!1e1!3m4!1sNqz_KldLGYEHdRRowCeNig!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ]
+  },
+  {
+   "id": "MN-011",
+   "src": [
+    "IJMM"
+   ],
+   "section": "nhận diện",
+   "topic": "địa danh",
+   "title": "Đống đá ovoo — nơi thờ cúng",
+   "text": "Những đống đá được trang trí, gọi là **ovoo**, dùng làm nơi thờ cúng hoặc mốc nghi lễ, khá thường gặp khắp Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/Ovoo.png",
+     "maps": "https://maps.app.goo.gl/1nMUzoe7gLdqdq1m9"
+    }
+   ]
+  },
+  {
+   "id": "MN-012",
+   "src": [
+    "nIEA"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Vùng phủ thưa, dày nhất quanh Ulaanbaatar",
+   "text": "Vùng phủ Street View Mông Cổ rất **thưa**, chủ yếu dọc quốc lộ và quanh các thị trấn lớn. Nơi phủ dày đặc nhất là quanh thủ đô Ulaanbaatar.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/Mongolia_Coverage_Map.png",
+     "maps": "/images/mongolia/Mongolia_Coverage_Map.png"
+    }
+   ],
+   "region": ""
+  },
+  {
+   "id": "MN-013",
+   "src": [
+    "UEmk"
+   ],
+   "section": "vùng",
+   "topic": "cách chơi",
+   "title": "Hướng xe chạy: thường xa dần Ulaanbaatar",
+   "text": "Xe chụp ảnh ở Mông Cổ thường chạy theo hướng **đi xa dần thủ đô Ulaanbaatar**, có thể dùng hướng đi để đoán khoảng cách và phía đang đứng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/h1ToRlG.png",
+     "maps": "/images/mongolia/h1ToRlG.png"
+    }
+   ],
+   "region": ""
+  },
+  {
+   "id": "MN-014",
+   "src": [
+    "RIyc"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Miền đông: địa hình bằng phẳng",
+   "text": "**Miền đông Mông Cổ có địa hình bằng phẳng.**",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._topography.png",
+     "maps": "/images/mongolia/2._topography.png"
+    }
+   ],
+   "region": "miền đông Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 114.5
+  },
+  {
+   "id": "MN-015",
+   "src": [
+    "RIyc"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Miền nam: địa hình bằng phẳng",
+   "text": "**Miền nam Mông Cổ (vùng Gobi) cũng có địa hình bằng phẳng.**",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._topography.png",
+     "maps": "/images/mongolia/2._topography.png"
+    }
+   ],
+   "region": "miền nam Mông Cổ",
+   "region_lat": 44,
+   "region_lng": 105
+  },
+  {
+   "id": "MN-016",
+   "src": [
+    "RIyc"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Miền bắc: đồi lượn sóng",
+   "text": "**Miền bắc Mông Cổ có nhiều đồi lượn sóng thoai thoải.**",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._topography.png",
+     "maps": "/images/mongolia/2._topography.png"
+    }
+   ],
+   "region": "miền bắc Mông Cổ",
+   "region_lat": 49.5,
+   "region_lng": 103
+  },
+  {
+   "id": "MN-017",
+   "src": [
+    "RIyc"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Miền tây: núi lớn, đồi đá",
+   "text": "**Miền tây Mông Cổ có núi lớn và đồi đá** phổ biến.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._topography.png",
+     "maps": "/images/mongolia/2._topography.png"
+    }
+   ],
+   "region": "miền tây Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 92.5
+  },
+  {
+   "id": "MN-018",
+   "src": [
+    "NW0E"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng giữa đồng cỏ ở miền bắc",
+   "text": "Khắp **miền bắc Mông Cổ** có thể gặp **rừng** nằm giữa những cánh đồng cỏ, chủ yếu là thông rụng lá Siberia, ngoài ra còn có thông và bạch dương.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._forests.png",
+     "maps": "https://www.google.com/maps/@49.805178,107.656488,3a,133.2y,261.5h,94.39t/data=!3m4!1e1!3m2!1sQWpewDBRr3knruhZypPOHw!2e0"
+    }
+   ],
+   "region": "miền bắc Mông Cổ",
+   "region_lat": 49.5,
+   "region_lng": 103
+  },
+  {
+   "id": "MN-019",
+   "src": [
+    "Lu1H"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồng cỏ mênh mông, đường đất nhỏ: viễn đông",
+   "text": "Những con đường đất nhỏ giữa **đồng cỏ bằng phẳng, mênh mông** chủ yếu gặp ở viễn đông Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._unpavedgrassyfields.png",
+     "maps": "https://goo.gl/maps/Vpvfucc2cd1we6769"
+    }
+   ],
+   "region": "miền đông Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 114.5
+  },
+  {
+   "id": "MN-020",
+   "src": [
+    "K0eK"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Ảnh sa mạc ngoài đường: quanh Mandalgovi",
+   "text": "Có vài khu vực ảnh **sa mạc chụp ngoài đường chính** ở miền nam Mông Cổ, phần lớn nằm ngay phía nam hoặc đông thị trấn Mandalgovi.",
+   "scope": "chủ yếu quanh thị trấn Mandalgovi",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._unpaveddesert.png",
+     "maps": "https://goo.gl/maps/LKNfK1gVWwR86qrb6"
+    }
+   ],
+   "region": "miền nam Mông Cổ",
+   "region_lat": 44,
+   "region_lng": 105
+  },
+  {
+   "id": "MN-021",
+   "src": [
+    "l0eQ"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Thảo nguyên khô, đất thô, cây bụi: tây nam",
+   "text": "Thảo nguyên khô cằn với **đất thô, cỏ lưa thưa, cây bụi nhỏ** trải khắp miền tây nam Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/mqlkN4H.png",
+     "maps": "https://maps.app.goo.gl/Rzgyhywm8hHWps4N7"
+    }
+   ],
+   "region": "miền tây nam Mông Cổ",
+   "region_lat": 45.5,
+   "region_lng": 94
+  },
+  {
+   "id": "MN-022",
+   "src": [
+    "hdnu"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đồi núi khô, gồ ghề: viễn tây",
+   "text": "**Đồi núi khô, gồ ghề** thường gặp ở viễn tây Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/b4whMyy.png",
+     "maps": "https://maps.app.goo.gl/ncqLHYiKEzt4VLQbA"
+    }
+   ],
+   "region": "miền tây Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 92.5
+  },
+  {
+   "id": "MN-023",
+   "src": [
+    "IpnP"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Sông hồ nhiều hơn hẳn ở miền tây",
+   "text": "Sông và hồ xuất hiện **nhiều hơn hẳn** ở miền tây Mông Cổ so với các vùng khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/rxHdQCE.png",
+     "maps": "https://www.google.com/maps/@48.1765869,99.7438341,2a,90y,139.9h,86.01t/data=!3m6!1e1!3m4!1szdYOpec0WWXVKZK0aOevQQ!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "miền tây Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 92.5
+  },
+  {
+   "id": "MN-024",
+   "src": [
+    "vB6O"
+   ],
+   "section": "vùng",
+   "topic": "mặt trời & khí hậu",
+   "title": "Ảnh tuyết chủ yếu quanh Ulaanbaatar",
+   "text": "Ảnh chụp có **tuyết phủ** chủ yếu gặp quanh thủ đô Ulaanbaatar.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._snow.png",
+     "maps": "https://www.google.com/maps/@47.443922,104.568896,3a,133.2y,33.3h,91.90t/data=!3m4!1e1!3m2!1sxtB6UakyGAZmdSYFL0jUUA!2e0"
+    }
+   ],
+   "region": "quanh Ulaanbaatar",
+   "region_lat": 47.95,
+   "region_lng": 106.9
+  },
+  {
+   "id": "MN-025",
+   "src": [
+    "Jkr2"
+   ],
+   "section": "vùng",
+   "topic": "mặt trời & khí hậu",
+   "title": "Mùa thu: cây cỏ ngả cam, giữa Lun-Hatgal",
+   "text": "Ảnh chụp mùa thu cho **cây và cỏ chuyển màu cam** rất rõ, chỉ có ở vài nơi: chủ yếu giữa thị trấn Lun và Hatgal, một phần quanh Ulaanbaatar. !!Càng lên phía bắc càng dễ thấy cây!!",
+   "scope": "một phần cũng gặp ở camera thế hệ 4 quanh Ulaanbaatar",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._fall.png",
+     "maps": "https://www.google.com/maps/@50.506422,100.113305,3a,133.2y,181.2h,96.54t/data=!3m4!1e1!3m2!1s0MksN_ZTKHgyLIYsNNjVzg!2e0"
+    }
+   ],
+   "region": "giữa thị trấn Lun và Hatgal (miền bắc)",
+   "region_lat": 49.5,
+   "region_lng": 102.5
+  },
+  {
+   "id": "MN-026",
+   "src": [
+    "Ac9z"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng Bugant: ngõ đất hẹp, cây sát hai bên",
+   "text": "Khu rừng quanh thị trấn Bugant nổi bật với những **ngõ đất hẹp có cây mọc sát hai bên**, trông khá giống nước Nga; hay gặp cây bạch dương. !!Những ngõ đất này không hiện trên bản đồ!!",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [
+    "RU"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._bugantforest.png",
+     "maps": "https://www.google.com/maps/@49.3254285,107.1437798,2a,90y,215.7h,88.27t/data=!3m6!1e1!3m4!1sGZfnwhxPftj3s3MojdNygA!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "rừng quanh thị trấn Bugant (miền bắc)",
+   "region_lat": 49.32,
+   "region_lng": 107.14
+  },
+  {
+   "id": "MN-027",
+   "src": [
+    "2TeD"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Ruộng trồng trọt hiếm: tỉnh Selenge và Töv",
+   "text": "Do khí hậu và địa hình khắc nghiệt, **ruộng trồng trọt rất hiếm** ở Mông Cổ, chỉ thỉnh thoảng gặp ở tỉnh Selenge và Töv, gần Ulaanbaatar.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._crops.png",
+     "maps": "https://www.google.com/maps/@47.792951,105.87635,3a,24.2y,308.5h,89.39t/data=!3m4!1e1!3m2!1syGB4edORvYGpFuuBz5qY-g!2e0"
+    }
+   ],
+   "region": "tỉnh Selenge và Töv (quanh Ulaanbaatar)",
+   "region_lat": 48.6,
+   "region_lng": 106.3
+  },
+  {
+   "id": "MN-028",
+   "src": [
+    "pyL0"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Trung tâm Ulaanbaatar: nhà cao tầng, đông đúc",
+   "text": "Ulaanbaatar là thành phố lớn nhất Mông Cổ với khoảng nửa dân số cả nước. Trung tâm có nhiều **nhà cao tầng**, chuỗi cửa hàng, xe cộ và người đi bộ đông đúc, đường sá và vỉa hè sạch đẹp — quy mô đô thị ++không nơi nào khác ở Mông Cổ có được++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._ulaanbaatar.png",
+     "maps": "https://www.google.com/maps/@47.909788,106.924898,3a,73.7y,333.8h,91.02t/data=!3m4!1e1!3m2!1shBHxn_jTOWEeMTsa0tJT5w!2e0"
+    }
+   ],
+   "region": "trung tâm Ulaanbaatar",
+   "region_lat": 47.918,
+   "region_lng": 106.917
+  },
+  {
+   "id": "MN-029",
+   "src": [
+    "pyL0"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ngoại ô Ulaanbaatar: khu lều ger trên đồi",
+   "text": "Ngoại ô Ulaanbaatar nhận ra qua các **khu lều ger rộng lớn nằm trên sườn đồi**. Camera thế hệ 4 phổ biến ở đây, nhưng cũng hay gặp ảnh camera thế hệ 3 chụp vào mùa đông.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._ulaanbaatar.png",
+     "maps": "https://www.google.com/maps/@47.9272927,107.008841,3a,29.5y,301.6h,86.46t/data=!3m6!1e1!3m4!1sYXiArLUQKXIXelnn6G9MXQ!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "ngoại ô Ulaanbaatar",
+   "region_lat": 47.85,
+   "region_lng": 106.95
+  },
+  {
+   "id": "MN-030",
+   "src": [
+    "oLiH"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Quốc lộ Choir: sa mạc thẳng dài, có đường sắt",
+   "text": "Quốc lộ Choir là đường trải nhựa dài nhất Mông Cổ, chạy từ Nalaikh tới Zamiin-Uud sát biên giới Trung Quốc, chủ yếu qua **sa mạc đất nâu khô, không cây cối**, trời quang, địa hình bằng phẳng. Có **đường sắt chạy song song**: bắc Sainshand đường sắt nằm phía tây, nam Sainshand nằm phía đông. !!Đoạn giữa Sainshand và Erdene thường nhiều mây!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/AGIWp9v.png",
+     "maps": "https://goo.gl/maps/3s6VfGEfM6mCkA8L6"
+    }
+   ],
+   "region": "quốc lộ Choir (Nalaikh – Zamiin-Uud)",
+   "region_lat": 45.5,
+   "region_lng": 109.5
+  },
+  {
+   "id": "MN-031",
+   "src": [
+    "9LhD"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Quốc lộ qua Mandalgovi: trời mây, lều xanh đậm",
+   "text": "Quốc lộ sa mạc chính thứ hai của Mông Cổ chạy qua Mandalgovi, phân biệt với quốc lộ Choir nhờ **trời nhiều mây**, mặt đường sẫm màu hơn, và xe có **lều màu xanh đậm** thay vì xe không lều.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._desertmandalgovi.png",
+     "maps": "https://www.google.com/maps/@45.5471635,105.8464778,2a,90y,44.5h,84.98t/data=!3m6!1e1!3m4!1skfPagXXQ_JMtU4jQbOmMLw!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "quốc lộ qua Mandalgovi",
+   "region_lat": 45.75,
+   "region_lng": 106.27
+  },
+  {
+   "id": "MN-032",
+   "src": [
+    "8IlN"
+   ],
+   "section": "vùng",
+   "topic": "mặt trời & khí hậu",
+   "title": "Quốc lộ Mandalgovi mùa bão tuyết: sương mù dày",
+   "text": "Đoạn quốc lộ Mandalgovi phía nam thủ đô từng được chụp trong **bão tuyết**, nên rất nhiều tuyết và sương mù. Xe vẫn có **lều xanh đậm** suốt tuyến, và địa hình bằng phẳng giúp phân biệt với các đường tuyết khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._snowymandalgovi.png",
+     "maps": "https://goo.gl/maps/qK63H3My8Y15v7Cw5"
+    }
+   ],
+   "region": "quốc lộ Mandalgovi",
+   "region_lat": 45.75,
+   "region_lng": 106.27
+  },
+  {
+   "id": "MN-033",
+   "src": [
+    "sZZF"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đường Millennium: cỏ ngắn màu cam, phía tây Lun",
+   "text": "Đường Millennium chạy ngay phía tây thị trấn Lun, có ảnh mùa thu muộn với khí hậu khô cho **cỏ ngắn màu cam** đặc trưng. Xe có lều màu bạc, trời quang, đồi thoai thoải; càng về cuối đường phía tây, mặt trời càng lặn thấp.",
+   "scope": "cuối đường xe rẽ tây bắc lên Murun trên đường đất không có trên bản đồ",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._milleniumroad.png",
+     "maps": "https://www.google.com/maps/@47.846901,104.261694,3a,133.2y,273.4h,90.00t/data=!3m4!1e1!3m2!1sZ40lQt4D5NhAs5koWTg34g!2e0"
+    }
+   ],
+   "region": "đường Millennium (tây thị trấn Lun)",
+   "region_lat": 47.85,
+   "region_lng": 103.9
+  },
+  {
+   "id": "MN-034",
+   "src": [
+    "IjJW"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Đường Darkhan–Erdenet: cột truyền tải cao",
+   "text": "Quốc lộ Darkhan–Erdenet nhận ra qua đồi thoai thoải, **cột truyền tải điện cao** và thỉnh thoảng có ruộng trồng trọt. Phần lớn là ảnh **mùa đông** với xe không lều, tuyết mỏng, cỏ vàng; !!nửa phía đông đường đôi khi lại có ảnh mùa hè!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._darkhan-erdenet.png",
+     "maps": "https://www.google.com/maps/@49.1380051,105.2854567,3a,90y,95.3h,87.73t/data=!3m6!1e1!3m4!1s1qTN2TFvZRknCW4vV701og!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "quốc lộ Darkhan – Erdenet",
+   "region_lat": 49.15,
+   "region_lng": 105.1
+  },
+  {
+   "id": "MN-035",
+   "src": [
+    "HYQF"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường Chinggis–Baruun-Urt: nhựa sẫm màu",
+   "text": "Đường nối Chinggis và Baruun-Urt là ++một trong số ít quốc lộ trải nhựa ở miền đông++, trời khá nhiều mây, mặt đường trông như mới trải nên **rất sẫm màu**, địa hình chủ yếu bằng phẳng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._chinggis-baruun-urt.png",
+     "maps": "https://www.google.com/maps/@46.762467,112.948232,3a,133.2y,302.6h,83.43t/data=!3m4!1e1!3m2!1sDZoXGbvX54e_fh3ZUrYBdA!2e0"
+    }
+   ],
+   "region": "quốc lộ Chinggis – Baruun-Urt (miền đông)",
+   "region_lat": 47,
+   "region_lng": 111.8
+  },
+  {
+   "id": "MN-036",
+   "src": [
+    "vYFN"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường sắt bám sát đường đến Khuder ở miền bắc",
+   "text": "Gần suốt đường đến thị trấn Khuder ở miền bắc đều thấy **đường sắt chạy sát bên**; chỗ xa cũng có thể nhận ra nhờ ụ đất đắp cho đường ray. Nửa phía tây con đường còn thấy sông ở phía nam. !!Đường sắt này không hiện trên bản đồ!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._y_C3_B6r_C3_B6_C3_B6.png",
+     "maps": "https://www.google.com/maps/@49.8139723,106.5085284,2a,90y,136.08h,89.53t/data=!3m6!1e1!3m4!1sq5N8MFQiPLUD4reiFV7s0g!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "đường đến thị trấn Khuder (miền bắc)",
+   "region_lat": 49.85,
+   "region_lng": 106.6
+  },
+  {
+   "id": "MN-037",
+   "src": [
+    "WGaz"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Giá nóc lót cao su: miền tây",
+   "text": "Giá nóc của xe chụp ảnh nếu có **lớp lót cao su** thì thường đang ở **miền tây Mông Cổ**; đây là cách chia đôi cả nước khá hiệu quả.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carrubberinlays.png",
+     "maps": "/images/mongolia/2._carrubberinlays.png"
+    }
+   ],
+   "region": "miền tây Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 92.5
+  },
+  {
+   "id": "MN-038",
+   "src": [
+    "WGaz"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Giá nóc trống, không lót: miền đông",
+   "text": "Ngược lại, **giá nóc trống, không có lớp lót** thường ở **miền đông Mông Cổ**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carrubberinlays.png",
+     "maps": "/images/mongolia/2._carrubberinlays.png"
+    }
+   ],
+   "region": "miền đông Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 114.5
+  },
+  {
+   "id": "MN-039",
+   "src": [
+    "d8af"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Bốn kiểu lốp dự phòng chia bốn vùng",
+   "text": "Có thể chia Mông Cổ thành **4 vùng** dựa vào **lốp dự phòng** phía sau bên phải xe: có lưới bọc, có một dây đai, không dây đai, hoặc không có lốp dự phòng. Mỗi kiểu ứng với một vùng riêng trên bản đồ gốc.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carsparetire.png",
+     "maps": "/images/mongolia/2._carsparetire.png"
+    }
+   ],
+   "region": ""
+  },
+  {
+   "id": "MN-040",
+   "src": [
+    "qNm9"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều xanh nhạt, ống thở trước: đồng cỏ đông",
+   "text": "Ở vùng đồng cỏ miền đông, xe chụp ảnh có **lều màu xanh nhạt** và ống thở **hướng về phía trước**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._careastern.png",
+     "maps": "https://www.google.com/maps/@48.268709,114.290541,3a,133.2y,320.8h,51.98t/data=!3m4!1e1!3m2!1s3XwTnNRjmM19-UPrIMEQEg!2e0"
+    }
+   ],
+   "region": "miền đông Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 114.5
+  },
+  {
+   "id": "MN-041",
+   "src": [
+    "sQ4c"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Dây đai giá nóc màu cam: chia nhỏ vùng đông",
+   "text": "Riêng với xe lều xanh nhạt ở miền đông, có thể chia nhỏ vùng hơn nữa nhờ cách sắp **dây đai màu cam** trên giá nóc, nhìn thấy khi camera hướng xuống. !!Dây đai màu cam cũng có ở xe miền tây, chỉ dùng được cho xe lều xanh miền đông!!",
+   "scope": "chỉ áp dụng cho xe lều xanh nhạt vùng đồng cỏ miền đông",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._careasternroofrackstraps.png",
+     "maps": "/images/mongolia/2._careasternroofrackstraps.png"
+    }
+   ],
+   "region": "miền đông Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 114.5
+  },
+  {
+   "id": "MN-042",
+   "src": [
+    "wyCn"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Dây căng lều màu đỏ: quanh thị trấn Chinggis",
+   "text": "Quanh thị trấn Chinggis, lều xe có **dây căng màu đỏ** ở phía trước.",
+   "scope": "quốc lộ Chinggis–Baganuur gần như không có ảnh",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carchinggisstraps.png",
+     "maps": "https://www.google.com/maps/@47.320447,110.658322,3a,70.0y,79.7h,50.54t/data=!3m4!1e1!3m2!1syMBgH3Pa2frV7zOD0myV5Q!2e0"
+    }
+   ],
+   "region": "quanh thị trấn Chinggis (miền đông)",
+   "region_lat": 47.32,
+   "region_lng": 110.66
+  },
+  {
+   "id": "MN-043",
+   "src": [
+    "rcbr"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều xanh, ống thở hướng sau: phía bắc Ulaanbaatar",
+   "text": "Phía bắc Ulaanbaatar có xe cùng kiểu **lều xanh** như xe miền đông, nhưng ống thở **hướng ra sau**. Ống thở đôi khi khó thấy, nên kết hợp thêm đồi lượn sóng và rừng để xác nhận vùng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carnorthern.png",
+     "maps": "https://www.google.com/maps/@49.799815,107.690255,3a,133.2y,226.0h,62.80t/data=!3m4!1e1!3m2!1sK5dQ3XG3_pSmHynf6A8uCw!2e0"
+    }
+   ],
+   "region": "phía bắc Ulaanbaatar",
+   "region_lat": 48.9,
+   "region_lng": 106.9
+  },
+  {
+   "id": "MN-044",
+   "src": [
+    "g9D1"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe không lều: quanh Ulaanbaatar",
+   "text": "Xe **không có lều** thấy quanh thủ đô, thường đi theo đường chéo **tây bắc** qua Ulaanbaatar. Ở đông nam thủ đô trên quốc lộ Choir, xe này có thêm gương đôi bên trái và ống thở hướng sau. ++Hướng xe chạy luôn xa dần thủ đô nên rất hữu ích để xác định vị trí++.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/qWuMOrO.png",
+     "maps": "https://www.google.com/maps/@47.913499,106.316351,3a,133.2y,274.4h,45.38t/data=!3m4!1e1!3m2!1syCohAX8C24XfcExqL5ec5g!2e0"
+    }
+   ],
+   "region": "quanh Ulaanbaatar",
+   "region_lat": 47.95,
+   "region_lng": 106.9
+  },
+  {
+   "id": "MN-045",
+   "src": [
+    "KUPP"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều bạc sáng: trung tâm và tây bắc",
+   "text": "Xe có **lều màu bạc sáng** thường thấy ở miền trung và tây bắc Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carsilvertent.png",
+     "maps": "https://www.google.com/maps/@47.417832,102.077275,3a,131.8y,286.5h,76.03t/data=!3m4!1e1!3m2!1skv88ipzdg_0DOySOCUWucQ!2e0"
+    }
+   ],
+   "region": "miền trung và tây bắc Mông Cổ",
+   "region_lat": 48,
+   "region_lng": 98
+  },
+  {
+   "id": "MN-046",
+   "src": [
+    "Fk6T"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều xám có móc: chỉ ở miền tây",
+   "text": "Xe có **lều màu xám kèm móc** trên lều ++chỉ tìm thấy ở miền tây Mông Cổ++, và cũng là xe hay gặp nhất có lốp dự phòng bọc lưới.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carwesterntent.png",
+     "maps": "https://www.google.com/maps/@48.114477,95.753488,3a,122.1y,124.9h,40.50t/data=!3m4!1e1!3m2!1svitICWnhctJHIyPmgbeZDA!2e0"
+    }
+   ],
+   "region": "miền tây Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 92.5
+  },
+  {
+   "id": "MN-047",
+   "src": [
+    "UQH7"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Móc trên lều xám chúc xuống: tây nam",
+   "text": "Nếu lều xám có **các móc chúc xuống**, đang ở miền tây nam Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carsouthwesterntent.png",
+     "maps": "https://www.google.com/maps/@45.984283,93.270605,3a,133.2y,227.2h,75.91t/data=!3m4!1e1!3m2!1sIh3bG11dAH1EQquIipKrVw!2e0"
+    }
+   ],
+   "region": "miền tây nam Mông Cổ",
+   "region_lat": 45.5,
+   "region_lng": 94
+  },
+  {
+   "id": "MN-048",
+   "src": [
+    "NJSE"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều xám không móc, phồng gió: giữa Khovd và Ölgii",
+   "text": "Nếu lều xám **không có móc bên trái** và **phồng lên vì gió**, đang trên đường giữa Khovd và Ölgii, hoặc quanh thị trấn Tugrug.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._cartolbotent.png",
+     "maps": "https://www.google.com/maps/@48.538124,90.135243,3a,133.2y,300.5h,54.56t/data=!3m4!1e1!3m2!1svf6t9etyDMbhgR366VxR6Q!2e0"
+    }
+   ],
+   "region": "giữa Khovd và Ölgii (miền tây)",
+   "region_lat": 48.5,
+   "region_lng": 90.8
+  },
+  {
+   "id": "MN-049",
+   "src": [
+    "Zafg"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe có lồng thay lều: quanh Ulaanbaatar, mùa đông",
+   "text": "Xe có **lồng kim loại** trên nóc thay vì lều thấy gần Ulaanbaatar; phía tây thủ đô lồng còn có thêm túi ngủ rằn ri xanh. Toàn bộ ảnh của xe này chụp vào **mùa đông**, phần lớn có tuyết.",
+   "scope": "hiếm khi cũng gặp ở Kharkhorin và Zuunmod",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/2._carcage.png",
+     "maps": "https://www.google.com/maps/@47.065876,106.183335,3a,133.2y,243.9h,52.83t/data=!3m4!1e1!3m2!1sPtGZEaJQ5NqhcQ6RKEW6pQ!2e0"
+    }
+   ],
+   "region": "quanh Ulaanbaatar",
+   "region_lat": 47.95,
+   "region_lng": 106.9
+  },
+  {
+   "id": "MN-050",
+   "src": [
+    "SCt6"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe thế hệ 4 thủ đô: nóc trang trí xanh-trắng",
+   "text": "Xe camera thế hệ 4 quanh thủ đô là xe tải bạc với **hoa văn xanh-trắng cầu kỳ trên nóc**, ống thở và ăng-ten dài phía trước phải. !!Một số nơi làm mờ gần hết xe, chỉ còn thấy ống thở và ăng-ten!! Xe này ++chỉ xuất hiện quanh Ulaanbaatar++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/ItyBtlV.png",
+     "maps": "https://www.google.com/maps/@47.918944,107.449284,3a,133.2y,355.2h,78.63t/data=!3m4!1e1!3m2!1smK-88Jih1bfOYeF2tjMvsw!2e0"
+    }
+   ],
+   "region": "quanh Ulaanbaatar",
+   "region_lat": 47.95,
+   "region_lng": 106.9
+  },
+  {
+   "id": "MN-051",
+   "src": [
+    "akFr"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe thế hệ 4 miền đông: hộp, xẻng nóc xe",
+   "text": "Xe camera thế hệ 4 ở miền đông là xe bán tải bạc, có **hộp kim loại lớn và cái xẻng** trên nóc.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/eastgen4car_v2.png",
+     "maps": "https://maps.app.goo.gl/KvsWK5bp6S2JJzYs6"
+    }
+   ],
+   "region": "miền đông Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 114.5
+  },
+  {
+   "id": "MN-052",
+   "src": [
+    "SagU"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe thế hệ 4 miền tây: lều xanh nhạt lớn",
+   "text": "Xe camera thế hệ 4 ở miền tây là xe bán tải bạc với **lều xanh nhạt cỡ lớn**; các biến thể của lều còn giúp thu hẹp vùng hơn nữa.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/PpcNWbE.png",
+     "maps": "https://maps.app.goo.gl/GjaGxHbHw8ECvnyB7"
+    }
+   ],
+   "region": "miền tây Mông Cổ",
+   "region_lat": 47.5,
+   "region_lng": 92.5
+  },
+  {
+   "id": "MN-053",
+   "src": [
+    "Oefv"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều 2 dây, một nút thắt: tây bắc",
+   "text": "Lều có 2 dây đai với **một nút thắt** phủ phần lớn miền tây bắc Mông Cổ. !!Đôi khi ghép ảnh che mất nút thắt!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/M20IPWi.png",
+     "maps": "https://maps.app.goo.gl/odAqTQcdMap9hJYYA"
+    }
+   ],
+   "region": "miền tây bắc Mông Cổ",
+   "region_lat": 49,
+   "region_lng": 95
+  },
+  {
+   "id": "MN-054",
+   "src": [
+    "gz04"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều nút thắt cả hai dây: tây nam",
+   "text": "Lều có **nút thắt ở cả hai dây đai** phủ phần lớn miền tây nam Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/YWrvf4l.png",
+     "maps": "https://maps.app.goo.gl/jnuvddX6vzj4Abf46"
+    }
+   ],
+   "region": "miền tây nam Mông Cổ",
+   "region_lat": 45.5,
+   "region_lng": 94
+  },
+  {
+   "id": "MN-055",
+   "src": [
+    "JhMx"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều dây dưới vón cục: trung nam, đường đi Altai",
+   "text": "Lều có **dây đai phía dưới vón thành cục** phủ phần lớn miền trung nam, dọc đường từ Ulaanbaatar đến Altai.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/6EwbiGg.png",
+     "maps": "https://maps.app.goo.gl/rNu6yXnGGEfsMcAq9"
+    }
+   ],
+   "region": "miền trung nam Mông Cổ",
+   "region_lat": 45.5,
+   "region_lng": 101
+  },
+  {
+   "id": "MN-056",
+   "src": [
+    "62RZ"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều bốn dây đai: trung bắc",
+   "text": "Lều có **bốn dây đai** phủ phần lớn miền trung bắc Mông Cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/AgNVVGk.png",
+     "maps": "https://maps.app.goo.gl/nsxUkPTFhM5N6kHW8"
+    }
+   ],
+   "region": "miền trung bắc Mông Cổ",
+   "region_lat": 48,
+   "region_lng": 102
+  },
+  {
+   "id": "MN-057",
+   "src": [
+    "gdTt"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Lều khóa kéo mở: quanh thị trấn Khorgo",
+   "text": "Có thể gặp lều với **khóa kéo để mở** ở miền trung, gần thị trấn Khorgo.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/6D2hMXf.png",
+     "maps": "https://maps.app.goo.gl/TR5gr1u84YkWit8b6"
+    }
+   ],
+   "region": "quanh thị trấn Khorgo (miền trung)",
+   "region_lat": 48.18,
+   "region_lng": 99.93
+  },
+  {
+   "id": "MN-058",
+   "src": [
+    "lmEn"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Erdenet: nhà nhiều tầng, vòng đu quay",
+   "text": "Erdenet là thành phố lớn thứ hai Mông Cổ, có nhiều **nhà nhiều tầng thấy khắp thành phố**, một sân vận động lớn và **vòng đu quay** ở phía nam. Thành phố nằm giữa các đồi trọc lớn cả bắc lẫn nam, ảnh chụp vào ngày nhiều mây mùa đông nên cây cỏ đều khô héo. !!Dễ nhầm với Darkhan và Ulaanbaatar: phân biệt bằng việc không có tuyết (khác Darkhan) và trời nhiều mây, giá nóc không lót cao su (khác Ulaanbaatar)!!",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townerdenet.png",
+     "maps": "https://www.google.com/maps/@49.027989,104.046817,3a,133.2y,65.7h,92.97t/data=!3m4!1e1!3m2!1sgR3O4GBtsIXq946khUZDzw!2e0"
+    }
+   ],
+   "region": "Erdenet (miền bắc)",
+   "region_lat": 49.033,
+   "region_lng": 104.04
+  },
+  {
+   "id": "MN-059",
+   "src": [
+    "SZ7K"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Darkhan: thành phố lớn phủ tuyết",
+   "text": "Darkhan là thành phố lớn thứ ba Mông Cổ, nhiều nhà cao tầng và xe cộ. ++Đây gần như là thành phố lớn duy nhất có ảnh phủ tuyết đặc trưng++, ngoại trừ vài khu ngoại ô Ulaanbaatar.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._towndarkhan.png",
+     "maps": "https://goo.gl/maps/q27EsprHzd3EBR9u9"
+    }
+   ],
+   "region": "Darkhan (miền bắc)",
+   "region_lat": 49.4867,
+   "region_lng": 105.9228
+  },
+  {
+   "id": "MN-060",
+   "src": [
+    "Mp7y"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Sukhbaatar: đồi rừng khô, mây phủ kín",
+   "text": "Thị trấn Sukhbaatar gần biên giới Nga có đồi khô, nhiều rừng bao quanh, trời **âm u kín mây** gần như toàn bộ. !!Murun và Choibalsan cũng nhiều mây nhưng không có đồi rừng và dùng xe khác!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townsukhbaataraltanbulag.png",
+     "maps": "https://www.google.com/maps/@50.231402,106.210842,3a,133.2y,144.3h,93.66t/data=!3m4!1e1!3m2!1sa16kbLtmsPfGfD9MrlJYPw!2e0"
+    }
+   ],
+   "region": "Sukhbaatar (miền bắc)",
+   "region_lat": 50.2352,
+   "region_lng": 106.1972
+  },
+  {
+   "id": "MN-061",
+   "src": [
+    "Mp7y"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Altanbulag: đồi rừng khô, mây ít hơn Sukhbaatar",
+   "text": "Thị trấn láng giềng Altanbulag cũng có đồi rừng khô tương tự Sukhbaatar nhưng trời **ít mây hơn một chút**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townsukhbaataraltanbulag.png",
+     "maps": "https://www.google.com/maps/@50.231402,106.210842,3a,133.2y,144.3h,93.66t/data=!3m4!1e1!3m2!1sa16kbLtmsPfGfD9MrlJYPw!2e0"
+    }
+   ],
+   "region": "Altanbulag (miền bắc)",
+   "region_lat": 50.3161,
+   "region_lng": 106.2372
+  },
+  {
+   "id": "MN-062",
+   "src": [
+    "TGzK"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Chinggis: thị trấn khô, phẳng ở miền đông",
+   "text": "Chinggis là thị trấn lớn ở miền đông, khô và bằng phẳng, có đồi nhỏ phía bắc, trời hơi nhiều mây. !!Dundburd và Bayan-Ovoo dùng cùng loại lều xe nhưng nhỏ hơn nhiều, không có đường nhựa!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townchinggis.png",
+     "maps": "https://www.google.com/maps/@47.319951,110.645821,3a,133.2y,113.9h,89.24t/data=!3m4!1e1!3m2!1sgYly4pvzsnusNk2A3QIVhw!2e0"
+    }
+   ],
+   "region": "Chinggis (miền đông)",
+   "region_lat": 47.32,
+   "region_lng": 110.66
+  },
+  {
+   "id": "MN-063",
+   "src": [
+    "vVxd"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Choibalsan: đường bê tông, ống khói góc đông nam",
+   "text": "Choibalsan là thành phố lớn duy nhất có nhiều **đoạn đường bê tông**. Góc đông nam thành phố có một **ống khói** dễ thấy từ xa, trời thường âm u, đường hơi ướt như vừa mưa. Đôi khi gặp **biển người đi bộ hình người thấp trên ba vạch** khá khác lạ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townchoibalsan.png",
+     "maps": "https://goo.gl/maps/xC5BBV4M3EKYccQh9"
+    }
+   ],
+   "region": "Choibalsan (miền đông)",
+   "region_lat": 48.0782,
+   "region_lng": 114.535
+  },
+  {
+   "id": "MN-064",
+   "src": [
+    "oR6b"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Baruun-Urt: tòa nhà 'Smile' xây dở",
+   "text": "Baruun-Urt nhận ra qua **tòa nhà cao đang xây dở** ở trung tâm (điểm này trên bản đồ ghi tên 'Smile'), cùng cảnh quan khô cằn xung quanh. !!Vài thị trấn khác như Chinggis cũng có nhà xây dở nhưng nhỏ hơn, không có cần cẩu tháp màu cam!!",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townbaruunurt.png",
+     "maps": "https://goo.gl/maps/EynSuqbruYscamJAA"
+    }
+   ],
+   "region": "Baruun-Urt (miền đông)",
+   "region_lat": 46.6806,
+   "region_lng": 113.2792
+  },
+  {
+   "id": "MN-065",
+   "src": [
+    "4wVe"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Khalkhgol: tượng kiếm khổng lồ từ xa",
+   "text": "Thị trấn Khalkhgol ở cực đông có cảnh quan xanh, bằng phẳng, đồi thoai thoải, và có thể thấy **tượng thanh kiếm khổng lồ** từ xa.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townkhalkhgol.png",
+     "maps": "https://goo.gl/maps/PjZiCT1tTSSqNVaC7"
+    }
+   ],
+   "region": "Khalkhgol (cực đông)",
+   "region_lat": 47.58,
+   "region_lng": 118.67
+  },
+  {
+   "id": "MN-066",
+   "src": [
+    "Znnn"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Dariganga: ngọn đồi riêng biệt phía tây bắc",
+   "text": "Thị trấn Dariganga nhận ra qua **một ngọn đồi nổi bật ở phía tây bắc** giữa vùng đất bằng phẳng xung quanh.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._towndariganga.png",
+     "maps": "https://goo.gl/maps/DimgdZe4hRTqJwKx6"
+    }
+   ],
+   "region": "Dariganga (miền đông)",
+   "region_lat": 45.3167,
+   "region_lng": 113.9333
+  },
+  {
+   "id": "MN-067",
+   "src": [
+    "iKWh"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Sainshand: gờ đất chia đôi thị trấn, tháp Eiffel hồng",
+   "text": "Sainshand là thị trấn lớn nhất vùng sa mạc, khô, nhiều nhà và đường nhựa. Một **gờ đất khô** chia thị trấn thành hai nửa bắc-nam, ++khác các thị trấn sa mạc khác vốn bằng phẳng toàn bộ++. Trung tâm có mô hình **tháp Eiffel màu hồng** thu nhỏ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townsainshand.png",
+     "maps": "https://www.google.com/maps/@44.899106,110.137048,3a,97.3y,5.1h,93.48t/data=!3m4!1e1!3m2!1sD-Jc4hHli5ooLw3iUEA2eA!2e0"
+    }
+   ],
+   "region": "Sainshand (miền nam)",
+   "region_lat": 44.8917,
+   "region_lng": 110.1386
+  },
+  {
+   "id": "MN-068",
+   "src": [
+    "HXZm"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "Zamiin-Uud: cột đèn cánh buồm, chậu hoa vàng",
+   "text": "Thị trấn sa mạc Zamiin-Uud giáp biên giới Trung Quốc có ++cột đèn hình cánh buồm với chậu hoa màu vàng bao quanh, chỉ riêng nơi này có++. Gần cột đèn hay thấy biển trắng viết chữ Mông Cổ truyền thống.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townzamiin-uud.png",
+     "maps": "https://goo.gl/maps/44BzSDiLtTsXuWy18"
+    }
+   ],
+   "region": "Zamiin-Uud (miền nam)",
+   "region_lat": 43.722,
+   "region_lng": 111.9058
+  },
+  {
+   "id": "MN-069",
+   "src": [
+    "HXZm"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "Choir: sa mạc tương tự, cột đèn xanh dương",
+   "text": "Thị trấn sa mạc Choir dùng cùng xe chụp ảnh và trông giống Zamiin-Uud, nhưng ++cột đèn ở đây màu xanh dương++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townzamiin-uud.png",
+     "maps": "https://goo.gl/maps/44BzSDiLtTsXuWy18"
+    }
+   ],
+   "region": "Choir (miền nam)",
+   "region_lat": 46.3611,
+   "region_lng": 108.3611
+  },
+  {
+   "id": "MN-070",
+   "src": [
+    "HXZm"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "Sainshand cũng vậy nhưng cột đèn trắng",
+   "text": "Thị trấn sa mạc Sainshand cùng kiểu xe và bối cảnh nhưng ++cột đèn ở đây sơn màu trắng++, khác Zamiin-Uud (vàng) và Choir (xanh dương).",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townzamiin-uud.png",
+     "maps": "https://goo.gl/maps/44BzSDiLtTsXuWy18"
+    }
+   ],
+   "region": "Sainshand (miền nam)",
+   "region_lat": 44.8917,
+   "region_lng": 110.1386
+  },
+  {
+   "id": "MN-071",
+   "src": [
+    "VeQ6"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Mandalgovi: thị trấn sa mạc nhiều mây",
+   "text": "Mandalgovi là thị trấn sa mạc lớn với trời **rất nhiều mây**. Đây là một trong hai thị trấn sa mạc lớn (cùng Dalanzadgad) không nằm trên quốc lộ Choir, xe ở đây có **lều xanh đậm** thay vì xe không lều.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townmandalgovi.png",
+     "maps": "https://www.google.com/maps/@45.7683669,106.275897,2a,90y,246.56h,93.65t/data=!3m6!1e1!3m4!1sZJgef6nxEtNefxCzTwrpvA!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "Mandalgovi (miền nam)",
+   "region_lat": 45.75,
+   "region_lng": 106.2667
+  },
+  {
+   "id": "MN-072",
+   "src": [
+    "cnjf"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "camera & xe Google",
+   "title": "Dalanzadgad: ảnh hoàng hôn, lều lỏng bên trái",
+   "text": "Dalanzadgad nhận ra qua ảnh chụp lúc **hoàng hôn** rất đặc trưng, khí hậu khô, cỏ ngả màu thu, đồi đá phía nam, vài ống khói, và xe có **tấm phủ lều bị chùng xuống** ở bên trái.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._towndalanzadgad.png",
+     "maps": "https://www.google.com/maps/@43.57522,104.4388,3a,133.2y,253.4h,92.01t/data=!3m4!1e1!3m2!1s7tyK2TLEcby2H74Ylx6PPQ!2e0"
+    }
+   ],
+   "region": "Dalanzadgad (miền nam)",
+   "region_lat": 43.5708,
+   "region_lng": 104.425
+  },
+  {
+   "id": "MN-073",
+   "src": [
+    "CNFX"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Arvaikheer: đồng cỏ xanh ấm, vòng đu quay",
+   "text": "Arvaikheer là thị trấn lớn ở miền trung; ảnh camera thế hệ 4 cho thấy **cảnh quan xanh, ấm, đồng cỏ**, đồi thoai thoải mọi hướng, và một **vòng đu quay** giữa công viên trung tâm. !!Ảnh cũ hơn có vệt mờ camera rõ ở bên phải!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/sdzTtEv.png",
+     "maps": "https://maps.app.goo.gl/nP2tHtofwedBwRS79"
+    }
+   ],
+   "region": "Arvaikheer (miền trung)",
+   "region_lat": 46.2643,
+   "region_lng": 102.7778
+  },
+  {
+   "id": "MN-074",
+   "src": [
+    "soGu"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Bayankhongor: đồi khô khắc biểu tượng Soyombo",
+   "text": "Bayankhongor có cảnh quan khô, nhận ra qua **ngọn đồi khô lớn ở phía đông** có khắc **biểu tượng Soyombo**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/sSsld35.png",
+     "maps": "https://maps.app.goo.gl/2T9Z769baeUxrQbw9"
+    }
+   ],
+   "region": "Bayankhongor (miền trung)",
+   "region_lat": 46.1928,
+   "region_lng": 100.7181
+  },
+  {
+   "id": "MN-075",
+   "src": [
+    "JXlt"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Tsetserleg: đồi đá gồ ghề có cây nhỏ",
+   "text": "Tsetserleg ở miền trung có **đồi đá gồ ghề, cây nhỏ mọc trên đồi** phía bắc, trời rất trong, nhà cửa thường nằm trên sườn đồi.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/fbyOyc7.png",
+     "maps": "https://maps.app.goo.gl/YdkFyotxhDRsB4s29"
+    }
+   ],
+   "region": "Tsetserleg (miền trung)",
+   "region_lat": 47.4767,
+   "region_lng": 101.4514
+  },
+  {
+   "id": "MN-076",
+   "src": [
+    "JqMp"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Murun: phố ô bàn cờ, đồi lởm chởm phía bắc",
+   "text": "Murun được xây theo **ô bàn cờ bắc-nam, có ngọn đồi lởm chởm lớn** gần đó ở phía bắc. Nhiều ảnh chụp trong ngõ, trời thường **âm u, đường đất lầy lội**. !!Đôi khi Murun cũng có ảnh trời nắng, cần xem thêm manh mối khác!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townmurun.png",
+     "maps": "https://www.google.com/maps/@49.6502142,100.1657857,2a,90y,359.4h,88.09t/data=!3m6!1e1!3m4!1sfa3xQA4_CZCdgP-YVJ_1Yw!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "Murun (miền bắc)",
+   "region_lat": 49.6342,
+   "region_lng": 100.1625
+  },
+  {
+   "id": "MN-077",
+   "src": [
+    "niLB"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Hatgal: hồ lớn đông bắc, ảnh mùa thu cam",
+   "text": "Hatgal là thị trấn nhỏ bên hồ Khuvsgul, có ảnh **mùa thu với cây cỏ màu cam**, và **hồ lớn** ở phía đông bắc thị trấn.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._townhatgal.png",
+     "maps": "https://www.google.com/maps/@50.452804,100.170608,3a,133.2y,26.5h,93.21t/data=!3m4!1e1!3m2!1sbXpcbgeeyty8vhtOEDDk9A!2e0"
+    }
+   ],
+   "region": "Hatgal (miền bắc)",
+   "region_lat": 50.4372,
+   "region_lng": 100.16
+  },
+  {
+   "id": "MN-078",
+   "src": [
+    "iRdb"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "Tosontsengel: đường ngả đỏ, cột đèn lượn sóng",
+   "text": "Thị trấn nhỏ, nhiều đồi Tosontsengel thường có **mặt đường ngả màu đỏ** và dùng **cột đèn dáng lượn sóng** khá riêng biệt.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/sKQTvDR.png",
+     "maps": "https://maps.app.goo.gl/dTpZUAcdSt8jnRsM9"
+    }
+   ],
+   "region": "Tosontsengel (miền tây bắc)",
+   "region_lat": 48.7578,
+   "region_lng": 98.2853
+  },
+  {
+   "id": "MN-079",
+   "src": [
+    "N0GU"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Uliastai: đồi xanh bao quanh, đồi khắc Soyombo",
+   "text": "Uliastai ở miền trung tây được bao quanh bởi **đồi xanh lớn**, hay thấy cây hoặc dòng sông chảy qua thị trấn. Trung tâm có một **đồi nhỏ khắc biểu tượng Soyombo**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/KqbgU58.png",
+     "maps": "https://maps.app.goo.gl/PVYV8pVazg9bDasD6"
+    }
+   ],
+   "region": "Uliastai (miền tây)",
+   "region_lat": 47.7417,
+   "region_lng": 96.8419
+  },
+  {
+   "id": "MN-080",
+   "src": [
+    "7X35"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Altai: dãy đồi tối ở xa phía nam và tây",
+   "text": "Thị trấn Altai có **dãy đồi tối, ở xa về phía nam và tây**, trong khi phía bắc và đông là đồi thấp thoai thoải. Đường thường ướt do phần lớn ảnh chụp sau mưa.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/T0lpAsv.png",
+     "maps": "https://maps.app.goo.gl/Tp77VmNKMcK51QTE8"
+    }
+   ],
+   "region": "Altai (miền tây)",
+   "region_lat": 46.3722,
+   "region_lng": 96.2583
+  },
+  {
+   "id": "MN-081",
+   "src": [
+    "F9MC"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Khovd: đồi đá ngả đỏ ở phía bắc",
+   "text": "Khovd là thị trấn lớn, khô, nhiều cây bụi ở miền tây, nhận ra qua **đồi đá ngả màu đỏ rất rõ** ở phía bắc. !!Khar-Us, Tugrug và một thị trấn Khovd trùng tên gần đó có cảnh quan tương tự nhưng nhỏ hơn nhiều!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/C2NjFiE.png",
+     "maps": "https://maps.app.goo.gl/Z35XeAkTmqefRCA88"
+    }
+   ],
+   "region": "Khovd (miền tây)",
+   "region_lat": 48.0056,
+   "region_lng": 91.6419
+  },
+  {
+   "id": "MN-082",
+   "src": [
+    "pIrI"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Ölgii: núi đá sát thị trấn, tháp radio đỏ trắng",
+   "text": "Ölgii là thị trấn lớn miền tây, bị bao quanh bởi **núi đá khô sát ngay cạnh**. Đầu phía nam có **tháp radio đỏ trắng cao** nhìn thấy từ khắp thị trấn.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/PiGaM13.png",
+     "maps": "https://maps.app.goo.gl/iq7UN3KbxQdeJNBF6"
+    }
+   ],
+   "region": "Ölgii (miền tây)",
+   "region_lat": 48.97,
+   "region_lng": 89.9636
+  },
+  {
+   "id": "MN-083",
+   "src": [
+    "IIJa"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cột điện",
+   "title": "Ulaangom: núi tối phía tây nam, cột đèn đôi",
+   "text": "Ulaangom ở tây bắc có **dãy núi tối, ở xa về phía tây nam**. Thị trấn hay dùng **cột đèn đôi chân sơn xanh dương hoặc xanh lá**. !!Cột đèn đôi hiếm khi cũng gặp ở Baruun-Urt và Chinggis, nhưng hai nơi đó địa hình bằng phẳng!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/wsRQvNG.png",
+     "maps": "https://maps.app.goo.gl/DzNz5GKbUyHDf5fy9"
+    }
+   ],
+   "region": "Ulaangom (miền tây bắc)",
+   "region_lat": 49.9797,
+   "region_lng": 92.0672
+  },
+  {
+   "id": "MN-084",
+   "src": [
+    "6YM0"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Cực tây: đỉnh núi tuyết phủ, sông băng",
+   "text": "Ở cực tây Mông Cổ có ảnh vùng núi cao nhất nước, thấy được **sông băng và đỉnh núi phủ tuyết**. Khu vực này dùng xe riêng, có túi màu xanh lá hoặc đen phía trên giá nóc bên phải.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._friendshippeak.png",
+     "maps": "https://www.google.com/maps/@49.139413,87.97756,3a,83.5y,261.9h,93.11t/data=!3m4!1e1!3m2!1sx69M3ZW-hzOc43K9_ma8Pw!2e0"
+    }
+   ],
+   "region": "cực tây Mông Cổ (đỉnh núi cao nhất)",
+   "region_lat": 49.14,
+   "region_lng": 87.98
+  },
+  {
+   "id": "MN-085",
+   "src": [
+    "ZHC6"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đông hồ Uvs: cây bụi nhỏ, đất bằng phẳng",
+   "text": "Phía đông hồ Uvs có nhiều **cây bụi nhỏ và cỏ lưa thưa** trên nền đất khá bằng phẳng. !!Gần hồ Shaazgai cũng có cây bụi tương tự nhưng địa hình đồi núi hơn hẳn!!",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._altanels.png",
+     "maps": "https://www.google.com/maps/@49.967838,94.676156,3a,133.2y,60.6h,91.60t/data=!3m4!1e1!3m2!1sMu01-Z3pIb4pI4D_t8EKAQ!2e0"
+    }
+   ],
+   "region": "phía đông hồ Uvs (miền tây bắc)",
+   "region_lat": 49.97,
+   "region_lng": 94.68
+  },
+  {
+   "id": "MN-086",
+   "src": [
+    "QUem"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Vườn quốc gia Khan Khokhii: rừng rậm hiếm có",
+   "text": "Khan Khokhii là công viên quốc gia ở tây bắc với ++một trong những khu rừng rậm nhất Mông Cổ, hiếm nơi nào cây bao kín tứ phía như vậy++. Trời hơi nhiều mây, đất màu sẫm, xe là kiểu lều xám của miền tây. !!Các lối mòn trong rừng không hiện trên bản đồ!!",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._khankhokhiinationalpark.png",
+     "maps": "https://www.google.com/maps/@49.4869911,94.9787609,2a,90y,148.13h,79.26t/data=!3m6!1e1!3m4!1s1RQmCX1_jLdXVtFobPU7jw!2e0!7i16384!8i8192?entry=ttu"
+    }
+   ],
+   "region": "Vườn quốc gia Khan Khokhii (miền tây bắc)",
+   "region_lat": 49.62,
+   "region_lng": 94.83
+  },
+  {
+   "id": "MN-087",
+   "src": [
+    "R6l0"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Gobi Gurvan Saikhan: cồn cát cam rực",
+   "text": "Vườn quốc gia Gobi Gurvan Saikhan ở cực nam có **cát màu cam rực và cồn cát**. Có hai điểm chụp tách biệt: một ở giữa công viên phía bắc Sevrei, thấy dãy núi xa về phía nam; điểm còn lại ở góc tây nam công viên, có **xe Jeep đi kèm**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._gobigurvansaikhan.png",
+     "maps": "https://www.google.com/maps/@43.452213,99.895723,3a,133.2y,305.6h,88.94t/data=!3m4!1e1!3m2!1ssC5fADuvY33ktVR-iMUF3g!2e0"
+    }
+   ],
+   "region": "Vườn quốc gia Gobi Gurvan Saikhan (cực nam)",
+   "region_lat": 43.45,
+   "region_lng": 99.9
+  },
+  {
+   "id": "MN-088",
+   "src": [
+    "rqJk"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Thung lũng Yolyn Am: sương mù dày đặc",
+   "text": "Thung lũng Yolyn Am ngay phía tây Dalanzadgad có **sương mù rất dày**, đất và đồi màu sẫm.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._yolynamvalley.png",
+     "maps": "https://www.google.com/maps/@43.526593,104.032149,3a,133.2y,11.0h,91.89t/data=!3m4!1e1!3m2!1shkJultpysH1TeZXm7pf3EQ!2e0"
+    }
+   ],
+   "region": "thung lũng Yolyn Am (gần Dalanzadgad)",
+   "region_lat": 43.53,
+   "region_lng": 104.03
+  },
+  {
+   "id": "MN-089",
+   "src": [
+    "yu6W"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng Khoridol Saridag: đất phủ sỏi cuội",
+   "text": "Thung lũng sông ngay phía tây hồ Hatgal, trong dãy núi Khoridol Saridag, nổi bật với vách đá và rừng bao quanh, mặt đất **phủ kín sỏi cuội**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._khoridolsaridag.png",
+     "maps": "https://www.google.com/maps/@50.7913686,99.5193598,2a,90y,142.22h,93.83t/data=!3m7!1e1!3m5!1sRwmPSmtm6CVXsvcJ1drvaQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DRwmPSmtm6CVXsvcJ1drvaQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D74.94592%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "thung lũng sông Khoridol Saridag (tây hồ Hatgal)",
+   "region_lat": 50.79,
+   "region_lng": 99.52
+  },
+  {
+   "id": "MN-090",
+   "src": [
+    "Mm6D"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Ảnh ban đêm: tây bắc Murun",
+   "text": "Một trong bốn khu vực hiếm có ảnh **ban đêm** ở Mông Cổ nằm tây bắc Murun; xe luôn chạy hướng **về phía Murun**, hướng xe giúp xác nhận khu vực.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._night.png",
+     "maps": "https://www.google.com/maps/@49.7129977,99.9776108,2a,90y,132.8h,91.17t/data=!3m6!1e1!3m4!1s_3c_NUBlQ49TJmQgMsbYDg!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "tây bắc Murun",
+   "region_lat": 49.75,
+   "region_lng": 99.9
+  },
+  {
+   "id": "MN-091",
+   "src": [
+    "Mm6D"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Ảnh ban đêm: phía tây Dashbalbar",
+   "text": "Khu vực thứ hai có ảnh **ban đêm** nằm phía tây thị trấn Dashbalbar; xe chạy hướng **về phía Dashbalbar**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._night.png",
+     "maps": "https://www.google.com/maps/@49.7129977,99.9776108,2a,90y,132.8h,91.17t/data=!3m6!1e1!3m4!1s_3c_NUBlQ49TJmQgMsbYDg!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "phía tây Dashbalbar",
+   "region_lat": 49.54,
+   "region_lng": 114.35
+  },
+  {
+   "id": "MN-092",
+   "src": [
+    "Mm6D"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Ảnh ban đêm: phía nam Baruun-Urt",
+   "text": "Khu vực thứ ba có ảnh **ban đêm** nằm phía nam Baruun-Urt; xe chạy hướng **về phía Baruun-Urt**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._night.png",
+     "maps": "https://www.google.com/maps/@49.7129977,99.9776108,2a,90y,132.8h,91.17t/data=!3m6!1e1!3m4!1s_3c_NUBlQ49TJmQgMsbYDg!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "phía nam Baruun-Urt",
+   "region_lat": 46.36,
+   "region_lng": 113.26
+  },
+  {
+   "id": "MN-093",
+   "src": [
+    "Mm6D"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Ảnh ban đêm: phía đông Dariganga",
+   "text": "Khu vực thứ tư có ảnh **ban đêm** nằm phía đông Dariganga; xe chạy hướng **về phía Dariganga**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/3._night.png",
+     "maps": "https://www.google.com/maps/@49.7129977,99.9776108,2a,90y,132.8h,91.17t/data=!3m6!1e1!3m4!1s_3c_NUBlQ49TJmQgMsbYDg!2e0!7i13312!8i6656?entry=ttu"
+    }
+   ],
+   "region": "phía đông Dariganga",
+   "region_lat": 45.29,
+   "region_lng": 113.98
+  },
+  {
+   "id": "MN-094",
+   "src": [
+    "tCNu"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đông Khorgo: ảnh chụp giữa mưa bão",
+   "text": "Đoạn đường dài phía đông thị trấn Khorgo được chụp giữa **cơn mưa bão**, trời tối hơn hẳn, có giọt mưa trên ống kính và đôi khi thấy **cầu vồng**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/mongolia/rainstormcov.png",
+     "maps": "https://maps.app.goo.gl/pVgSEVP43irZMmyk6"
+    }
+   ],
+   "region": "phía đông thị trấn Khorgo (miền trung)",
+   "region_lat": 48.2,
+   "region_lng": 100.1
+  }
+ ],
+ "skipped": [
+  {
+   "src": "UFlm",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "UBif",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "Ur6w",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "YRmf",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "Koyk",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "4Z9M",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "ZNO1",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "LbOi",
+   "reason": "chỉ là dấu phân cách, không có nội dung"
+  },
+  {
+   "src": "C7TF",
+   "reason": "chỉ là chú giải cách tô màu bản đồ trong hướng dẫn gốc (đỏ/hồng/xám), không phải manh mối nhận diện"
+  },
+  {
+   "src": "da1W",
+   "reason": "chỉ là dẫn nhập, nội dung cụ thể được trình bày ở các thẻ quốc lộ Choir/Mandalgovi sau đó"
+  }
+ ]
+}

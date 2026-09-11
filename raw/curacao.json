@@ -1,0 +1,225 @@
+{
+ "slug": "curacao",
+ "title": "Curaçao",
+ "code": "CW",
+ "cat": [
+  "South America"
+ ],
+ "updatedAt": "2026-05-31T00:00:00.000Z",
+ "source": "plonkit.net/curacao",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Curaçao",
+   "items": [
+    {
+     "id": "aJd9",
+     "kind": "centeredImage",
+     "section": "Identifying Curaçao",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/0_summary_curacao.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "hvDX",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "Curaçao is a constituent country in the Kingdom of the Netherlands located north of western Venezuela in the Caribbean Sea. As such, for country streaks purposes, it is counted as the Netherlands."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/1920px-Curacao_in_its_region.svg.png",
+       "maps": "/images/curacao/1920px-Curacao_in_its_region.svg.png"
+      }
+     ]
+    },
+    {
+     "id": "IcNc",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "Curaçao uses square licence plates that appear completely white through the blur.",
+      "NOTE: While front plates are mandatory, a [minority](https://goo.gl/maps/rXKj6bBALkcMM5Cg9) will still not have front plates."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/image.png",
+       "maps": "/images/curacao/image.png"
+      }
+     ]
+    },
+    {
+     "id": "Nchv",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "This **black car** with a **roof rack** is unique to Curaçao."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/image__284_29.png",
+       "maps": "https://goo.gl/maps/o4zB8eW4K96Cd9bV9"
+      }
+     ]
+    },
+    {
+     "id": "9ndl",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "Due to Curaçao’s semi-arid climate, **cacti** can commonly be seen."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/cw_cacti.webp",
+       "maps": "https://goo.gl/maps/2WEdmyNf3ohqPYBJ9"
+      }
+     ]
+    },
+    {
+     "id": "nT9Q",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "Much of the architecture on Curaçao consists of **simple, one storey bungalows** that are **pastel coloured**. Metal roofs are common on smaller shacks, while tiled roofs can be seen on more expensive houses. Additionally, multi storey villas can sometimes be seen."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/image__281_29.png",
+       "maps": "https://goo.gl/maps/vfu6drnkyNZH1ywMA"
+      }
+     ]
+    },
+    {
+     "id": "zAfQ",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "The coloured border or road signs can typically be seen continuing onto the back of the signs. These will generally be red or blue."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/cw_signbackborder.png",
+       "maps": "https://goo.gl/maps/1PqPxt6KXaVMtKyN7"
+      }
+     ]
+    },
+    {
+     "id": "C1Qn",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "Blue street signs attached to the top of **yellow signposts** are common in Curaçao."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/cw_yellowsignpost.png",
+       "maps": "https://goo.gl/maps/kpgkjQhcV36khysS6"
+      }
+     ]
+    },
+    {
+     "id": "YPX7",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "**White and black** striped traffic light posts can be seen in urban areas."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/image__282_29.png",
+       "maps": "https://goo.gl/maps/52UqrVVx2iqovBds7"
+      }
+     ]
+    },
+    {
+     "id": "wuzk",
+     "kind": "tip",
+     "section": "Identifying Curaçao",
+     "text": [
+      "Wooden poles with **three horizontal**, **alternating** insulators are common.",
+      "NOTE: These poletops can also be found in Brazil, South Africa, and Eswatini."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/image__283_29.png",
+       "maps": "https://goo.gl/maps/CFpdApuPubbjrHWe7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional  clues",
+   "items": [
+    {
+     "id": "SRsK",
+     "kind": "tip",
+     "section": "Regional  clues",
+     "text": [
+      "The western half of Curaçao is characterised by a semi-arid **rural** **landscape** with green, but dry hills. Houses are spread apart, with the roads in the west quite narrow in width."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/rural.png",
+       "maps": "https://goo.gl/maps/972dfR9bMJXSARF2A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "zB68",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "A line of **wind turbines** can be seen at this wind farm toward the southeast of Curaçao. The coverage is also notably rainy."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/wind.png",
+       "maps": "https://goo.gl/maps/j9NGzSbQVKaPbUo89"
+      }
+     ]
+    },
+    {
+     "id": "DdrH",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The **Queen Juliana Bridge** is a wide four lane bridge in Willemstad. It can be recognised by the yellow and blue guardrails, and the view over the city."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/bridge.png",
+       "maps": "https://goo.gl/maps/5ZA2PefSwkeFfvFi7"
+      }
+     ]
+    },
+    {
+     "id": "aKGZ",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "Grote Berg, located in the centre of the island, can be recognised by the **stick** stuck to the front of the camera lens."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/curacao/stick.png",
+       "maps": "https://maps.app.goo.gl/ppUDmGzodvkND8588"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

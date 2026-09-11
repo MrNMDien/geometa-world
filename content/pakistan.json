@@ -1,0 +1,617 @@
+{
+ "slug": "pakistan",
+ "code": "PK",
+ "name_vi": "Pakistan",
+ "name_en": "Pakistan",
+ "continent": "Châu Á",
+ "subregion": "Nam Á",
+ "capital": "Islamabad",
+ "lat": 31.5,
+ "lng": 73.5,
+ "bbox": [
+  29.5,
+  72.5,
+  34,
+  74.7
+ ],
+ "location_vi": "Nằm ở Nam Á, giáp Ấn Độ ở phía đông, Trung Quốc ở phía đông bắc, Afghanistan ở phía tây bắc, Iran ở phía tây nam, và biển Ả Rập ở phía nam. !!Toàn bộ ảnh Street View chỉ nằm trong tỉnh Punjab, quanh Lahore!!.",
+ "facts": {
+  "drive_side": "trái",
+  "scripts": [
+   "chữ Urdu (gốc Ả Rập)"
+  ],
+  "languages": [
+   "tiếng Urdu",
+   "tiếng Anh"
+  ],
+  "tld": ".pk",
+  "phone": "+92",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển số ngắn; phổ biến nhất là kiểu Punjab có dải xanh lá bên trái, hoặc biển toàn xanh lá",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Cực kỳ hẹp: chỉ có ở tỉnh Punjab, quanh Lahore và vài điểm du lịch/di tích, chủ yếu chụp bằng ba lô camera thế hệ 3"
+ },
+ "summary": "Pakistan trong GeoGuessr gần như chỉ có ảnh ở tỉnh Punjab, tập trung quanh Lahore và vài di tích. Chữ trên biển báo là **chữ Urdu**, dáng mềm và cong hơn chữ Ả Rập, xen lẫn khá nhiều tiếng Anh. Người trong ảnh đi bộ hay mặc **quần ống rất rộng**, sặc sỡ, !!khác với quần bó sát hay thấy ở ảnh đi bộ cùng loại của Ấn Độ!!. ++Vì phạm vi quá hẹp, phần lớn thẻ ở đây là nhận diện từng địa danh cụ thể như Lahore Fort, các trường đại học cổ, hay đền Hiran Minar++, thay vì mẹo áp dụng toàn quốc.",
+ "summary_images": [],
+ "toolkit": [
+  "chữ viết & ngôn ngữ",
+  "biển số xe",
+  "kiến trúc & nhà cửa",
+  "camera & xe Google",
+  "địa danh"
+ ],
+ "confusions": [
+  {
+   "with": "IN",
+   "how_to_tell": "Ấn Độ dùng biển số dài (Pakistan ngắn), chữ Devanagari/nhiều chữ khác thay vì chữ Urdu, và quần trong ảnh đi bộ thường bó sát hơn"
+  }
+ ],
+ "cards": [
+  {
+   "id": "PK-001",
+   "src": [
+    "zWRb"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Ảnh chụp bằng ba lô camera thế hệ 3",
+   "text": "Ảnh Street View ở Pakistan chủ yếu chụp bằng **ba lô camera thế hệ 3 (Gen 3)**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_trekker.png",
+     "maps": "https://goo.gl/maps/jwh1g2vfVjZvCHgA8"
+    }
+   ]
+  },
+  {
+   "id": "PK-002",
+   "src": [
+    "evsi"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Urdu mềm hơn chữ Ả Rập",
+   "text": "Ngôn ngữ được viết nhiều nhất trên biển báo là tiếng Urdu, dùng **chữ gần giống chữ Ả Rập** nhưng nét **mềm và cong hơn**. ++Tiếng Anh cũng là ngôn ngữ chính thức và khá phổ biến trên biển báo++.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_language.png",
+     "maps": ""
+    }
+   ]
+  },
+  {
+   "id": "PK-003",
+   "src": [
+    "yktB"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số ngắn, dải xanh lá bên trái (kiểu Punjab)",
+   "text": "Biển số Pakistan thường **ngắn**, mỗi vùng có kiểu riêng; do toàn bộ ảnh chụp ở Punjab nên phổ biến nhất là kiểu có **dải xanh lá bên trái**, cũng hay gặp biển toàn xanh lá. !!Ấn Độ chủ yếu dùng biển số dài!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [
+    "IN"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_licenceplate.png",
+     "maps": "/images/pakistan/pk_licenceplate.png"
+    }
+   ]
+  },
+  {
+   "id": "PK-004",
+   "src": [
+    "Kxq2"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Vườn Mughal lớn, ngăn nắp, tường đá bao quanh",
+   "text": "Phần lớn ảnh Pakistan chụp trong các **khu vườn lớn, ngăn nắp** kiểu Mughal, thường có tường đá bao quanh và nằm cạnh đền hoặc pháo đài cổ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_mughalgardens.png",
+     "maps": "https://goo.gl/maps/QuWE9rwcyy44f2rW6"
+    }
+   ]
+  },
+  {
+   "id": "PK-005",
+   "src": [
+    "Ujiq"
+   ],
+   "section": "nhận diện",
+   "topic": "khác",
+   "title": "Quần ống rộng sặc sỡ, khác Ấn Độ",
+   "text": "**Quần ống rất rộng**, thường màu sặc sỡ, rất phổ biến ở Pakistan. !!Ở Ấn Độ, ảnh ba lô camera thế hệ 3 thường mặc quần bó sát hơn!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [
+    "IN"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_widepants.png",
+     "maps": "https://goo.gl/maps/uKQJ2HjrD1AmTLnw9"
+    }
+   ]
+  },
+  {
+   "id": "PK-007",
+   "src": [
+    "XzFd"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Xe xám thấy rõ sườn phải, ẩn quanh Lahore Fort",
+   "text": "Có thể gặp một **xe màu xám, thấy rõ sườn phải**, chạy quanh Lahore Fort ở phía bắc Lahore. !!Đây là ảnh ẩn, không vào được bình thường qua Google Maps, chỉ thấy trong một số bản đồ cộng đồng!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_lahorecar.png",
+     "maps": "https://goo.gl/maps/XoYhVJqyXQcVTnP76"
+    }
+   ]
+  },
+  {
+   "id": "PK-008",
+   "src": [
+    "Q2S5"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "khác",
+   "title": "Ảnh đi bộ phố hẹp đông đúc, nam Lahore Fort",
+   "text": "Ngay phía nam Lahore Fort có ảnh đi bộ trên các **phố hẹp, thường rất đông đúc**. !!Đây cũng là ảnh ẩn!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_lahoreurbantrekker.png",
+     "maps": "https://goo.gl/maps/Y1tGuwqDnEpjAX2N8"
+    }
+   ]
+  },
+  {
+   "id": "PK-009",
+   "src": [
+    "Rtub"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Lahore Fort - pháo đài lớn, cổng Alamgiri nổi tiếng",
+   "text": "Lahore Fort là một **pháo đài lớn** ở Lahore; cổng Alamgiri là một trong những công trình biểu tượng nhất Pakistan.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "Lahore Fort",
+   "region_lat": 31.588,
+   "region_lng": 74.316,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_lahorefort.png",
+     "maps": "https://goo.gl/maps/jpLXML4GnAxnz22o9"
+    }
+   ]
+  },
+  {
+   "id": "PK-010",
+   "src": [
+    "wAJF"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Trong Lahore Fort - tường gạch đỏ cao hai bên",
+   "text": "Bên trong Lahore Fort có đoạn đường được bao bởi **tường gạch đỏ cao** ở cả hai bên.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Lahore Fort",
+   "region_lat": 31.588,
+   "region_lng": 74.316,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_lahorefortroad.png",
+     "maps": "https://goo.gl/maps/suV4w7M1Mv9KunnR6"
+    }
+   ]
+  },
+  {
+   "id": "PK-011",
+   "src": [
+    "6RPD"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Government College Lahore - kiến trúc Gothic",
+   "text": "Government College University ở Lahore nhận ra qua **kiến trúc kiểu Gothic**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Government College University, Lahore",
+   "region_lat": 31.57,
+   "region_lng": 74.31,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_governmentcollege.png",
+     "maps": "https://goo.gl/maps/SwdWUxocLrw1s867A"
+    }
+   ]
+  },
+  {
+   "id": "PK-012",
+   "src": [
+    "rucD"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Patiala Block - toà nhà trắng, vòm có vạch đen",
+   "text": "Patiala Block thuộc King Edward Medical University ở Lahore là **toà nhà thuộc địa lớn màu trắng**, với các vòm mái lớn có **vạch đen chạy vòng quanh**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Patiala Block, Lahore",
+   "region_lat": 31.566,
+   "region_lng": 74.315,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_patialablock.png",
+     "maps": "https://goo.gl/maps/1GfSfWg4CLLqmXrd6"
+    }
+   ]
+  },
+  {
+   "id": "PK-013",
+   "src": [
+    "TP63"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Kinnaird College - nhà, lối đi gạch đỏ truyền thống",
+   "text": "Kinnaird College for Women chủ yếu là các **toà nhà gạch đỏ** kiểu truyền thống Pakistan, kết hợp lối đi cũng lát gạch đỏ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Kinnaird College, Lahore",
+   "region_lat": 31.56,
+   "region_lng": 74.343,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_kinnairdcollege.png",
+     "maps": "https://goo.gl/maps/qYkT9vBbYfxJdBP46"
+    }
+   ]
+  },
+  {
+   "id": "PK-014",
+   "src": [
+    "9r6V"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Jallo - khu dân cư nghèo, sương mù rất dày",
+   "text": "Khu vực Jallo, ngoại ô phía đông Lahore, nhận ra qua ảnh bán đô thị ở **khu dân cư khá nghèo**, kèm **sương mù rất dày**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Jallo, đông Lahore",
+   "region_lat": 31.567,
+   "region_lng": 74.517,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_jallo.png",
+     "maps": "https://goo.gl/maps/Xwxewh1W14Vncj2D8"
+    }
+   ]
+  },
+  {
+   "id": "PK-015",
+   "src": [
+    "JW5b"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Bahria Grand Hotel - sân mini-golf, tượng bò ở cổng",
+   "text": "Bahria Grand Hotel, ngoại ô tây nam Lahore, nhận ra qua **sân chơi mini-golf** phía trước, cùng một **tượng bò** ở cổng vào khuôn viên.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Bahria Grand Hotel, tây nam Lahore",
+   "region_lat": 31.421,
+   "region_lng": 74.161,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_bahriagrandhotel.png",
+     "maps": "https://goo.gl/maps/545xsHuzNnBUPspC7"
+    }
+   ]
+  },
+  {
+   "id": "PK-016",
+   "src": [
+    "ciEV"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Harappa - ảnh đi bộ trên lối bê tông hẹp",
+   "text": "Tây bắc Sahiwal, gần Harappa, có ảnh đi bộ bắt đầu từ Bảo tàng Harappa, chủ yếu trên **lối đi bê tông rất hẹp**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Harappa",
+   "region_lat": 30.629,
+   "region_lng": 72.865,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_harappa.png",
+     "maps": "https://goo.gl/maps/DJjPxEZwrutverUB8"
+    }
+   ]
+  },
+  {
+   "id": "PK-017",
+   "src": [
+    "y4Tl"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Hiran Minar - đền nhỏ giữa hồ",
+   "text": "Hiran Minar là ngôi đền nhỏ, **nằm giữa một hồ nước**, chỉ nối với đất liền bằng một cây cầu duy nhất, phía tây bắc thành phố Sheikhupura.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Hiran Minar, tây bắc Sheikhupura",
+   "region_lat": 31.759,
+   "region_lng": 73.923,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_hiranminar.png",
+     "maps": "https://goo.gl/maps/sd91H9ybe4Cp2Brr7"
+    }
+   ]
+  },
+  {
+   "id": "PK-018",
+   "src": [
+    "mIzg"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Đền Hazrat Baba Bulleh Shah - vòm xanh lá lớn",
+   "text": "Khu vực đền Hazrat Baba Bulleh Shah, phía tây Kasur, nhận ra qua nhà thờ Hồi giáo có **vòm mái xanh lá lớn** và hai vòm nhỏ hơn trên các tháp giáo đường; các tháp thường thấy rõ hơn cả toà nhà chính.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đền Hazrat Baba Bulleh Shah, tây Kasur",
+   "region_lat": 31.118,
+   "region_lng": 74.416,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_hazrabababullehshah.png",
+     "maps": "https://goo.gl/maps/Bv2AqRNGwfM4WwR26"
+    }
+   ]
+  },
+  {
+   "id": "PK-019",
+   "src": [
+    "zl6e"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Chợ Pākpattan - mái che bằng tấm thảm",
+   "text": "Ở Pākpattan có một **khu chợ đông đúc**, mái che làm bằng tấm thảm. !!Đây cũng là ảnh ẩn, giống ảnh xe ở Lahore!!.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_pakpattanmarket.png",
+     "maps": "https://goo.gl/maps/86vwhxW4mDQDRgWCA"
+    }
+   ]
+  },
+  {
+   "id": "PK-020",
+   "src": [
+    "VlpT"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Phố đông đúc ngay tây khu chợ Pākpattan",
+   "text": "Ngay phía tây khu chợ ở Pākpattan là một con phố đô thị trông rất **đông đúc**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Pākpattan",
+   "region_lat": 30.344,
+   "region_lng": 73.39,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_pakpattanbusystreet.png",
+     "maps": "https://goo.gl/maps/VvbX6EtWBFGjqu8Y9"
+    }
+   ]
+  },
+  {
+   "id": "PK-021",
+   "src": [
+    "D9uS"
+   ],
+   "section": "vùng",
+   "topic": "đường sá & vỉa hè",
+   "title": "Ngõ hẹp ngay bắc khu chợ Pākpattan",
+   "text": "Cũng ở Pākpattan, ngay phía bắc khu chợ là một **ngõ rất hẹp**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Pākpattan",
+   "region_lat": 30.344,
+   "region_lng": 73.39,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_pakpattannarrowalley.png",
+     "maps": "https://goo.gl/maps/XvDjf7xENUvB9Gn16"
+    }
+   ]
+  },
+  {
+   "id": "PK-022",
+   "src": [
+    "qZn2"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Rohtas Fort - tường thành gần như đen tuyền",
+   "text": "Rohtas Fort, phía tây Jhelum, nhận ra qua **tường thành gần như đen tuyền**; dù không phải lúc nào cũng ở gần, tường thường vẫn thấy được ở phía xa.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Rohtas Fort, tây Jhelum",
+   "region_lat": 32.96,
+   "region_lng": 73.573,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_rohtasfort.png",
+     "maps": "https://goo.gl/maps/HT7uyEkziCbrqWpT7"
+    }
+   ]
+  },
+  {
+   "id": "PK-023",
+   "src": [
+    "K3qO"
+   ],
+   "section": "vùng",
+   "topic": "mặt trời & khí hậu",
+   "title": "Katas - trời mù kết hợp địa hình đồi núi",
+   "text": "Khu vực Katas, phía bắc Sargodha, nhận ra qua **bầu trời mù sương** kết hợp với **địa hình nhiều đồi núi**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Katas, bắc Sargodha",
+   "region_lat": 32.779,
+   "region_lng": 72.923,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_katas.png",
+     "maps": "https://goo.gl/maps/UMiCdqQDUwt8r3P39"
+    }
+   ]
+  },
+  {
+   "id": "PK-024",
+   "src": [
+    "0iLc"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Patriata - rừng thông trên đồi, có ảnh cáp treo",
+   "text": "Patriata, đông bắc Islamabad, nhận ra qua **rừng đồi**, chủ yếu là **thông cao**. Một phần ảnh ở đây chụp từ cáp treo trên không.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Patriata, đông bắc Islamabad",
+   "region_lat": 33.855,
+   "region_lng": 73.474,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_patriata.png",
+     "maps": "https://goo.gl/maps/Km1tQE6TbbSQ2jxy8"
+    }
+   ]
+  },
+  {
+   "id": "PK-025",
+   "src": [
+    "aJMI"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Changa Manga - lối đông bắc, kênh chạy sát cạnh",
+   "text": "Rừng Changa Manga nhận ra qua lối đi có **hướng đông bắc**, cùng một **con kênh hẹp** chạy sát ngay bên đường, khi thì phía bắc khi thì phía nam.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Changa Manga Forest Park",
+   "region_lat": 31.113,
+   "region_lng": 73.981,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/pakistan/pk_changamanga.png",
+     "maps": "https://goo.gl/maps/e8v4rZkqE2Qf23At8"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "4rPo",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "9S3l",
+   "reason": "giới thiệu mở đầu mục (phạm vi phủ sóng rất hẹp), ý đã đưa vào facts.coverage"
+  }
+ ]
+}

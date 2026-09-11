@@ -1,0 +1,425 @@
+{
+ "slug": "slovakia",
+ "code": "SK",
+ "name_vi": "Slovakia",
+ "name_en": "Slovakia",
+ "continent": "Châu Âu",
+ "subregion": "Trung Âu",
+ "capital": "Bratislava",
+ "lat": 48.7,
+ "lng": 19.5,
+ "bbox": [47.73, 16.83, 49.61, 22.56],
+ "location_vi": "Quốc gia không giáp biển ở Trung Âu, giáp Séc và Áo ở phía tây, Ba Lan ở phía bắc, Ukraina ở phía đông, Hungary ở phía nam.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin có dấu"],
+  "languages": ["tiếng Slovak"],
+  "tld": ".sk",
+  "phone": "+421",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "cần kiểm chứng",
+  "road_lines": "cần kiểm chứng",
+  "coverage": "Nhiều ảnh camera thế hệ 3 chụp vào mùa xuân; có xe Google màu đen và đỏ thế hệ 4"
+ },
+ "summary": "Slovakia dùng chung rất nhiều mẹo hạ tầng với Séc (cột tiêu, hộ lan, cột điện, nhà tập thể lắp ghép), nên phải dựa vào vài chi tiết riêng để tách hai nước: ++chữ cái Ľ, Ô, Ä chỉ có trong tiếng Slovak++, biển chỉ đường dùng **mũi tên trắng nhỏ để trống** thay vì tô đặc, viền biển báo nằm sát mép, phông chữ trên biển đậm hơn Séc. Cửa chớp và mái nhà đầu hồi phổ biến hơn, địa hình dao động giữa núi cao ở miền bắc và đồng bằng rất phẳng ở tây nam, đông nam.",
+ "summary_images": ["https://www.plonkit.net/images/slovakia/0_summary_sk.png"],
+ "toolkit": ["chữ viết & ngôn ngữ", "biển báo", "cột điện", "kiến trúc & nhà cửa", "địa hình & màu đất", "camera & xe Google"],
+ "confusions": [
+  { "with": "CZ", "how_to_tell": "Slovakia và Séc dùng chung rất nhiều mẹo (cột tiêu, hộ lan, cột điện, kiến trúc); phân biệt qua chữ cái riêng Ľ, Ô, Ä, biển chỉ đường mũi tên nhỏ để trắng, viền biển báo sát mép, phông chữ đậm hơn, và chữ 'ulica' trên biển tên đường" },
+  { "with": "HU", "how_to_tell": "Nhiều chi tiết như cửa chớp, mái đầu hồi, cột tiêu kiểu mới, ăng-ten băng dính cũng phổ biến ở Hungary nên không dùng riêng lẻ để chốt" }
+ ],
+ "cards": [
+  {
+   "id": "SK-001", "src": ["3quH"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu phản quang cam đôi",
+   "text": "Cột tiêu Slovakia có **hai phản quang cam** ở mặt trước và một phản quang trắng ở mặt sau; cũng có loại xanh, đỏ hiếm hơn. !!Chỉ Séc dùng đúng kiểu này!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 2, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_bollard.png", "maps": "https://goo.gl/maps/bWu6Pty5WTmSY4oRA" }]
+  },
+  {
+   "id": "SK-002", "src": ["F7is"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Hộ lan kiểu B rộng bản",
+   "text": "Slovakia và Séc dùng loại **hộ lan kiểu B rộng bản** riêng, không nước châu Âu nào khác dùng kiểu này. !!Slovakia đôi khi vẫn dùng loại khác!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_guardrail.png", "maps": "https://goo.gl/maps/5GXwMsePcP4JeZYW6" }]
+  },
+  {
+   "id": "SK-003", "src": ["p0qp"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột điện bê tông tròn, gắn đôi",
+   "text": "Cột điện tròn, bằng bê tông, thường **gắn thành đôi** là kiểu phổ biến nhất ở cả Slovakia và Séc.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_doublepole.png", "maps": "https://goo.gl/maps/CqLdA1Qym3eRMTny7" }]
+  },
+  {
+   "id": "SK-004", "src": ["MEKX"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đầu cột thanh kim loại ngắn",
+   "text": "Đầu cột điện Slovakia và Séc thường có **thanh kim loại ngắn** giữ sứ cách điện.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_poletops.png", "maps": "https://goo.gl/maps/2pQYufWqjPLtnRYr5" }]
+  },
+  {
+   "id": "SK-005", "src": ["Tqgf"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đầu cột hình tam giác ngược",
+   "text": "Hai thanh chống đỡ tạo hình **tam giác ngược** trên đầu cột đôi khi thấy ở Slovakia, Séc. !!Cũng có ở Đức, Albania, Serbia, Romania!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ","DE","AL","RS","RO"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_poletoptriangle.png", "maps": "https://goo.gl/maps/Pgpj1TUrJ4tvovUF7" }]
+  },
+  {
+   "id": "SK-006", "src": ["zSqS"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đầu cột ba chĩa, càng chếch lên",
+   "text": "Đầu cột dạng **ba chĩa** với hai càng chếch lên, số sứ có thể khác nhau nhưng hình chung giữ nguyên; ++kiểu hiếm này chỉ có ở Slovakia và Séc++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_poletop3.png", "maps": "https://maps.app.goo.gl/rwYw2noiWN6iwfSS9" }]
+  },
+  {
+   "id": "SK-007", "src": ["n4tG"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Đèn đường chân đế dày, bốn bu-lông",
+   "text": "Đèn đường với **chân đế dày**, gắn bằng các cặp bu-lông đối xứng, phổ biến ở cả hai nước; hình dạng chân đế có thể thay đổi.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_lampbase.png", "maps": "https://goo.gl/maps/ACMMFh4BgTYZwMFx9" }]
+  },
+  {
+   "id": "SK-008", "src": ["otzr"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Cột biển tạm sọc đỏ trắng",
+   "text": "Cột biển báo tạm hình vuông, sơn **sọc đỏ trắng**, thường gặp ở cả Slovakia và Séc.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_redwhitesignpost.png", "maps": "https://goo.gl/maps/dNUDNrAxFBuQv1348" }]
+  },
+  {
+   "id": "SK-009", "src": ["G4Pu"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên khúc cua trắng, đỏ",
+   "text": "Biển mũi tên chỉ khúc cua ở Slovakia, Séc nền **trắng, mũi tên đỏ**; hiếm hơn có loại nền vàng mũi tên đỏ.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_chevron.png", "maps": "https://goo.gl/maps/kmg3psVnbbXbToySA" }]
+  },
+  {
+   "id": "SK-010", "src": ["rf14"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột khí, cột nước sơn sọc",
+   "text": "Cột khí đốt, cấp nước sơn sọc kiểu giống cột báo tuyết, hay thấy ven đường. !!Nhiều nước châu Âu cũng sơn sọc cột tiện ích, phải kết hợp thêm manh mối khác!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_gaspoles.png", "maps": "https://goo.gl/maps/oxXvVtxBvJRN4dZ67" }]
+  },
+  {
+   "id": "SK-011", "src": ["9icq"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường mòn ba sọc",
+   "text": "Biển chỉ đường mòn đi bộ có **một sọc màu giữa hai sọc trắng**, đôi khi ghép thành mũi tên; phổ biến nhất ở Slovakia, Séc. !!Cũng gặp ở Ba Lan, Hungary, Đức!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["CZ","PL","HU","DE"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_trailmarkers.png", "maps": "https://goo.gl/maps/gZHYDxtcZurdoS5r5" }]
+  },
+  {
+   "id": "SK-012", "src": ["MoJ0"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà tập thể lắp ghép bảo trì tốt",
+   "text": "Nhà tập thể lắp ghép kiểu khối Đông Âu cũ được **bảo trì tốt, sơn màu sặc sỡ** là nét riêng của Slovakia, Séc. !!Ba Lan, Hungary cũng có nhưng ít hơn!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ","PL","HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_apartmentblocks.png", "maps": "https://goo.gl/maps/2TNh6cZqggE4zsmg6" }]
+  },
+  {
+   "id": "SK-013", "src": ["5mIL"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Mái ngói hình thoi",
+   "text": "Mái ngói **hình thoi** khá phổ biến ở Slovakia và Séc. !!Hungary cũng có phần nào!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 4, "confusable": ["CZ","HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_diamondroof.png", "maps": "https://goo.gl/maps/UzXtPnp17sU7m6nG8" }]
+  },
+  {
+   "id": "SK-014", "src": ["5j6v"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Ăng-ten băng dính xám",
+   "text": "Ăng-ten ô tô dán **băng dính xám** ở đầu hay gặp trong ảnh camera thế hệ 3 (Gen 3). !!Cũng thấy ở Hungary, Romania, Bulgaria!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ","HU","RO","BG"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_antenna.png", "maps": "https://goo.gl/maps/ReEe5mjtHzX51fir9" }]
+  },
+  {
+   "id": "SK-015", "src": ["lXWV"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe Google màu đen thế hệ 4",
+   "text": "Xe Google **màu đen** thế hệ 4 xuất hiện ở cả Slovakia và Séc; xe đen cũng có ở nhiều nước châu Âu khác.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/BlackCar.png", "maps": "https://maps.app.goo.gl/NRyb5wsAHBVuWW7Q6" }]
+  },
+  {
+   "id": "SK-016", "src": ["elyV"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe Google màu đỏ thế hệ 4",
+   "text": "Xe Google **màu đỏ** thế hệ 4 cũng gặp ở Slovakia và Séc, cũng như nhiều nước châu Âu khác.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/RedCar.png", "maps": "https://maps.app.goo.gl/bgDppwJ9pZyBTjts6" }]
+  },
+  {
+   "id": "SK-017", "src": ["cWSf"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển đen ghi số đường cuối cầu",
+   "text": "Cuối cầu ở camera thế hệ 4 (Gen 4) thường có **biển màu đen** ghi số hiệu đường ở bên trái.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_bridgemarker.png", "maps": "https://goo.gl/maps/WG9RcPvnMFnNwSAa8" }]
+  },
+  {
+   "id": "SK-018", "src": ["lyTP"], "section": "nhận diện", "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Ľ, Ô, Ä riêng của tiếng Slovak",
+   "text": "Tiếng Slovak và tiếng Séc rất giống nhau, cùng có dấu sắc trên nguyên âm (á, é, í, ó, ú, ý), nhưng ++chỉ tiếng Slovak có chữ **Ľ, Ô, Ä, Ŕ, Ĺ**++; tiếng Séc thì có Ř, Ě, Ů.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 1, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_language.png", "maps": "/images/slovakia/sk_language.png" }]
+  },
+  {
+   "id": "SK-019", "src": ["Lcdz"], "section": "nhận diện", "topic": "địa hình & màu đất",
+   "title": "Địa hình đổi từ núi sang bằng phẳng",
+   "text": "Địa hình Slovakia dao động giữa **rất nhiều núi** và hoàn toàn bằng phẳng. Séc nhìn chung đồi nhiều hơn nhưng ít núi cao hơn.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_landscape.png", "maps": "https://goo.gl/maps/PPj943HJ39dWPzBTA" }]
+  },
+  {
+   "id": "SK-020", "src": ["EpW7"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển chỉ đường xanh, mũi tên nhỏ để trắng",
+   "text": "Biển chỉ đường Slovakia nền xanh, **mũi tên trắng nhỏ để trống ruột**. !!Séc dùng mũi tên trắng lớn tô đặc!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_directionalsigns.png", "maps": "https://goo.gl/maps/ydpSakePAMYcEVv27" }]
+  },
+  {
+   "id": "SK-021", "src": ["p6ai"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Viền biển báo sát mép biển",
+   "text": "Biển báo Slovakia thường có **viền sơn sát mép** ngoài cùng. !!Biển Séc luôn có một dải nền chen giữa viền và mép biển!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_borderlesssigns.png", "maps": "https://goo.gl/maps/RSxweZcyr2ChkvGM7" }]
+  },
+  {
+   "id": "SK-022", "src": ["nCyZ"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển cao tốc viền trắng sát mép",
+   "text": "Biển cao tốc Slovakia nền xanh hoặc xanh lá, **viền trắng sát mép** biển. !!Biển cao tốc Séc có viền tách khỏi mép!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_highwaysigns.png", "maps": "https://maps.app.goo.gl/9ehyKQCRs9hGYVnV9" }]
+  },
+  {
+   "id": "SK-023", "src": ["dcqy"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển tên đường trắng, chữ xanh, viền đỏ",
+   "text": "Biển tên đường phổ biến nhất Slovakia nền trắng, **chữ xanh dương, viền đỏ mỏng**. !!Kiểu này cũng có ở Séc gần biên giới, nhưng biển Séc không bao giờ ghi chữ 'ulica'!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 2, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_streetsigns.png", "maps": "https://goo.gl/maps/Skx7gDYNJV2ZxZma6" }]
+  },
+  {
+   "id": "SK-024", "src": ["1BOY"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển số nhà trắng, viền mỏng",
+   "text": "Biển số nhà Slovakia thường nền **trắng, viền đỏ hoặc đen mỏng**.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_housenumbers.png", "maps": "https://goo.gl/maps/MUxaTwKw8Be7i7ZG9" }]
+  },
+  {
+   "id": "SK-025", "src": ["u6tR"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Đỉnh cột biển báo hở hoặc chụp mỏng",
+   "text": "Đỉnh cột biển báo Slovakia thường **để hở**, có chụp kim loại xám, hoặc chụp đen mỏng. !!Cột biển Séc thường có chụp đen dày!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_signpostcap.png", "maps": "https://goo.gl/maps/Nr9eESaNguFRWRJN6" }]
+  },
+  {
+   "id": "SK-026", "src": ["L3Hc"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Hai kiểu biển người đi bộ, năm sọc",
+   "text": "Slovakia dùng hai biển người đi bộ chính, đều có **năm sọc**: một kiểu vẽ người đeo thắt lưng, một kiểu sọc sát nhau. !!Kiểu thắt lưng cũng có ở Đức và Hungary, kiểu sọc sát rất hiếm ở Séc!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["DE","HU","CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_pedestriansign.png", "maps": "https://goo.gl/maps/5e64SzpHAZmUmMoT9" }]
+  },
+  {
+   "id": "SK-027", "src": ["nJkZ"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Phông chữ biển báo đậm",
+   "text": "Biển báo Slovakia thường dùng **phông chữ rất đậm**. !!Phông chữ trên biển Séc mảnh hơn nhiều!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_signfont.png", "maps": "https://goo.gl/maps/7KEmJeq7TK8ZiLVd6" }]
+  },
+  {
+   "id": "SK-028", "src": ["qom3"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Mốc km chia hai phần bằng vạch đen",
+   "text": "Mốc cây số Slovakia có **hai phần chia bởi vạch ngang đen**, phần trên ghi số hiệu đường. !!Mốc km của Séc không có vạch ngang đen!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_kmmarker.png", "maps": "https://goo.gl/maps/PDodafYBS2CgsCjd9" }]
+  },
+  {
+   "id": "SK-029", "src": ["VV2G"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển xe đạp dùng chữ C riêng",
+   "text": "Biển đường xe đạp Slovakia dùng ++chữ **C** làm biểu tượng, chỉ riêng nước này có++, hình dạng giống kiểu biển đường mòn Tiệp Khắc cũ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_cyclingsigns.png", "maps": "https://maps.app.goo.gl/ABXWKk2k79waodGZA" }]
+  },
+  {
+   "id": "SK-030", "src": ["fBwX"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Cửa chớp phổ biến hơn hẳn Séc",
+   "text": "**Cửa chớp** ở nhà dân phổ biến hơn nhiều so với Séc. !!Hungary cũng rất hay dùng cửa chớp!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ","HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_windowshutters.png", "maps": "https://goo.gl/maps/bnVmya82hXbgCW2T9" }]
+  },
+  {
+   "id": "SK-031", "src": ["n27y"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà quay cạnh ngắn ra đường, mái vát",
+   "text": "Nhiều nhà Slovakia quay **cạnh ngắn ra đường**, mái vát ở đầu hồi. !!Kiểu này phổ biến ở Hungary, ít gặp ở Séc!!",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["HU","CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_roofshape.png", "maps": "https://goo.gl/maps/4XYifseoGkYxqao19" }]
+  },
+  {
+   "id": "SK-032", "src": ["KXno"], "section": "nhận diện", "topic": "kiến trúc & nhà cửa",
+   "title": "Mái tôn xám, nhiều ở miền đông",
+   "text": "**Mái tôn màu xám** rất phổ biến, đặc biệt ở miền đông. !!Séc hiếm khi có, trừ vùng núi cao!!",
+   "scope": "chủ yếu miền đông", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_metalroofs.png", "maps": "https://goo.gl/maps/1Ex81rByW2yR7bar9" }]
+  },
+  {
+   "id": "SK-033", "src": ["o2Ei"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Ảnh thế hệ 3 mùa xuân",
+   "text": "Séc có nhiều ảnh camera thế hệ 3 (Gen 3) chụp mùa đông, còn Slovakia có nhiều ảnh **chụp vào mùa xuân**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_gen3spring.png", "maps": "https://goo.gl/maps/X5fhnhe8vjxJajiX6" }]
+  },
+  {
+   "id": "SK-034", "src": ["dpYP"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển giao cắt đường sắt có nền trắng",
+   "text": "Biển báo giao cắt đường sắt Slovakia có **nền hình chữ nhật màu trắng**. !!Biển của Séc không có nền!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_railwaycrossing.png", "maps": "https://goo.gl/maps/pBPJMPcfopSG3Zay7" }]
+  },
+  {
+   "id": "SK-035", "src": ["mWBL"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển nhỏ đôi khi có hai cột",
+   "text": "Biển báo nhỏ ở Slovakia đôi khi được cắm trên **hai cột song song**. !!Ở Séc, chỉ biển lớn mới hay có hai cột!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_doublesignpost.png", "maps": "https://goo.gl/maps/entBrFHLVqskdmak6" }]
+  },
+  {
+   "id": "SK-036", "src": ["j8QN"], "section": "nhận diện", "topic": "cột tiêu",
+   "title": "Cột tiêu kiểu mới, phản quang đỏ",
+   "text": "Slovakia gần đây đổi sang cột tiêu kiểu chuẩn châu Âu hình nêm, **phản quang đỏ mặt trước**, giống thiết kế của Hungary. !!Kiểu này vẫn còn rất hiếm gặp!!",
+   "scope": "còn rất hiếm gặp", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": ["HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_newbollard.png", "maps": "https://www.google.com/maps/@48.5515539,18.1190523,3a,15y,55.74h,65.4t/data=!3m7!1e1!3m5!1sZ5QVxIUgMkl9Nt97LuLxyw!2e0!5s20230601T000000!7i16384!8i8192?entry=ttu" }]
+  },
+  {
+   "id": "SK-037", "src": ["Isqn"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ, trụ trắng nhiều hơn Séc",
+   "text": "Cột điện gỗ và trụ đỡ bê tông trắng xuất hiện nhiều hơn ở Slovakia so với Séc, nhưng !!không ổn định, chỉ nên dùng để phá thế 50-50!!.",
+   "scope": "dùng khi khó phân biệt với Séc", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_woodenpole.png", "maps": "https://goo.gl/maps/D1jpScsDcf4TY49Z7" }]
+  },
+  {
+   "id": "SK-038", "src": ["PPvf"], "section": "vùng", "topic": "tên miền & điện thoại",
+   "title": "Số điện thoại 10 số, đầu là mã vùng",
+   "text": "Số điện thoại Slovakia có **10 chữ số**, 2-3 số đầu là mã vùng. !!Số điện thoại Séc thường không bắt đầu bằng số 0!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "region": "", "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_areacodes.png", "maps": "/images/slovakia/sk_areacodes.png" }]
+  },
+  {
+   "id": "SK-039", "src": ["0qNY"], "section": "vùng", "topic": "đường sá & vỉa hè",
+   "title": "Số hiệu đường tăng dần về phía đông",
+   "text": "Đường cao tốc không theo quy luật số. Đường 3 số từ 500-560 và đường 4 số thì ++số tăng dần từ tây sang đông++, giúp đoán vị trí gần đúng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "region": "", "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_roadnumbers_darkmode.webp", "maps": "/images/slovakia/sk_roadnumbers.png" }]
+  },
+  {
+   "id": "SK-040", "src": ["dRNN"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi cao ở miền trung, miền bắc",
+   "text": "Những ngọn núi cao nhất Slovakia nằm ở **miền trung và miền bắc** đất nước.",
+   "scope": "vùng tây nam và đông nam thì bằng phẳng", "uniqueness": "phổ biến", "weight": 2, "level": 4,
+   "region": "miền trung và miền bắc Slovakia (vùng núi)", "region_lat": 49.15, "region_lng": 20.0, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_topography.png", "maps": "/images/slovakia/sk_topography.png" }]
+  },
+  {
+   "id": "SK-041", "src": ["sfKN"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đồng bằng tây nam phẳng tít tắp",
+   "text": "Đồng bằng phía tây nam Slovakia **hoàn toàn bằng phẳng**, hiếm nơi khác trong nước phẳng như vậy. !!Séc cũng có vùng bằng phẳng nhưng hiếm khi phẳng tới tận chân trời!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5,
+   "region": "đồng bằng Danube ở tây nam Slovakia", "region_lat": 48.0, "region_lng": 17.7, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_westplains.png", "maps": "https://goo.gl/maps/b6cwnyWMAYhDq7jn8" }]
+  },
+  {
+   "id": "SK-042", "src": ["gKhC"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đồng bằng miền đông, núi ở xa",
+   "text": "Đồng bằng miền đông Slovakia rộng, **bằng phẳng**, có đồi núi bao quanh nhưng ở rất xa.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5,
+   "region": "đồng bằng miền đông Slovakia", "region_lat": 48.7, "region_lng": 21.8, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_eastplains.png", "maps": "https://goo.gl/maps/GhigyDQrSoW7Tcmz8" }]
+  },
+  {
+   "id": "SK-043", "src": ["4BtX"], "section": "vùng", "topic": "chữ viết & ngôn ngữ",
+   "title": "Miền nam có cộng đồng người Hungary",
+   "text": "Nhiều khu vực **miền nam Slovakia** có đông người gốc Hungary sinh sống, biển tên đường và biển thông tin ++viết song ngữ Slovak - Hungary++.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5,
+   "region": "dải biên giới phía nam giáp Hungary", "region_lat": 48.0, "region_lng": 19.0, "confusable": ["HU"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_hungarian.png", "maps": "https://goo.gl/maps/jg8wzpGorZd9yegH9" }]
+  },
+  {
+   "id": "SK-044", "src": ["uRTI"], "section": "vùng", "topic": "cột điện",
+   "title": "Cột điện vòng tròn vàng ở Nitra, Trnava",
+   "text": "Cột điện bê tông ở vùng **Nitra và Trnava** thường sơn **vòng tròn vàng** kèm số, đôi khi lan sang vùng lân cận. !!Chỉ tính hình tròn, hình khác nằm ở vùng khác!!",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5,
+   "region": "vùng Nitra và Trnava", "region_lat": 48.3, "region_lng": 18.0, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_yellowpolemarking.png", "maps": "https://goo.gl/maps/3K7s6X4x6oezDt5y6" }]
+  },
+  {
+   "id": "SK-045", "src": ["8If0"], "section": "vùng", "topic": "cột điện",
+   "title": "Đèn đường vàng chân xanh ở miền đông",
+   "text": "Đèn đường **vàng, chân đế xanh dương** chủ yếu thấy ở miền đông, trừ thành phố Zvolen (miền trung). !!Chỉ đúng với đúng tổ hợp màu này!!",
+   "scope": "trừ ngoại lệ thành phố Zvolen", "uniqueness": "hiếm", "weight": 3, "level": 5,
+   "region": "miền đông Slovakia", "region_lat": 48.9, "region_lng": 21.5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_yellowbluelampposts.png", "maps": "https://goo.gl/maps/qjkvuQBp2qas74Sa9" }]
+  },
+  {
+   "id": "SK-046", "src": ["bpnt"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Hai thung lũng núi cao ở miền bắc",
+   "text": "Miền bắc Slovakia có hai thung lũng rộng nằm giữa **núi cao, đỉnh nhọn**; hướng thung lũng và hướng tới ngọn núi gần nhất giúp phân biệt hai nơi.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5,
+   "region": "các thung lũng miền bắc Slovakia (dãy Tatra)", "region_lat": 49.2, "region_lng": 19.6, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_northvalley.png", "maps": "https://goo.gl/maps/mdJ9WazD3VsWmDiZ8" }]
+  },
+  {
+   "id": "SK-047", "src": ["mwCI"], "section": "điểm nổi bật", "topic": "cảnh quan & thực vật",
+   "title": "Rừng thông ở miền tây cùng",
+   "text": "**Rừng thông** khá phổ biến ở phần cực tây của Slovakia.",
+   "scope": "miền tây cùng", "uniqueness": "phổ biến", "weight": 1, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_pineforest.png", "maps": "https://goo.gl/maps/YJ3kEhXB9vvBpqh86" }]
+  },
+  {
+   "id": "SK-048", "src": ["5dso"], "section": "điểm nổi bật", "topic": "chữ viết & ngôn ngữ",
+   "title": "Biển song ngữ Rusyn ở đông bắc",
+   "text": "Vùng đông bắc tỉnh Prešov có biển vào thị trấn ++viết song ngữ bằng tiếng Rusyn, dùng chữ Kirin, gần với tiếng Ukraina++.",
+   "scope": "đông bắc tỉnh Prešov", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_rusyn.png", "maps": "https://goo.gl/maps/ysmkhGgQGZtKGsoo7" }]
+  },
+  {
+   "id": "SK-049", "src": ["L3Lc"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Bratislava, thành phố lớn có sông",
+   "text": "Bratislava không chỉ là thành phố lớn nhất Slovakia mà còn là ++thành phố lớn duy nhất có sông lớn chảy qua++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_bratislava.png", "maps": "https://goo.gl/maps/NhU19a3EK7KHCUWX9" }]
+  },
+  {
+   "id": "SK-050", "src": ["IJXC"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Bratislava, tàu điện màu đỏ",
+   "text": "Bratislava là một trong hai thành phố duy nhất của Slovakia có **tàu điện**, dùng màu đỏ.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_trams.png", "maps": "https://goo.gl/maps/L2judPPCa4DcUs277" }]
+  },
+  {
+   "id": "SK-051", "src": ["IJXC"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Košice, tàu điện vàng - xanh - trắng",
+   "text": "Košice là thành phố còn lại có tàu điện, dùng tông màu **vàng - xanh - trắng**. !!Xe buýt hai thành phố này dùng đúng màu tương ứng, nhưng xe buýt đỏ cũng có ở Prešov!!",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_trams.png", "maps": "https://goo.gl/maps/L2judPPCa4DcUs277" }]
+  },
+  {
+   "id": "SK-052", "src": ["uyAe"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Xe điện bánh hơi Žilina xanh - vàng",
+   "text": "Xe điện bánh hơi ở Žilina dùng tông màu **xanh lá - vàng - trắng**; cột treo dây điện, đôi khi kiêm đèn đường, cũng sơn vàng và xanh.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_trolleybuses.png", "maps": "https://maps.app.goo.gl/u48ApNfazthaPVca8" }]
+  },
+  {
+   "id": "SK-053", "src": ["NtUD"], "section": "điểm nổi bật", "topic": "biển báo",
+   "title": "Biển tên đường đỏ ở Skalica",
+   "text": "Thị trấn Skalica (tây bắc) có **biển tên đường màu đỏ** giống kiểu của Séc, nhưng phông chữ cách điệu hơn nên phân biệt được.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": ["CZ"],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_streetsign_skalica.png", "maps": "https://goo.gl/maps/tNFqMzdhxqD3JYih9" }]
+  },
+  {
+   "id": "SK-054", "src": ["rhBj"], "section": "điểm nổi bật", "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà gỗ hoạ tiết trắng ở Čičmany",
+   "text": "Làng Čičmany (vùng Žilina) nổi bật với những ngôi ++nhà gỗ nâu sẫm vẽ hoạ tiết đường kẻ trắng++ trên tường.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/slovakia/sk_cicmany.png", "maps": "https://goo.gl/maps/h3evNy7U51wXihBE8" }]
+  }
+ ],
+ "skipped": [
+  { "src": "jUQB", "reason": "ảnh tổng hợp" },
+  { "src": "XuGh", "reason": "chỉ là tiêu đề mục con, không có nội dung" },
+  { "src": "FIiW", "reason": "lời dẫn, ý đã đưa vào summary" },
+  { "src": "q2o9", "reason": "chỉ là tiêu đề mục con, không có nội dung" },
+  { "src": "1ELG", "reason": "lời dẫn, ý đã đưa vào summary" }
+ ]
+}

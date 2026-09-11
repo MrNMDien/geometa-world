@@ -1,0 +1,490 @@
+{
+ "slug": "argentina",
+ "code": "AR",
+ "name_vi": "Argentina",
+ "name_en": "Argentina",
+ "continent": "Nam Mỹ",
+ "subregion": "Nón Nam Mỹ",
+ "capital": "Buenos Aires",
+ "lat": -38.4,
+ "lng": -63.6,
+ "bbox": [-55.05, -73.5, -21.8, -53.6],
+ "location_vi": "Nằm ở phía nam Nam Mỹ, giáp Chile dọc dãy Andes ở phía tây, Bolivia và Paraguay ở phía bắc, Brazil, Uruguay và Đại Tây Dương ở phía đông; trải dài từ vùng cận nhiệt đới phía bắc tới Tierra del Fuego gần Nam Cực.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": ["Latin"],
+  "languages": ["tiếng Tây Ban Nha"],
+  "tld": ".ar",
+  "phone": "+54",
+  "hemisphere": "Nam bán cầu",
+  "plate": "Biển đen có chấm tròn đen ở giữa, hoặc biển trắng có dải xanh ở trên",
+  "road_lines": "Vạch nét đứt trắng, vạch đôi vàng, hoặc pha trộn cả hai",
+  "coverage": "Xe Google thế hệ 3 màu đen; có camera nhỏ (smallcam) thế hệ 4 gắn thấp hơn bình thường"
+ },
+ "summary": "Argentina trải dài gần hết chiều dài Nam Mỹ, từ vùng núi cao tây bắc tới Tierra del Fuego băng giá cực nam. ++Biển mũi tên khúc cua trắng-đỏ và biển số nền đen có chấm tròn là hai dấu hiệu chỉ riêng Argentina có++, rất đáng tin khi thấy được. Cột điện gỗ hình chữ A và xe Google đen thế hệ 3 cũng là dấu hiệu mạnh, dù vài nước Nam Mỹ khác có nét tương tự. Không có dấu hiệu rõ ràng thì cứ nghĩ tới Argentina trước, nếu thấy cảnh **đồng bằng rộng mở, thưa cây, thưa dân cư** — kiểu địa hình chiếm phần lớn diện tích nước này.",
+ "summary_images": ["https://www.plonkit.net/images/argentina/transparent-ar_summary_2026.png"],
+ "toolkit": ["biển số xe", "camera & xe Google", "cột điện", "biển báo", "vạch kẻ đường", "cảnh quan & thực vật"],
+ "confusions": [
+  { "with": "BR", "how_to_tell": "Biển số dải xanh trên, đất đỏ Misiones và rừng trồng Entre Ríos cũng giống nam Brazil; phải dựa thêm dấu hiệu khác" },
+  { "with": "PE", "how_to_tell": "Xe Google đen thế hệ 3 và camera nhỏ thế hệ 4 cũng có ở Peru" },
+  { "with": "UY", "how_to_tell": "Xe đen thế hệ 3, camera nhỏ, phản quang hộ lan vàng-đỏ và rừng trồng cũng có ở Uruguay; phân biệt qua hình dạng chân đỡ hộ lan" },
+  { "with": "BO", "how_to_tell": "Cột điện đôi và gạch đỏ tây bắc cũng gặp ở Bolivia; ruộng muối cũng có ở tây nam Bolivia" },
+  { "with": "CL", "how_to_tell": "Điểm camera cưỡi ngựa San Juan và cây thông Chile ở Neuquén cũng có bên phía Chile" }
+ ],
+ "cards": [
+  {
+   "id": "AR-001", "src": ["RNbN"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số đen có chấm tròn",
+   "text": "Biển số nền đen có ++chấm tròn đen ở giữa++, chỉ Argentina mới có kiểu này.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_License_Plate.png", "maps": "/images/argentina/Argentina_License_Plate.png" }]
+  },
+  {
+   "id": "AR-002", "src": ["RNbN"], "section": "nhận diện", "topic": "biển số xe",
+   "title": "Biển số trắng dải xanh trên đầu",
+   "text": "Biển số nền trắng có **dải xanh** ở phía trên. !!Kiểu dải xanh này cũng có ở Brazil!!, nên phải nhìn thêm dấu hiệu khác để chắc chắn.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": ["BR"],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_License_Plate.png", "maps": "/images/argentina/Argentina_License_Plate.png" }]
+  },
+  {
+   "id": "AR-003", "src": ["eF4M"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Xe Google đen thế hệ 3",
+   "text": "Ở thế hệ 3 (Gen 3), xe chụp ảnh Google tại Argentina màu **đen**. !!Trong Nam Mỹ, chỉ Peru và Uruguay cũng có xe đen thế hệ 3!!.",
+   "scope": "chỉ camera thế hệ 3", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["PE", "UY"],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/gen3car.png", "maps": "https://goo.gl/maps/G2wMckzUNWBMEZ636" }]
+  },
+  {
+   "id": "AR-004", "src": ["jAh5"], "section": "nhận diện", "topic": "camera & xe Google",
+   "title": "Camera nhỏ (smallcam) thế hệ 4",
+   "text": "Argentina có kiểu camera nhỏ thế hệ 4 (Gen 4), gắn **thấp hơn** bình thường, vệt mờ tròn khá to và có một chỗ lồi nhỏ phía trước. !!Trong Nam Mỹ, chỉ Peru và Brazil cũng có kiểu camera này!!.",
+   "scope": "chỉ camera smallcam thế hệ 4", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": ["PE", "BR"],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Smallcam Arg.png", "maps": "https://maps.app.goo.gl/3ycjvaCTW58rkH6eA" }]
+  },
+  {
+   "id": "AR-005", "src": ["97t1"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột điện tròn, 3 dây so le",
+   "text": "Cột điện bê tông tròn đỡ **3 dây điện xen kẽ so le** rất phổ biến ở Argentina.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_concrete_poles.png", "maps": "https://goo.gl/maps/JBFKdQj3jt5vSf16A" }]
+  },
+  {
+   "id": "AR-006", "src": ["97t1"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột điện đôi song song",
+   "text": "**Cột điện đôi** đứng song song nhau cũng là dấu hiệu tốt cho Argentina. !!Bolivia thỉnh thoảng cũng có cột đôi tương tự!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 4, "confusable": ["BO"],
+   "images": []
+  },
+  {
+   "id": "AR-007", "src": ["ouvs"], "section": "nhận diện", "topic": "cột điện",
+   "title": "Cột gỗ, có xà ngang hoặc không",
+   "text": "Cột điện gỗ khá phổ biến, có thể có **xà ngang** hoặc không. ++Cột gỗ hình chữ A chỉ có ở Argentina trong Nam Mỹ++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_wooden_poles.png", "maps": "https://goo.gl/maps/ozapAWjtKEukgmmK8" }]
+  },
+  {
+   "id": "AR-008", "src": ["GzEE"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Biển mũi tên khúc cua trắng-đỏ",
+   "text": "Argentina thường dùng biển mũi tên chỉ khúc cua **trắng-đỏ**. ++Đây là nước duy nhất ở châu Mỹ dùng kiểu biển này++.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 2, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_chevron.png", "maps": "https://goo.gl/maps/GEXihg1mK1zBW3tZ7" }]
+  },
+  {
+   "id": "AR-009", "src": ["fKN6"], "section": "nhận diện", "topic": "vạch kẻ đường",
+   "title": "Vạch đứt trắng hoặc đôi vàng",
+   "text": "Vạch kẻ đường chủ yếu là nét đứt màu **trắng**, vạch đôi màu **vàng**, hoặc pha trộn cả hai.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_roadlines.png", "maps": "https://goo.gl/maps/EA5BtLkC9fGcLJrJ7" }]
+  },
+  {
+   "id": "AR-010", "src": ["IHvK"], "section": "nhận diện", "topic": "biển báo",
+   "title": "Mốc km trắng, dải chữ đen",
+   "text": "Mốc cây số màu trắng, có **dải đen** ghi số hiệu đường ở phía trên.\n• Đường RN (quốc lộ) hiện màu trắng trên bản đồ.\n• Đường RP (đường tỉnh) hiện màu xanh lá.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 3, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/kmmarker.png", "maps": "https://maps.app.goo.gl/9nVcqmdtp3CsWiuS8" }]
+  },
+  {
+   "id": "AR-011", "src": ["bekw"], "section": "nhận diện", "topic": "hộ lan & rào chắn",
+   "title": "Phản quang vàng-đỏ trên hộ lan",
+   "text": "Hộ lan ở Argentina thường có **miếng phản quang hình chữ nhật vàng-đỏ**. !!Uruguay cũng có kiểu này, phân biệt bằng hình dạng chân đỡ hộ lan!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 3, "confusable": ["UY"],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Copy_of_Copy_of_Untitled_286_29.png", "maps": "https://goo.gl/maps/sSvVQbvNG6Y2rT4M8" }]
+  },
+  {
+   "id": "AR-012", "src": ["Bb04"], "section": "nhận diện", "topic": "cảnh quan & thực vật",
+   "title": "Cảnh quan trống trải, thưa dân",
+   "text": "Phần lớn Argentina khá **bằng phẳng, ít cây, thưa dân cư**. Không có dấu hiệu nào khác thì nên nghĩ tới Argentina khi thấy cảnh rộng mở, hoang vắng kiểu này.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 1, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_Barren_landscape.png", "maps": "https://goo.gl/maps/rZPh3RBFx378GuZcA" }]
+  },
+  {
+   "id": "AR-013", "src": ["VRyU"], "section": "vùng", "topic": "khác",
+   "title": "Taxi riêng theo từng thành phố",
+   "text": "Một số thành phố lớn của Argentina có màu và kiểu taxi riêng, nhận ra được nếu đã thuộc bản đồ các thành phố này.",
+   "scope": "một số thành phố lớn, xem ảnh", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "", "images": [{ "url": "https://www.plonkit.net/images/argentina/Argentina_Taxi_Map_v5.png", "maps": "/images/argentina/Argentina_Taxi_Map_v5.png" }]
+  },
+  {
+   "id": "AR-014", "src": ["VfW1"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi non ở miền tây xa",
+   "text": "Miền tây xa của Argentina, dọc dãy Andes, có địa hình **núi non**. !!Miền đông hiếm khi có núi!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "miền tây dọc dãy Andes", "region_lat": -37, "region_lng": -70,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Landscape_-_Western_Argentina.png", "maps": "https://goo.gl/maps/cd3Jdm4eNA3n4XHZ6" }]
+  },
+  {
+   "id": "AR-015", "src": ["46I8"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đất đỏ tỉnh Misiones",
+   "text": "**Đất đỏ** là đặc trưng của tỉnh Misiones. !!Brazil có vùng đất đỏ trông tương tự, nên nhìn thêm dấu hiệu khác trước khi chốt!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["BR"],
+   "region": "tỉnh Misiones", "region_lat": -27.0, "region_lng": -54.8,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_red_dirt.png", "maps": "https://goo.gl/maps/HLMvkgrTZQtPk57E8" }]
+  },
+  {
+   "id": "AR-016", "src": ["fy4M"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đất cát nhiều cây bụi Chaco/Formosa",
+   "text": "Ở hai tỉnh Chaco và Formosa thường thấy **đất cát** cùng thảm cây bụi và cây thấp rậm rạp.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Chaco và Formosa", "region_lat": -25.5, "region_lng": -60.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_chaco_formosa.png", "maps": "https://goo.gl/maps/H4CX5PAmBvdZqvXA7" }]
+  },
+  {
+   "id": "AR-017", "src": ["KkRF"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đồng cỏ xen rừng trồng rải rác",
+   "text": "Cùng khu vực Chaco/Formosa còn có **đồng cỏ** với vài mảng rừng trồng tách rời nhau.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 5, "confusable": [],
+   "region": "tỉnh Chaco và Formosa", "region_lat": -25.5, "region_lng": -60.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_grasslands.png", "maps": "https://goo.gl/maps/B66WoS8jhqovNqiWA" }]
+  },
+  {
+   "id": "AR-018", "src": ["KgOC"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Hồ nhỏ ven đường ở Buenos Aires",
+   "text": "Thỉnh thoảng thấy **hồ nhỏ sát đường** trong tỉnh Buenos Aires.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Buenos Aires", "region_lat": -36.8, "region_lng": -60.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_ba_lakes.png", "maps": "https://goo.gl/maps/MHXHqkxjUHsxXYpZA" }]
+  },
+  {
+   "id": "AR-019", "src": ["xvu6"], "section": "vùng", "topic": "đường sá & vỉa hè",
+   "title": "Đường đỏ, cỏ kim dài ở San Luis",
+   "text": "Đường **mặt đỏ** ven theo cỏ kim dài là đặc trưng của tỉnh San Luis.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh San Luis", "region_lat": -33.3, "region_lng": -66.3,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/sanluispavement.png", "maps": "https://maps.app.goo.gl/ErkoEjr2sLUmovoNA" }]
+  },
+  {
+   "id": "AR-020", "src": ["BOTl"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Đồng bằng hoang vắng miền trung-nam",
+   "text": "Cảnh **bằng phẳng, hoang vắng** kiểu này thường gặp ở miền trung-nam Argentina.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 4, "confusable": [],
+   "region": "miền trung-nam Argentina", "region_lat": -42, "region_lng": -68,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_midsouth.png", "maps": "https://goo.gl/maps/r8mdmv1gXZa8PuDB8" }]
+  },
+  {
+   "id": "AR-021", "src": ["WFi2"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cỏ thấp bằng, ít bụi cây cực nam",
+   "text": "Thảm thực vật **cỏ bằng phẳng**, rất ít bụi cây thế này gần như chắc chắn ở tỉnh Tierra del Fuego hoặc đông nam tỉnh Santa Cruz.",
+   "scope": "", "uniqueness": "hiếm", "weight": 4, "level": 4, "confusable": [],
+   "region": "tỉnh Tierra del Fuego và đông nam Santa Cruz", "region_lat": -51.5, "region_lng": -69.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_maxsouth.png", "maps": "https://goo.gl/maps/2R2pmizRAMrQQZ3t6" }]
+  },
+  {
+   "id": "AR-022", "src": ["IrVr"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Rừng trồng nhiều nhất ở Entre Ríos",
+   "text": "Phần lớn **rừng trồng** của Argentina nằm ở tỉnh Entre Ríos. !!Uruguay và nam Brazil cũng có rừng trồng tương tự, cần xem thêm dấu hiệu khác!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": ["UY", "BR"],
+   "region": "tỉnh Entre Ríos", "region_lat": -32.0, "region_lng": -59.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_tree_plantations.png", "maps": "https://goo.gl/maps/dPsuR1fcnALFAx3X8" }]
+  },
+  {
+   "id": "AR-023", "src": ["HSWC"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Rừng sồi phương nam ở Tierra del Fuego",
+   "text": "**Rừng sồi phương nam** thường thấy ở tỉnh Tierra del Fuego.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Tierra del Fuego", "region_lat": -54.5, "region_lng": -67.8,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_tierradelfuego_beechforests.png", "maps": "https://goo.gl/maps/3xSyJhAQ5q2SdQu48" }]
+  },
+  {
+   "id": "AR-024", "src": ["BjEa"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ Caranday lá hình quạt",
+   "text": "Cọ Caranday có **lá hình quạt** ngắn, mọc thưa thành rừng thuần loài. Phổ biến nhất ở Formosa, cũng gặp ở Chaco, Corrientes và bắc Santa Fe.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Formosa", "region_lat": -25.0, "region_lng": -59.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/carandaypalm.png", "maps": "https://maps.app.goo.gl/NnGFwoyJBY9WiKmW8" }]
+  },
+  {
+   "id": "AR-025", "src": ["6o3V"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ gốc Sierras de Córdoba",
+   "text": "Một loài cọ khác mọc ở vùng núi Sierras de Córdoba, lan sang San Luis và miền núi phía bắc. Nhận ra qua **lá hình quạt nhỏ gọn** và thân được **bọc lá khô**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "Sierras de Córdoba", "region_lat": -31.5, "region_lng": -64.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/carandaynotwaxpalm.png", "maps": "https://maps.app.goo.gl/93JfdzsVzZ94qG2PA" }]
+  },
+  {
+   "id": "AR-026", "src": ["ozI4"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ Butia yatay lá cong",
+   "text": "Cọ Butia yatay có **lá cong hình lông chim**, thường mọc nghiêng với chiều cao khác nhau. Phổ biến nhất ở Corrientes và Vườn quốc gia El Palmar, Entre Ríos.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Corrientes", "region_lat": -28.5, "region_lng": -58.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/butiayataypalm.png", "maps": "https://maps.app.goo.gl/gnzKKpy5nNdXcdGa9" }]
+  },
+  {
+   "id": "AR-027", "src": ["cc7y"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cọ Totai lá mảnh, đọt nhọn",
+   "text": "Cọ Totai có **lá mảnh nhỏ**, đọt hình mũi giáo và thân **trơn nhẵn**. Trồng làm cảnh khắp Argentina, nhưng mọc hoang chủ yếu ở Formosa, Chaco và Misiones.",
+   "scope": "trồng làm cảnh thì thấy khắp nơi, mọc hoang thì ở vùng trên", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Formosa, Chaco và Misiones", "region_lat": -25.5, "region_lng": -59.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/macawpalm.png", "maps": "https://maps.app.goo.gl/Tu5a1i6tDr2T67bJA" }]
+  },
+  {
+   "id": "AR-028", "src": ["2ZIl"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Xương rồng cardón vùng núi cao",
+   "text": "Xương rồng cardón mọc ở vùng núi cao Catamarca, Tucumán, Salta và Jujuy. Nhận ra qua dáng **hình chân đèn** và gai màu vàng nâu mờ.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "vùng Tây Bắc Argentina (Catamarca, Tucumán, Salta, Jujuy)", "region_lat": -24.5, "region_lng": -66.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/cardoncactus.png", "maps": "https://maps.app.goo.gl/iVYeMnTtgquUXb8Y6" }]
+  },
+  {
+   "id": "AR-029", "src": ["muxx"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Xương rồng dạng tăm nhiều nhánh",
+   "text": "Xương rồng thân cây nhiều nhánh, gai nhỏ như **tăm xỉa răng**, tập trung nhiều giữa Catamarca và Córdoba, cũng gặp ở vùng biên Chaco-Salta-Formosa.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "giữa tỉnh Catamarca và Córdoba", "region_lat": -28.5, "region_lng": -65.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/toothpickcactus.png", "maps": "https://maps.app.goo.gl/sbS6Sa47LCd23n7MA" }]
+  },
+  {
+   "id": "AR-030", "src": ["cqF0"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Hoa hướng dương dại Tây Bắc",
+   "text": "**Hoa hướng dương dại** mọc nhiều ở Salta, Jujuy và Tucumán.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Tây Bắc Argentina (Salta, Jujuy, Tucumán)", "region_lat": -24.5, "region_lng": -65.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/wildsunflower.png", "maps": "https://maps.app.goo.gl/xyYziDu9NJ5XNmRi7" }]
+  },
+  {
+   "id": "AR-031", "src": ["fwgj"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây caldén ở La Pampa",
+   "text": "Cây caldén là cây rụng lá cỡ lớn, **lá nhỏ, cành uốn lượn**, chủ yếu mọc ở tỉnh La Pampa.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh La Pampa", "region_lat": -36.5, "region_lng": -64.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/calden.png", "maps": "https://maps.app.goo.gl/CKsMNGLPbNNuujSg9" }]
+  },
+  {
+   "id": "AR-032", "src": ["HidJ"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cỏ pampas bông trắng bông xù",
+   "text": "Cỏ pampas là thực vật đặc trưng nhất của vùng Pampas, nhận ra qua **bông hoa trắng xù dài**.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "vùng Pampas", "region_lat": -35.0, "region_lng": -62.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/pampasgrass.png", "maps": "https://maps.app.goo.gl/BeHf9koMNfEg6Aea9" }]
+  },
+  {
+   "id": "AR-033", "src": ["uYP9"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng mía ở Tucumán",
+   "text": "**Ruộng mía** phổ biến nhất ở Tucumán, có thêm ở Salta và Jujuy.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Tucumán", "region_lat": -26.8, "region_lng": -65.2,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/sugarcane.png", "maps": "https://maps.app.goo.gl/VTB9GN2n76wvfUqv8" }]
+  },
+  {
+   "id": "AR-034", "src": ["Z4q5"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng lúa miến bông đỏ sẫm",
+   "text": "Ruộng lúa miến, nhận ra qua **bông hoa đỏ sẫm**, thấy nhiều nhất ở Santa Fe, Córdoba và Buenos Aires.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Santa Fe, Córdoba và Buenos Aires", "region_lat": -32.5, "region_lng": -61.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/sorghum.png", "maps": "https://maps.app.goo.gl/bDK22DtCZjeJDHat6" }]
+  },
+  {
+   "id": "AR-035", "src": ["DZIL"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng ngô miền bắc",
+   "text": "**Ruộng ngô** có ở hầu hết miền bắc Argentina, nhiều nhất ở Córdoba và Santiago del Estero.",
+   "scope": "", "uniqueness": "phổ biến", "weight": 1, "level": 5, "confusable": [],
+   "region": "tỉnh Córdoba và Santiago del Estero", "region_lat": -29.5, "region_lng": -63.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Corn2.png", "maps": "https://maps.app.goo.gl/zMpCYvJyCoDVZz3k9" }]
+  },
+  {
+   "id": "AR-036", "src": ["r2iz"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Ruộng hoa hướng dương nam Chaco",
+   "text": "Ruộng **hoa hướng dương** trồng nhiều nhất ở nam Chaco, ít hơn ở Buenos Aires và nam Córdoba.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Chaco (phía nam)", "region_lat": -27.5, "region_lng": -60.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/sunflower.png", "maps": "https://maps.app.goo.gl/wBXz9K6hnWat89Za7" }]
+  },
+  {
+   "id": "AR-037", "src": ["2AHH"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Hàng dương liễu thẳng ở Neuquén",
+   "text": "Từng **hàng cây dương liễu** mảnh và cao, trồng thành dãy đơn, rất phổ biến quanh Neuquén; vùng này cũng khá bằng phẳng.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Neuquén", "region_lat": -38.5, "region_lng": -68.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/neuquen_plantations.png", "maps": "https://maps.app.goo.gl/HoCRYGCWPpBcpZJT7" }]
+  },
+  {
+   "id": "AR-038", "src": ["XFL6"], "section": "vùng", "topic": "cột điện",
+   "title": "Cột gỗ móc kiểu Latvia",
+   "text": "Cột điện gỗ có **móc treo kiểu Latvia** chỉ thấy ở La Rioja và Mendoza trong số các tỉnh Argentina.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh La Rioja và Mendoza", "region_lat": -31.5, "region_lng": -68.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/la_Rioja_and_Mendoza_Pole.png", "maps": "https://goo.gl/maps/MYzrSvtMSxHYLb3o7" }]
+  },
+  {
+   "id": "AR-039", "src": ["NUPv"], "section": "vùng", "topic": "cột điện",
+   "title": "Cột điện một sứ cách điện ở Mendoza",
+   "text": "Ở Mendoza có loại cột điện gắn **một sứ cách điện** ở cạnh cột.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Mendoza", "region_lat": -33.0, "region_lng": -68.8,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/mendozapole.png", "maps": "https://maps.app.goo.gl/KeJPueMMMKVBdRYVA" }]
+  },
+  {
+   "id": "AR-040", "src": ["i6k7"], "section": "vùng", "topic": "cột điện",
+   "title": "Tem số trắng dọc cột ở Tucumán",
+   "text": "Cột điện ở Tucumán có **tem dán dọc màu trắng** ghi vài chữ số.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Tucumán", "region_lat": -26.8, "region_lng": -65.2,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/tucumanpolesticker.png", "maps": "https://maps.app.goo.gl/27jJ8FatUQVjDmZL6" }]
+  },
+  {
+   "id": "AR-041", "src": ["jKU1"], "section": "vùng", "topic": "cột tiêu",
+   "title": "Mốc đường tỉnh riêng ở Córdoba",
+   "text": "Đường tỉnh ở Córdoba có kiểu **mốc cây số riêng**, không giống mốc ở nơi khác.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Córdoba", "region_lat": -31.4, "region_lng": -64.2,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Cordoba_Markers.png", "maps": "https://goo.gl/maps/JHdE2ATDQgjnQEqW8" }]
+  },
+  {
+   "id": "AR-042", "src": ["06ge"], "section": "vùng", "topic": "biển báo",
+   "title": "Biển vàng ngã ba ở La Pampa",
+   "text": "Ngã ba đường ở La Pampa đôi khi có **biển vàng hình chữ nhật**, phía dưới vẽ mũi tên khúc cua, phía trên ghi số hiệu đường kèm mũi tên hai bên.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh La Pampa", "region_lat": -36.5, "region_lng": -64.5,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/LaPampa_Chevrons_Hint.png", "maps": "https://maps.app.goo.gl/Rv6DCaN4eAcxBkTT8" }]
+  },
+  {
+   "id": "AR-043", "src": ["kujK"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Gạch đỏ kiểu Bolivia ở tây bắc",
+   "text": "**Gạch đỏ** kiểu giống Bolivia xuất hiện ở tây bắc Argentina, nhất là phía tây Jujuy.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["BO"],
+   "region": "tỉnh Jujuy (phía tây)", "region_lat": -23.3, "region_lng": -65.8,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_bolivianbrick.png", "maps": "https://goo.gl/maps/n89tRGbXWB3MaNs19" }]
+  },
+  {
+   "id": "AR-044", "src": ["lP62"], "section": "vùng", "topic": "kiến trúc & nhà cửa",
+   "title": "Kiến trúc đá thạch anh Mar del Plata",
+   "text": "Mar del Plata và vùng lân cận (Miramar, Necochea) có kiến trúc riêng: **mặt tiền ốp đá thạch anh**, **mái ngói cam**, ga-ra liền nhà và hiên hình vòm.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "region": "thành phố Mar del Plata", "region_lat": -38.0, "region_lng": -57.55,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/mardelplataarchitecture.png", "maps": "https://maps.app.goo.gl/1w5mnrMmJ3Zuk5aS6" }]
+  },
+  {
+   "id": "AR-045", "src": ["mwYE"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Ruộng muối ở Jujuy",
+   "text": "**Ruộng muối** ở Argentina chủ yếu nằm ở Jujuy. !!Cũng có ở tây nam Bolivia và đông bắc Chile!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["BO", "CL"],
+   "region": "tỉnh Jujuy", "region_lat": -22.8, "region_lng": -66.3,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_salt_flats.png", "maps": "https://goo.gl/maps/8TGVHkvgBhCTepjx6" }]
+  },
+  {
+   "id": "AR-046", "src": ["knP3"], "section": "phủ sóng đặc biệt", "topic": "địa hình & màu đất",
+   "title": "Núi đỏ thung lũng RN68 nam Salta",
+   "text": "Dãy **núi đỏ** dọc thung lũng đường RN68 chỉ có ở nam Salta.",
+   "scope": "đường RN68, nam Salta", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/salta_canyon_gen4.png", "maps": "https://maps.app.goo.gl/BWCKZmBzgMp99vUV6" }]
+  },
+  {
+   "id": "AR-047", "src": ["Gsxd"], "section": "phủ sóng đặc biệt", "topic": "địa hình & màu đất",
+   "title": "Đá núi lửa trên đường RP43",
+   "text": "**Đá núi lửa** ở camera thế hệ 4 chỉ thấy trên đường RP43, phía nam Antofagasta de la Sierra, tây bắc Catamarca.",
+   "scope": "đường RP43, chỉ camera thế hệ 4", "uniqueness": "độc nhất", "weight": 5, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_volcanic_rocks.png", "maps": "https://goo.gl/maps/vHMArYKHbDDdPs3n6" }]
+  },
+  {
+   "id": "AR-048", "src": ["9ggu"], "section": "phủ sóng đặc biệt", "topic": "đường sá & vỉa hè",
+   "title": "Đường đất ngoằn ngoèo RN65",
+   "text": "Đoạn tây đường RN65 ở tây Tucumán nổi bật với **đường đất ngoằn ngoèo lên núi**, phần xa nhất còn lên tới tận trong mây.",
+   "scope": "đường RN65, tây Tucumán", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/arg_rn65.png", "maps": "https://maps.app.goo.gl/D9f7Kg6kdhCqPi3D9" }]
+  },
+  {
+   "id": "AR-049", "src": ["KCJo"], "section": "phủ sóng đặc biệt", "topic": "địa hình & màu đất",
+   "title": "Đất đỏ Vườn quốc gia Talampaya",
+   "text": "**Đất đỏ** cùng cảnh hoang vắng và dãy núi thấy trên đường RN76 qua Vườn quốc gia Talampaya, tây La Rioja.",
+   "scope": "đường RN76, Vườn quốc gia Talampaya", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_tampalaya.png", "maps": "https://goo.gl/maps/itauG7x3Vvn29S9c7" }]
+  },
+  {
+   "id": "AR-050", "src": ["Ipth"], "section": "vùng", "topic": "địa hình & màu đất",
+   "title": "Núi thấp phía tây Córdoba",
+   "text": "Dãy núi này nằm ở phía tây tỉnh Córdoba. !!Núi ở đây thấp hơn dãy núi miền tây xa (Andes)!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 4, "confusable": [],
+   "region": "tỉnh Córdoba (phía tây)", "region_lat": -31.8, "region_lng": -64.9,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_mendoza_mountains.png", "maps": "https://goo.gl/maps/nRzbvqXAtmrHAycL7" }]
+  },
+  {
+   "id": "AR-051", "src": ["63ID"], "section": "phủ sóng đặc biệt", "topic": "camera & xe Google",
+   "title": "Điểm camera cưỡi ngựa tây nam San Juan",
+   "text": "Điểm phủ camera đi bằng ngựa (trekker) nằm ở tây nam San Juan. !!Bên kia biên giới, Chile cũng có điểm tương tự!!.",
+   "scope": "tây nam San Juan", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["CL"],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ar_horse_trekker.png", "maps": "https://goo.gl/maps/5zv8F5K6hP8CRDbz6" }]
+  },
+  {
+   "id": "AR-052", "src": ["BMCC"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Vườn nho ngoại ô Mendoza",
+   "text": "Thấy **vườn nho** với núi ở phía tây và đất bằng ở phía đông thì nhiều khả năng đang ở ngoại ô Mendoza — vùng rượu vang dễ nhận biết nhất Argentina.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "region": "tỉnh Mendoza (ngoại ô)", "region_lat": -32.9, "region_lng": -68.85,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/arg_mendoza_vineyards.png", "maps": "https://goo.gl/maps/7TFR7E1erBAXUERY7" }]
+  },
+  {
+   "id": "AR-053", "src": ["UvI1"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Đồi cỏ ven biển nam Buenos Aires",
+   "text": "**Đồi cỏ bán ven biển** xuất hiện ở nam tỉnh Buenos Aires, nhất là đông bắc Bahía Blanca.",
+   "scope": "", "uniqueness": "hiếm", "weight": 2, "level": 5, "confusable": [],
+   "region": "tỉnh Buenos Aires (phía nam, gần Bahía Blanca)", "region_lat": -38.5, "region_lng": -61.8,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/arg_hills_gen4.png", "maps": "https://maps.app.goo.gl/EmWNxVJNg5hxSBd28" }]
+  },
+  {
+   "id": "AR-054", "src": ["MNox"], "section": "vùng", "topic": "cảnh quan & thực vật",
+   "title": "Cây thông Chile ở tây Neuquén",
+   "text": "Cây thông Chile mọc ở tây Neuquén, nhiều nhất dọc tỉnh lộ 23. !!Cũng thấy bên kia biên giới ở Chile!!.",
+   "scope": "", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": ["CL"],
+   "region": "tỉnh Neuquén (phía tây)", "region_lat": -39.5, "region_lng": -71.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/nequen_monkey_tree.png", "maps": "https://goo.gl/maps/3boXQw277G1AVyJXA" }]
+  },
+  {
+   "id": "AR-055", "src": ["UzNb"], "section": "vùng", "topic": "camera & xe Google",
+   "title": "Xe 'mùn cưa' vùng trung-nam",
+   "text": "Xe chụp ảnh có lớp **bụi cát mịn** phủ trên lưng đen là kiểu xe riêng của vùng trung-nam Argentina.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 3, "level": 5, "confusable": [],
+   "region": "miền trung-nam Argentina", "region_lat": -40.0, "region_lng": -68.0,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/sawdust_arg.png", "maps": "https://goo.gl/maps/NCoSZPkvGTWH1Ux57" }]
+  },
+  {
+   "id": "AR-056", "src": ["vOS7"], "section": "phủ sóng đặc biệt", "topic": "địa danh",
+   "title": "Đá tảng quanh hồ Ameghino",
+   "text": "Villa Dique Florentino Ameghino, đông bắc Chubut, được bao quanh bởi các **khối đá lớn**. Đôi khi thấy được cả đập nước ở phía tây.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/Villa_Dique_Florentino_Ameghino.png", "maps": "https://goo.gl/maps/VYRNpim5PSvopdXW7" }]
+  },
+  {
+   "id": "AR-057", "src": ["wj6M"], "section": "điểm nổi bật", "topic": "địa danh",
+   "title": "Comodoro Rivadavia dưới chân đồi Chenque",
+   "text": "Thành phố Comodoro Rivadavia xây trên sườn đồi Chenque, nhờ vậy khá dễ nhận ra.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 4, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/comodora_rivadavia.png", "maps": "https://goo.gl/maps/aQmVxHUeC3iC5QjP7" }]
+  },
+  {
+   "id": "AR-058", "src": ["tuz2"], "section": "phủ sóng đặc biệt", "topic": "mặt trời & khí hậu",
+   "title": "Tuyết tan trên đường RN293",
+   "text": "Cảnh **tuyết đang tan** thấy trên đoạn phía đông đường RN293, gần biên giới Chile, tây nam Santa Cruz.",
+   "scope": "đường RN293, tây nam Santa Cruz", "uniqueness": "hiếm", "weight": 3, "level": 5, "confusable": [],
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/rn293_gen4.png", "maps": "https://maps.app.goo.gl/DUGvVSQLeUzJhStQA" }]
+  },
+  {
+   "id": "AR-059", "src": ["IIWE"], "section": "vùng", "topic": "địa danh",
+   "title": "Núi tuyết phía bắc chỉ ở Ushuaia",
+   "text": "Nhìn thấy **núi tuyết ở phía bắc** thì chỉ có thể đang ở Ushuaia — thành phố cực nam Argentina, thủ phủ tỉnh Tierra del Fuego.",
+   "scope": "", "uniqueness": "độc nhất", "weight": 5, "level": 5, "confusable": [],
+   "region": "thành phố Ushuaia", "region_lat": -54.8, "region_lng": -68.3,
+   "images": [{ "url": "https://www.plonkit.net/images/argentina/ushuaia.png", "maps": "https://goo.gl/maps/aHu4QSB71AK6pJmN9" }]
+  }
+ ],
+ "skipped": [
+  { "src": "spCT", "reason": "ảnh tổng hợp" }
+ ]
+}

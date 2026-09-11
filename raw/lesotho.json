@@ -1,0 +1,353 @@
+{
+ "slug": "lesotho",
+ "title": "Lesotho",
+ "code": "LS",
+ "cat": [
+  "Africa"
+ ],
+ "updatedAt": "2026-07-04T00:00:00.000Z",
+ "source": "plonkit.net/lesotho",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Lesotho",
+   "items": [
+    {
+     "id": "LdAN",
+     "kind": "centeredImage",
+     "section": "Identifying Lesotho",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/0_summary_lesotho.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "TZam",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "All coverage in Lesotho is **Generation 3**. In almost all locations, the back of a **white** Google car without an antenna is visible.",
+      "NOTE: Among southern African countries, Eswatini, Botswana and South Africa also have the same white car in Generation 3 coverage.",
+      "While Botswana and Eswatini only have Generation 3 coverage, South Africa also has Generation 2 and Generation 4 coverage. In addition, Generation 3 coverage is somewhat rare in South Africa."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Car_meta.png",
+       "maps": "https://goo.gl/maps/PK8NwNS3Zok1yCA6A"
+      }
+     ]
+    },
+    {
+     "id": "kxM2",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "One of the best ways to identify the country are the characteristic ‘**Lesotho mountains**’. They are bare and treeless, often have tabletop-like shapes, and recognizable horizontal rocky ridgelines.",
+      "Depending on where you are in the country, the mountains can vary a bit in appearance. Especially inland areas towards the southeast, where they appear more like [rolling green hills](https://goo.gl/maps/uRYrjkWN2cmHuVEx6) rather than isolated tabletop mountains. However, you will still often be able to see the [horizontal rocky ridges](https://goo.gl/maps/MVrsuyyabZ25F6YH7)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Lesotho_mountains.png",
+       "maps": "https://goo.gl/maps/Nq6giZuHZuTNmkTt7"
+      }
+     ]
+    },
+    {
+     "id": "JzJz",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Lesotho uses long white licence plates with **blue** text. If partially unblurred, you may see the [Mokorotlo hat](https://en.wikipedia.org/wiki/Mokorotlo) symbol on the left."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Lesotho_License_Plate.png",
+       "maps": "/images/lesotho/Lesotho_License_Plate.png"
+      }
+     ]
+    },
+    {
+     "id": "kqbl",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Lesotho uses **yellow outer lines** and white inner lines.",
+      "NOTE: These are also found in the other four southern African countries."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Road_lines.png",
+       "maps": "https://goo.gl/maps/ReggmYP1bDLvZzRy6"
+      }
+     ]
+    },
+    {
+     "id": "0ojD",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Some roads have unique **triple middle lines**, consisting of two solid lines with a dashed line in between.",
+      "NOTE: These are also found in the other four southern African countries, but nowhere else in the world."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Triple_road_lines.png",
+       "maps": "https://goo.gl/maps/ivnDRFo19e2ukgGe7"
+      }
+     ]
+    },
+    {
+     "id": "t2FE",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Like the four other Southern African countries, Lesotho drives on the **left**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Driving_side.png",
+       "maps": "https://goo.gl/maps/JSAz42fCg3b2hkEJA"
+      }
+     ]
+    },
+    {
+     "id": "mefQ",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "In rural areas, you will often see traditional **round huts** with thatched roofs.",
+      "NOTE: These are less common in the other four southern African countries, but can still be seen."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Traditional_huts2.png",
+       "maps": "https://goo.gl/maps/Vz5UWqorAUAkz7vG6"
+      }
+     ]
+    },
+    {
+     "id": "njvL",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "These **agave plants** are common throughout the countryside and often a good clue for the country."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Agave.png",
+       "maps": "https://goo.gl/maps/GU5WE2weMnhFiqMU8"
+      }
+     ]
+    },
+    {
+     "id": "Ne2W",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Grasslands in Lesotho primarily consist of **short grass**.",
+      "NOTE: This is mostly useful to distinguish Lesotho from Eswatini, which famously has a lot of tall grass."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Short_grass.png",
+       "maps": "https://goo.gl/maps/Uwp5vKH5X3oWjsSq9"
+      }
+     ]
+    },
+    {
+     "id": "fu9e",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Many people in Lesotho wear **traditional clothing**. Most recognizably, a lot of people can be seen wearing a [Basotho woollen blanket](https://en.wikipedia.org/wiki/Basotho_blanket)."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Traditional_clothing.png",
+       "maps": "https://goo.gl/maps/n51avXLx2feZfeDQ6"
+      }
+     ]
+    },
+    {
+     "id": "4i78",
+     "kind": "tip",
+     "section": "Identifying Lesotho",
+     "text": [
+      "Lesotho is a very rural society. You will often see a lot of **free-roaming livestock** on Lesotho’s roads: most commonly cows, but also horses, donkeys, and other farm animals."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Livestock.png",
+       "maps": "https://goo.gl/maps/NQMV9xwjPjVCwo766"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regional/district-specific clues",
+   "items": [
+    {
+     "id": "7YgM",
+     "kind": "tip",
+     "section": "Regional/district-specific clues",
+     "text": [
+      "Coverage in Lesotho is **very sparse**, particularly in the southeastern half, where it’s mostly limited to yellow roads. All urban coverage is found in the northwest."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/ls_coverage.png",
+       "maps": "/images/lesotho/ls_coverage.png"
+      }
+     ]
+    },
+    {
+     "id": "rdOK",
+     "kind": "tip",
+     "section": "Regional/district-specific clues",
+     "text": [
+      "Lesotho can be roughly divided into two regions, based on landscape: flat and mountainous.",
+      "In the **flat region**, the road itself runs through a mostly flat or hilly landscape. “Flat” is a bit of a misnomer, as you will usually still see tabletop-like mountains around you. However they will usually be significantly further away from the road, giving you a more clear line of sight. This “flat” part is the region with the most coverage, settlements and agriculture."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Flat_Lesotho.png",
+       "maps": "https://goo.gl/maps/YQWRgiVHLma1bfcB6"
+      }
+     ]
+    },
+    {
+     "id": "ed3U",
+     "kind": "tip",
+     "section": "Regional/district-specific clues",
+     "text": [
+      "Conversely, in the **mountainous part**, the road will usually be directly on the side of the mountain, instead of slightly away from it. The mountains are often large, closer to the road, and covered in green grass.",
+      "Coverage in the mountainous part of Lesotho is very sparse: there are only 6 main roads (and a couple of very small off-roads) with coverage, meaning that you can learn each road by heart if you feel so inclined."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Mountainous_Lesotho.png",
+       "maps": "https://goo.gl/maps/U93FdwHKwfh7eZJN6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "q6tO",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "There are two large man-made water reservoirs in the mountainous part of Lesotho, which can be seen from several road sections.",
+      "The larger Katse reservoir is visible from parts of the A25. The smaller Mohale reservoir is visible from an off-road of the A3.",
+      "NOTE: Do not confuse these with the [small industrial lake](https://goo.gl/maps/E2pkBCdJhdXoezCD9) found near the Letseng diamond mine."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Reservoirs.png",
+       "maps": "https://goo.gl/maps/yGCxxjNpMm9aMB5t8"
+      }
+     ]
+    },
+    {
+     "id": "ylee",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The section of the A2 between Maseru and Mafeteng has by far the **best road quality** in all of Lesotho."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/A2_road_quality.png",
+       "maps": "https://goo.gl/maps/FR7SfP3UGAjjPZWP7"
+      }
+     ]
+    },
+    {
+     "id": "k5TG",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "On a section of the A25, just east of the big reservoir, the camera is covered in **raindrops** in one direction."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Raindrops.png",
+       "maps": "https://goo.gl/maps/YauJmmSZemc7ebRa8"
+      }
+     ]
+    },
+    {
+     "id": "qWpp",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "Several sections of the A5 south of Nyakosoba are under construction. As a result, you will often see a sort of temporary “bollard” next to the road, consisting of a **stick** that is mostly painted** white**.",
+      "Even on sections without the bollard, you can often recognize this road, as it is a wide dirt road with very dark brown soil."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/White_construction_bollard.png",
+       "maps": "https://goo.gl/maps/xQ568u9GPqLMKoKR9"
+      }
+     ]
+    },
+    {
+     "id": "uroc",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The road going from Ramatsediso to **Sehlabathebe NP**, in the southeast on the border with South Africa, is very recognizable. Consider guessing there if the following three things are all true for your location:",
+      "- Unpaved road with light brown soil.",
+      "- Good weather with little fluffy clouds.",
+      "- Grassy landscape high in the mountains.",
+      "You will also often be able to see exposed, light-coloured rocks next to the road."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Sehlabathebe.png",
+       "maps": "https://goo.gl/maps/yPgXFUYj3ddAeX9e9"
+      }
+     ]
+    },
+    {
+     "id": "p4dx",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "The only city with a significantly **urbanised downtown** area is Maseru, the capital. All other towns have a very provincial feel in comparison to Maseru.",
+      "Note that the suburbs of Maseru can still have a very rural feel."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Maseru.png",
+       "maps": "https://goo.gl/maps/cTatdqkYHfBRnimK6"
+      }
+     ]
+    },
+    {
+     "id": "EKt9",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "Qacha's Nek is a very recognizable town that is located far away from most other towns, on the southeastern border with South Africa.",
+      "It is situated right in the middle of **green mountains**, and it had noticeably **bad weather** when the Google car drove there."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/lesotho/Qachas_Nek.png",
+       "maps": "https://goo.gl/maps/5zG7CxMUsBbhpJZQ9"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

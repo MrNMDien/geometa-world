@@ -1,0 +1,1678 @@
+{
+ "slug": "oman",
+ "code": "OM",
+ "name_vi": "Oman",
+ "name_en": "Oman",
+ "continent": "Châu Á",
+ "subregion": "Tây Á (Trung Đông)",
+ "capital": "Muscat",
+ "lat": 21,
+ "lng": 57,
+ "bbox": [
+  16.6,
+  51.9,
+  26.4,
+  59.8
+ ],
+ "location_vi": "Nằm ở đông nam bán đảo Ả Rập, giáp UAE ở phía bắc, Ả Rập Xê Út và Yemen ở phía tây, mặt đông và nam giáp biển Ả Rập; có phần tách rời là bán đảo Musandam giáp eo biển Hormuz.",
+ "facts": {
+  "drive_side": "phải",
+  "scripts": [
+   "chữ Ả Rập"
+  ],
+  "languages": [
+   "tiếng Ả Rập"
+  ],
+  "tld": ".om",
+  "phone": "+968",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Xe tư nhân biển vàng, xe thương mại biển đỏ",
+  "road_lines": "Vạch mép vàng, vạch giữa trắng",
+  "coverage": "Chụp bằng xe bán tải trắng, phần lớn bị làm mờ hoàn toàn"
+ },
+ "summary": "Oman là nước vùng Vịnh dùng **chữ Ả Rập**, phần lớn lãnh thổ là **sa mạc khô cằn** xen núi đá ở hai đầu bắc và nam. Ảnh Street View chụp bằng xe bán tải trắng thường bị làm mờ hoàn toàn, chỉ còn thấy ăng-ten hoặc đầu xe. !!Rất giống UAE về địa hình, biển báo và kiến trúc!!, nên phải dựa vào chi tiết nhỏ hơn như ++màu và tem trên thùng rác theo tỉnh++ hay hướng ăng-ten để thu hẹp vùng.",
+ "summary_images": [
+  "https://www.plonkit.net/images/oman/0_1_copy.png"
+ ],
+ "toolkit": [
+  "địa hình & màu đất",
+  "chữ viết & ngôn ngữ",
+  "biển báo",
+  "cột điện",
+  "đường sá & vỉa hè",
+  "thương hiệu & cửa hàng"
+ ],
+ "confusions": [
+  {
+   "with": "AE",
+   "how_to_tell": "UAE có núi khô, biển báo, cột sọc đen trắng, bó vỉa và kiến trúc rất giống Oman; phải nhìn thêm màu tem thùng rác hoặc hướng ăng-ten"
+  },
+  {
+   "with": "QA",
+   "how_to_tell": "Qatar cũng dùng biển chỉ đường xanh và đôi khi cột điện cao thế đỏ trắng như Oman, nhưng cột điện nói chung ít hơn hẳn"
+  },
+  {
+   "with": "IL",
+   "how_to_tell": "Israel cũng dùng vạch mép vàng vạch giữa trắng như Oman, nhưng cảnh quan và chữ viết khác hẳn"
+  },
+  {
+   "with": "JO",
+   "how_to_tell": "Jordan cũng dùng vạch mép vàng vạch giữa trắng như Oman, nhưng cảnh quan và chữ viết khác hẳn"
+  },
+  {
+   "with": "SA",
+   "how_to_tell": "Cồn cát đỏ gần biên giới Ả Rập Xê Út có thể trông giống một phần sa mạc Ả Rập Xê Út"
+  }
+ ],
+ "cards": [
+  {
+   "id": "OM-001",
+   "src": [
+    "EFME"
+   ],
+   "section": "nhận diện",
+   "topic": "địa hình & màu đất",
+   "title": "Sa mạc chiếm phần lớn, núi khô hai đầu",
+   "text": "Phần lớn Oman là **sa mạc gần như không có cây cối**. Miền trung và nam bằng phẳng, còn bờ biển phía bắc có núi khô cằn giống UAE; bờ biển phía nam cũng có núi nhưng đỡ khô hơn.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/2.png",
+     "maps": "https://maps.app.goo.gl/QsacAzjhyZ1tvvoV6"
+    }
+   ]
+  },
+  {
+   "id": "OM-002",
+   "src": [
+    "FKcd"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Xe Google đi vào nhiều đường mòn giữa sa mạc",
+   "text": "Xe chụp ảnh của Oman đi vào rất nhiều **đường mòn nhỏ giữa sa mạc**, không chỉ đường chính.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Screenshot (645).png",
+     "maps": "https://maps.app.goo.gl/PbJGJawgobwYduaN8"
+    }
+   ]
+  },
+  {
+   "id": "OM-003",
+   "src": [
+    "n8zU"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số vàng xe tư nhân, đỏ xe thương mại",
+   "text": "Biển số xe tư nhân thường **màu vàng**, còn xe thương mại dùng biển đỏ.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/3.png",
+     "maps": "/images/oman/3.png"
+    }
+   ]
+  },
+  {
+   "id": "OM-004",
+   "src": [
+    "qr8t"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Xe bán tải trắng, hay bị làm mờ hoàn toàn",
+   "text": "Toàn bộ ảnh Oman chụp bằng **xe bán tải trắng**; xe thường bị **làm mờ hoàn toàn**, đôi khi chỉ thấy ăng-ten hoặc đầu xe.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/oman_blurred.png",
+     "maps": "https://maps.app.goo.gl/EWGzrD16Ew1PasxS9"
+    }
+   ]
+  },
+  {
+   "id": "OM-005",
+   "src": [
+    "5QM5"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Ngôn ngữ chính thức là chữ Ả Rập",
+   "text": "Ngôn ngữ chính thức của Oman là **chữ Ả Rập**. !!Do du lịch phát triển, biển báo hay có thêm tiếng Anh, giống với UAE!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/5.png",
+     "maps": "/images/oman/5.png"
+    }
+   ]
+  },
+  {
+   "id": "OM-006",
+   "src": [
+    "vDCC"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch mép vàng, vạch giữa trắng",
+   "text": "Đường ở Oman dùng **vạch mép vàng** và **vạch giữa trắng**. !!Kiểu vạch này cũng phổ biến ở UAE, Israel, Jordan, và đôi khi ở Qatar!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 2,
+   "confusable": [
+    "AE",
+    "IL",
+    "JO",
+    "QA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/6.png",
+     "maps": "https://maps.app.goo.gl/D8WcCeZV4WDxpm8s8"
+    }
+   ]
+  },
+  {
+   "id": "OM-007",
+   "src": [
+    "ZG0K"
+   ],
+   "section": "nhận diện",
+   "topic": "đường sá & vỉa hè",
+   "title": "Bó vỉa sọc đen vàng",
+   "text": "**Bó vỉa sọc đen vàng** khá phổ biến ở Oman. !!UAE cũng thường dùng loại bó vỉa tương tự!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/7.png",
+     "maps": "https://maps.app.goo.gl/LX3vwzB1smFzpaLD6"
+    }
+   ]
+  },
+  {
+   "id": "OM-008",
+   "src": [
+    "eWEb"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà đá sáng màu, khối vuông nhưng cầu kỳ",
+   "text": "Nhà ở Oman thường xây bằng **đá sáng màu**, dáng **khối vuông** nhưng khá cầu kỳ, thường có hàng rào cùng tông với cổng còn cầu kỳ hơn. !!Nhà ở UAE thường trông rất giống vậy!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/8.png",
+     "maps": "https://maps.app.goo.gl/EAXcemN3tQxv4ZJb6"
+    }
+   ]
+  },
+  {
+   "id": "OM-009",
+   "src": [
+    "WjNO"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển chỉ đường nền xanh, chữ trắng song ngữ",
+   "text": "Biển chỉ đường **nền xanh chữ trắng**, thường ghi cả tiếng Ả Rập và tiếng Anh. !!UAE và Qatar cũng dùng kiểu biển tương tự!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [
+    "AE",
+    "QA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/9.png",
+     "maps": "https://maps.app.goo.gl/eX6WDZ3P6mFCGERw5"
+    }
+   ]
+  },
+  {
+   "id": "OM-010",
+   "src": [
+    "hxXh"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Cột biển báo sọc đen trắng",
+   "text": "Nhiều cột biển báo ở Oman có **sọc đen trắng**. !!Trong vùng Trung Đông, chỉ Oman và UAE dùng cột sọc kiểu này!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/10.png",
+     "maps": "https://maps.app.goo.gl/yTZLdAuXBERbfqUJ9"
+    }
+   ]
+  },
+  {
+   "id": "OM-011",
+   "src": [
+    "zoUC"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột gỗ 3 kiểu đầu, nhiều hơn UAE, Qatar",
+   "text": "Oman thường dùng **cột gỗ**, với 3 kiểu đầu cột phổ biến. Cột điện nói chung xuất hiện nhiều hơn hẳn so với UAE hay Qatar.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "AE",
+    "QA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/11.png",
+     "maps": "https://maps.app.goo.gl/oGiMBDMdsjyYF3mz6"
+    }
+   ]
+  },
+  {
+   "id": "OM-012",
+   "src": [
+    "zoUC"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Đầu cột tam giác kim loại - riêng Oman",
+   "text": "++Kiểu đầu cột có tam giác kim loại phía trên cột gỗ chỉ có ở Oman++. Một kiểu khác có sứ cách điện gắn lệch sang một bên.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 4,
+   "confusable": [],
+   "images": []
+  },
+  {
+   "id": "OM-013",
+   "src": [
+    "80ME"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Biển mũi tên đen vàng, số mũi tên rất nhiều",
+   "text": "Biển mũi tên chỉ khúc cua ở Oman **màu đen vàng**, với số lượng mũi tên nhiều bất thường.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/13.png",
+     "maps": "https://maps.app.goo.gl/7mMFSN9vxF6LxDnR8"
+    }
+   ]
+  },
+  {
+   "id": "OM-014",
+   "src": [
+    "Bmam"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột điện cao thế sơn đỏ trắng",
+   "text": "Cột điện cao thế sơn theo mảng **đỏ trắng** khá phổ biến ở Oman. !!Kiểu sơn này cũng hiếm gặp ở Qatar!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "QA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/12.png",
+     "maps": "https://maps.app.goo.gl/F2VqiFzwgyEAUqUZ8"
+    }
+   ]
+  },
+  {
+   "id": "OM-015",
+   "src": [
+    "DD2W"
+   ],
+   "section": "nhận diện",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Thùng rác có logo 3 lá và chữ 'be'ah'",
+   "text": "Phần lớn thùng rác ở Oman là nhựa đen hoặc kim loại xám, có **logo 3 lá** và chữ **'be'ah'** bên dưới. !!Thùng rác ở UAE đôi khi ghi 'bee'ah' (2 chữ e) và thường sặc sỡ hơn!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/14.png",
+     "maps": "https://maps.app.goo.gl/8uMkASkjiUESC6EC6"
+    }
+   ]
+  },
+  {
+   "id": "OM-016",
+   "src": [
+    "wuX6"
+   ],
+   "section": "nhận diện",
+   "topic": "thương hiệu & cửa hàng",
+   "title": "Taxi trắng có mảng sườn màu cam",
+   "text": "Taxi Oman **màu trắng**, có mảng sườn xe màu cam ở hai bên.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Snimek_obrazovky_670.png",
+     "maps": "https://maps.app.goo.gl/FgLbXQ3pxRpBvzSP9"
+    }
+   ]
+  },
+  {
+   "id": "OM-017",
+   "src": [
+    "cWlW"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Núi khô cằn giống đông UAE ở miền bắc",
+   "text": "Miền bắc Oman có **địa hình núi khô cằn**, giống với miền đông UAE.",
+   "scope": "bờ biển phía nam thỉnh thoảng cũng có núi tương tự",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "AE"
+   ],
+   "region": "miền bắc Oman",
+   "region_lat": 23.5,
+   "region_lng": 57.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/15.png",
+     "maps": "https://maps.app.goo.gl/LzShg7UNPqEYrAeZA"
+    }
+   ]
+  },
+  {
+   "id": "OM-018",
+   "src": [
+    "v23h"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồi thoải, cây bụi và thung lũng xanh quanh Salalah",
+   "text": "Gần bờ biển nam, đặc biệt quanh Salalah, là vùng **đồi thoải**, thường có nền đất đá, cây bụi nhỏ và vài thung lũng khá xanh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Salalah, bờ biển nam",
+   "region_lat": 17.02,
+   "region_lng": 54.09,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/16.png",
+     "maps": "https://maps.app.goo.gl/9zXN8iVTbRgHNv3AA"
+    }
+   ]
+  },
+  {
+   "id": "OM-019",
+   "src": [
+    "ROkr"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Núi rậm cây bụi xanh, gồ ghề ở bắc Nizwa",
+   "text": "Núi ở bắc Nizwa có lượng **cây bụi xanh** nhiều bất thường so với miền bắc nói chung, đá gồ ghề và nhọn hơn hẳn núi đồi thoải ở miền nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bắc Nizwa",
+   "region_lat": 22.95,
+   "region_lng": 57.53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/45.png",
+     "maps": "https://maps.app.goo.gl/diDSqi9NHkp1bLb28"
+    }
+   ]
+  },
+  {
+   "id": "OM-020",
+   "src": [
+    "vKos"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Sa mạc cát, bụi xanh vàng nhạt đông bắc",
+   "text": "Sa mạc cát với **cây bụi xanh vàng nhạt** thấy ở đông bắc Oman, chủ yếu phía nam và tây Bidiyah.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đông bắc Oman, quanh Bidiyah",
+   "region_lat": 22.45,
+   "region_lng": 58.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/17.png",
+     "maps": "https://maps.app.goo.gl/afVocFToyoPKZ6b68"
+    }
+   ]
+  },
+  {
+   "id": "OM-021",
+   "src": [
+    "5ml1"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đường đất giữa cồn cát hồng cam, nam Bidiyah",
+   "text": "Phía nam Bidiyah có vài đường đất đi qua địa hình hơi lượn sóng, **cát màu hồng cam** và bụi vàng nhạt nhỏ, chủ yếu chạy hướng nam-tây nam giữa các cồn cát dài thấp.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "nam Bidiyah",
+   "region_lat": 22.2,
+   "region_lng": 58.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/18.png",
+     "maps": "https://maps.app.goo.gl/iLFgAHpkpyoiaSmBA"
+    }
+   ]
+  },
+  {
+   "id": "OM-022",
+   "src": [
+    "JOck"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Đồng bằng ven biển phẳng, núi thoải phía bắc",
+   "text": "Salalah nằm trên **đồng bằng ven biển bằng phẳng**, xung quanh phía bắc là núi thoải.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Salalah",
+   "region_lat": 17.02,
+   "region_lng": 54.09,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/21.png",
+     "maps": "https://maps.app.goo.gl/sJ547581EnT7b5aJA"
+    }
+   ]
+  },
+  {
+   "id": "OM-023",
+   "src": [
+    "kcH3"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Đảo Masirah - đất xám, vạch giữa trắng riêng",
+   "text": "Đảo Masirah có địa hình khô, hơi đồi, đất thường **xám** với bụi cây màu nâu. Đường 51 vòng quanh đảo thường chỉ có **vạch giữa trắng**, không có vạch mép. Camera trước xe ở đảo này hơi bị nhòe.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "đảo Masirah",
+   "region_lat": 20.42,
+   "region_lng": 58.85,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/22.png",
+     "maps": "https://maps.app.goo.gl/rttPwmQK3eZJyXvC8"
+    }
+   ]
+  },
+  {
+   "id": "OM-024",
+   "src": [
+    "HEHv"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cây keo tán ô, nhiều nhất ở miền bắc",
+   "text": "**Cây keo** (acacia), thân thấp và tán phẳng như cái ô, mọc nhiều nhất ở miền bắc Oman, nhưng cũng gặp dọc phần còn lại của bờ biển.",
+   "scope": "cũng gặp dọc bờ biển còn lại",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền bắc Oman",
+   "region_lat": 23.6,
+   "region_lng": 57.8,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/23.png",
+     "maps": "https://maps.app.goo.gl/QqTxNHGpPv8bs72y8"
+    }
+   ]
+  },
+  {
+   "id": "OM-025",
+   "src": [
+    "t06U"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền chà là dọc bờ biển phía bắc",
+   "text": "**Đồn điền chà là** phổ biến nhất dọc bờ biển phía bắc. !!Quanh Salalah thì lại là dừa, không phải chà là!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "bờ biển phía bắc Oman",
+   "region_lat": 24.3,
+   "region_lng": 56.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/24.png",
+     "maps": "https://maps.app.goo.gl/YojG6qt8SHf5AUBz5"
+    }
+   ]
+  },
+  {
+   "id": "OM-026",
+   "src": [
+    "6sjg"
+   ],
+   "section": "vùng",
+   "topic": "địa hình & màu đất",
+   "title": "Cồn cát đỏ gần biên giới Ả Rập Xê Út",
+   "text": "**Cồn cát màu đỏ** thấy gần biên giới Ả Rập Xê Út và sâu hơn trong miền trung Oman.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "SA"
+   ],
+   "region": "biên giới Ả Rập Xê Út và miền trung Oman",
+   "region_lat": 19.5,
+   "region_lng": 54,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Oman Red Dunes.png",
+     "maps": "https://maps.app.goo.gl/xpeEQvinksB7u6gL6"
+    }
+   ]
+  },
+  {
+   "id": "OM-027",
+   "src": [
+    "3yxy"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Đường ống dẫn khí song song với đường, quanh Fahud",
+   "text": "**Đường ống dẫn khí** chạy song song với đường phổ biến nhất quanh Fahud, tỉnh Ad Dhahirah, nhưng cũng gặp ở nhiều túi khác thuộc miền trung-nam.",
+   "scope": "cũng gặp nhiều túi khác ở miền trung-nam",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Fahud, tỉnh Ad Dhahirah",
+   "region_lat": 22.32,
+   "region_lng": 56.48,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Oman Pipes.png",
+     "maps": "https://maps.app.goo.gl/KEDhYjtxqPibZTzJ8"
+    }
+   ]
+  },
+  {
+   "id": "OM-028",
+   "src": [
+    "WJdu"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Màu thùng rác giúp thu hẹp vùng",
+   "text": "Có thể dùng **màu thùng rác** để thu hẹp vị trí trong Oman. !!Vùng tô màu tím trên bản đồ là nơi màu thùng bị trộn lẫn, không chắc chắn!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/25.png",
+     "maps": "/images/oman/25.png"
+    }
+   ]
+  },
+  {
+   "id": "OM-029",
+   "src": [
+    "rqum"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Số trên thùng rác cho biết tỉnh, khu vực",
+   "text": "Nhiều thùng rác có một dãy số: hai số đầu cho biết **tỉnh**, hai số sau chia nhỏ hơn nữa trong tỉnh đó. !!Không phải mã khu vực nào cũng được liệt kê đầy đủ!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/26.png",
+     "maps": "/images/oman/26.png"
+    }
+   ]
+  },
+  {
+   "id": "OM-030",
+   "src": [
+    "mBfi"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác đen, tem đen ở Al Buraimi",
+   "text": "Thùng rác **đen với tem đen** ở mặt trước thấy ở tỉnh Al Buraimi, Ash Sharqiyah North và Muscat.",
+   "scope": "cũng gặp ở Ash Sharqiyah North, Muscat",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Al Buraimi",
+   "region_lat": 24.25,
+   "region_lng": 55.79,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/27.png",
+     "maps": "https://maps.app.goo.gl/UnHTERzHUNMn8hSVA"
+    }
+   ]
+  },
+  {
+   "id": "OM-031",
+   "src": [
+    "O076"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác xám, tem đen ở tỉnh Ad Dhahirah",
+   "text": "Thùng rác **xám với tem đen** ở mặt trước thấy ở tỉnh Ad Dhahirah.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Ad Dhahirah",
+   "region_lat": 23.22,
+   "region_lng": 56.52,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/28.png",
+     "maps": "https://maps.app.goo.gl/B24PPPvPfoa9Dt63A"
+    }
+   ]
+  },
+  {
+   "id": "OM-032",
+   "src": [
+    "JI8b"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác đen, tem trắng - Ad Dakhiliyah, Dhofar",
+   "text": "Thùng rác **đen với tem trắng** thấy ở tỉnh Ad Dakhiliyah, phía nam tỉnh Dhofar và tỉnh Muscat.",
+   "scope": "cũng gặp ở nam Dhofar, Muscat",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Ad Dakhiliyah",
+   "region_lat": 22.93,
+   "region_lng": 57.53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/29.png",
+     "maps": "https://maps.app.goo.gl/DojkvJgngsgEjCMZ8"
+    }
+   ]
+  },
+  {
+   "id": "OM-033",
+   "src": [
+    "muqQ"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác xám, tem trắng ở Ad Dakhiliyah",
+   "text": "Thùng rác **xám với tem trắng** phổ biến ở tỉnh Ad Dakhiliyah, đôi khi cũng gặp ở Dhofar.",
+   "scope": "đôi khi gặp ở Dhofar",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Ad Dakhiliyah",
+   "region_lat": 22.93,
+   "region_lng": 57.53,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/30.png",
+     "maps": "https://maps.app.goo.gl/ZWFmrCwsN2C8ryjM9"
+    }
+   ]
+  },
+  {
+   "id": "OM-034",
+   "src": [
+    "2Xid"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác đen không tem ở Al Batinah South",
+   "text": "Thùng rác **đen không có tem** chủ yếu ở tỉnh Al Batinah South và phía bắc Al Khaburah thuộc Al Batinah North. !!Thùng đen ở khắp Oman đôi khi cũng trông như không có tem, nên cần cẩn thận!!.",
+   "scope": "cũng gặp bắc Al Khaburah, Al Batinah North",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Al Batinah South",
+   "region_lat": 23.39,
+   "region_lng": 57.42,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/31.png",
+     "maps": "https://maps.app.goo.gl/784f7ZbRJBBStPN17"
+    }
+   ]
+  },
+  {
+   "id": "OM-035",
+   "src": [
+    "HDvc"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác xám, không tem - Al Batinah North",
+   "text": "Thùng rác **xám không có tem ở mặt trước** thấy ở tỉnh Al Batinah North. !!Có thể có tem ở mặt bên!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "tỉnh Al Batinah North",
+   "region_lat": 24.35,
+   "region_lng": 56.71,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/32.png",
+     "maps": "https://maps.app.goo.gl/onnYRbcJ3Fpxi7ps7"
+    }
+   ]
+  },
+  {
+   "id": "OM-036",
+   "src": [
+    "SjQ3"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác đen nhỏ kiểu phương Tây ở Muscat",
+   "text": "Thùng rác đen nhỏ **kiểu phương Tây** thấy ở Muscat và phía đông tỉnh Al Batinah North.",
+   "scope": "cũng gặp phía đông Al Batinah North",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Muscat",
+   "region_lat": 23.61,
+   "region_lng": 58.59,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/33.png",
+     "maps": "https://maps.app.goo.gl/A3snXzYEcCVzxiBR7"
+    }
+   ]
+  },
+  {
+   "id": "OM-037",
+   "src": [
+    "XuIA"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Thùng rác tem sọc đỏ trắng ở Muscat",
+   "text": "Thùng rác ở tỉnh Muscat hay có tem **sọc đỏ trắng hình mũi tên** ở mặt bên.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Muscat",
+   "region_lat": 23.61,
+   "region_lng": 58.59,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/34.png",
+     "maps": "https://maps.app.goo.gl/zpk85yrYVeM7FQjM6"
+    }
+   ]
+  },
+  {
+   "id": "OM-038",
+   "src": [
+    "nfDe"
+   ],
+   "section": "vùng",
+   "topic": "khác",
+   "title": "Tem mặt bên thùng rác báo hiệu tỉnh bờ bắc",
+   "text": "Bất kể màu gì, nếu thùng rác có tem ở **mặt bên**, vị trí chắc chắn thuộc một trong các tỉnh bờ biển phía bắc.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 4,
+   "confusable": [],
+   "region": "các tỉnh bờ biển phía bắc Oman",
+   "region_lat": 23.7,
+   "region_lng": 57.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/35.png",
+     "maps": "https://maps.app.goo.gl/zbe7o1FF79YbwxyRA"
+    }
+   ]
+  },
+  {
+   "id": "OM-039",
+   "src": [
+    "zeu8"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ăng-ten chĩa thẳng lên, chủ yếu quanh và tây Muscat",
+   "text": "Ăng-ten dạng thường, **chĩa thẳng lên trên**, chủ yếu thấy quanh và phía tây Muscat, cũng như trên cao tốc tây bắc; một vài túi khác ở Al Buraimi và Sohar.",
+   "scope": "cũng gặp ở Al Buraimi, Sohar",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Muscat",
+   "region_lat": 23.5,
+   "region_lng": 58.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/39.png",
+     "maps": "https://maps.app.goo.gl/UEfLNug5qmotxRZa7"
+    }
+   ]
+  },
+  {
+   "id": "OM-040",
+   "src": [
+    "iwBJ"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ăng-ten chĩa về phía trước chỉ ở Muscat",
+   "text": "++Ăng-ten chĩa về phía trước chỉ thấy trong và quanh Muscat++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "Muscat",
+   "region_lat": 23.61,
+   "region_lng": 58.59,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/40.png",
+     "maps": "https://maps.app.goo.gl/6b5LtK2eb4Jv2GEi7"
+    }
+   ]
+  },
+  {
+   "id": "OM-041",
+   "src": [
+    "I0iI"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Dải núi đông Mirbat, gồ ghề hơn dải núi Salalah",
+   "text": "Dải núi phía đông Mirbat giống dải núi Salalah nhưng **rõ nét hơn**; địa hình ngay phía nam gồ ghề và nhiều đồi hơn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Mirbat Ridge Oman.png",
+     "maps": "https://maps.app.goo.gl/wLk7AwvfdM8oUWbB9"
+    }
+   ]
+  },
+  {
+   "id": "OM-042",
+   "src": [
+    "hang"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Núi đơn độc hình vương miện, đông nam Nizwa",
+   "text": "Một ngọn núi đơn độc thấy được từ xa, đông nam Nizwa, **rộng hơn cao**, có hình dạng như **vương miện**.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Sinaw Mountain.png",
+     "maps": "https://maps.app.goo.gl/u9W8zj5CSWSsETtW9"
+    }
+   ]
+  },
+  {
+   "id": "OM-043",
+   "src": [
+    "WvdB"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Sa mạc xám bắc Adam, nhiều dãy núi xa",
+   "text": "Ngay phía bắc Adam là sa mạc phẳng đất **xám**, với một dải núi dài về phía nam, hai đồi nhỏ tròn hơn ở phía đông và đông nam, còn núi khác thấy được cả phía bắc và tây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/19.png",
+     "maps": "https://maps.app.goo.gl/jk5q1jJ26qntSpEaA"
+    }
+   ]
+  },
+  {
+   "id": "OM-044",
+   "src": [
+    "NCuJ"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Adam - ảnh hay mù, chỉ thấy núi hướng bắc",
+   "text": "Trong và gần Adam, ảnh thường khá **mù**, vẫn thấy được dải núi/đồi ở phía bắc như hint trước, đôi khi chỉ 1 hoặc 2 ngọn. !!Khác với phía bắc Adam, ở đây không thấy núi ở hướng nào khác!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/20.png",
+     "maps": "https://maps.app.goo.gl/jMWHQNEkenbSdvL4A"
+    }
+   ]
+  },
+  {
+   "id": "OM-045",
+   "src": [
+    "tnDu"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Mảng đất nông nghiệp xanh quanh Ubar",
+   "text": "Quanh thị trấn Ubar có thể thấy các **mảng đất nông nghiệp xanh** giữa sa mạc.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/43.png",
+     "maps": "https://maps.app.goo.gl/vt14zhr4J1SWDWsC6"
+    }
+   ]
+  },
+  {
+   "id": "OM-046",
+   "src": [
+    "UPn7"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "khác",
+   "title": "Giàn khoan dầu quanh Amal, đường 39, tây bắc Fahud",
+   "text": "**Giàn khoan dầu** thấy phổ biến quanh Amal, đôi khi dọc đường 39, cũng như tây bắc Fahud thuộc tỉnh Ad Dhahirah.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Oman Oil Drills.png",
+     "maps": "https://maps.app.goo.gl/8K4uqtxaMzdZib2d9"
+    }
+   ]
+  },
+  {
+   "id": "OM-047",
+   "src": [
+    "VaWE"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Núi bao quanh toàn bộ - Al Amarat",
+   "text": "Nếu bị **núi bao quanh mọi hướng** trong một khu vực có vẻ đô thị, khả năng cao đang ở Al Amarat, ngay đông nam Muscat.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/46.png",
+     "maps": "https://maps.app.goo.gl/FuRjezjsC15Tzcon9"
+    }
+   ]
+  },
+  {
+   "id": "OM-048",
+   "src": [
+    "5EZS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Fahud - đồi gập ghềnh, hạ tầng dầu khí",
+   "text": "Thị trấn Fahud rất đặc trưng nhờ **dải đồi gập ghềnh, nghiêng dốc**, kết hợp với nhiều **đường ống và hạ tầng liên quan dầu khí**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Fahud Oman.png",
+     "maps": "https://maps.app.goo.gl/jGgTA2QRwzSiF4C28"
+    }
+   ]
+  },
+  {
+   "id": "OM-049",
+   "src": [
+    "gjTm"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Musandam - núi khô nhất, tông cam, đá nghiêng",
+   "text": "Tỉnh Musandam giống UAE hơn phần còn lại của Oman, do núi **khô hơn hẳn** và thường ám **tông màu cam**. Núi có lớp đá xếp chéo (dipping beds) cũng khá phổ biến. !!Phần lớn đất liền Oman tuy khô nhưng núi vẫn còn ít cây bụi!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "AE"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/Musandam Hint 2.png",
+     "maps": "https://maps.app.goo.gl/vY4Use6icQYYLXKS9"
+    }
+   ]
+  },
+  {
+   "id": "OM-050",
+   "src": [
+    "tSZ6"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Musandam ven biển - vách đá sát đường, biển tây",
+   "text": "Một phần ảnh ở vùng tách rời Musandam là ven biển, với **vách đá** thường sát ngay bên đường. Phần lớn (không phải tất cả) đoạn này có biển ở hướng tây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/44.png",
+     "maps": "https://maps.app.goo.gl/vpdQJYMn7TGwhSM27"
+    }
+   ]
+  },
+  {
+   "id": "OM-051",
+   "src": [
+    "SviY"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường đi Ả Rập Xê Út, lề rất rộng",
+   "text": "Đường đi Ả Rập Xê Út xuất phát từ Ibri có sa mạc phẳng, đất **hồng xám**, cùng **lề đường rất rộng** và mặt đường rất tốt. Đoạn phía nam chạy thẳng hướng đông bắc, đoạn phía bắc uốn khúc hơn và có nhiều bụi cây hơn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "SA"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/48.png",
+     "maps": "https://maps.app.goo.gl/VDpBACLAgstbydF46"
+    }
+   ]
+  },
+  {
+   "id": "OM-052",
+   "src": [
+    "KQ3f"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường tây Fahud - hỏng, không vạch kẻ",
+   "text": "Giống đường trên nhưng ở phía tây Fahud, đất cũng hồng xám. Khác biệt là mặt đường **xấu, không có vạch kẻ**, và hướng đi là đông nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/49.png",
+     "maps": "https://maps.app.goo.gl/hNANZpsk1YG4FmHU9"
+    }
+   ]
+  },
+  {
+   "id": "OM-053",
+   "src": [
+    "l5p8"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đường 29 nam Ibri - núi thấp lởm chởm",
+   "text": "Đường 29 phía nam Ibri có cảnh quan khá nhiều bụi cây, núi thấp và lởm chởm ở phía đông đường. **Ánh nắng thấp ở hướng tây bắc** là dấu hiệu đặc trưng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/50.png",
+     "maps": "https://maps.app.goo.gl/52uqxRdhrg1dcVwk7"
+    }
+   ]
+  },
+  {
+   "id": "OM-054",
+   "src": [
+    "hirx"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "vạch kẻ đường",
+   "title": "Đoạn nam đường 29 chỉ có vạch giữa trắng",
+   "text": "Đoạn phía nam đường 29 chỉ có **vạch giữa trắng**, cùng cảnh sa mạc xám cát, khá riêng biệt.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/51.png",
+     "maps": "https://maps.app.goo.gl/bSrnMLB5yTuYkFaD8"
+    }
+   ]
+  },
+  {
+   "id": "OM-055",
+   "src": [
+    "W4Kz"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường 31 - sa mạc sáng, lề rộng, vạch mờ",
+   "text": "Đoạn dài của đường 31 có sa mạc phẳng **sáng màu**, **lề đường rộng**, vạch kẻ thường mờ, và thời tiết hay hơi âm u.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/52.png",
+     "maps": "https://maps.app.goo.gl/GixoLGrCBFWbfoq98"
+    }
+   ]
+  },
+  {
+   "id": "OM-056",
+   "src": [
+    "5P9r"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường 31 chia làn - duy nhất qua sa mạc",
+   "text": "++Đoạn chia làn của đường 31 là đường chia làn duy nhất đi qua sa mạc phẳng++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/53.png",
+     "maps": "https://maps.app.goo.gl/tDYj39vGPmejb2Wm6"
+    }
+   ]
+  },
+  {
+   "id": "OM-057",
+   "src": [
+    "BH5p"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đường 32 bắc Duqm - sa mạc đồi, hướng bắc",
+   "text": "Đường 32 phía bắc Duqm đi qua sa mạc **có đồi**, theo hướng chung là bắc.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/55.png",
+     "maps": "https://maps.app.goo.gl/7dSo1DQTVQVnrZRt9"
+    }
+   ]
+  },
+  {
+   "id": "OM-058",
+   "src": [
+    "3ymS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Ash Sharqiyah North - lề rộng, sa mạc tối hơn",
+   "text": "Qua tỉnh Ash Sharqiyah North, lề đường vẫn **rộng như đường 31** nhưng sa mạc **tối màu hơn** và nhiều bụi cây, cây xanh hơn; một đoạn dài có trời âm u. Càng xa hơn về phía bắc thì càng nhiều đồi và cây cối.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/56.png",
+     "maps": "https://maps.app.goo.gl/w8piGiii6AxjKxkV9"
+    }
+   ]
+  },
+  {
+   "id": "OM-059",
+   "src": [
+    "m9r7"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đường 35 - đồi núi, bụi xanh, cột đèn cong",
+   "text": "Đường 35 nằm giữa đồi núi, mặt đất chủ yếu **phủ bụi cây xanh**. **Cột đèn cong** đặt đều đặn ở phía đông bắc đường.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/57.png",
+     "maps": "https://maps.app.goo.gl/2dH4PYrjFWbbTXpKA"
+    }
+   ]
+  },
+  {
+   "id": "OM-060",
+   "src": [
+    "t0HH"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đường 37 chung chung, nhận ra qua góc đường",
+   "text": "Đường 37 đi hướng tây bắc qua sa mạc phẳng khá chung chung; **góc đường** là manh mối tốt nhất. Nửa phía nam thấy đường dây điện lớn ở hướng đông bắc, nửa phía bắc lại có **ảnh lúc hoàng hôn** khá riêng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/58.png",
+     "maps": "https://maps.app.goo.gl/t37m4WKcagMdqeFR8"
+    }
+   ]
+  },
+  {
+   "id": "OM-061",
+   "src": [
+    "4S9b"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đường 39 - lề đường hẹp, gần như không có",
+   "text": "Đường 39 cũng khá chung chung, cách nhận ra tốt nhất là **lề đường rất hẹp hoặc gần như không có**. Phần phía tây có thể khá đồi nhưng nhìn chung sa mạc vẫn phẳng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/59.png",
+     "maps": "https://maps.app.goo.gl/8Zrx6pdbNUsf9fL88"
+    }
+   ]
+  },
+  {
+   "id": "OM-062",
+   "src": [
+    "LudA"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đường 41 ven biển - cát rất sáng",
+   "text": "Đường 41 ven biển có một trong những cảnh **cát sáng nhất** Oman, thỉnh thoảng thấy bờ biển ở xa. Đoạn chạy bắc-nam thấy được một **dải núi ở xa về hướng tây**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/60.png",
+     "maps": "https://maps.app.goo.gl/Tc9BgSCESSpdfSPQ9"
+    }
+   ]
+  },
+  {
+   "id": "OM-063",
+   "src": [
+    "0Tbz"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đường 41 đoạn tây - lề rộng, đất đỏ",
+   "text": "Đoạn phía tây đường 41 có lề rộng như đường 31, nhưng hướng đi **tây bắc hơn** và đất có màu **đỏ hơn**. Nửa phía đông có ảnh trời **âm u**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/61.png",
+     "maps": "https://maps.app.goo.gl/D7ybcEuDuzcB4c8A6"
+    }
+   ]
+  },
+  {
+   "id": "OM-064",
+   "src": [
+    "GuYj"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đường 42/49 đông Salalah - vách đá cao ven biển",
+   "text": "Đường 42/49 phía đông Salalah là đường ven biển đẹp, có nhiều **vách đá cao, sáng màu**; thường thấy được bờ biển.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/62_copy.png",
+     "maps": "https://maps.app.goo.gl/XmnuTctbjTSoq2oK8"
+    }
+   ]
+  },
+  {
+   "id": "OM-065",
+   "src": [
+    "KCpU"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Nam Shalim - trời âm u, có đường dây điện",
+   "text": "Ngay phía nam Shalim là một đoạn ảnh **âm u**, có đường dây điện ở phía tây đường, nhưng chỉ ở phần phía bắc của cao nguyên gần đó.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/63.png",
+     "maps": "https://maps.app.goo.gl/b9XfKn8WGKmUXsNZ9"
+    }
+   ]
+  },
+  {
+   "id": "OM-066",
+   "src": [
+    "Y1wA"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Bắc Shalim - đường 42 thành đường đất rất rộng",
+   "text": "Phía bắc Shalim, đường 42 chuyển thành **đường đất không trải nhựa rất rộng**, đất khá sáng màu; thỉnh thoảng thấy giàn khoan dầu ở xa.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/64.png",
+     "maps": "https://maps.app.goo.gl/y45y4KcrnMR4B8Ze9"
+    }
+   ]
+  },
+  {
+   "id": "OM-067",
+   "src": [
+    "HxCO"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Đông nam Ubar - hướng tây bắc, có nhà dân",
+   "text": "Đường phía đông nam Ubar đi hướng **tây bắc**, có đường dây điện bên trái đường; thường thấy dấu hiệu có người ở như trang trại hay nhà cửa. !!Đừng nhầm với đường 37 có góc tương tự nhưng hoang vắng hơn, đôi khi có ảnh hoàng hôn!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/65.png",
+     "maps": "https://maps.app.goo.gl/GSnavuMUaRBY69qU6"
+    }
+   ]
+  },
+  {
+   "id": "OM-068",
+   "src": [
+    "IhpD"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đường 43 nam Ubar, không nhựa, ảnh hoàng hôn",
+   "text": "Đường 43, cũng ở phía nam Ubar, không trải nhựa, có **ảnh lúc hoàng hôn** cùng vệt bụi phía sau xe.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/66.png",
+     "maps": "https://maps.app.goo.gl/HrNoEUv5tZFfq3JL6"
+    }
+   ]
+  },
+  {
+   "id": "OM-069",
+   "src": [
+    "VDcS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "vạch kẻ đường",
+   "title": "Đường không tên tây bắc Ubar - chấm trắng",
+   "text": "Đường không có tên trên bản đồ, tây bắc Ubar, nhận ra qua các **chấm trắng nhỏ** nằm giữa những nét đứt của vạch kẻ.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/69.png",
+     "maps": "https://maps.app.goo.gl/9sCTDk315PzqYnXu5"
+    }
+   ]
+  },
+  {
+   "id": "OM-070",
+   "src": [
+    "6oTi"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "đường sá & vỉa hè",
+   "title": "Mặt đường sáng riêng biệt, tây điểm tên mê-tan",
+   "text": "Ngay phía tây một điểm chỉ có tên tiếng Ả Rập trên Google Maps (nghĩa là khí mê-tan) là đoạn đường có **mặt đường sáng màu rất riêng**. Phía bắc có thể thấy cồn cát.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/71.png",
+     "maps": "https://maps.app.goo.gl/r3UoEvW9cE72v6Cs8"
+    }
+   ]
+  },
+  {
+   "id": "OM-071",
+   "src": [
+    "qxO7"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Đường 45 và 39, phân biệt qua mặt trời",
+   "text": "Đường 45 và đoạn phía tây đường 39 đều đi qua sa mạc hơi đồi, nắng đẹp, hướng đông-tây, với **lề đường sáng màu** và vạch giữa trắng mờ. Cách phân biệt: mặt trời ở **ngay trên đầu** trên đường 39, nhưng **ở hướng tây** trên đường 45.",
+   "scope": "đoạn phía bắc Mudayy cũng là đường 45 dù không có tên trên bản đồ",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/oman/72.png",
+     "maps": "https://maps.app.goo.gl/zFKhtsZSDajkKUwP6"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "B9JR",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "7BpD",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "YeHv",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "YLb8",
+   "reason": "ghi chú kỹ thuật về cách chia hint theo năm bản quyền ảnh, không phải manh mối riêng"
+  },
+  {
+   "src": "z3Qo",
+   "reason": "dấu phân cách"
+  }
+ ]
+}

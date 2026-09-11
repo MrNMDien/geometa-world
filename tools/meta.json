@@ -1,0 +1,571 @@
+{
+ "clusters": {
+  "1": "Bắc Mỹ",
+  "2": "Trung Mỹ & Caribe",
+  "3": "Nam Mỹ — Nón phía Nam",
+  "4": "Nam Mỹ — Andes & phía Bắc",
+  "5": "Quần đảo Anh",
+  "6": "Tây Âu lục địa",
+  "7": "Trung Âu",
+  "8": "Nam Âu",
+  "9": "Balkan",
+  "10": "Bắc Âu",
+  "11": "Baltic",
+  "12": "Hậu Xô Viết",
+  "13": "Đông Á",
+  "14": "Đông Nam Á lái phải",
+  "15": "Đông Nam Á lái trái",
+  "16": "Nam Á",
+  "17": "Trung Đông & Bắc Phi",
+  "18": "Nam Phi châu",
+  "19": "Đông & Tây Phi",
+  "20": "Châu Đại Dương",
+  "21": "Đảo xa & vùng cực"
+ },
+ "countries": {
+  "US": {
+   "cluster": 1,
+   "tier": 5
+  },
+  "BW": {
+   "cluster": 18,
+   "tier": 3
+  },
+  "EG": {
+   "cluster": 17,
+   "tier": 2
+  },
+  "SZ": {
+   "cluster": 18,
+   "tier": 2
+  },
+  "GH": {
+   "cluster": 19,
+   "tier": 3
+  },
+  "KE": {
+   "cluster": 19,
+   "tier": 3
+  },
+  "LS": {
+   "cluster": 18,
+   "tier": 2
+  },
+  "MG": {
+   "cluster": 18,
+   "tier": 3
+  },
+  "ML": {
+   "cluster": 19,
+   "tier": 1
+  },
+  "NA": {
+   "cluster": 18,
+   "tier": 1
+  },
+  "RE": {
+   "cluster": 18,
+   "tier": 2
+  },
+  "ST": {
+   "cluster": 19,
+   "tier": 1
+  },
+  "SN": {
+   "cluster": 19,
+   "tier": 3
+  },
+  "ZA": {
+   "cluster": 18,
+   "tier": 4
+  },
+  "TZ": {
+   "cluster": 19,
+   "tier": 2
+  },
+  "TN": {
+   "cluster": 17,
+   "tier": 3
+  },
+  "NG": {
+   "cluster": 19,
+   "tier": 3
+  },
+  "UG": {
+   "cluster": 19,
+   "tier": 3
+  },
+  "AQ": {
+   "cluster": 21,
+   "tier": 1
+  },
+  "GS": {
+   "cluster": 21,
+   "tier": 1
+  },
+  "AS": {
+   "cluster": 20,
+   "tier": 2
+  },
+  "CX": {
+   "cluster": 15,
+   "tier": 2
+  },
+  "CC": {
+   "cluster": 15,
+   "tier": 1
+  },
+  "GU": {
+   "cluster": 20,
+   "tier": 2
+  },
+  "MP": {
+   "cluster": 20,
+   "tier": 2
+  },
+  "AU": {
+   "cluster": 20,
+   "tier": 5
+  },
+  "PN": {
+   "cluster": 20,
+   "tier": 1
+  },
+  "VU": {
+   "cluster": 20,
+   "tier": 1
+  },
+  "NZ": {
+   "cluster": 20,
+   "tier": 4
+  },
+  "AR": {
+   "cluster": 3,
+   "tier": 4
+  },
+  "BO": {
+   "cluster": 4,
+   "tier": 3
+  },
+  "CL": {
+   "cluster": 3,
+   "tier": 4
+  },
+  "BR": {
+   "cluster": 4,
+   "tier": 5
+  },
+  "CW": {
+   "cluster": 2,
+   "tier": 2
+  },
+  "CO": {
+   "cluster": 4,
+   "tier": 4
+  },
+  "FK": {
+   "cluster": 21,
+   "tier": 1
+  },
+  "EC": {
+   "cluster": 4,
+   "tier": 3
+  },
+  "PE": {
+   "cluster": 4,
+   "tier": 4
+  },
+  "UY": {
+   "cluster": 3,
+   "tier": 3
+  },
+  "BM": {
+   "cluster": 2,
+   "tier": 2
+  },
+  "US-AK": {
+   "cluster": 1,
+   "tier": 3
+  },
+  "DO": {
+   "cluster": 2,
+   "tier": 3
+  },
+  "CR": {
+   "cluster": 2,
+   "tier": 3
+  },
+  "MQ": {
+   "cluster": 2,
+   "tier": 1
+  },
+  "GT": {
+   "cluster": 2,
+   "tier": 3
+  },
+  "US-HI": {
+   "cluster": 1,
+   "tier": 3
+  },
+  "PR": {
+   "cluster": 2,
+   "tier": 2
+  },
+  "PM": {
+   "cluster": 1,
+   "tier": 1
+  },
+  "UM-MQ": {
+   "cluster": 20,
+   "tier": 1
+  },
+  "PA": {
+   "cluster": 2,
+   "tier": 3
+  },
+  "CA": {
+   "cluster": 1,
+   "tier": 5
+  },
+  "VI": {
+   "cluster": 2,
+   "tier": 2
+  },
+  "GL": {
+   "cluster": 10,
+   "tier": 2
+  },
+  "IO": {
+   "cluster": 21,
+   "tier": 1
+  },
+  "BT": {
+   "cluster": 16,
+   "tier": 2
+  },
+  "CN": {
+   "cluster": 13,
+   "tier": 3
+  },
+  "BD": {
+   "cluster": 16,
+   "tier": 3
+  },
+  "IQ": {
+   "cluster": 17,
+   "tier": 1
+  },
+  "KH": {
+   "cluster": 14,
+   "tier": 3
+  },
+  "HK": {
+   "cluster": 13,
+   "tier": 3
+  },
+  "JO": {
+   "cluster": 17,
+   "tier": 3
+  },
+  "LA": {
+   "cluster": 15,
+   "tier": 3
+  },
+  "IL": {
+   "cluster": 17,
+   "tier": 3
+  },
+  "KZ": {
+   "cluster": 12,
+   "tier": 3
+  },
+  "JP": {
+   "cluster": 13,
+   "tier": 5
+  },
+  "KG": {
+   "cluster": 12,
+   "tier": 2
+  },
+  "MO": {
+   "cluster": 13,
+   "tier": 2
+  },
+  "MY": {
+   "cluster": 15,
+   "tier": 4
+  },
+  "SG": {
+   "cluster": 15,
+   "tier": 3
+  },
+  "PK": {
+   "cluster": 16,
+   "tier": 3
+  },
+  "KR": {
+   "cluster": 13,
+   "tier": 3
+  },
+  "QA": {
+   "cluster": 17,
+   "tier": 3
+  },
+  "PH": {
+   "cluster": 14,
+   "tier": 4
+  },
+  "LK": {
+   "cluster": 16,
+   "tier": 3
+  },
+  "MN": {
+   "cluster": 12,
+   "tier": 3
+  },
+  "OM": {
+   "cluster": 17,
+   "tier": 2
+  },
+  "AE": {
+   "cluster": 17,
+   "tier": 3
+  },
+  "NP": {
+   "cluster": 16,
+   "tier": 2
+  },
+  "TW": {
+   "cluster": 13,
+   "tier": 3
+  },
+  "TR": {
+   "cluster": 17,
+   "tier": 4
+  },
+  "TH": {
+   "cluster": 15,
+   "tier": 4
+  },
+  "AD": {
+   "cluster": 6,
+   "tier": 2
+  },
+  "BY": {
+   "cluster": 12,
+   "tier": 2
+  },
+  "PT-AZ": {
+   "cluster": 8,
+   "tier": 2
+  },
+  "AL": {
+   "cluster": 9,
+   "tier": 2
+  },
+  "AT": {
+   "cluster": 7,
+   "tier": 3
+  },
+  "HR": {
+   "cluster": 9,
+   "tier": 3
+  },
+  "BG": {
+   "cluster": 9,
+   "tier": 3
+  },
+  "DK": {
+   "cluster": 10,
+   "tier": 3
+  },
+  "EE": {
+   "cluster": 11,
+   "tier": 3
+  },
+  "CZ": {
+   "cluster": 7,
+   "tier": 3
+  },
+  "FO": {
+   "cluster": 10,
+   "tier": 2
+  },
+  "GI": {
+   "cluster": 8,
+   "tier": 1
+  },
+  "FI": {
+   "cluster": 10,
+   "tier": 4
+  },
+  "HU": {
+   "cluster": 7,
+   "tier": 3
+  },
+  "GR": {
+   "cluster": 8,
+   "tier": 3
+  },
+  "IS": {
+   "cluster": 10,
+   "tier": 3
+  },
+  "DE": {
+   "cluster": 7,
+   "tier": 4
+  },
+  "FR": {
+   "cluster": 6,
+   "tier": 4
+  },
+  "CY": {
+   "cluster": 17,
+   "tier": 1
+  },
+  "IM": {
+   "cluster": 5,
+   "tier": 2
+  },
+  "IE": {
+   "cluster": 5,
+   "tier": 3
+  },
+  "JE": {
+   "cluster": 5,
+   "tier": 1
+  },
+  "LV": {
+   "cluster": 11,
+   "tier": 3
+  },
+  "LI": {
+   "cluster": 7,
+   "tier": 1
+  },
+  "LT": {
+   "cluster": 11,
+   "tier": 3
+  },
+  "LU": {
+   "cluster": 6,
+   "tier": 2
+  },
+  "IT": {
+   "cluster": 8,
+   "tier": 4
+  },
+  "MC": {
+   "cluster": 6,
+   "tier": 2
+  },
+  "MT": {
+   "cluster": 8,
+   "tier": 2
+  },
+  "ME": {
+   "cluster": 9,
+   "tier": 2
+  },
+  "PT-MA": {
+   "cluster": 8,
+   "tier": 1
+  },
+  "MK": {
+   "cluster": 9,
+   "tier": 2
+  },
+  "PL": {
+   "cluster": 7,
+   "tier": 4
+  },
+  "NL": {
+   "cluster": 6,
+   "tier": 3
+  },
+  "PT": {
+   "cluster": 8,
+   "tier": 3
+  },
+  "NO": {
+   "cluster": 10,
+   "tier": 4
+  },
+  "IN": {
+   "cluster": 16,
+   "tier": 4
+  },
+  "MX": {
+   "cluster": 2,
+   "tier": 4
+  },
+  "SM": {
+   "cluster": 8,
+   "tier": 1
+  },
+  "RS": {
+   "cluster": 9,
+   "tier": 3
+  },
+  "RO": {
+   "cluster": 9,
+   "tier": 4
+  },
+  "SI": {
+   "cluster": 7,
+   "tier": 3
+  },
+  "SJ": {
+   "cluster": 10,
+   "tier": 1
+  },
+  "SK": {
+   "cluster": 7,
+   "tier": 3
+  },
+  "CH": {
+   "cluster": 7,
+   "tier": 3
+  },
+  "UA": {
+   "cluster": 12,
+   "tier": 4
+  },
+  "RU": {
+   "cluster": 12,
+   "tier": 5
+  },
+  "GB": {
+   "cluster": 5,
+   "tier": 4
+  },
+  "ES": {
+   "cluster": 8,
+   "tier": 4
+  },
+  "SE": {
+   "cluster": 10,
+   "tier": 4
+  },
+  "ID": {
+   "cluster": 15,
+   "tier": 4
+  },
+  "BE": {
+   "cluster": 6,
+   "tier": 3
+  },
+  "RW": {
+   "cluster": 19,
+   "tier": 3
+  },
+  "LB": {
+   "cluster": 17,
+   "tier": 2
+  },
+  "VN": {
+   "cluster": 14,
+   "tier": 3
+  }
+ }
+}

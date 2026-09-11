@@ -1,0 +1,1871 @@
+{
+  "slug": "australia",
+  "code": "AU",
+  "name_vi": "Úc",
+  "name_en": "Australia",
+  "continent": "Châu Đại Dương",
+  "subregion": "Úc và New Zealand",
+  "capital": "Canberra",
+  "lat": -25.3,
+  "lng": 133.8,
+  "bbox": [
+    -43.7,
+    112.9,
+    -10.6,
+    153.7
+  ],
+  "location_vi": "Lục địa nằm trọn ở Nam bán cầu, giữa Ấn Độ Dương và Thái Bình Dương, phía nam Indonesia và Papua New Guinea; đảo Tasmania tách rời ở phía nam đông nam đại lục.",
+  "facts": {
+    "drive_side": "trái",
+    "scripts": [
+      "Latin không dấu"
+    ],
+    "languages": [
+      "tiếng Anh"
+    ],
+    "tld": ".au",
+    "phone": "+61",
+    "hemisphere": "Nam bán cầu",
+    "plate": "Khác nhau theo từng bang, không có mẫu thống nhất toàn quốc",
+    "road_lines": "Gần như toàn bộ vạch kẻ màu trắng; vàng chỉ xuất hiện ở một số vùng núi cao",
+    "coverage": "Chủ yếu ảnh chính thức Google, đủ camera thế hệ 1 đến 4; riêng Lãnh thổ Bắc Úc không có thế hệ 2; có một số xe hiếm mang ống thở ở khu bảo tồn thiên nhiên"
+  },
+  "summary": "Úc là lục địa lái xe bên trái, nằm trọn ở Nam bán cầu, nhận ra ngay qua **cây bạch đàn vỏ sáng** mọc khắp nơi và vạch kẻ đường gần như luôn màu trắng. Cột tiêu trắng phản quang đỏ mặt trước, xám mặt sau là kiểu riêng của Úc, dễ nhầm nhất với ++New Zealand++ vì cả hai lái cùng chiều và có nhiều biển báo tương tự. Mỗi bang lại có bộ dấu hiệu riêng — từ màu cột điện, kiểu cột tiêu đến kiểu biển báo — nên sau khi nhận ra là Úc, việc đoán bang gần như luôn dựa vào các chi tiết nhỏ này. Một vài vùng còn có cảnh quan đặc trưng đến mức nhận ra ngay, như đất đỏ quanh Alice Springs hay đất trắng và rừng thông ở Mount Gambier.",
+  "summary_images": [
+    "https://www.plonkit.net/images/australia/Australia_summary_graphic.png"
+  ],
+  "toolkit": [
+    "chiều lái",
+    "vạch kẻ đường",
+    "cảnh quan & thực vật",
+    "cột tiêu",
+    "biển báo",
+    "cột điện"
+  ],
+  "confusions": [
+    {
+      "with": "NZ",
+      "how_to_tell": "New Zealand cũng lái bên trái và có cột tiêu, biển nhường đường, biển tốc độ khá giống Úc; phân biệt qua phản quang cột tiêu bọc hết vòng, chữ đỏ trên biển nhường đường, biển tốc độ không có nền chữ nhật trắng"
+    },
+    {
+      "with": "ZA",
+      "how_to_tell": "Nam Phi cũng lái bên trái; nếu thấy vạch mép đường màu vàng thì nhiều khả năng là Nam Phi chứ không phải Úc"
+    }
+  ],
+  "cards": [
+    {
+      "id": "AU-001",
+      "src": [
+        "cP3a"
+      ],
+      "section": "nhận diện",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây bạch đàn vỏ sáng khắp nơi",
+      "text": "**Cây bạch đàn (gum tree)** là loại cây phổ biến nhất ở Úc, vỏ thường sáng màu, tán lá mọc thành từng chùm bông xù. !!Hình dáng cây thay đổi khá nhiều tuỳ vùng trong nước!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Eucalyptus.png",
+          "maps": "https://goo.gl/maps/Sp1sr1jqg55ZHowi8"
+        }
+      ]
+    },
+    {
+      "id": "AU-002",
+      "src": [
+        "Snwr"
+      ],
+      "section": "nhận diện",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu trắng, phản quang đỏ trước",
+      "text": "Cột tiêu Úc màu trắng, có **phản quang đỏ ở mặt trước** và phản quang xám ở mặt sau. !!New Zealand dùng cột có phản quang đỏ bọc vòng hết thân, còn cột Úc chỉ dừng ở giữa!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Australian_bollard.png",
+          "maps": "https://maps.app.goo.gl/tQZAm5mdPmnrx4Dv7"
+        }
+      ]
+    },
+    {
+      "id": "AU-003",
+      "src": [
+        "Jbyg"
+      ],
+      "section": "nhận diện",
+      "topic": "chiều lái",
+      "title": "Lái xe bên trái",
+      "text": "Úc **lái xe bên trái**. !!Nhiều nước khác cũng lái bên trái nên riêng chiều lái không đủ để chốt là Úc!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Untitled_design17.png",
+          "maps": "https://goo.gl/maps/sictV8eDrPFwncMCA"
+        }
+      ]
+    },
+    {
+      "id": "AU-004",
+      "src": [
+        "yxkv"
+      ],
+      "section": "nhận diện",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch kẻ đường gần như toàn trắng",
+      "text": "Úc gần như chỉ dùng **vạch kẻ đường màu trắng**, trừ vài vùng núi cao như Kosciuszko hay Hotham. !!Vạch mép vàng thường là Nam Phi, vạch giữa vàng thường là New Zealand — dù New Zealand vẫn có thể toàn trắng!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [
+        "ZA",
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/round.png",
+          "maps": "https://goo.gl/maps/M3bySs59KJcMP7HY9"
+        }
+      ]
+    },
+    {
+      "id": "AU-005",
+      "src": [
+        "0WyC"
+      ],
+      "section": "nhận diện",
+      "topic": "vạch kẻ đường",
+      "title": "Dải rung mép đường",
+      "text": "Vạch mép đường ở Úc đôi khi có **dải rung** — các vệt trắng ngắn vuông góc với vạch. !!Lãnh thổ Bắc Úc rất hiếm gặp; New Zealand cũng có dải rung tương tự!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/au_strips.webp",
+          "maps": "https://goo.gl/maps/M3bySs59KJcMP7HY9"
+        }
+      ]
+    },
+    {
+      "id": "AU-006",
+      "src": [
+        "YdCf"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển nhường đường viền trắng chữ đen",
+      "text": "Biển nhường đường của Úc viền trắng, **chữ đen**. !!New Zealand dùng chữ đỏ thay vì đen; Nam Phi rất hiếm dùng loại biển này!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "NZ",
+        "ZA"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Untitled_design_11.png",
+          "maps": "https://goo.gl/maps/cDox6vGf596ZST6x6"
+        }
+      ]
+    },
+    {
+      "id": "AU-007",
+      "src": [
+        "iPl5"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển mũi tên cua trắng-đen, đen-vàng",
+      "text": "Biển mũi tên chỉ khúc cua ở Úc dùng **nền đen chữ trắng** hoặc **nền vàng chữ đen**. !!New Zealand dùng màu tương tự nhưng biển vàng có viền đen mỏng, thường kèm biển tốc độ!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/au_chevrons_new",
+          "maps": "https://goo.gl/maps/9sCEseLdoKUZkg5c9"
+        }
+      ]
+    },
+    {
+      "id": "AU-008",
+      "src": [
+        "C2EJ"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển xanh chỉ hướng ở ngã tư",
+      "text": "Ở ngã tư, biển **nền xanh mũi tên trắng** hai bên ghi tên thị trấn gần đó, đôi khi kèm số ki-lô-mét. Đường cao tốc Úc đặt tên dạng chữ cộng số (A2, C222). !!New Zealand ghi số đường trên phù hiệu đỏ thay vì chữ cộng số!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/au_green_signs.webp",
+          "maps": "https://goo.gl/maps/mAR5QG2cMaeXgfLa8"
+        }
+      ]
+    },
+    {
+      "id": "AU-009",
+      "src": [
+        "kYwE"
+      ],
+      "section": "nhận diện",
+      "topic": "biển báo",
+      "title": "Biển tốc độ có nền chữ nhật trắng",
+      "text": "Biển giới hạn tốc độ Úc là **vòng tròn đỏ chữ đen**, đặt trên **nền chữ nhật trắng lớn**. !!New Zealand thường không có nền chữ nhật trắng này!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "NZ"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Speed_limit_sign.png",
+          "maps": "https://goo.gl/maps/pSMZ7d3C1VAaXMFK8"
+        }
+      ]
+    },
+    {
+      "id": "AU-010",
+      "src": [
+        "jYdQ"
+      ],
+      "section": "nhận diện",
+      "topic": "camera & xe Google",
+      "title": "Ăng-ten dài ở camera thế hệ 3",
+      "text": "Xe Google chụp bằng camera thế hệ 3 (Gen 3) ở Úc có **ăng-ten rất dài**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/au_antenna.webp",
+          "maps": "https://maps.app.goo.gl/AMmux64ttZrhFgzw8"
+        }
+      ]
+    },
+    {
+      "id": "AU-011",
+      "src": [
+        "b54E"
+      ],
+      "section": "vùng",
+      "topic": "biển số xe",
+      "title": "Mỗi bang một kiểu biển số",
+      "text": "Mỗi bang có **kiểu biển số xe riêng**, đôi khi vẫn nhận ra được dù ảnh bị vệt mờ che biển số.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/aus_license_plates.png",
+          "maps": "/images/australia/aus_license_plates.png"
+        }
+      ]
+    },
+    {
+      "id": "AU-012",
+      "src": [
+        "8smD"
+      ],
+      "section": "vùng",
+      "topic": "tên miền & điện thoại",
+      "title": "Mã vùng điện thoại theo bang",
+      "text": "Số điện thoại Úc có 8 chữ số, phía trước có thể thêm **mã vùng 2 chữ số** khác nhau theo từng bang. !!Không phải số nào cũng có mã vùng đi kèm!!.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Phone_codes.png",
+          "maps": "/images/australia/Phone_codes.png"
+        }
+      ]
+    },
+    {
+      "id": "AU-013",
+      "src": [
+        "6oil"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Trạm xe buýt bê tông ở Darwin",
+      "text": "Mỗi bang có kiểu **trạm xe buýt riêng**, khá thường gặp ở khu đô thị. Ở Darwin, trạm thường là **nhà chờ bê tông**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "thành phố Darwin, Lãnh thổ Bắc Úc",
+      "region_lat": -12.46,
+      "region_lng": 130.84,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/jfjjjfjfj.png",
+          "maps": "/images/australia/jfjjjfjfj.png"
+        }
+      ]
+    },
+    {
+      "id": "AU-014",
+      "src": [
+        "6oil"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Trạm xe buýt ghi chữ 'metro' ở Tasmania",
+      "text": "Trạm xe buýt ở Tasmania có nhiều kiểu khác nhau, nhưng phần lớn có ghi chữ **'metro'**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "bang Tasmania",
+      "region_lat": -42,
+      "region_lng": 147,
+      "images": []
+    },
+    {
+      "id": "AU-015",
+      "src": [
+        "SH9t"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Bụi khô, đất cam Warramboo-Madura",
+      "text": "Vùng từ Warramboo (bang Nam Úc) đến Madura (bang Tây Úc) có cảnh quan riêng: bụi cây khô, **bạch đàn tán rộng**, đất cát pha **cam nhạt**. !!Đất càng đỏ hơn khi sang phía Tây Úc!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "từ Warramboo (Nam Úc) đến Madura (Tây Úc)",
+      "region_lat": -33,
+      "region_lng": 131,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/fry_eggs_on_the_road.png",
+          "maps": "https://goo.gl/maps/pMJS3exZbaa8zfyD6"
+        }
+      ]
+    },
+    {
+      "id": "AU-016",
+      "src": [
+        "SH9t"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cảnh khô tương tự nhưng đất trắng hơn",
+      "text": "Vùng khô phía đông Adelaide kéo sang tây bắc bang Victoria có thực vật tương tự vùng Warramboo-Madura nhưng **đất thường trắng hơn**. !!Đất đỏ hơn khi vào sâu phía Victoria, quanh Mildura!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "phía đông Adelaide đến tây bắc bang Victoria",
+      "region_lat": -35.2,
+      "region_lng": 140.5,
+      "images": []
+    },
+    {
+      "id": "AU-017",
+      "src": [
+        "lxhc"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Ruộng xanh mướt hoặc vàng óng",
+      "text": "Dải đất từ nam bán đảo Yorke (bang Nam Úc) đến Echuca (bang Victoria) có **ruộng xanh mướt hoặc vàng óng**. Phía Nam Úc khô hơn, nhiều bạch đàn tán rộng; phía Victoria cây rậm lá và cao hơn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "từ nam bán đảo Yorke (Nam Úc) đến Echuca (Victoria)",
+      "region_lat": -35.6,
+      "region_lng": 141.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Green_landscape.png",
+          "maps": "https://goo.gl/maps/LtUSqyqp6m8a2uog8"
+        }
+      ]
+    },
+    {
+      "id": "AU-018",
+      "src": [
+        "0lXU"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây cọ, cây nhiệt đới ven biển Queensland",
+      "text": "Ven biển phía bắc bang Queensland mang dáng vẻ **nhiệt đới**, với cây cọ và thảm thực vật xanh đậm.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "ven biển bắc bang Queensland",
+      "region_lat": -16.9,
+      "region_lng": 145.8,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/northern_qld_veggies.png",
+          "maps": "https://goo.gl/maps/2x3CPoYNBnFWqtDm9"
+        }
+      ]
+    },
+    {
+      "id": "AU-019",
+      "src": [
+        "5dWF"
+      ],
+      "section": "vùng",
+      "topic": "địa hình & màu đất",
+      "title": "Đất đỏ dần khi vào sâu nội địa NSW",
+      "text": "Nội địa bang New South Wales khá bằng phẳng, **đất đỏ dần khi vào sâu**, cây bụi khô lá xanh nhạt. Càng gần biên giới Queensland và Victoria, khí hậu ôn hoà hơn, nhiều bạch đàn hơn, đất chuyển sang màu cát và có thêm đồi.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "nội địa bang New South Wales",
+      "region_lat": -31.5,
+      "region_lng": 145.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/inland_nsw.png",
+          "maps": "https://goo.gl/maps/mZeGwW4H5JaxZ7nTA"
+        }
+      ]
+    },
+    {
+      "id": "AU-020",
+      "src": [
+        "3wyr"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đất đỏ sẫm, cỏ xanh mướt quanh Darwin",
+      "text": "Khu vực quanh Darwin có cảnh quan rất riêng: **đất đỏ sẫm**, cỏ và cây xanh tươi tốt, thân cây thường màu đen.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "khu vực quanh Darwin",
+      "region_lat": -12.46,
+      "region_lng": 130.84,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Darwin_landscape.png",
+          "maps": "https://goo.gl/maps/85L51ETBL965S9hn9"
+        }
+      ]
+    },
+    {
+      "id": "AU-021",
+      "src": [
+        "Fm8m"
+      ],
+      "section": "vùng",
+      "topic": "mặt trời & khí hậu",
+      "title": "Khí hậu ôn đới mát ở Tasmania",
+      "text": "Tasmania có **khí hậu ôn đới mát**, hiếm gặp ở phần còn lại của Úc. Cảnh quan là đồi xanh thoai thoải, bạch đàn ven đường và rừng bạch đàn rậm ở vùng nông thôn. !!Một vài vùng của Victoria trông khá giống nên cần xem thêm dấu hiệu khác!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "bang Tasmania",
+      "region_lat": -42,
+      "region_lng": 146.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/taswomania.png",
+          "maps": "https://goo.gl/maps/Y9MF4VkSuY7Xkc2A8"
+        }
+      ]
+    },
+    {
+      "id": "AU-022",
+      "src": [
+        "S44S"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Ụ mối nâu hình gai nhọn",
+      "text": "**Ụ mối** hình gai nhọn màu nâu đôi khi xuất hiện ở Lãnh thổ Bắc Úc, hiếm hơn ở phía bắc Tây Úc và Queensland.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Lãnh thổ Bắc Úc",
+      "region_lat": -18,
+      "region_lng": 133,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Termite_mounds_2.png",
+          "maps": "https://goo.gl/maps/2LT9marVZG38Y6vv8"
+        }
+      ]
+    },
+    {
+      "id": "AU-023",
+      "src": [
+        "pAMj"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Bụi cây dạng chổi ở Tây Úc",
+      "text": "Loại **bụi cây dạng chổi** này thường gặp ở bang Tây Úc.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/WA_brush_plants.png",
+          "maps": "https://goo.gl/maps/sjgY2ceEqgyt9CE69"
+        }
+      ]
+    },
+    {
+      "id": "AU-024",
+      "src": [
+        "LyHG"
+      ],
+      "section": "vùng",
+      "topic": "cảnh quan & thực vật",
+      "title": "Đồn điền mía bắc Queensland",
+      "text": "**Đồn điền mía** rất phổ biến ở bắc bang Queensland nhờ khí hậu nhiệt đới. !!Cũng gặp xa về phía nam tới bắc New South Wales, nhưng nhiều nhất vẫn là bắc Queensland!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "bắc bang Queensland",
+      "region_lat": -17.5,
+      "region_lng": 145.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/qld_sugarcane.png",
+          "maps": "https://goo.gl/maps/8NsMtjowW1FX4Px28"
+        }
+      ]
+    },
+    {
+      "id": "AU-025",
+      "src": [
+        "xuhU"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột Stobie thép-bê tông",
+      "text": "**Cột Stobie** làm từ thép và bê tông là đặc trưng của bang Nam Úc; đầu cột hình chĩa ba hoặc chữ **'E' xoay ngang** cũng là dấu hiệu riêng. !!Vài nghìn cột Stobie cũng có ở bang khác, nhiều nhất là Tasmania!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Nam Úc",
+      "region_lat": -34.9,
+      "region_lng": 138.6,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Stobie_pole.png",
+          "maps": "https://goo.gl/maps/cAq7aUL4LsWx4FLu7"
+        }
+      ]
+    },
+    {
+      "id": "AU-026",
+      "src": [
+        "Pbiz"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cột kim loại gỉ nhiều lỗ",
+      "text": "**Cột kim loại gỉ sét, nhiều lỗ** là đặc trưng của Lãnh thổ Bắc Úc. !!Cũng gặp ở vài nơi phía bắc Tây Úc, như Wyndham!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "Lãnh thổ Bắc Úc",
+      "region_lat": -19.5,
+      "region_lng": 133,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/NT_poles.png",
+          "maps": "https://goo.gl/maps/KWHXiSoh7D7NkqxW8"
+        }
+      ]
+    },
+    {
+      "id": "AU-027",
+      "src": [
+        "UUqd"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Phần lớn cột bê tông ở Victoria",
+      "text": "Theo một khảo sát năm 2006, khoảng **64% cột điện bê tông** của Úc nằm ở bang Victoria.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Victoria",
+      "region_lat": -36.8,
+      "region_lng": 144.3,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Vic_concrete_pole.png",
+          "maps": "https://goo.gl/maps/9dp7cSAc3mhACorp6"
+        }
+      ]
+    },
+    {
+      "id": "AU-028",
+      "src": [
+        "fako"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Đầu cột chĩa ba, sứ đỏ ở Tây Úc",
+      "text": "Đầu cột hình **chĩa ba** ở Tây Úc thường có sứ cách điện đỏ và xà ngang sơn đen. !!Chỉ tính khi cả 3 sứ cách điện gắn trực tiếp vào xà ngang, không qua thân cột!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/WA_and_Vic_trident_poles.png",
+          "maps": "https://goo.gl/maps/TPMQCEM9NqK8yX226"
+        }
+      ]
+    },
+    {
+      "id": "AU-029",
+      "src": [
+        "fako"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Đầu cột chĩa ba cũng có ở Victoria",
+      "text": "Đầu cột hình **chĩa ba** cũng gặp ở bang Victoria, nhưng không có sứ đỏ và xà đen đặc trưng như bên Tây Úc.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Victoria",
+      "region_lat": -36.8,
+      "region_lng": 144.3,
+      "images": []
+    },
+    {
+      "id": "AU-030",
+      "src": [
+        "dHGl"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Cuộn dây hếch lên ở Queensland",
+      "text": "Đầu cột Queensland có các **cuộn dây hếch lên** ở hai bên, khá riêng biệt.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Queensland",
+      "region_lat": -20.9,
+      "region_lng": 142.7,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/qld_coils.png",
+          "maps": "https://goo.gl/maps/B1kphWrZRnhryF5B9"
+        }
+      ]
+    },
+    {
+      "id": "AU-031",
+      "src": [
+        "B6K8"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Ba cuộn tròn trên đầu cột Victoria",
+      "text": "Đầu cột Victoria có **3 cuộn dây tròn**: hai bên và một cuộn đứng ở đỉnh. Đôi khi có thêm phần nối dài khác.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Victoria",
+      "region_lat": -37.5,
+      "region_lng": 145,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Vic_poletops.png",
+          "maps": "https://goo.gl/maps/ms8hBbqXYM3dYaCU6"
+        }
+      ]
+    },
+    {
+      "id": "AU-032",
+      "src": [
+        "FQEn"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Xà ngang chữ L ở Tasmania",
+      "text": "Đầu cột Tasmania thường có **xà kim loại mỏng bẻ vuông góc** tạo hình chữ L. !!Xà cột thông thường ở Úc thường làm bằng gỗ!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tasmania",
+      "region_lat": -42,
+      "region_lng": 147,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/6GRWTwG.png",
+          "maps": "https://maps.app.goo.gl/kSVvwCmSSd31aAkd7"
+        }
+      ]
+    },
+    {
+      "id": "AU-033",
+      "src": [
+        "tILb"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Nhãn tròn xanh dương trên cột Queensland",
+      "text": "**Nhãn dán tròn màu xanh dương** hay gặp trên cột điện Queensland, đôi khi màu khác hoặc phai gần hết. !!Pháp cũng có loại nhãn xanh dương tương tự!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [
+        "FR"
+      ],
+      "region": "bang Queensland",
+      "region_lat": -20.9,
+      "region_lng": 142.7,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/queensland_blue_sticker.png",
+          "maps": "https://goo.gl/maps/fZ5WcJ9mVbaWCEdx9"
+        }
+      ]
+    },
+    {
+      "id": "AU-034",
+      "src": [
+        "Aujv"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Vạch đen kèm số chéo trên cột",
+      "text": "**Vạch sơn đen** kèm dãy số viết chéo trên cột điện là đặc trưng riêng của vùng Brisbane, Gold Coast và Sunshine Coast, bang Queensland.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "khu vực Brisbane, Gold Coast và Sunshine Coast (Queensland)",
+      "region_lat": -27.6,
+      "region_lng": 153.1,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Queensland_black_sticker_upd.png",
+          "maps": "https://goo.gl/maps/HKbT65cVACJMvyxm6"
+        }
+      ]
+    },
+    {
+      "id": "AU-035",
+      "src": [
+        "Y0nT"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Tấm chắn chồn xanh ô liu ở Tasmania",
+      "text": "**Tấm chắn chồn màu xanh ô liu** trên cột điện chỉ có ở bang Tasmania. !!Tấm chắn chồn nói chung có khắp nước Úc, riêng màu xanh ô liu là dấu hiệu của Tasmania!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tasmania",
+      "region_lat": -42,
+      "region_lng": 147,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Tas_possum_guard.png",
+          "maps": "https://goo.gl/maps/kQrBtK8hD2BhZsKJ9"
+        }
+      ]
+    },
+    {
+      "id": "AU-036",
+      "src": [
+        "RFNj"
+      ],
+      "section": "vùng",
+      "topic": "cột điện",
+      "title": "Chân cột sơn xanh lá ở Tây Úc",
+      "text": "Cột điện ở Tây Úc thường có **phần chân sơn xanh lá**, đôi khi kèm nhãn trắng hoặc dải đỏ trắng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/WA_pole_stuff.png",
+          "maps": "https://goo.gl/maps/sPDGwJ1sUTYQcGfy9"
+        }
+      ]
+    },
+    {
+      "id": "AU-037",
+      "src": [
+        "NeWE"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Phản quang thấp hơn bình thường",
+      "text": "Cột tiêu có **phản quang thấp hơn bình thường** thường gặp nhất ở Queensland và Nam Úc. !!Chỉ đáng tin khi thấy từ 4 cột trở lên trong cùng một vòng; không áp dụng cho camera thế hệ 2!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Queensland và bang Nam Úc",
+      "region_lat": -25.5,
+      "region_lng": 138.85,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/short_bollard.png",
+          "maps": "https://goo.gl/maps/pAwfjre9m8xADsZt8"
+        }
+      ]
+    },
+    {
+      "id": "AU-038",
+      "src": [
+        "uo2W"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Chân cột tiêu sơn nâu",
+      "text": "Cột tiêu sơn **nâu ở phần chân** thường gặp nhất ở Tây Úc. !!Vài nơi khác cũng có sơn nâu ở cột tiêu lộ chân, nhưng mảng sơn nhỏ hơn nhiều!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/WA_bollard.png",
+          "maps": "https://goo.gl/maps/JeyFvsHRQNBTNBMn9"
+        }
+      ]
+    },
+    {
+      "id": "AU-039",
+      "src": [
+        "CAL4"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu sọc đen trắng",
+      "text": "Cột tiêu **sọc đen trắng** chỉ có ở bang Tây Úc.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/WA_stripy_bollard.png",
+          "maps": "https://goo.gl/maps/vkjDBeh2NK2ddor2A"
+        }
+      ]
+    },
+    {
+      "id": "AU-040",
+      "src": [
+        "0nBQ"
+      ],
+      "section": "vùng",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu đen vàng",
+      "text": "Cột tiêu **đen vàng** kiểu này chỉ có ở bang Queensland.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Queensland",
+      "region_lat": -20.9,
+      "region_lng": 142.7,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/qld_bollard.png",
+          "maps": "https://goo.gl/maps/5oSGGEohoSaXHgWS8"
+        }
+      ]
+    },
+    {
+      "id": "AU-041",
+      "src": [
+        "QQZc"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Cột biển báo màu vàng",
+      "text": "**Cột biển báo màu vàng** chỉ có ở bang Tây Úc. !!Nam Úc không dùng cột vàng cho biển báo thường, nhưng cột trạm xe buýt ở đó lại sơn vàng!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Wa1.PNG",
+          "maps": "https://maps.app.goo.gl/MynEwU6jTaJj6Lvg6"
+        }
+      ]
+    },
+    {
+      "id": "AU-042",
+      "src": [
+        "11H1"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Cột biển báo dẹt thay vì tròn",
+      "text": "Một số cột biển báo ở Nam Úc và Tây Úc có dạng **dẹt** thay vì tròn. !!Ở Tây Úc, loại cột dẹt này thường sơn vàng!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Nam Úc và bang Tây Úc",
+      "region_lat": -27.5,
+      "region_lng": 128.5,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Flat_signposts.png",
+          "maps": "https://goo.gl/maps/FYiePxBTjPqau38k7"
+        }
+      ]
+    },
+    {
+      "id": "AU-043",
+      "src": [
+        "Oh44"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Nhãn vàng trên cột biển báo",
+      "text": "Cột biển báo ở Lãnh thổ Bắc Úc đôi khi có **nhãn dán màu vàng**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "Lãnh thổ Bắc Úc",
+      "region_lat": -19.5,
+      "region_lng": 133,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/NT_yellow_stickers.png",
+          "maps": "https://goo.gl/maps/7dRtttAgWcnXBMiE8"
+        }
+      ]
+    },
+    {
+      "id": "AU-044",
+      "src": [
+        "17uG"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển báo viền dạ quang",
+      "text": "Biển báo có **viền dạ quang** gần như chỉ thấy ở bang Queensland.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Queensland",
+      "region_lat": -20.9,
+      "region_lng": 142.7,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Queensland_fluorescent.png",
+          "maps": "https://goo.gl/maps/DSeLfDLKt2gb8rdN9"
+        }
+      ]
+    },
+    {
+      "id": "AU-045",
+      "src": [
+        "W6mM"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển 'Cấm dừng' màu đỏ",
+      "text": "New South Wales là bang duy nhất dùng **biển 'Cấm dừng' màu đỏ**. !!Các bang khác đều dùng bản màu trắng!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang New South Wales",
+      "region_lat": -32,
+      "region_lng": 147,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/NSW_stop_sign.png",
+          "maps": "https://goo.gl/maps/ixWGkSDEZJQ4tCdR6"
+        }
+      ]
+    },
+    {
+      "id": "AU-046",
+      "src": [
+        "e2I1"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển 'Cấm dừng/đỗ' có kèm chữ",
+      "text": "Biển 'Cấm dừng' và 'Cấm đỗ' màu trắng **có kèm dòng chữ giải thích** chỉ thấy ở Lãnh thổ Thủ đô Úc.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "Lãnh thổ Thủ đô Úc",
+      "region_lat": -35.4,
+      "region_lng": 149.1,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/ACT_signs.png",
+          "maps": "https://goo.gl/maps/E5n14biLmw4G2jY48"
+        }
+      ]
+    },
+    {
+      "id": "AU-047",
+      "src": [
+        "cAlQ"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển chỉ hướng nền trắng",
+      "text": "Biển chỉ hướng **nền trắng** chỉ có ở bang Tasmania.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tasmania",
+      "region_lat": -42,
+      "region_lng": 147,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Tas_direction_signs.png",
+          "maps": "https://goo.gl/maps/WQSWnH3iuxSBWSba8"
+        }
+      ]
+    },
+    {
+      "id": "AU-048",
+      "src": [
+        "J0tt"
+      ],
+      "section": "vùng",
+      "topic": "đường sá & vỉa hè",
+      "title": "Tên đường bắt đầu bằng chữ 'C'",
+      "text": "Đường có tên bắt đầu bằng chữ **'C'** chỉ có ở bang Victoria và Tasmania, cùng vài đoạn ở Nam Úc gần biên giới Victoria. !!Đây thường là đường nhỏ nên hay gặp camera thế hệ 1 hoặc 2!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Victoria và bang Tasmania",
+      "region_lat": -39.4,
+      "region_lng": 145.65,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/lol.png",
+          "maps": "https://goo.gl/maps/P1Cyr8bhfQKBdGCZ6"
+        }
+      ]
+    },
+    {
+      "id": "AU-049",
+      "src": [
+        "7ykV"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Giới hạn tốc độ 130 km/h",
+      "text": "Trong nước Úc, biển giới hạn tốc độ **130 km/h** chỉ có ở Lãnh thổ Bắc Úc.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "Lãnh thổ Bắc Úc",
+      "region_lat": -19.5,
+      "region_lng": 133,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/NT_130_speed_limit.png",
+          "maps": "https://goo.gl/maps/KPp9PJQ2hLtuKQzn8"
+        }
+      ]
+    },
+    {
+      "id": "AU-050",
+      "src": [
+        "2kHn"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Biển 'giữ trái' mảnh, không mũi tên",
+      "text": "Một số biển 'giữ trái' ở bang New South Wales, bang Queensland và Lãnh thổ Bắc Úc dùng kiểu **mảnh, không có mũi tên**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang New South Wales, bang Queensland và Lãnh thổ Bắc Úc",
+      "region_lat": -24.1,
+      "region_lng": 140.9,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/keep_left.png",
+          "maps": "https://goo.gl/maps/HWy8PCDvein2m16a7"
+        }
+      ]
+    },
+    {
+      "id": "AU-051",
+      "src": [
+        "ZZKi"
+      ],
+      "section": "vùng",
+      "topic": "biển báo",
+      "title": "Đèn giao thông viền trắng",
+      "text": "Đèn giao thông có **viền trắng quanh khung** thấy ở bang Tây Úc, Queensland, New South Wales, Tasmania và Lãnh thổ Thủ đô Úc; các bang ở giữa còn lại thì đèn không viền.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc, Queensland, New South Wales, Tasmania và Lãnh thổ Thủ đô Úc",
+      "region_lat": -29,
+      "region_lng": 137,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/aaaa.png",
+          "maps": "https://www.google.com/maps/@-31.9491158,115.8644931,3a,15y,178.33h,95.2t/data=!3m7!1e1!3m5!1sXyeYko8QaYAkLTpWlprFfQ!2e0!5s20210301T000000!7i16384!8i8192"
+        }
+      ]
+    },
+    {
+      "id": "AU-052",
+      "src": [
+        "NPFj"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Mốc ranh giới đất màu xanh đậm",
+      "text": "**Mốc ranh giới đất màu xanh đậm** ven đường là đặc trưng của bang Tây Úc.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Tây Úc",
+      "region_lat": -25,
+      "region_lng": 122,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/WA_property_marker.png",
+          "maps": "https://goo.gl/maps/VVihb2N5Q6WW7gvt5"
+        }
+      ]
+    },
+    {
+      "id": "AU-053",
+      "src": [
+        "1aB4"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Mốc ranh giới đất màu trắng",
+      "text": "**Mốc ranh giới đất màu trắng** ven đường là đặc trưng của bang Nam Úc.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Nam Úc",
+      "region_lat": -34.9,
+      "region_lng": 138.6,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/SA_property_marker.png",
+          "maps": "https://goo.gl/maps/aYW5zvMtrEYW47w59"
+        }
+      ]
+    },
+    {
+      "id": "AU-054",
+      "src": [
+        "M5MM"
+      ],
+      "section": "vùng",
+      "topic": "hộ lan & rào chắn",
+      "title": "Đầu hộ lan sọc đen nền vàng",
+      "text": "Đầu kết thúc hộ lan có **vạch đen trên nền vàng** gần như chỉ thấy ở bang New South Wales và Lãnh thổ Thủ đô Úc.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang New South Wales và Lãnh thổ Thủ đô Úc",
+      "region_lat": -33.7,
+      "region_lng": 148.05,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/NSW_guardrail_ending.png",
+          "maps": "https://goo.gl/maps/Ty56eHufegeffX4r5"
+        }
+      ]
+    },
+    {
+      "id": "AU-055",
+      "src": [
+        "X5tc"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Cột vòi chữa cháy khoanh xanh",
+      "text": "Cột trắng có **khoanh tròn xanh dương** và phần đỏ phía trên, đánh dấu vòi chữa cháy, là đặc trưng của bang Victoria.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Victoria",
+      "region_lat": -37.5,
+      "region_lng": 145,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Vic_blue_reflector_bollards.png",
+          "maps": "https://goo.gl/maps/WwGrHw1EqGDuL2kx8"
+        }
+      ]
+    },
+    {
+      "id": "AU-056",
+      "src": [
+        "edFk"
+      ],
+      "section": "vùng",
+      "topic": "khác",
+      "title": "Vòi chữa cháy sơn đỏ đỉnh",
+      "text": "Vòi chữa cháy có **đỉnh sơn đỏ** chỉ có ở bang Victoria.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 4,
+      "confusable": [],
+      "region": "bang Victoria",
+      "region_lat": -37.5,
+      "region_lng": 145,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Vic_fire_hydrants.png",
+          "maps": "https://goo.gl/maps/UScNqqXvfFwJXkJM6"
+        }
+      ]
+    },
+    {
+      "id": "AU-057",
+      "src": [
+        "mrYL"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Không có camera thế hệ 2",
+      "text": "Lãnh thổ Bắc Úc **không có ảnh chụp bằng camera thế hệ 2 (Gen 2)**.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 4,
+      "confusable": [],
+      "region": "Lãnh thổ Bắc Úc",
+      "region_lat": -19.5,
+      "region_lng": 133,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/NT_no_gen_2_with_minimap.png",
+          "maps": "https://goo.gl/maps/9qD3QhA83u2EtxKA9"
+        }
+      ]
+    },
+    {
+      "id": "AU-058",
+      "src": [
+        "Gni4"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe hiếm có ống thở ở NSW, ACT",
+      "text": "Úc có nhiều **xe Google hiếm**, thường thấy ở khu bảo tồn thiên nhiên. Loại có **ống thở (snorkel)** — phần nhô màu xám hoặc đen bên hông xe — tập trung nhiều nhất ở bang New South Wales và Lãnh thổ Thủ đô Úc. !!Ngoài hai nơi này, ống thở chỉ có trên đúng 2 xe ở bang Tây Úc!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "region": "bang New South Wales và Lãnh thổ Thủ đô Úc",
+      "region_lat": -33.7,
+      "region_lng": 148.05,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Snorkel_cars.png",
+          "maps": "https://goo.gl/maps/dZBj1XFQxYPfX37j6"
+        }
+      ]
+    },
+    {
+      "id": "AU-059",
+      "src": [
+        "kN13"
+      ],
+      "section": "vùng",
+      "topic": "cách chơi",
+      "title": "Đảo Christmas, Cocos tính là Úc",
+      "text": "Đảo Christmas và quần đảo Cocos (Keeling) **được tính là lãnh thổ Úc** khi chơi streak theo quốc gia; bấm chọn Úc ở hai nơi này vẫn tính đúng.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 5,
+      "confusable": [],
+      "region": "đảo Christmas và quần đảo Cocos (Keeling)",
+      "region_lat": -10.5,
+      "region_lng": 105.6,
+      "images": []
+    },
+    {
+      "id": "AU-060",
+      "src": [
+        "kN13"
+      ],
+      "section": "vùng",
+      "topic": "camera & xe Google",
+      "title": "Xe Google riêng ở đảo Christmas, Cocos",
+      "text": "Đảo Christmas và quần đảo Cocos (Keeling) có **xe Google kiểu riêng**, giúp nhận ra hai nơi này khá dễ dàng.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "region": "đảo Christmas và quần đảo Cocos (Keeling)",
+      "region_lat": -10.5,
+      "region_lng": 105.6,
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Island_cars_2.png",
+          "maps": "/images/australia/Island_cars_2.png"
+        }
+      ]
+    },
+    {
+      "id": "AU-061",
+      "src": [
+        "vw3g"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Đất đỏ, đồi đá quanh Tom Price",
+      "text": "Khu vực quanh thị trấn Tom Price (bang Tây Úc) nhận ra qua **đất đỏ**, camera thế hệ 2 và **đồi đá**.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/timoty_price.png",
+          "maps": "https://goo.gl/maps/BFHmQ7RBrNPvFo3N6"
+        }
+      ]
+    },
+    {
+      "id": "AU-062",
+      "src": [
+        "I7Ah"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Đá cam ở Alice Springs",
+      "text": "Alice Springs, thị trấn hẻo lánh ở phía nam Lãnh thổ Bắc Úc, có **đá màu cam** đặc trưng nhìn thấy ở xa hoặc cuối đường.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/alice_springs.png",
+          "maps": "https://goo.gl/maps/GgyzYNTZgVLMQSZm9"
+        }
+      ]
+    },
+    {
+      "id": "AU-063",
+      "src": [
+        "0RLy"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Núi xanh, đô thị nhiệt đới Cairns",
+      "text": "Cairns (bắc bang Queensland) nhận ra qua **thực vật nhiệt đới** và núi xanh lớn quanh thành phố. !!Cairns nhiều nhà cao tầng, khá đô thị, hay có đường phân làn; Mackay phía nam ít nhiệt đới, bằng phẳng hơn nhưng cũng có đường phân làn!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/cairns.png",
+          "maps": "https://goo.gl/maps/ttR8gKrjcLAVux5p8"
+        }
+      ]
+    },
+    {
+      "id": "AU-064",
+      "src": [
+        "T9jc"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đồi Grampians nổi giữa đồng bằng",
+      "text": "**Dãy đồi Grampians** nổi bật giữa vùng nông nghiệp bằng phẳng ở phía tây bang Victoria, nhìn thấy được từ xa.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/vic_grampians",
+          "maps": "https://maps.app.goo.gl/qyWwYYzrR1d5hZ3J7"
+        }
+      ]
+    },
+    {
+      "id": "AU-065",
+      "src": [
+        "ZgT0"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đất trắng, rừng thông Mount Gambier",
+      "text": "Khu vực Mount Gambier (bang Nam Úc) có **đất màu trắng** và nhiều đồn điền thông, khá dễ nhận ra.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/whats_obamas_last_name_again.png",
+          "maps": "https://goo.gl/maps/9Ww6tgNk4MP7q2Mk9"
+        }
+      ]
+    },
+    {
+      "id": "AU-066",
+      "src": [
+        "hovh"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Bụi cây thấp, đất cam Kangaroo Island",
+      "text": "Đảo Kangaroo (bang Nam Úc) có bụi cây và **bạch đàn lùn tán bông xù**, đất màu cam gợi nhớ Tây Úc. Đảo chỉ có phủ sóng camera thế hệ 2 và thế hệ 4.",
+      "scope": "chỉ camera thế hệ 2 và 4",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Kangaroo_Island.png",
+          "maps": "https://goo.gl/maps/pDK7q7BweBAuFCYE7"
+        }
+      ]
+    },
+    {
+      "id": "AU-067",
+      "src": [
+        "Uejw"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Dãy núi Stirling nổi giữa đồng bằng",
+      "text": "**Dãy núi Stirling** ở bang Tây Úc là dãy núi nhỏ nổi hẳn giữa vùng đồng bằng phẳng, nhìn thấy được từ xa.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/stirling_ranges",
+          "maps": "https://maps.app.goo.gl/i7mg1aQhW1bcWScY6"
+        }
+      ]
+    },
+    {
+      "id": "AU-068",
+      "src": [
+        "ttAJ"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Xa lộ Nullarbor bằng phẳng, xám",
+      "text": "Xa lộ Nullarbor (nghĩa Latin 'không cây') nhận ra qua địa hình **cực bằng phẳng, tông xám**, thực vật rất thấp. !!Dùng góc đường hoặc kiểu vạch kẻ để phân biệt phía Tây Úc hay Nam Úc!!.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/au_nullarbor.png",
+          "maps": "https://goo.gl/maps/Mih6F8nXikmw8hi96"
+        }
+      ]
+    },
+    {
+      "id": "AU-069",
+      "src": [
+        "ePjU"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "khác",
+      "title": "Dây điện bên trái xa lộ Barkly",
+      "text": "Trên phần lớn xa lộ Barkly ở Lãnh thổ Bắc Úc, và một đoạn nhỏ bên Queensland, có thể thấy **một sợi dây điện** chạy bên trái xe.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/wire.png",
+          "maps": "https://maps.app.goo.gl/EFhncZqkuyuHeS8Q7"
+        }
+      ]
+    },
+    {
+      "id": "AU-070",
+      "src": [
+        "4Vvd"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Đường Dorat không có vạch kẻ",
+      "text": "Đường Dorat (số 23) ở Lãnh thổ Bắc Úc nhận ra qua cảnh quan kiểu Darwin và **không có vạch kẻ đường**.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/dorat_road.png",
+          "maps": "https://goo.gl/maps/7AeYeW96TpyQ2dVi6"
+        }
+      ]
+    },
+    {
+      "id": "AU-071",
+      "src": [
+        "tslH"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch giữa đứt ba lớp trên xa lộ Sturt",
+      "text": "Xa lộ Sturt, đoạn từ Wentworth đến Wagga Wagga (bang New South Wales), có thể có **vạch giữa nét đứt ba lớp**. !!Cũng gặp ở xa lộ khác của bang này như Gwydir, nhưng phổ biến nhất là ở xa lộ Sturt!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/stu_highway.png",
+          "maps": "https://goo.gl/maps/q35yxva5Cw8XhHq79"
+        }
+      ]
+    },
+    {
+      "id": "AU-072",
+      "src": [
+        "hYmO"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa hình & màu đất",
+      "title": "Đất cam sáng trên xa lộ Stuart",
+      "text": "Xa lộ Stuart từ Alice Springs đến gần Pimba (bang Nam Úc) nhận ra qua **đất cam sáng**, cây thấp và xe Google xanh dương camera thế hệ 4. !!Xem góc đường và dải rung mép đường để phân biệt Lãnh thổ Bắc Úc hay Nam Úc — dải rung hiếm hơn nhiều ở phía Bắc Úc!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/stuart.png",
+          "maps": "https://goo.gl/maps/qmm6m7rTxazFcmBM7"
+        }
+      ]
+    },
+    {
+      "id": "AU-073",
+      "src": [
+        "OgUS"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Nhãn vuông có ô xanh nhỏ ở Melbourne",
+      "text": "Cột điện ở Melbourne hay có **nhãn dán trắng hình chữ nhật** với một ô vuông xanh dương nhỏ bên trong.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/au_melbournepolesticker.png",
+          "maps": "https://goo.gl/maps/fBzWxt2yXicYyJM16"
+        }
+      ]
+    },
+    {
+      "id": "AU-074",
+      "src": [
+        "nMfy"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch kẻ toàn vàng quanh Kosciuszko",
+      "text": "Đường quanh núi Kosciuszko có thể có **vạch kẻ toàn màu vàng**. !!Vạch toàn vàng cũng gặp ở vùng núi cao khác của Victoria và New South Wales, nên cần xem thêm cảnh quan!!.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/mount_kozzy.png",
+          "maps": "https://goo.gl/maps/Mf4KsfTjzFQogBKF9"
+        }
+      ]
+    },
+    {
+      "id": "AU-075",
+      "src": [
+        "nMfy"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "camera & xe Google",
+      "title": "Xe tải trắng có ống thở ở Kosciuszko",
+      "text": "Quanh núi Kosciuszko có một **xe tải trắng riêng biệt**, có ống thở (snorkel) và tấm chắn bảo vệ ca-bin.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "AU-076",
+      "src": [
+        "khBq"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "cột điện",
+      "title": "Cột Stobie kiểu Nam Úc ở Broken Hill",
+      "text": "Thị trấn Broken Hill, bang New South Wales, đôi khi có **cột Stobie kiểu Nam Úc**.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/can_bob_the_builder_fix_the_broken_hill_gen_4.png",
+          "maps": "https://goo.gl/maps/k3aFZquPRHVNXhrH9"
+        }
+      ]
+    },
+    {
+      "id": "AU-077",
+      "src": [
+        "nO8C"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Biển tên đường riêng của Brisbane",
+      "text": "Kiểu biển tên đường này chỉ dùng ở Hội đồng thành phố Brisbane.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/brisben.png",
+          "maps": "https://goo.gl/maps/mL6J4Rh5P6fAexuj7"
+        }
+      ]
+    },
+    {
+      "id": "AU-078",
+      "src": [
+        "vjrK"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Biển tên đường riêng của Gold Coast",
+      "text": "Kiểu biển tên đường này chỉ dùng ở Hội đồng thành phố Gold Coast.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/doesnt_look_too_gold_to_me_eh.png",
+          "maps": "https://goo.gl/maps/LE7VaZwH61hPJXdA7"
+        }
+      ]
+    },
+    {
+      "id": "AU-079",
+      "src": [
+        "zB6F"
+      ],
+      "section": "điểm nổi bật",
+      "topic": "địa danh",
+      "title": "Biển tên đường riêng của Sydney",
+      "text": "Kiểu biển tên đường này chỉ dùng ở thành phố Sydney.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 5,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/australia/Sydney_sign_hint.png",
+          "maps": "https://goo.gl/maps/envRhLpPuEQzfm6y8"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "src": "qg6V",
+      "reason": "ảnh tổng hợp"
+    },
+    {
+      "src": "Npws",
+      "reason": "dấu phân cách, không có nội dung"
+    },
+    {
+      "src": "Yni1",
+      "reason": "dấu phân cách, không có nội dung"
+    },
+    {
+      "src": "1rjc",
+      "reason": "dấu phân cách, không có nội dung"
+    }
+  ]
+}

@@ -1,0 +1,1109 @@
+[
+ {
+  "title": "United States of America",
+  "slug": "united-states",
+  "code": "US",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Botswana",
+  "slug": "botswana",
+  "code": "BW",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Egypt",
+  "slug": "egypt",
+  "code": "EG",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Eswatini",
+  "slug": "eswatini",
+  "code": "SZ",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Ghana",
+  "slug": "ghana",
+  "code": "GH",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Kenya",
+  "slug": "kenya",
+  "code": "KE",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Lesotho",
+  "slug": "lesotho",
+  "code": "LS",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Madagascar",
+  "slug": "madagascar",
+  "code": "MG",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Mali",
+  "slug": "mali",
+  "code": "ML",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Namibia",
+  "slug": "namibia",
+  "code": "NA",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Reunion",
+  "slug": "reunion",
+  "code": "RE",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "São Tomé and Príncipe",
+  "slug": "sao-tome-and-principe",
+  "code": "ST",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Senegal",
+  "slug": "senegal",
+  "code": "SN",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "South Africa",
+  "slug": "south-africa",
+  "code": "ZA",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Tanzania",
+  "slug": "tanzania",
+  "code": "TZ",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Tunisia",
+  "slug": "tunisia",
+  "code": "TN",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Nigeria",
+  "slug": "nigeria",
+  "code": "NG",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Uganda",
+  "slug": "uganda",
+  "code": "UG",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Antarctica",
+  "slug": "antarctica",
+  "code": "AQ",
+  "cat": [
+   "Antarctica"
+  ]
+ },
+ {
+  "title": "South Georgia & Sandwich Islands",
+  "slug": "south-georgia-sandwich-islands",
+  "code": "GS",
+  "cat": [
+   "South America",
+   "Antarctica"
+  ]
+ },
+ {
+  "title": "American Samoa",
+  "slug": "american-samoa",
+  "code": "AS",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Christmas Island",
+  "slug": "christmas-island",
+  "code": "CX",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Cocos Islands",
+  "slug": "cocos-islands",
+  "code": "CC",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Guam",
+  "slug": "guam",
+  "code": "GU",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Northern Mariana Islands",
+  "slug": "northern-mariana-islands",
+  "code": "MP",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Australia",
+  "slug": "australia",
+  "code": "AU",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Pitcairn Islands",
+  "slug": "pitcairn-islands",
+  "code": "PN",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Vanuatu",
+  "slug": "vanuatu",
+  "code": "VU",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "New Zealand",
+  "slug": "new-zealand",
+  "code": "NZ",
+  "cat": [
+   "Oceania"
+  ]
+ },
+ {
+  "title": "Argentina",
+  "slug": "argentina",
+  "code": "AR",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Bolivia",
+  "slug": "bolivia",
+  "code": "BO",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Chile",
+  "slug": "chile",
+  "code": "CL",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Brazil",
+  "slug": "brazil",
+  "code": "BR",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Curaçao",
+  "slug": "curacao",
+  "code": "CW",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Colombia",
+  "slug": "colombia",
+  "code": "CO",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Falkland Islands",
+  "slug": "falkland-islands",
+  "code": "FK",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Ecuador",
+  "slug": "ecuador",
+  "code": "EC",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Peru",
+  "slug": "peru",
+  "code": "PE",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Uruguay",
+  "slug": "uruguay",
+  "code": "UY",
+  "cat": [
+   "South America"
+  ]
+ },
+ {
+  "title": "Bermuda",
+  "slug": "bermuda",
+  "code": "BM",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Alaska",
+  "slug": "alaska",
+  "code": "US-AK",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Dominican Republic",
+  "slug": "dominican-republic",
+  "code": "DO",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Costa Rica",
+  "slug": "costa-rica",
+  "code": "CR",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Martinique",
+  "slug": "martinique",
+  "code": "MQ",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Guatemala",
+  "slug": "guatemala",
+  "code": "GT",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Hawaii",
+  "slug": "hawaii",
+  "code": "US-HI",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Puerto Rico",
+  "slug": "puerto-rico",
+  "code": "PR",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Saint Pierre and Miquelon",
+  "slug": "saint-pierre-and-miquelon",
+  "code": "PM",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "US Minor Outlying Islands",
+  "slug": "us-minor-outlying-islands",
+  "code": "UM-MQ",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Panama",
+  "slug": "panama",
+  "code": "PA",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Canada",
+  "slug": "canada",
+  "code": "CA",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "US Virgin Islands",
+  "slug": "us-virgin-islands",
+  "code": "VI",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "Greenland",
+  "slug": "greenland",
+  "code": "GL",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "British Indian Ocean Territory",
+  "slug": "british-indian-ocean-territory",
+  "code": "IO",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Bhutan",
+  "slug": "bhutan",
+  "code": "BT",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "China",
+  "slug": "china",
+  "code": "CN",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Bangladesh",
+  "slug": "bangladesh",
+  "code": "BD",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Iraq",
+  "slug": "iraq",
+  "code": "IQ",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Cambodia",
+  "slug": "cambodia",
+  "code": "KH",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Hong Kong",
+  "slug": "hong-kong",
+  "code": "HK",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Jordan",
+  "slug": "jordan",
+  "code": "JO",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Laos",
+  "slug": "laos",
+  "code": "LA",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Israel & the West Bank",
+  "slug": "israel-west-bank",
+  "code": "IL",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Kazakhstan",
+  "slug": "kazakhstan",
+  "code": "KZ",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Japan",
+  "slug": "japan",
+  "code": "JP",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Kyrgyzstan",
+  "slug": "kyrgyzstan",
+  "code": "KG",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Macau",
+  "slug": "macau",
+  "code": "MO",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Malaysia",
+  "slug": "malaysia",
+  "code": "MY",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Singapore",
+  "slug": "singapore",
+  "code": "SG",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Pakistan",
+  "slug": "pakistan",
+  "code": "PK",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "South Korea",
+  "slug": "south-korea",
+  "code": "KR",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Qatar",
+  "slug": "qatar",
+  "code": "QA",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Philippines",
+  "slug": "philippines",
+  "code": "PH",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Sri Lanka",
+  "slug": "sri-lanka",
+  "code": "LK",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Mongolia",
+  "slug": "mongolia",
+  "code": "MN",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Oman",
+  "slug": "oman",
+  "code": "OM",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "United Arab Emirates",
+  "slug": "united-arab-emirates",
+  "code": "AE",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Nepal",
+  "slug": "nepal",
+  "code": "NP",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Taiwan",
+  "slug": "taiwan",
+  "code": "TW",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Turkey",
+  "slug": "turkey",
+  "code": "TR",
+  "cat": [
+   "Europe",
+   "Asia"
+  ]
+ },
+ {
+  "title": "Thailand",
+  "slug": "thailand",
+  "code": "TH",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Andorra",
+  "slug": "andorra",
+  "code": "AD",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Belarus",
+  "slug": "belarus",
+  "code": "BY",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Azores",
+  "slug": "azores",
+  "code": "PT-AZ",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Albania",
+  "slug": "albania",
+  "code": "AL",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Austria",
+  "slug": "austria",
+  "code": "AT",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Croatia",
+  "slug": "croatia",
+  "code": "HR",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Bulgaria",
+  "slug": "bulgaria",
+  "code": "BG",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Denmark",
+  "slug": "denmark",
+  "code": "DK",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Estonia",
+  "slug": "estonia",
+  "code": "EE",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Czechia",
+  "slug": "czechia",
+  "code": "CZ",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Faroe Islands",
+  "slug": "faroe-islands",
+  "code": "FO",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Gibraltar",
+  "slug": "gibraltar",
+  "code": "GI",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Finland",
+  "slug": "finland",
+  "code": "FI",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Hungary",
+  "slug": "hungary",
+  "code": "HU",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Greece",
+  "slug": "greece",
+  "code": "GR",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Iceland",
+  "slug": "iceland",
+  "code": "IS",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Germany",
+  "slug": "germany",
+  "code": "DE",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "France",
+  "slug": "france",
+  "code": "FR",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Cyprus",
+  "slug": "cyprus",
+  "code": "CY",
+  "cat": [
+   "Europe",
+   "Asia"
+  ]
+ },
+ {
+  "title": "Isle of Man",
+  "slug": "isle-of-man",
+  "code": "IM",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Ireland",
+  "slug": "ireland",
+  "code": "IE",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Jersey",
+  "slug": "jersey",
+  "code": "JE",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Latvia",
+  "slug": "latvia",
+  "code": "LV",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Liechtenstein",
+  "slug": "liechtenstein",
+  "code": "LI",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Lithuania",
+  "slug": "lithuania",
+  "code": "LT",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Luxembourg",
+  "slug": "luxembourg",
+  "code": "LU",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Italy",
+  "slug": "italy",
+  "code": "IT",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Monaco",
+  "slug": "monaco",
+  "code": "MC",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Malta",
+  "slug": "malta",
+  "code": "MT",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Montenegro",
+  "slug": "montenegro",
+  "code": "ME",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Madeira",
+  "slug": "madeira",
+  "code": "PT-MA",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "North Macedonia",
+  "slug": "north-macedonia",
+  "code": "MK",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Poland",
+  "slug": "poland",
+  "code": "PL",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Netherlands",
+  "slug": "netherlands",
+  "code": "NL",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Portugal",
+  "slug": "portugal",
+  "code": "PT",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Norway",
+  "slug": "norway",
+  "code": "NO",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "India",
+  "slug": "india",
+  "code": "IN",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Mexico",
+  "slug": "mexico",
+  "code": "MX",
+  "cat": [
+   "North America"
+  ]
+ },
+ {
+  "title": "San Marino",
+  "slug": "san-marino",
+  "code": "SM",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Serbia",
+  "slug": "serbia",
+  "code": "RS",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Romania",
+  "slug": "romania",
+  "code": "RO",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Slovenia",
+  "slug": "slovenia",
+  "code": "SI",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Svalbard",
+  "slug": "svalbard",
+  "code": "SJ",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Slovakia",
+  "slug": "slovakia",
+  "code": "SK",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Switzerland",
+  "slug": "switzerland",
+  "code": "CH",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Ukraine",
+  "slug": "ukraine",
+  "code": "UA",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Russia",
+  "slug": "russia",
+  "code": "RU",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "United Kingdom",
+  "slug": "united-kingdom",
+  "code": "GB",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Spain",
+  "slug": "spain",
+  "code": "ES",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Sweden",
+  "slug": "sweden",
+  "code": "SE",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Spillover countries",
+  "slug": "spillover-countries",
+  "code": "XX-SPILLS",
+  "cat": [
+   "General Guide"
+  ]
+ },
+ {
+  "title": "Indonesia",
+  "slug": "indonesia",
+  "code": "ID",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Beginner's Guide to Geoguessr",
+  "slug": "beginners-guide",
+  "code": "XX-BEGINNERS",
+  "cat": [
+   "General Guide"
+  ]
+ },
+ {
+  "title": "Belgium",
+  "slug": "belgium",
+  "code": "BE",
+  "cat": [
+   "Europe"
+  ]
+ },
+ {
+  "title": "Rwanda",
+  "slug": "rwanda",
+  "code": "RW",
+  "cat": [
+   "Africa"
+  ]
+ },
+ {
+  "title": "Lebanon",
+  "slug": "lebanon",
+  "code": "LB",
+  "cat": [
+   "Asia"
+  ]
+ },
+ {
+  "title": "Vietnam",
+  "slug": "vietnam",
+  "code": "VN",
+  "cat": [
+   "Asia"
+  ]
+ }
+]

@@ -1,0 +1,178 @@
+{
+ "slug": "gibraltar",
+ "title": "Gibraltar",
+ "code": "GI",
+ "cat": [
+  "Europe"
+ ],
+ "updatedAt": "2026-02-25T00:00:00.000Z",
+ "source": "plonkit.net/gibraltar",
+ "headerNotes": [],
+ "sections": [
+  {
+   "title": "Identifying Gibraltar",
+   "items": [
+    {
+     "id": "gwfJ",
+     "kind": "centeredImage",
+     "section": "Identifying Gibraltar",
+     "text": [],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/0_summary_gibraltar.png",
+       "maps": ""
+      }
+     ]
+    },
+    {
+     "id": "H71R",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "Gibraltar is a British Overseas Territory located at the southern tip of the Iberian Peninsula, bordering Spain. For country streak purposes, the territory is counted as **the United Kingdom**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/e.png",
+       "maps": "/images/gibraltar/e.png"
+      }
+     ]
+    },
+    {
+     "id": "4qh7",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "All coverage in Gibraltar is Generation 3. The car will always have a unique **long antenna with a silver tip**, often referred to simply as the “Gibraltar antenna” by the community.",
+      "NOTE: This antenna can also be found in parts of Spain, but nowhere else in Europe. In addition, the parts of Spain where this antenna can be found do not border Gibraltar."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Gibraltar_antenna.png",
+       "maps": "https://goo.gl/maps/D13tJK1WxyoPJ9br7"
+      }
+     ]
+    },
+    {
+     "id": "iBNT",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "The territory’s most recognizable feature is the Rock of Gibraltar, a massive limestone mountain that dominates every part of the territory. It can be recognized by its exposed **white limestone rocks** and distinct shape."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Rock_of_Gibraltar.png",
+       "maps": "https://goo.gl/maps/Vx73ktwAzsPWjQDt9"
+      }
+     ]
+    },
+    {
+     "id": "9WAS",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "Like the UK, Gibraltar uses white front and **yellow back plates** on vehicles."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Back_plates.png",
+       "maps": "https://goo.gl/maps/LzCMKW3QcUGhsdDY6"
+      }
+     ]
+    },
+    {
+     "id": "Qaw3",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "Unlike the UK, Gibraltar drives **on the right**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Driving_side.png",
+       "maps": "https://goo.gl/maps/Rmza34UhEMZRr7zx5"
+      }
+     ]
+    },
+    {
+     "id": "iUcf",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "The main language used in Gibraltar is **English**. This can be especially helpful if you see English on official signs in a Mediterranean setting.",
+      "NOTE: Note that English is also one of the main languages of Malta, which also has a Mediterranean landscape and vibe."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/English_language.png",
+       "maps": "https://goo.gl/maps/oqP8uQhP6KzWxDMP7"
+      }
+     ]
+    },
+    {
+     "id": "d95Z",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "The urban parts of Gibraltar are mostly fairly dense. Buildings look similar to those found in other Mediterranean countries. They have **pastel colours** and **louvered window shutters** (horizontal slats of wood set into a frame). These window shutters are usually painted green, blue or brown."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Gibraltar_architecture.png",
+       "maps": "https://goo.gl/maps/KkqK1BdQ72ucTeVj9"
+      }
+     ]
+    },
+    {
+     "id": "0Ld2",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "All coverage is from December, so in many parts of town you will see **Christmas decorations**."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Christmas_decorations2.png",
+       "maps": "https://goo.gl/maps/bDmRN6RjJd1dnZNn7"
+      }
+     ]
+    },
+    {
+     "id": "DOTU",
+     "kind": "tip",
+     "section": "Identifying Gibraltar",
+     "text": [
+      "Gibraltar is famous for its **monkeys**, of the species [Barbary macaque](https://en.wikipedia.org/wiki/Barbary_macaque). It is the only place in Europe where you can find wild monkeys."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/gi_monke.png",
+       "maps": "https://www.google.com/maps/@36.1320521,-5.3457884,3a,23.1y,217.83h,71.68t/data=!3m6!1e1!3m4!1sHezPg0nSxJv39GQdNNfSKw!2e0!7i13312!8i6656?entry=ttu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "items": [
+    {
+     "id": "sCLF",
+     "kind": "tip",
+     "section": "Spotlight",
+     "text": [
+      "Near the southern tip of the territory, you will be able to see the **minarets** of the [Ibrahim-al-Ibrahim Mosque](https://en.wikipedia.org/wiki/Ibrahim-al-Ibrahim_Mosque), the southernmost mosque in continental Europe."
+     ],
+     "images": [
+      {
+       "url": "https://www.plonkit.net/images/gibraltar/Mosque.png",
+       "maps": "https://goo.gl/maps/GYuppGVwJJPAUk3Z6"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapText": ""
+}

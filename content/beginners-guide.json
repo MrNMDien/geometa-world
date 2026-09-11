@@ -1,0 +1,1696 @@
+{
+  "slug": "beginners-guide",
+  "code": "XX-BEGINNERS",
+  "name_vi": "Hướng dẫn nhập môn",
+  "name_en": "Beginner's Guide to Geoguessr",
+  "continent": "Chung",
+  "summary": "Đây là bài tổng quan cho người mới: cách điều khiển màn chơi, các chế độ chơi từ luyện tập một mình tới thi đấu xếp hạng, và những nhóm manh mối chính mà người chơi giỏi hay dùng để đoán vị trí — từ mặt trời, chiều lái, chữ viết, cho tới cột điện, biển báo và dấu hiệu xe Google. Phần cuối gợi ý cách luyện tập hiệu quả theo từng châu lục và điểm yếu của bản thân, cùng bảng thuật ngữ hay gặp trong cộng đồng. Không có một công thức duy nhất để giỏi lên nhanh; nên bắt đầu từ những manh mối gặp thường xuyên nhất rồi học dần thêm các mẹo hiếm và đặc thù hơn.",
+  "summary_images": [],
+  "cards": [
+    {
+      "id": "XX-BEGINNERS-001",
+      "src": [
+        "LFAW",
+        "n5tt"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Giao diện màn chơi cơ bản",
+      "text": "Khi vào một vòng chơi kiểu di chuyển, màn hình sẽ hiện ảnh Street View cùng bản đồ nhỏ ở góc, các nút di chuyển/phóng to và nút chốt đoán.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-002",
+      "src": [
+        "gdVE"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Di chuyển, xoay và phóng to trong ảnh",
+      "text": "Cách di chuyển phổ biến nhất là bấm vào đoạn đường muốn tới; ngoài ra có thể dùng mũi tên giữa màn hình hoặc phím **W/S** để tiến/lùi từng bước. Xoay ảnh bằng cách kéo chuột, phóng to thu nhỏ bằng lăn chuột hoặc nút góc trái, hoặc dùng phím A/D và mũi tên trái phải để xoay.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-003",
+      "src": [
+        "gdVE"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Các phím tắt hữu ích khi chơi",
+      "text": "Nút quay về điểm xuất phát (phím **R**) rất quan trọng vì phải đoán đúng điểm ban đầu chứ không phải chỗ đã di chuyển tới; nút đặt/quay lại mốc (**C**) và hoàn tác bước di chuyển (**Z**) giúp đi lại nhanh. Giữ Shift rồi bấm vào bản đồ để xoá điểm đã đoán, và bấm phím cách để chốt đoán.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-004",
+      "src": [
+        "rzhv"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "La bàn giúp xác định hướng đường",
+      "text": "Biết hướng bờ biển, dãy núi hay đường chân trời thành phố là cách cơ bản để đoán vùng, và biết đúng góc con đường thường quyết định việc chốt vị trí chính xác. Nên bật cả la bàn hiện đại (theo hướng đang nhìn) lẫn la bàn cổ điển (mũi đỏ luôn chỉ bắc). Nhìn thẳng xuống đất với la bàn chỉ đúng hướng bắc rồi so **vạch kẻ đường** trong ảnh với hướng đường trên bản đồ là cách tìm góc đường phổ biến nhất.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-005",
+      "src": [
+        "z8YP",
+        "viuJ",
+        "91la"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Dùng góc đường để thu hẹp vị trí",
+      "text": "Khi chưa biết chính xác đang ở con đường nào, so góc đường trong ảnh với các đoạn đường khả dĩ trên bản đồ (đường cao tốc, đường ven biển…) giúp loại bớt các đoạn có góc rõ ràng khác. Ví dụ giữa hai thành phố lớn với một trục đường chia làn, đoạn nào có góc gần khớp mới đáng để đoán vào.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-006",
+      "src": [
+        "AXyg",
+        "ONGK"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Bản đồ chính thức chưa hẳn đã tốt",
+      "text": "Một bản đồ trong trò chơi là một tập hợp các vị trí cố định. Bản đồ chính thức của Geoguessr thường có vài khu vực nhỏ bị lặp lại quá nhiều, ví dụ một góc đường băng ở đảo san hô Midway xuất hiện dày đặc hơn cả nhiều nước cộng lại trong bản đồ thế giới mặc định. Vì vậy nên ưu tiên các bản đồ do cộng đồng làm.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-007",
+      "src": [
+        "hUSi"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Tìm bản đồ chất lượng để luyện tập",
+      "text": "Ngoài mục Bản đồ Cộng đồng ngay trên trang Geoguessr, các trang tổng hợp bên ngoài cũng gợi ý bản đồ tốt theo nhiều thể loại chơi. !!Bản đồ tạo bằng công cụ vẽ vùng cho phép hơn 135.000 điểm thường chất lượng thấp và nên tránh chơi!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-008",
+      "src": [
+        "hEEo"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Bản đồ có thể chốt vị trí tuyệt đối",
+      "text": "Bản đồ mà mọi điểm đều nằm sát một mốc rõ ràng như giao lộ hay cây cầu cho phép đạt điểm tuyệt đối ở mọi vòng nếu chịu khó tìm; loại bản đồ này nên dùng khi chơi kiểu di chuyển. Bản đồ không như vậy có thể đặt điểm giữa đoạn đường thẳng dài hoặc chỗ ảnh bị đứt quãng, khiến không thể đoán thật chính xác.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-009",
+      "src": [
+        "hEEo"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Bản đồ chọn tay hay chọn tự động",
+      "text": "Có bản đồ mà từng vị trí được người làm bản đồ tự tay chọn, và có bản đồ mà máy tính chọn vị trí theo quy tắc lập sẵn (dù cộng đồng hay gọi nhầm là do trí tuệ nhân tạo chọn, thực chất chỉ là chương trình máy tính thông thường).",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-010",
+      "src": [
+        "hEEo"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Cách chia điểm giữa các nước trong bản đồ",
+      "text": "Diện tích nước, mật độ ảnh và độ đa dạng cảnh quan đều ảnh hưởng tới số điểm mỗi nước có trong một bản đồ thế giới. Cách chia cân bằng thường khiến nước lớn có ít điểm hơn so với diện tích thực, còn nước và vùng lãnh thổ nhỏ lại được tăng thêm điểm để vòng chơi đa dạng hơn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-011",
+      "src": [
+        "hEEo"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Ảnh chính thức và ảnh không chính thức",
+      "text": "Ảnh chính thức là ảnh do chính Google Street View chụp. Ngoài ra Google Maps còn có ảnh do người dùng hoặc công ty tư nhân đăng lên, gọi là ảnh không chính thức, trong đó có cả **ảnh 360 độ chụp bằng điện thoại**. Bản đồ dùng để thi đấu luôn chỉ dùng ảnh chính thức.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-012",
+      "src": [
+        "qYuK"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Các điểm hay được chọn để chốt vị trí",
+      "text": "Giao lộ, điểm giữa hai khúc cua, cầu và đường ray là những vị trí hay được chọn làm điểm chốt trong bản đồ tốt; đôi khi phải di chuyển thêm mới thấy được manh mối cần thiết. Ở khu đô thị, **tên đường** là cách chốt phổ biến nhất, còn tên cửa hàng ít tin cậy hơn, đặc biệt ở các nước đang phát triển.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-013",
+      "src": [
+        "jfa9"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chốt vị trí ở vùng nông thôn",
+      "text": "Ở vòng nông thôn nhiều khi không có chữ viết nào để xác nhận, phải vừa di chuyển tìm thông tin vừa dùng la bàn và cảnh vật xung quanh để hình dung vị trí trên bản đồ. Biển chỉ đường tới thị trấn gần và số hiệu đường là hai cách hiệu quả nhất để khoanh vùng khu vực có thể.",
+      "scope": "vùng nông thôn",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-014",
+      "src": [
+        "Bhk8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Di chuyển siêu tốc",
+      "text": "Bấm một phím mũi tên hướng muốn đi rồi giữ thêm phím cách hoặc enter sẽ giả lập bấm liên tục cực nhanh, giúp vượt đoạn đường dài trong ít giây. !!Chỉ nên dùng phím cách để di chuyển trước khi đặt điểm đoán vì phím này cũng dùng để chốt đoán, nên nhiều người quen dùng enter thay thế; tuy vậy enter không dùng được khi chơi nhiều người trừ khi tắt khung chat!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-015",
+      "src": [
+        "yyel",
+        "KWBT"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Cách tính điểm theo khoảng cách",
+      "text": "Điểm số giảm theo hàm mũ chứ không giảm đều: càng gần đúng vị trí thì mỗi mét lệch mất càng nhiều điểm. Bản đồ càng nhỏ (một nước) thì cách tính điểm càng khắt khe hơn so với bản đồ thế giới; đoán trong bán kính 25 mét luôn được điểm tuyệt đối, và bán kính này lớn hơn nhiều ở bản đồ thế giới. !!Vì minimap dùng phép chiếu Mercator, khoảng cách trên bản đồ bị phóng to gần hai cực và thu nhỏ lại gần xích đạo!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-016",
+      "src": [
+        "GNci",
+        "DKDj",
+        "tSAa"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Không phải nước nào cũng có ảnh Street View",
+      "text": "Vì trò chơi dựa trên Street View, các nước xuất hiện trong game là những nước có ảnh; nhiều khu vực như châu Phi và Trung Mỹ chỉ có vài nước góp mặt. Có trang web riêng để tra phạm vi ảnh hiện tại của từng nước.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-017",
+      "src": [
+        "Bkh2"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Bốn tuỳ chỉnh khi tạo trận đấu",
+      "text": "Khi tắt cài đặt mặc định, một trận đấu đơn có thể chỉnh: giới hạn thời gian; cho phép di chuyển (bấm đường, mũi tên hoặc phím W/S); cho phép xoay ảnh bằng kéo chuột; và cho phép phóng to/thu nhỏ bằng lăn chuột hoặc nút +/-. Hai tuỳ chỉnh xoay ảnh và phóng to thường được bật hoặc tắt cùng nhau.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-018",
+      "src": [
+        "Bkwr",
+        "jhHR"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Ba chế độ chơi chính",
+      "text": "**Di chuyển**: mục tiêu đạt điểm tuyệt đối, nên chơi trên bản đồ có thể chốt vị trí. **Không di chuyển**: chế độ phổ biến nhất cho đoán liên tiếp theo nước hoặc vùng. **NMPZ** (không di chuyển, không xoay, không phóng to): chỉ có một ảnh duy nhất, khiến cả những nước hay nhận qua dấu hiệu xe Google cũng trở nên khó đoán hơn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-019",
+      "src": [
+        "HX9D",
+        "qExd"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Các mục tiêu chơi phổ biến",
+      "text": "Ngoài ba chế độ trên, người chơi còn phân biệt theo mục tiêu: tốc độ đạt điểm tuyệt đối; ghi điểm cao nhất ở chế độ không di chuyển/NMPZ; đoán đúng liên tiếp theo nước (thể loại phổ biến nhất, thường dùng công cụ của cộng đồng để đếm chuỗi vì chế độ chính thức giới hạn bản đồ và không cho đoán vùng); đoán liên tiếp theo vùng ở các nước lớn; và chuỗi kết hợp, yêu cầu luôn đạt trên 20.000 điểm mỗi ván.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-020",
+      "src": [
+        "XYT9",
+        "Aa0I"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chơi đồng đội và chế độ khoanh vùng",
+      "text": "Chuỗi và ghi điểm cao đều có thể chơi chung nhiều người bằng cách ngồi cùng máy, chia sẻ màn hình hoặc xem trực tiếp. Có một chế độ chính thức cho 2–20 người dùng vòng tròn để khoanh vùng vị trí: vòng càng nhỏ điểm càng cao, và khoanh trúng vị trí chính xác được điểm tuyệt đối.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-021",
+      "src": [
+        "7pgH"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chơi theo nhóm bằng phòng riêng",
+      "text": "Có thể tạo phòng riêng từ menu chính để chọn chế độ và chỉnh cài đặt chung, rồi mời bạn bè qua đường dẫn hoặc mã 5 ký tự. Phòng công khai sẽ hiện trong danh sách cộng đồng. !!Chỉ tài khoản trả phí mới tạo được phòng, nhưng người chơi miễn phí vẫn tham gia được phòng không giới hạn thời gian!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-022",
+      "src": [
+        "synQ"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chế độ đấu tay đôi",
+      "text": "Hai người cùng bắt đầu với 6000 điểm máu và chơi chung một vòng; sau khi một người đoán, người còn lại có thêm 15 giây. Chênh lệch điểm số biến thành sát thương cho người đoán xa hơn, nhân với **hệ số nhân** tăng dần 0,5 mỗi lần một người đoán tốt hơn đối thủ, nên đoán nhỉnh hơn dù ở nước nhỏ vẫn có giá trị.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-023",
+      "src": [
+        "synQ"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Hạng đấu và bản đồ thi đấu",
+      "text": "Ở các hạng thấp hơn, trận đấu chơi theo kiểu di chuyển hoặc không di chuyển; chỉ hai hạng cao nhất mới được chơi NMPZ. Bản đồ đổi mỗi 4–6 tuần và khác nhau theo hạng. Có 17 hạng từ thấp nhất tới cao nhất; hạng thấp xét theo điểm kiếm được trong tuần, hạng cao xét theo điểm xếp hạng tích luỹ.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-024",
+      "src": [
+        "synQ"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Đấu đồng đội và chế độ loại trực tiếp",
+      "text": "Đấu đồng đội cho phép chơi cùng bạn bè và trò chuyện riêng trong lúc chơi. Có chế độ loại trực tiếp theo nước: mỗi vòng được 3 lượt đoán đúng nước, ai chậm hoặc sai bị loại, khoá đoán sớm trong 15 giây đầu giúp cả nhóm cùng qua vòng nếu đúng hết. Chế độ loại theo khoảng cách thì mỗi vòng một phút, ai đoán xa nhất bị loại, có tối đa 3 lượt đoán nhưng phải đoán đúng nước và đủ gần mới được hoàn lượt.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-025",
+      "src": [
+        "synQ",
+        "KlHa"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chơi qua livestream và giải đấu cộng đồng",
+      "text": "Một số streamer cho người xem gửi điểm đoán qua một trang riêng để cùng chơi, người thắng thường được chọn bản đồ vòng sau. Cũng có chế độ chính thức cho tới 100 người chơi cùng một bộ 5 vòng, hay được các streamer tổ chức thành giải nhỏ. Giải đấu cộng đồng diễn ra hằng tuần, từ giải vui tới giải có tiền thưởng, thường thi theo thể thức đấu đồng đội.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-026",
+      "src": [
+        "iKIo",
+        "DqcI"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Bảng xếp hạng thi đấu chính thức",
+      "text": "Có thể leo hạng qua ba chế độ xếp hạng: đấu tay đôi kiểu di chuyển, không di chuyển và NMPZ. Hệ thống tính điểm theo kiểu Elo: thắng đối thủ hạng cao được nhiều điểm hơn, thua đối thủ hạng thấp mất nhiều điểm hơn. Tài khoản mới luôn bắt đầu ở mức điểm 500.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-027",
+      "src": [
+        "ATgu"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Không có một loại manh mối cho mọi nước",
+      "text": "Có nước chỉ cần một dấu hiệu rất riêng là nhận ra ngay, có nước lại cần kết hợp nhiều loại manh mối khác nhau. Người mới nên tập trung học các manh mối gặp ở hầu hết mọi vòng trước, rồi mới học dần các dấu hiệu hiếm và khó hơn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-028",
+      "src": [
+        "HlBl",
+        "bMdz",
+        "rrTC"
+      ],
+      "section": "kiến thức chung",
+      "topic": "mặt trời & khí hậu",
+      "title": "Vị trí mặt trời cho biết bán cầu",
+      "text": "Khi mặt trời rõ ràng nằm về phía **nam**, bạn đang ở Bắc bán cầu; khi mặt trời nằm về phía **bắc**, bạn đang ở Nam bán cầu. !!Giữa hai đường chí tuyến, vào mùa hè mặt trời có thể lệch sang phía ngược lại, nên chỉ tin chắc khi mặt trời gần trục bắc–nam hơn là gần trục đông–tây!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/beginners-guide/whattolook_sundirection.png",
+          "maps": ""
+        }
+      ]
+    },
+    {
+      "id": "XX-BEGINNERS-029",
+      "src": [
+        "Gij7",
+        "CcyX"
+      ],
+      "section": "kiến thức chung",
+      "topic": "chiều lái",
+      "title": "Đa số nước lái xe bên phải",
+      "text": "Vì gần như mọi vòng chơi đều nằm trên đường, chiều lái xe là cách rất nhanh để loại bớt một loạt nước. Chỉ một số ít nước trong game lái xe bên trái; những nước chỉ có ảnh chụp bằng ba lô camera hoặc chân máy thì gần như không thể dùng chiều lái làm manh mối.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-030",
+      "src": [
+        "w1vd",
+        "wLzi"
+      ],
+      "section": "kiến thức chung",
+      "topic": "chiều lái",
+      "title": "Đoán chiều lái khi không thấy xe khác",
+      "text": "Biển báo luôn dựng cùng phía xe chạy; đôi khi thấy được **ăng-ten phía sau xe Google**; trên đường đất có thể thấy vệt bụi phía sau xe. Vô lăng gần như luôn nằm ở phía gần tim đường (bên trái nếu lái bên phải, và ngược lại). !!Ngoại lệ là xe nhập từ Nhật Bản ở miền đông nước Nga, vẫn có vô lăng bên phải dù nước này lái bên phải!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [
+        "RU",
+        "JP"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-031",
+      "src": [
+        "gocV",
+        "JxAE"
+      ],
+      "section": "kiến thức chung",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Ngôn ngữ và bảng chữ cái riêng",
+      "text": "Đa số nước trong game dùng chữ Latin, nên cần quen dần với dấu và cảm giác riêng của từng ngôn ngữ để phân biệt. Một số nước, đặc biệt ở châu Á, dùng **bảng chữ cái hoàn toàn riêng**, giúp nhận ra nước gần như ngay lập tức khi thấy chữ viết.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 1,
+      "confusable": [],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/beginners-guide/beginners_languages.png",
+          "maps": ""
+        }
+      ]
+    },
+    {
+      "id": "XX-BEGINNERS-032",
+      "src": [
+        "x9oY"
+      ],
+      "section": "kiến thức chung",
+      "topic": "chữ viết & ngôn ngữ",
+      "title": "Dùng ngôn ngữ để đoán vùng",
+      "text": "Một số nước có nhiều ngôn ngữ chính thức khác nhau theo vùng; ví dụ Ấn Độ có 23 ngôn ngữ, nhiều thứ dùng chữ viết khác hẳn nhau theo từng vùng, nên so chữ trong ảnh với tên địa danh trên bản đồ giúp đoán vùng ở mức cơ bản. Thuỵ Sĩ có vùng nói tiếng Pháp, Đức, Ý; Tây Ban Nha cũng có những ngôn ngữ vùng riêng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [
+        "CH"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-033",
+      "src": [
+        "k4ed",
+        "ULO8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "khác",
+      "title": "Cờ và tên miền quốc gia",
+      "text": "Biết cờ và tên miền của mỗi nước là kỹ năng cơ bản, nhưng !!không nên chỉ đi tìm cờ hay tên miền rồi đoán đại giữa nước đó, vì cách này không giúp học thêm gì!!. Một số cờ dễ nhầm, ví dụ cờ Malaysia giống cờ Mỹ, cờ Ecuador cùng tông màu với Colombia; tên miền cũng có thể gây nhầm, như .ch của Thuỵ Sĩ (viết tắt tên gốc La-tinh của nước này).",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [
+        "MY",
+        "US",
+        "EC",
+        "CO",
+        "CH"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-034",
+      "src": [
+        "fSmU",
+        "6tse"
+      ],
+      "section": "kiến thức chung",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Kiến trúc nhà cửa theo vùng",
+      "text": "Kiểu nhà, vật liệu xây dựng khác nhau rất nhiều giữa các nước, thậm chí trong cùng một nước cỡ vừa. Nhà gỗ một hai tầng phổ biến ở miền đông Mỹ và Canada; nhà lớn màu trắng với chi tiết gỗ sẫm màu là kiểu Alpine; mái nhà cầu kỳ có cột gỗ đỡ đặc trưng cho Nhật Bản; một số vùng ở Peru và Bolivia gần như chỉ có nhà mái bằng, gạch đỏ để trần.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-035",
+      "src": [
+        "NC4V",
+        "CqEz"
+      ],
+      "section": "kiến thức chung",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Mái nhà là manh mối kiến trúc",
+      "text": "!!Kiến trúc có thể không nhất quán vì nhà mới xây đôi khi mang phong cách nước khác, nhưng vẫn là manh mối tốt để học!! Vì thường thấy được từ xa, mái nhà hay được dùng: mái ngói loang màu ở đảo Java (Indonesia), gần như mọi nhà ở Luxembourg đều có mái ngói đen, nhà Nigeria hay có mái tôn lớn, còn mái ngói Bulgaria nổi tiếng là lợp cẩu thả.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-036",
+      "src": [
+        "07An",
+        "GYk6"
+      ],
+      "section": "kiến thức chung",
+      "topic": "kiến trúc & nhà cửa",
+      "title": "Kiến trúc độc đáo chỉ có ở vùng nhỏ",
+      "text": "Một vài vùng rất nhỏ có kiểu nhà đặc trưng giúp đoán cực sát vị trí: mái đá hình nón ở một phần vùng Apulia (Ý), ống khói trang trí cầu kỳ hình vương miện ở Dalarna (Thuỵ Điển), nhà sàn mái hình thuyền chỉ có ở một phần nhỏ của Nam Sulawesi (Indonesia), kho thóc dựng trên cột phổ biến ở vùng Asturias (Tây Ban Nha).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-037",
+      "src": [
+        "fpjV",
+        "c4NT",
+        "wELM"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cảnh quan tổng thể theo vùng",
+      "text": "Người mới thường thấy rừng và núi ở đâu cũng na ná nhau, nhưng luyện tập dần sẽ phân biệt được. Ví dụ cao nguyên Altiplano phía Peru khô cằn với cây cối thấp, sa mạc Gobi ở Mông Cổ là một trong những nơi khô nhất có ảnh Street View, rừng ôn đới và đồng ruộng phủ phần lớn Tây và Trung Âu, Alaska có núi tuyết và vịnh hẹp. !!Thay vì chỉ cảm nhận chung là “giống ở đâu đó”, nên tách cảnh quan thành từng chi tiết nhỏ để nhận diện chắc chắn hơn!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-038",
+      "src": [
+        "tFMd",
+        "W2OG"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cảnh quan & thực vật",
+      "title": "Thực vật ven đường",
+      "text": "Từ phân biệt cơ bản rừng ôn đới với rừng nhiệt đới đến nhận ra loài cây cụ thể đều là công cụ mạnh. Ví dụ rừng thông vùng Baltic phổ biến ở Bắc và Trung Âu, xương rồng lê gai mọc ở vùng khô Địa Trung Hải, cây dây leo xâm lấn phủ kín cây cối trên một đoạn đường nổi tiếng ở Salta (Argentina), cọ Açai giúp đoán bang Pará (Brazil) nhưng cũng mọc khắp rừng Amazon.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-039",
+      "src": [
+        "Ose2",
+        "YM0f"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cảnh quan & thực vật",
+      "title": "Cây trồng nông nghiệp",
+      "text": "Ngô và lúa mì phổ biến ở Bắc Mỹ và châu Âu, lúa gạo rất thường gặp ở vùng nông nghiệp châu Á, nho làm rượu vang thường trồng tập trung ở một vùng riêng như Veneto (Ý).",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-040",
+      "src": [
+        "bAFe",
+        "YUjk"
+      ],
+      "section": "kiến thức chung",
+      "topic": "địa hình & màu đất",
+      "title": "Màu đất đặc trưng",
+      "text": "Đất đỏ nổi bật nhất thế giới thường gặp ở Brazil; đất rất sẫm màu hay xuất hiện ở vùng có núi lửa như Iceland; một số người chơi cho rằng đất ở Nga có sắc riêng dễ nhận ra; bán đảo Yucatán (Mexico) có đất cát rất sáng màu.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-041",
+      "src": [
+        "Bjq0",
+        "TOMr",
+        "5DAV"
+      ],
+      "section": "kiến thức chung",
+      "topic": "địa hình & màu đất",
+      "title": "Địa hình đặc trưng theo nước",
+      "text": "Hà Lan gần như hoàn toàn bằng phẳng; miền đông Romania có địa hình đồi thoải nông nghiệp; núi ở Lesotho có kiểu xói mòn để lộ các lớp đá nằm ngang và nhiều núi hình bàn; dãy núi Lofoten (Na Uy) gồ ghề, nhọn nhất trong cả nước. Đối chiếu bản đồ địa hình với độ cao thấy trong ảnh là cách tốt để quen dần với đặc điểm này.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-042",
+      "src": [
+        "ipSQ"
+      ],
+      "section": "kiến thức chung",
+      "topic": "đường sá & vỉa hè",
+      "title": "Vật thể quanh đường là manh mối ổn định nhất",
+      "text": "Vì phần lớn vòng chơi nằm trên đường, chất liệu mặt đường, màu **vạch kẻ đường**, cột tiêu và cột điện ven đường là những thứ dùng được ở gần như mọi vòng để biết nước, thậm chí đoán đúng vùng bên trong một nước.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-043",
+      "src": [
+        "97sB",
+        "8mSh"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cột tiêu",
+      "title": "Cột tiêu riêng theo nước",
+      "text": "Cột tiêu và các mốc tương tự như cọc chắn tuyết thường có thiết kế riêng theo từng nước, rất đáng để ghi nhớ. Cột tiêu Mexico và Iceland là thiết kế riêng không lẫn với nước nào khác; kiểu cột tiêu của Pháp cũng xuất hiện ở Senegal, còn kiểu của Ý cũng thấy ở Albania và San Marino.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "FR",
+        "SN",
+        "IT",
+        "AL",
+        "SM"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-044",
+      "src": [
+        "9fh5"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cột tiêu",
+      "title": "Phân biệt cột tiêu qua miếng phản quang",
+      "text": "Hai kiểu cột tiêu trông giống nhau vẫn có thể phân biệt qua hình dạng và màu miếng phản quang. Ví dụ cột tiêu hình nêm màu trắng của Tây Ban Nha và Đức nhìn rất giống nhau, khác biệt là **miếng phản quang phía trước màu vàng ở Tây Ban Nha** trong khi Đức dùng màu trắng.",
+      "scope": "chủ yếu ở châu Âu",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "ES",
+        "DE"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-045",
+      "src": [
+        "LfgA",
+        "NKTz"
+      ],
+      "section": "kiến thức chung",
+      "topic": "vạch kẻ đường",
+      "title": "Vạch kẻ đường theo vùng",
+      "text": "Màu sắc và hình dạng **vạch kẻ đường**, cùng với chất liệu và chất lượng mặt đường, thường không tự quyết định một nước nhưng kết hợp với manh mối khác sẽ rất đáng tin. Na Uy là nước duy nhất ở Bắc Âu có vạch mép ngoài nét đứt dài; vạch giữa đôi màu vàng rất phổ biến ở châu Mỹ và là kiểu thường gặp nhất ở Mỹ; vạch mép ngoài màu vàng là dấu hiệu tốt cho các nước nam châu Phi và Trung Đông; vạch kẻ hình zíc zắc ở khu đô thị đặc trưng cho Anh Quốc.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [
+        "NO",
+        "GB"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-046",
+      "src": [
+        "4u1S",
+        "PqE3"
+      ],
+      "section": "kiến thức chung",
+      "topic": "đường sá & vỉa hè",
+      "title": "Chất liệu và chất lượng mặt đường",
+      "text": "Chỉ vài nước dùng đường bê tông phổ biến, và một số nước đường xuống cấp nhiều hơn hẳn nước khác. Gần như mọi đường nhựa ở Philippines đều lát bằng tấm bê tông; đường Ukraina thường hư hỏng, có nhiều mảng vá mới; đường lát gạch nhỏ theo hình mẫu đặc trưng cho khu dân cư Hà Lan; đường ở hạt Dalarna (Thuỵ Điển) có màu đỏ đặc trưng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [
+        "PH",
+        "UA",
+        "NL",
+        "SE"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-047",
+      "src": [
+        "lRJE",
+        "daM2"
+      ],
+      "section": "kiến thức chung",
+      "topic": "biển báo",
+      "title": "Biển báo giao thông riêng theo nước",
+      "text": "Có manh mối rất rõ như hình dạng biển dừng riêng biệt, cũng có manh mối tinh tế hơn như độ dày viền đỏ hay kiểu chữ trên biển giới hạn tốc độ. Cột mốc km/dặm cũng có thể riêng theo nhóm nước. Israel, Malaysia và Thái Lan đều có biển dừng thiết kế riêng, không giống biển dừng thông thường.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "IL",
+        "MY",
+        "TH"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-048",
+      "src": [
+        "xWEn",
+        "u01A"
+      ],
+      "section": "kiến thức chung",
+      "topic": "biển báo",
+      "title": "Biển chỉ đường phân biệt theo thiết kế",
+      "text": "Ngoài đọc tên địa danh trên biển, nhận ra kiểu thiết kế biển chỉ đường cũng là manh mối mạnh khi chơi không di chuyển hoặc NMPZ. Áo và Slovenia dễ nhầm nhưng biển chỉ đường Slovenia có **nền vàng** còn Áo nền trắng. Estonia và Phần Lan có ngôn ngữ gần giống nhau nên tên địa danh dễ giống, nhưng phân biệt được qua mũi tên: Estonia vẽ mũi tên nhỏ riêng, Phần Lan lồng mũi tên vào viền trắng của biển.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "AT",
+        "SI",
+        "EE",
+        "FI"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-049",
+      "src": [
+        "p4hI",
+        "7Wdu",
+        "j1I2"
+      ],
+      "section": "kiến thức chung",
+      "topic": "biển báo",
+      "title": "Biển tên đường đặc trưng theo thành phố",
+      "text": "Nhiều ngôn ngữ có từ riêng cho \"đường/phố\" giúp nhận diện, và một số thành phố lớn còn có kiểu biển tên đường rất riêng: Ankara dùng biển xanh đỉnh vòm, Bucharest hình dáng tương tự nhưng viền xanh lá, Singapore dùng biển xanh lá chữ trắng theo phông chữ riêng, Budapest dùng biển trắng chữ đen kiểu chữ có chân và ghi số quận bằng **chữ số La Mã** ở hàng trên. Một số nước như Mexico hay Brazil còn ghi mã bưu chính ngay trên biển tên đường, có thể dùng để đoán vùng.",
+      "scope": "khu đô thị",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-050",
+      "src": [
+        "r58z",
+        "v9Rx"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cột điện",
+      "title": "Cột điện theo nước",
+      "text": "Chất liệu cột (gỗ, bê tông, kim loại), hình dạng cột, kiểu đầu cột đỡ dây điện và các dấu hiệu trên cột đều là yếu tố quyết định để biết vị trí. Cột đôi bằng bê tông phổ biến ở Argentina; cột gỗ có khung kim loại mang năm dây điện là dấu hiệu tốt cho Hy Lạp; đầu cột hình thoi mang ba dây điện được cộng đồng quen gọi là “đầu cột kiểu Pháp” nhưng cũng gặp ở Tây Ban Nha và Senegal; cột bê tông có năm lỗ dài mảnh là đặc trưng của Romania.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "AR",
+        "GR",
+        "FR",
+        "ES",
+        "SN",
+        "RO"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-051",
+      "src": [
+        "nYUG",
+        "Gu9l"
+      ],
+      "section": "kiến thức chung",
+      "topic": "biển số xe",
+      "title": "Biển số xe đặc trưng",
+      "text": "Màu sắc, hình dạng, có hay không có biển trước, hay các chi tiết màu sắc nổi bật đều giúp nhận ra một số nước. Colombia là nước duy nhất ở Mỹ Latinh có biển số xe tư nhân **màu vàng**; biển số trước của Ý ngắn hơn phần lớn nước châu Âu và có dải màu xanh ở hai đầu; phần lớn biển số Ukraina in cờ nước ở bên trái; mỗi bang của Mỹ có kiểu biển số riêng, một số bang rất dễ nhận ra.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "CO",
+        "IT",
+        "UA",
+        "US"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-052",
+      "src": [
+        "RBok",
+        "oy6x"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Các thế hệ camera (Gen 1–4)",
+      "text": "Google chụp ảnh bằng 4 thế hệ camera cho chất lượng khác nhau, cộng đồng quen gọi tắt là thế hệ 1/2/3/4 (Gen 1/2/3/4). Thế hệ 1 phân giải rất thấp, gần như không gặp trong bản đồ cộng đồng. Thế hệ 2 có **vệt mờ tròn lớn** ở đáy ảnh và trên trời, đọc chữ khá khó. Thế hệ 3 phân giải khá hơn nhưng màu nhợt, trời hay xám kể cả ngày nắng. Thế hệ 4 mới nhất, phân giải cao và màu rực, đôi khi hơi dư sáng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 1,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-053",
+      "src": [
+        "VmN3",
+        "qMKn"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Camera chất lượng thấp",
+      "text": "Ngoài bốn thế hệ trên, còn có một loại **camera chất lượng thấp** (ảnh mờ, nhoè), giá rẻ, nhận ra qua độ phân giải kém và vệt mờ tròn lớn che xe. Loại này là camera chính ở Ấn Độ, cũng gặp ở Nigeria, Campuchia, Liban, Ecuador; mùa hè 2025 Google còn dùng nó chụp thêm khắp châu Âu, dù hiếm gặp trong bản đồ vì người làm bản đồ thường ưu tiên ảnh chất lượng cao hơn.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "IN",
+        "NG",
+        "KH",
+        "LB",
+        "EC"
+      ],
+      "images": [
+        {
+          "url": "https://www.plonkit.net/images/beginners-guide/whattolook_shitcam.png",
+          "maps": ""
+        }
+      ]
+    },
+    {
+      "id": "XX-BEGINNERS-054",
+      "src": [
+        "uG3S",
+        "iqiV"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Camera đặt thấp hơn bình thường",
+      "text": "Vì lý do riêng tư, một số nước gắn camera thấp hơn bình thường khiến vật thể mặt đất trông cao hơn và vệt mờ xe cũng to hơn. Chỉ có ở Liechtenstein, Thuỵ Sĩ và Nhật Bản; Sri Lanka dùng kiểu gắn này riêng ở thế hệ 4.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 4,
+      "level": 3,
+      "confusable": [
+        "CH",
+        "LI",
+        "JP",
+        "LK"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-055",
+      "src": [
+        "WHWp"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Phân biệt camera thấp với trường hợp dễ nhầm",
+      "text": "!!Đừng nhầm vệt mờ tròn lớn của thế hệ 2 với camera đặt thấp: thế hệ 2 luôn có thêm vệt mờ tròn trên trời mà camera đặt thấp không có!! Đường dốc lên xuống cũng dễ gây nhầm góc nhìn. Xe tải lớn dùng chụp ảnh có góc nhìn thấp tương tự nhưng không được gọi là camera đặt thấp vì nhận ra ngay qua hình dáng xe.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-056",
+      "src": [
+        "7b8t",
+        "rRZD"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Camera nhỏ đời mới",
+      "text": "Từ cuối 2024, Google dùng thêm một loại camera nhỏ hơn, chất lượng gần bằng thế hệ 4 nhưng gắn thấp hơn. Nhận ra qua **vệt mờ tròn có phần nhô nhỏ phía trước**, trông giống hình con bọ rùa hoặc bi đông nước; đôi khi vệt mờ này hoà vào mặt đường thay vì rõ nét.",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-057",
+      "src": [
+        "FBNx"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Một phần xe Google có thể lộ ra",
+      "text": "Đôi khi thấy được **ăng-ten** của xe Google, như ở Nam Phi, hoặc cả phần đầu xe, như ở Hawaii (Mỹ).",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "ZA",
+        "US"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-058",
+      "src": [
+        "nvH3",
+        "rBzH",
+        "LhWY"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Ảnh không chính thức: xe tư nhân, ảnh 360 độ",
+      "text": "Trên Google Maps còn có ảnh do người dùng hoặc công ty tư nhân đăng, không dùng cho bản đồ thi đấu. Ảnh xe tư nhân thường thấy được cả chiếc xe vì không bị làm mờ như xe Google, hiện trên bản đồ dạng đường màu xanh; **ảnh 360 độ đơn** do người dùng tải lên hiện dạng chấm xanh nhỏ, chất lượng rất khác nhau. Đây cũng là cách hay để khám phá những nước chưa có ảnh Street View chính thức.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-059",
+      "src": [
+        "PSGq",
+        "dn7a"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Xe Google đặc trưng theo nước",
+      "text": "Ở thế hệ 3 và 4, thường thấy được ít nhất ăng-ten hoặc một góc xe; có nước còn thấy cả giá nóc, ống thở hay toàn bộ đầu xe. Xe tải xám thường có ống thở ở Kenya (thế hệ 4); toàn bộ ảnh Kyrgyzstan chụp bằng xe có giá nóc và gương chiếu hậu lộ rõ; xe đen có ăng-ten dài rất phổ biến ở Nga; toàn bộ ảnh thế hệ 3 ở Argentina dùng xe đen thấy rõ phần đuôi, cũng gặp ở Uruguay và Peru.",
+      "scope": "chủ yếu thế hệ 3 và 4",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 2,
+      "confusable": [
+        "KE",
+        "KG",
+        "RU",
+        "AR",
+        "UY",
+        "PE"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-060",
+      "src": [
+        "dvC7"
+      ],
+      "section": "kiến thức chung",
+      "topic": "camera & xe Google",
+      "title": "Xe Google giúp nhận diện nước ít ảnh",
+      "text": "Ở những nước có ít ảnh Street View, biết loại xe Google dùng chụp gần như đủ để nhận ra nước, thậm chí đoán đúng vùng hay đúng con đường. !!Cần cẩn thận vì cùng một tên gọi trong cộng đồng có thể chỉ nhiều xe khác nhau tuỳ thế hệ: “xe trắng” ở Mỹ Latinh (Bolivia, Chile, Peru) là nói tới một xe cụ thể ở thế hệ 3, còn thế hệ 4 lại có xe trắng khác!!",
+      "scope": "nước có ít ảnh Street View",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "BO",
+        "CL",
+        "PE"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-061",
+      "src": [
+        "lome",
+        "Fil4",
+        "4dIi"
+      ],
+      "section": "kiến thức chung",
+      "topic": "mặt trời & khí hậu",
+      "title": "Ảnh chụp cố định theo một mùa",
+      "text": "Một số vùng hoặc nước có phần lớn ảnh chụp trong cùng một mùa, tạo ra vẻ ngoài đặc trưng cho cả nước dù không ai chủ ý để ý. Toàn bộ ảnh Kyrgyzstan chụp từ tháng 10 đến 12 nên luôn có sắc thu/đông; phần lớn ảnh Andorra chụp vào mùa thu; ảnh thế hệ 4 có tuyết ở Thổ Nhĩ Kỳ chỉ có ở vài nơi; ảnh thế hệ 3 có tuyết ở Phần Lan chỉ có ở vùng cực bắc. !!Mẹo theo mùa thường gắn liền với thế hệ camera và loại xe, nên phù hợp người chơi có kinh nghiệm hơn người mới!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 3,
+      "level": 3,
+      "confusable": [
+        "KG",
+        "AD",
+        "TR",
+        "FI"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-062",
+      "src": [
+        "Wsa2",
+        "beEq"
+      ],
+      "section": "kiến thức chung",
+      "topic": "khác",
+      "title": "Mẹo đặc thù chỉ đúng ở một nước",
+      "text": "Có những chi tiết rất hẹp nhưng cực kỳ hiệu quả: Bồ Đào Nha đánh dấu khu săn bắn bằng biển hình thoi đỏ có vòng tròn trắng; trang phục nam giới giúp phân biệt ảnh đi bộ ở Pakistan và Ấn Độ (quần rộng thùng thình phổ biến ở Pakistan hơn); quảng cáo thuốc lá bị cấm ở hầu hết nơi trên thế giới nhưng vẫn rất phổ biến ở Indonesia; xe ba bánh chở khách là phương tiện phổ biến ở Philippines với thiết kế riêng theo từng vùng.",
+      "scope": "",
+      "uniqueness": "độc nhất",
+      "weight": 4,
+      "level": 3,
+      "confusable": [
+        "PT",
+        "PK",
+        "IN",
+        "ID",
+        "PH"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-063",
+      "src": [
+        "THoR",
+        "SWIG"
+      ],
+      "section": "kiến thức chung",
+      "topic": "khác",
+      "title": "Mẹo giả trong cộng đồng",
+      "text": "Đôi khi một manh mối không hoàn toàn đúng vẫn lan truyền và được cả cộng đồng dùng. Có loại chỉ đúng phần lớn thời gian, như kiểu đầu cột điện dùng đoán vùng ở Indonesia, vẫn có ngoại lệ nhưng không vì thế mà vô dụng. Có loại đúng lai rai hơn, như hoa trắng ven đường hay gắn với Estonia dù mọc khắp vùng Baltic — chỉ nên dùng khi thật sự phân vân. !!Mẹo hoàn toàn sai rất hiếm nhưng vẫn có thể xuất hiện, kể cả trong video hướng dẫn nổi tiếng!!",
+      "scope": "",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "ID",
+        "EE"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-064",
+      "src": [
+        "hNsX"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Không có một cách học duy nhất",
+      "text": "Có người tiến bộ nhờ chơi thật nhiều để tích luỹ kinh nghiệm, có người thích cách phân tích: đọc tài liệu, lập bảng manh mối theo từng chủ đề. Cách nào khiến bạn thấy thích thú nhất thường cũng là cách hiệu quả nhất để cải thiện lâu dài.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-065",
+      "src": [
+        "kZY2"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Xem lại ván đấu sau khi đoán sai",
+      "text": "Sau mỗi lần đoán sai, nên quay lại vòng chơi khi đã biết đáp án, tìm những chi tiết đặc trưng và đối chiếu với các bài hướng dẫn theo nước. Đây là cách tốt để học mẹo mới hoặc nhận ra mẹo mình đã biết nhưng lại bỏ sót; cũng nên xem khu vực quanh điểm đoán sai để thấy rõ khác biệt với vị trí thật.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-066",
+      "src": [
+        "7hPg"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chọn chế độ chơi phù hợp mục tiêu học",
+      "text": "Nên chơi chế độ di chuyển với mục tiêu đạt điểm tuyệt đối. !!Tránh kiểu di chuyển tới khi thấy dấu hiệu quen rồi đoán giữa nước đó, vì cách này cản trở việc học thêm manh mối mới!! Nếu chỉ tập nhận diện nước, nên chơi không di chuyển trên bản đồ cộng đồng và dùng công cụ đếm chuỗi riêng thay vì chế độ chính thức. Chế độ di chuyển rèn tên địa danh và cách đọc hệ thống đường; chế độ không di chuyển và NMPZ đòi hỏi thuộc nhiều mẹo nhận diện nhỏ hơn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-067",
+      "src": [
+        "IgTM"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Tài liệu và hướng dẫn cộng đồng",
+      "text": "Các bài hướng dẫn theo nước thường chia ba bước: bước một nhận diện nước, bước hai đoán vùng, bước ba là các điểm đặc biệt dễ nhận ra. Ngoài ra còn có thư viện tổng hợp tài liệu đoán vùng, các trang tổng hợp manh mối hạ tầng theo loại (phù hợp người đã có kinh nghiệm hơn vì không ghi rõ mức độ hữu ích), và video hướng dẫn từ mẹo cơ bản tới phân tích chuyên sâu từng nước.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-068",
+      "src": [
+        "heao"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Công cụ luyện tập bên ngoài game",
+      "text": "Một số công cụ dùng để rà bản đồ xem phạm vi ảnh, xem thêm bản đồ địa hình ngay trong lúc chơi để học cảnh quan, hay lưu vị trí trực tiếp từ ván chơi vào một bản đồ riêng. !!Dùng các công cụ hỗ trợ này trong trận đấu chính thức bị coi là gian lận!! Ngoài ra còn có trang luyện tập bằng câu đố về chữ viết, mã điện thoại, tên vùng, và các nhóm luyện quiz trong cộng đồng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-069",
+      "src": [
+        "r2oD"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Cộng đồng người chơi",
+      "text": "Nên tìm người có trình độ gần mình để chơi cùng cho vui và học được nhiều hơn, vì chơi với người quá giỏi hoặc quá non thường không vui cho cả hai bên. Xem video, xem trực tiếp hoặc theo dõi người chơi giỏi suy luận qua từng vòng cũng là cách học hiệu quả.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-070",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Nên học gì trước",
+      "text": "Nên ưu tiên học các manh mối hay gặp nhất để nhận diện nước, thay vì học ngẫu nhiên những mẹo hiếm; cách hiệu quả nhất lại khác nhau tuỳ theo châu lục đang tập trung luyện.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-071",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học theo châu lục: châu Âu",
+      "text": "Cột tiêu và cột điện là manh mối rất hiệu quả ở châu Âu, nhưng để nhận diện chắc chắn khi chơi không di chuyển thường cần học thêm hàng chục mẹo nhỏ khác nhau cho mỗi nước.",
+      "scope": "Châu Âu",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-072",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học theo châu lục: châu Mỹ",
+      "text": "Cảnh quan có lẽ là manh mối quan trọng nhất vì nhiều nước rất rộng với nhiều kiểu địa hình khác nhau; cột điện hữu ích cả để nhận nước lẫn đoán vùng; biển báo giao thông đặc biệt hiệu quả ở Mỹ Latinh vì hầu hết nước có thiết kế biển riêng biệt với nước láng giềng. !!Nhiều người vẫn đạt chuỗi rất cao dù chơi với công cụ ẩn xe Google, cho thấy không nhất thiết phải phụ thuộc dấu hiệu xe!!",
+      "scope": "Châu Mỹ",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-073",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học theo châu lục: châu Á",
+      "text": "Mẹo hữu ích ở mỗi nước rất đa dạng, không tập trung vào một hai loại manh mối, nên phải học riêng theo từng nước. Vòng nông thôn ở Đông Nam Á có thể rất khó ngay cả với người chơi kinh nghiệm, và đôi khi bị nhầm với khung cảnh Mỹ Latinh.",
+      "scope": "Châu Á",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-074",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học theo châu lục: châu Phi",
+      "text": "Kết hợp dấu hiệu xe Google, đặc điểm ảnh chụp và một ít kiến thức cảnh quan cơ bản là đủ để nhận đúng nước hầu hết thời gian ở châu Phi.",
+      "scope": "Châu Phi",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-075",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học theo châu lục: châu Đại Dương",
+      "text": "Chỉ Úc và New Zealand có ảnh xe Google chính thức trong game; cả hai đều lái xe bên trái, nói tiếng Anh và thuộc Nam bán cầu, nhưng trông khá khác nhau. Chỉ cần quen diện mạo mỗi nước và vài mẹo hạ tầng riêng là gần như không bao giờ nhầm hai nước này.",
+      "scope": "Châu Đại Dương",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 2,
+      "confusable": [
+        "AU",
+        "NZ"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-076",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học theo châu lục: đảo nhỏ, ảnh đi bộ",
+      "text": "Các đảo và lãnh thổ nhỏ hầu như luôn có dấu hiệu xe Google riêng để nhận ra. Với ảnh chụp bằng máy đeo trên lưng, cách duy nhất là nhớ từng địa điểm cụ thể, vì trong bản đồ thế giới mặc định cùng một số địa điểm hay lặp lại nhiều lần; ở bản đồ cộng đồng chất lượng tốt hơn, các địa điểm này đều có thể giải được bằng cách di chuyển tìm thông tin.",
+      "scope": "đảo nhỏ, lãnh thổ ít phủ sóng",
+      "uniqueness": "hiếm",
+      "weight": 2,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-077",
+      "src": [
+        "N1J8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Học đoán vùng ở nước lớn",
+      "text": "Nước càng lớn càng có nhiều điểm trong bản đồ, nên học đoán đúng vùng ở các nước lớn mang lại hiệu quả cao, nhất là khi thi đấu vì hệ số nhân điểm tăng dần theo từng lượt đoán tốt. !!Đoán nhầm Phần Lan thành Thuỵ Điển hay ngược lại vẫn nhẹ hơn nhiều so với không nhận ra được vùng đặc trưng ở nước rất lớn như Nga hay Canada!!",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 2,
+      "level": 3,
+      "confusable": [
+        "FI",
+        "SE",
+        "RU",
+        "CA"
+      ],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-078",
+      "src": [
+        "FpF8"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Chiến thuật khi thi đấu kiểu di chuyển",
+      "text": "Nên biết mình mạnh ở nước nào (thuộc tên đường, hiểu hệ thống đường) để biết lúc nào đáng di chuyển tìm thêm thông tin, và nước nào nên đoán ngay vì không có gì để tìm thêm. !!Luôn quan sát kỹ xung quanh trước khi di chuyển: bỏ sót một manh mối tốt có thể khiến đối thủ nhìn ra và giành trọn lợi thế!!",
+      "scope": "thi đấu kiểu di chuyển",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 3,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-079",
+      "src": [
+        "KPVC"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Luyện tập theo điểm yếu",
+      "text": "Nếu hay thua vì đoán ẩu, nên chơi thời gian giới hạn ngắn (10–30 giây). Nếu yếu ở vòng ít thông tin, nên chơi không di chuyển trên bản đồ nông thôn để buộc bản thân học thêm mẹo nhận diện. Nếu yếu ở một khu vực cụ thể, nên chơi bản đồ riêng khu vực đó. Nếu yếu khâu đoán vùng, nên chơi bản đồ tập trung vào các nước lớn.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-080",
+      "src": [
+        "eCjY"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Thuật ngữ về điểm và cách đoán",
+      "text": "**Điểm tuyệt đối (5k)** là đoán trúng gần như hoàn hảo một vòng; người chơi hay dùng cả cho những lần đoán rất sát dù chưa đủ 5.000 điểm. **Đoán an toàn (hedge)** là đặt điểm vào giữa vùng có khả năng thay vì liều vào một chỗ cụ thể, để bớt mất điểm; nếu điểm đó rơi xuống biển giữa các vùng đất nghi ngờ thì gọi là đoán an toàn giữa biển (water hedge). **Đoán ẩu (plonk)** là đoán mà gần như không suy nghĩ về vị trí thật.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-081",
+      "src": [
+        "eCjY"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Thuật ngữ về bản đồ và ảnh",
+      "text": "**Ảnh toàn cảnh (panorama, gọi tắt pano)** là bức ảnh 360 độ chụp tại một điểm; mỗi lần bấm đi tiếp là sang ảnh toàn cảnh khác, còn xoay góc nhìn là xem các hướng của cùng một ảnh. Bản đồ mà mọi điểm đều đặt ở một mốc rõ ràng như ngã tư, cây cầu nên luôn có thể đạt điểm tuyệt đối gọi là bản đồ chốt được vị trí (pinpointable). Bản đồ do chương trình máy tính chọn điểm theo tiêu chí người làm bản đồ đặt ra hay bị gọi là bản đồ trí tuệ nhân tạo (AI generated), dù thật ra không có AI nào.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    },
+    {
+      "id": "XX-BEGINNERS-082",
+      "src": [
+        "eCjY"
+      ],
+      "section": "kiến thức chung",
+      "topic": "cách chơi",
+      "title": "Thuật ngữ khác cần biết",
+      "text": "Ảnh không chính thức đôi khi được gọi là **Ari**, tên tắt từ Autori, một công ty từng chụp rất nhiều ở Phần Lan. **Vết nứt ghép ảnh (rift)** là lỗi ghép hình trên bầu trời, chỉ gặp ở vài nước. Ảnh chụp bằng máy đeo trên lưng (trekker) có thể gắn cả trên thuyền, xe bò hay lạc đà; ảnh chụp bằng máy chuyên nghiệp đặt trên chân đế (tripod) thường chỉ có trong nhà như bảo tàng.",
+      "scope": "",
+      "uniqueness": "phổ biến",
+      "weight": 1,
+      "level": 2,
+      "confusable": [],
+      "images": []
+    }
+  ],
+  "skipped": [
+    {
+      "src": "3163",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "TtRT",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "hwDs",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "c97a",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "v6RD",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "Kfsr",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "QYFQ",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "9e6y",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "McvJ",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "go2f",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "O35C",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "mE0Y",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "Pe2O",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "vxfq",
+      "reason": "Chỉ là nút điều hướng nội bộ trang, không có nội dung"
+    },
+    {
+      "src": "lzfI",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "RsYM",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "5Z52",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "iSMh",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "Xj8b",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "ydjP",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "lfEV",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "LZZn",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "Hs0f",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "jTRM",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "Z1ca",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "SJbU",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "hu0t",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "vH2s",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "od27",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "hquu",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "YrXn",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "alSb",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "Fb04",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "KRZf",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "kJX2",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "BkUS",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "ryMR",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "wIrE",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "eA3z",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "Jo0d",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "zIdl",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "AEQO",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "06DY",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "EUrJ",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "JA52",
+      "reason": "Chỉ là tiêu đề mục con, không có nội dung"
+    },
+    {
+      "src": "28Jq",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "wxRi",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "jsny",
+      "reason": "Chỉ là dấu phân cách trong bản gốc, không có nội dung"
+    },
+    {
+      "src": "WdT4",
+      "reason": "Chỉ là chú thích video minh hoạ, không có thông tin cụ thể mới"
+    },
+    {
+      "src": "wEHg",
+      "reason": "Chỉ dẫn link ra trang FAQ bên ngoài, không có nội dung cụ thể"
+    },
+    {
+      "src": "Aj2S",
+      "reason": "Chỉ là lời dẫn giới thiệu nhóm mẹo tiếp theo, không có thông tin cụ thể"
+    },
+    {
+      "src": "uETQ",
+      "reason": "Chỉ là chú thích ảnh minh hoạ (bấm để phóng to), không có thông tin cụ thể"
+    },
+    {
+      "src": "rntd",
+      "reason": "Chỉ là câu dẫn chuyển đoạn, không có thông tin cụ thể"
+    }
+  ]
+}

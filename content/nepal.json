@@ -1,0 +1,2029 @@
+{
+ "slug": "nepal",
+ "code": "NP",
+ "name_vi": "Nepal",
+ "name_en": "Nepal",
+ "continent": "Châu Á",
+ "subregion": "Nam Á",
+ "capital": "Kathmandu",
+ "lat": 28.2,
+ "lng": 84,
+ "bbox": [
+  26.3,
+  80,
+  30.45,
+  88.3
+ ],
+ "location_vi": "Quốc gia không giáp biển nằm trọn trong dãy Himalaya, kẹp giữa Ấn Độ ở phía nam và Trung Quốc (Tây Tạng) ở phía bắc.",
+ "facts": {
+  "drive_side": "trái",
+  "scripts": [
+   "Devanagari"
+  ],
+  "languages": [
+   "tiếng Nepal (Nepali)"
+  ],
+  "tld": ".np",
+  "phone": "+977",
+  "hemisphere": "Bắc bán cầu",
+  "plate": "Biển số dài; kiểu phổ biến nền trắng, xe tư nhân biển đỏ, xe công cộng biển đen",
+  "road_lines": "Vạch mép vàng (nét đứt hoặc liền), vạch giữa trắng nét đứt trên đường lớn",
+  "coverage": "Gần như toàn bộ chụp bằng camera chất lượng thấp (tông nâu, vệt mờ tròn); riêng vùng đông bắc gần Everest có ảnh chụp bằng ba lô camera"
+ },
+ "summary": "Nepal là nước Nam Á không giáp biển, nằm trọn trong dãy Himalaya, dùng **chữ Devanagari** và **lái xe bên trái**. Gần như toàn bộ đường được chụp bằng **camera chất lượng thấp** tông nâu, khá giống Ấn Độ láng giềng, nên phải nhìn thêm cột điện, cột tiêu sọc đen trắng và mái nhà để phân biệt. ++Vùng đông bắc quanh Everest có phủ sóng riêng bằng ba lô camera++, đi qua rừng, đồi trọc rồi tới núi tuyết; !!la bàn trên các ảnh này không phải lúc nào cũng đúng hướng!!. Miền nam là đồng bằng nông nghiệp bằng phẳng giáp Ấn Độ, miền trung và bắc là núi cao.",
+ "summary_images": [
+  "https://www.plonkit.net/images/nepal/0_I77DC4X.png"
+ ],
+ "toolkit": [
+  "camera & xe Google",
+  "chữ viết & ngôn ngữ",
+  "cột điện",
+  "cột tiêu",
+  "kiến trúc & nhà cửa",
+  "vạch kẻ đường"
+ ],
+ "confusions": [
+  {
+   "with": "IN",
+   "how_to_tell": "Ấn Độ cũng có camera chất lượng thấp và chữ Devanagari tương tự, nhưng ký tự ङ/ङ्ग và số Devanagari bản địa hiếm gặp ở Ấn Độ hơn nhiều"
+  },
+  {
+   "with": "BD",
+   "how_to_tell": "Bangladesh hiếm khi có camera chất lượng thấp kiểu Nepal"
+  },
+  {
+   "with": "LK",
+   "how_to_tell": "Sri Lanka hiếm khi có camera chất lượng thấp kiểu Nepal"
+  },
+  {
+   "with": "BT",
+   "how_to_tell": "Bhutan cũng dùng cột biển báo sọc đen trắng như Nepal, phải nhìn thêm dấu hiệu khác"
+  },
+  {
+   "with": "MY",
+   "how_to_tell": "Malaysia cũng dùng cột biển báo sọc đen trắng dù ở khu vực địa lý khác hẳn"
+  }
+ ],
+ "cards": [
+  {
+   "id": "NP-001",
+   "src": [
+    "tKtn"
+   ],
+   "section": "nhận diện",
+   "topic": "biển số xe",
+   "title": "Biển số dài, nền trắng",
+   "text": "Biển số xe Nepal thường khá dài. Kiểu phổ biến nhất có **nền trắng**; xe tư nhân dùng biển đỏ, xe công cộng dùng biển đen.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/2.png",
+     "maps": "/images/nepal/2.png"
+    }
+   ]
+  },
+  {
+   "id": "NP-002",
+   "src": [
+    "djZd"
+   ],
+   "section": "nhận diện",
+   "topic": "camera & xe Google",
+   "title": "Camera chất lượng thấp phủ khắp nước",
+   "text": "Toàn bộ đường ở Nepal được chụp bằng **camera chất lượng thấp**, nhận ra qua tông màu nâu và thường có vệt mờ tròn lớn che xe. !!Loại camera này cũng rất phổ biến ở Ấn Độ, hiếm gặp hơn ở Bangladesh và Sri Lanka!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [
+    "IN",
+    "BD",
+    "LK"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/3.png",
+     "maps": "https://maps.app.goo.gl/NeHUe6k8rd8vbyUv6"
+    }
+   ]
+  },
+  {
+   "id": "NP-003",
+   "src": [
+    "i7zv"
+   ],
+   "section": "nhận diện",
+   "topic": "chiều lái",
+   "title": "Lái xe bên trái",
+   "text": "Nepal **lái xe bên trái**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/4.jpeg",
+     "maps": "https://maps.app.goo.gl/WUw8YEL73XrHcKwz6"
+    }
+   ]
+  },
+  {
+   "id": "NP-004",
+   "src": [
+    "zeXz"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ Devanagari có gạch ngang đầu",
+   "text": "Nepal dùng **chữ Devanagari**, nhận ra qua đường gạch ngang chạy dọc đầu mỗi chữ và các nét thẳng đứng ở phần lớn ký tự.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 2,
+   "confusable": [
+    "IN"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_language.png",
+     "maps": "/images/nepal/5.jpeg"
+    }
+   ]
+  },
+  {
+   "id": "NP-005",
+   "src": [
+    "zeXz"
+   ],
+   "section": "nhận diện",
+   "topic": "chữ viết & ngôn ngữ",
+   "title": "Chữ và số Devanagari riêng biệt so với Ấn Độ",
+   "text": "!!Hai ký tự ङ và nhất là ङ्ग xuất hiện ở Nepal nhiều hơn hẳn so với tiếng Hindi/Marathi của Ấn Độ!!. Biển báo Nepal cũng hay dùng **số Devanagari bản địa**, điều khá hiếm gặp ở Ấn Độ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 4,
+   "confusable": [
+    "IN"
+   ],
+   "images": []
+  },
+  {
+   "id": "NP-006",
+   "src": [
+    "fLll"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Cột bê tông vuông đồng bằng, cột kim loại núi",
+   "text": "Nepal dùng **cột bê tông vuông** ở vùng đất bằng và **cột kim loại mảnh** ở vùng núi. Đầu cột thường có hình dạng giống cây chĩa ba.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [
+    "IN"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/6.png",
+     "maps": "https://maps.app.goo.gl/GWpSEh7AQaMRxWPH9"
+    }
+   ]
+  },
+  {
+   "id": "NP-007",
+   "src": [
+    "fLll"
+   ],
+   "section": "nhận diện",
+   "topic": "cột điện",
+   "title": "Đầu cột chĩa ba trên đế tam giác riêng Nepal",
+   "text": "++Đầu cột hình chĩa ba đặt trên đế tam giác chỉ có ở Nepal++. Một kiểu gần như riêng khác là cột bê tông vuông với 2 sứ cách điện đứng cách xa nhau. !!Các loại cột còn lại trông khá giống cột điện Ấn Độ!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 4,
+   "level": 4,
+   "confusable": [
+    "IN"
+   ],
+   "images": []
+  },
+  {
+   "id": "NP-008",
+   "src": [
+    "oxoV"
+   ],
+   "section": "nhận diện",
+   "topic": "vạch kẻ đường",
+   "title": "Vạch mép vàng, vạch giữa trắng nét đứt",
+   "text": "Nepal thường dùng **vạch mép màu vàng** (nét đứt hoặc liền) và vạch giữa trắng nét đứt trên đường lớn. Vạch mép vàng nét liền đặc biệt phổ biến ở miền đông tỉnh Bagmati.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/7.png",
+     "maps": "https://maps.app.goo.gl/QEJcARP1NNPetPwS8"
+    }
+   ]
+  },
+  {
+   "id": "NP-009",
+   "src": [
+    "0YtE"
+   ],
+   "section": "nhận diện",
+   "topic": "cột tiêu",
+   "title": "Cột tiêu sọc đen trắng, đầu đỏ",
+   "text": "Cột tiêu Nepal chủ yếu **sọc đen trắng** (3-5 sọc), với **đầu sơn đỏ**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/8.png",
+     "maps": "https://maps.app.goo.gl/RERdSiRq7CkuNh4x5"
+    }
+   ]
+  },
+  {
+   "id": "NP-010",
+   "src": [
+    "oWV4",
+    "sqGf"
+   ],
+   "section": "nhận diện",
+   "topic": "địa hình & màu đất",
+   "title": "Đồng bằng phẳng phía nam, núi cao phía bắc",
+   "text": "Phía nam giáp Ấn Độ là **đồng bằng nông nghiệp bằng phẳng**; miền trung và miền bắc là **núi cao**, địa hình rất dốc.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 3,
+   "level": 1,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/9.png",
+     "maps": "https://maps.app.goo.gl/2TsRKHKYw3Qyij1P8"
+    },
+    {
+     "url": "https://www.plonkit.net/images/nepal/13.jpeg",
+     "maps": "/images/nepal/13.jpeg"
+    }
+   ]
+  },
+  {
+   "id": "NP-011",
+   "src": [
+    "Y1VK"
+   ],
+   "section": "nhận diện",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà khối nhiều tầng sặc sỡ hoặc nhà mái tranh",
+   "text": "Nhà cửa Nepal thường là **khối nhiều tầng sơn sặc sỡ**, hoặc nhà nhỏ tường bê tông sơn/gạch đỏ/mái tranh, mái lợp ngói hoặc tôn. Mặt tiền hay có **hình tam giác trang trí**.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/10.jpeg",
+     "maps": "https://maps.app.goo.gl/kPjC91QHEQa1Q6H4A"
+    }
+   ]
+  },
+  {
+   "id": "NP-012",
+   "src": [
+    "8n9O"
+   ],
+   "section": "nhận diện",
+   "topic": "biển báo",
+   "title": "Cột biển báo sọc đen trắng",
+   "text": "Nepal dùng **cột biển báo sọc đen trắng**. !!Ấn Độ, Bhutan, Bangladesh, Sri Lanka và Malaysia cũng dùng kiểu cột này!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 3,
+   "confusable": [
+    "IN",
+    "BT",
+    "BD",
+    "LK",
+    "MY"
+   ],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/11.png",
+     "maps": "https://maps.app.goo.gl/uVeg1kKMRwrxGnSs5"
+    }
+   ]
+  },
+  {
+   "id": "NP-013",
+   "src": [
+    "7qax"
+   ],
+   "section": "nhận diện",
+   "topic": "địa danh",
+   "title": "Bảo tháp Phật giáo sơn trắng, có mắt",
+   "text": "++Loại bảo tháp Phật giáo sơn trắng, đôi khi vẽ mắt hai bên, chỉ có ở Nepal++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 2,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_1stupa.png",
+     "maps": "https://goo.gl/maps/rfsL8Fktu1GAgBSa6"
+    }
+   ]
+  },
+  {
+   "id": "NP-014",
+   "src": [
+    "yXhS"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Tên huyện xuất hiện trên địa chỉ",
+   "text": "Tên huyện thường xuất hiện trên biển địa chỉ, kể cả bằng tiếng Anh.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 3,
+   "confusable": [],
+   "region": "",
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/12.jpeg",
+     "maps": "/images/nepal/12.jpeg"
+    }
+   ]
+  },
+  {
+   "id": "NP-015",
+   "src": [
+    "4cJ4"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồi khô cằn thiếu cây cối ở miền tây",
+   "text": "Vùng đồi phía tây có **cảnh quan khô cằn**, nhiều sườn đồi trơ trọi thiếu thảm thực vật.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng đồi phía tây Nepal",
+   "region_lat": 28.8,
+   "region_lng": 81.2,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/14.png",
+     "maps": "https://maps.app.goo.gl/154kHkAzK5gVvsMy9"
+    }
+   ]
+  },
+  {
+   "id": "NP-016",
+   "src": [
+    "JXKf"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cau (Areca Palm) ở đông nam",
+   "text": "**Cây cau** thân rất mảnh, tán nhỏ, chủ yếu mọc ở đông nam Nepal.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "đông nam Nepal",
+   "region_lat": 26.8,
+   "region_lng": 87.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/15.png",
+     "maps": "https://maps.app.goo.gl/BtotMyJx7MhdyZhp9"
+    }
+   ]
+  },
+  {
+   "id": "NP-017",
+   "src": [
+    "hSPg"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cải dầu hoa vàng ở vài túi phía tây nam",
+   "text": "**Cải dầu** hoa vàng rực chỉ mọc ở vài túi nhỏ phía nam, thuộc nửa phía tây Nepal.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "vài túi phía nam nửa tây Nepal",
+   "region_lat": 27.7,
+   "region_lng": 82.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/16.png",
+     "maps": "https://maps.app.goo.gl/cjveN4vyMxWTPz3b7"
+    }
+   ]
+  },
+  {
+   "id": "NP-018",
+   "src": [
+    "uTPc"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thông Chir tán mượt, kim rất dài",
+   "text": "**Thông Chir** có tán tròn hoặc hình nón mượt, kim rất dài, mọc khắp vùng núi nhưng nhiều hơn hẳn ở phía tây và quanh Kathmandu. !!Miền đông nhìn chung xanh tươi hơn miền tây!!.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng núi phía tây và quanh Kathmandu",
+   "region_lat": 28,
+   "region_lng": 83.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/Nepal_Chir_Pines__282_29.png",
+     "maps": "https://maps.app.goo.gl/LisJQMTs73smU8W69"
+    }
+   ]
+  },
+  {
+   "id": "NP-019",
+   "src": [
+    "OjoN"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cỏ đầu bông trắng xù gần Kathmandu",
+   "text": "Cỏ có đầu bông **trắng xù** thấy nhiều nhất ngay đông nam Kathmandu; ra khỏi vùng này cỏ không còn trắng xù rõ như vậy.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đông nam Kathmandu",
+   "region_lat": 27.6,
+   "region_lng": 85.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/18.png",
+     "maps": "https://maps.app.goo.gl/o21FfPhw2kgRsXAH8"
+    }
+   ]
+  },
+  {
+   "id": "NP-020",
+   "src": [
+    "eQQW"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Tuyết tùng Nhật Bản cao, tán mảnh ở cực đông",
+   "text": "++Tuyết tùng Nhật Bản, thân rất cao và tán mảnh xù, chỉ mọc ở cực đông Nepal++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "cực đông Nepal",
+   "region_lat": 27.3,
+   "region_lng": 87.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/19.png",
+     "maps": "https://maps.app.goo.gl/gZuPb6tbhhCZyJA78"
+    }
+   ]
+  },
+  {
+   "id": "NP-021",
+   "src": [
+    "3thG"
+   ],
+   "section": "vùng",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đồn điền chè chỉ ở cực đông",
+   "text": "++Đồn điền chè cũng chỉ có ở cực đông Nepal++, cả trên núi lẫn vùng đồng bằng.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "cực đông Nepal",
+   "region_lat": 27,
+   "region_lng": 87.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/20.png",
+     "maps": "https://maps.app.goo.gl/QFGaQbskte2kNg559"
+    }
+   ]
+  },
+  {
+   "id": "NP-022",
+   "src": [
+    "xEXu"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ngói mái tròn ở đồng bằng nam Kathmandu",
+   "text": "**Ngói mái tròn** phổ biến ở vùng bằng phẳng phía nam Kathmandu, cũng gặp nhiều hơn khi đi về phía tây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng phía nam Kathmandu và xa hơn về phía tây",
+   "region_lat": 27.3,
+   "region_lng": 84.5,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/21.png",
+     "maps": "https://maps.app.goo.gl/6Mynosj23MRf5f3A9"
+    }
+   ]
+  },
+  {
+   "id": "NP-023",
+   "src": [
+    "hURU"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ngói Tây Bengal có gờ hình thoi ở cực tây",
+   "text": "Ngói kiểu Tây Bengal, xếp gọn gàng và có **gờ hình thoi nhỏ**, phổ biến nhất ở vùng đồng bằng cực tây; cách nhận biết này cũng dùng được cho ngói nửa tròn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "vùng đồng bằng cực tây Nepal",
+   "region_lat": 28.7,
+   "region_lng": 80.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/22.png",
+     "maps": "https://maps.app.goo.gl/rW5bdp1r4Ekhpgpy9"
+    }
+   ]
+  },
+  {
+   "id": "NP-024",
+   "src": [
+    "Awwe"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ngói đá vuông xám quanh Birgunj, Janakpur",
+   "text": "Ngói đá phẳng hình vuông, màu xám, phổ biến ở phía nam Kathmandu, đặc biệt quanh Birgunj và Janakpur. !!Loại ngói đá vuông gọn gàng này không thấy ở những vùng Ấn Độ trông giống Nepal!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [
+    "IN"
+   ],
+   "region": "quanh Birgunj và Janakpur",
+   "region_lat": 27,
+   "region_lng": 85.7,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/23.png",
+     "maps": "https://maps.app.goo.gl/WEWubWdyqjGFeb2j7"
+    }
+   ]
+  },
+  {
+   "id": "NP-025",
+   "src": [
+    "uYxZ"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Ngói chữ nhật xếp lộn xộn ở miền núi tây",
+   "text": "Ngói chữ nhật xếp **lộn xộn**, không đều, phổ biến ở các thị trấn miền núi phía tây, cũng gặp ở khu vực trung tâm.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "thị trấn miền núi phía tây",
+   "region_lat": 28.6,
+   "region_lng": 82,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/24.png",
+     "maps": "https://maps.app.goo.gl/zDaM7sNG8Hk7inEd6"
+    }
+   ]
+  },
+  {
+   "id": "NP-026",
+   "src": [
+    "WzwA"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái tôn giữa Birgunj và Janakpur",
+   "text": "Mái lợp **tôn múi** phổ biến nhất ở khu vực giữa Birgunj và Janakpur.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "giữa Birgunj và Janakpur",
+   "region_lat": 27,
+   "region_lng": 85.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/25.png",
+     "maps": "https://maps.app.goo.gl/pwZYAB8zc7kG7iSYA"
+    }
+   ]
+  },
+  {
+   "id": "NP-027",
+   "src": [
+    "p8KJ"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái có lan can bê tông ở thung lũng Tulsipur",
+   "text": "Một số mái ở miền tây Nepal có **lan can bê tông tối màu** chạy dọc mép mái, phổ biến nhất ở thung lũng Tulsipur (đôi khi có hình bậc thang). Càng về phía tây lan can càng đơn giản, đôi khi chỉ là vài thanh gỗ.",
+   "scope": "xa nhất về phía đông tới vùng đồng bằng Kawasoti",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "thung lũng Tulsipur, miền tây",
+   "region_lat": 28.1,
+   "region_lng": 82.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/26.png",
+     "maps": "https://maps.app.goo.gl/LZJU2G6yWZhKvRPH6"
+    }
+   ]
+  },
+  {
+   "id": "NP-028",
+   "src": [
+    "Eg1M"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Đầu hồi chạm khắc thần thánh sơn vàng quanh Kawasoti",
+   "text": "Đầu hồi nhà chạm khắc hình **thần thánh sơn vàng kim** phổ biến nhất quanh Kawasoti, phía tây Bharatpur.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Kawasoti, phía tây Bharatpur",
+   "region_lat": 27.7,
+   "region_lng": 84,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/27.png",
+     "maps": "https://maps.app.goo.gl/WZ3BbdCwTHmPzezj8"
+    }
+   ]
+  },
+  {
+   "id": "NP-029",
+   "src": [
+    "zYdm"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Hàng rào bằng que ở đồng bằng phía đông",
+   "text": "Hàng rào chủ yếu làm bằng **que gỗ**, chất lượng không đều, phổ biến nhất ở đồng bằng phía đông Nepal.",
+   "scope": "",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "đồng bằng phía đông Nepal",
+   "region_lat": 26.7,
+   "region_lng": 87.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/28.png",
+     "maps": "https://maps.app.goo.gl/rjCrZUic2LJejBgp8"
+    }
+   ]
+  },
+  {
+   "id": "NP-030",
+   "src": [
+    "3OLY"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái tôn có ô cửa sổ tam giác cực đông",
+   "text": "Ở cực đông, mái tôn hay có một **ô cửa sổ tam giác** ngay dưới nóc mái, kèm phần mái dốc ra ngoài bên dưới.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "cực đông Nepal",
+   "region_lat": 26.5,
+   "region_lng": 87.9,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/29.png",
+     "maps": "https://maps.app.goo.gl/xN4rYQRsxnS8dxQe6"
+    }
+   ]
+  },
+  {
+   "id": "NP-031",
+   "src": [
+    "GK0F"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái hông lớn có gờ nhỏ quanh Biratnagar",
+   "text": "Mái hông lớn bằng tôn với một **gờ nhỏ nhô ra** ngay dưới nóc mái, thấy quanh Biratnagar.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Biratnagar, miền đông",
+   "region_lat": 26.45,
+   "region_lng": 87.28,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/30.png",
+     "maps": "https://maps.app.goo.gl/qTNq2gXAdQGpHYhLA"
+    }
+   ]
+  },
+  {
+   "id": "NP-032",
+   "src": [
+    "dAPp"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Mái hông gờ nhỏ hơn, phía tây Biratnagar",
+   "text": "Kiểu mái hông tương tự nhưng **gờ nhô nhỏ hơn**, chủ yếu ở phía tây và quanh Biratnagar.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "phía tây và quanh Biratnagar",
+   "region_lat": 26.45,
+   "region_lng": 87.1,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/32.png",
+     "maps": "https://maps.app.goo.gl/qTNq2gXAdQGpHYhLA"
+    }
+   ]
+  },
+  {
+   "id": "NP-033",
+   "src": [
+    "Tzjk"
+   ],
+   "section": "vùng",
+   "topic": "địa danh",
+   "title": "Túi Hồi giáo tập trung ở miền nam",
+   "text": "Người Hồi giáo tập trung ở vài túi nhỏ miền nam: quanh Janakpur, Birgunj, Nepalgunj và Biratnagar (phía tây sông Koshi).",
+   "scope": "cũng gặp quanh Birgunj, Nepalgunj, Biratnagar",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Janakpur",
+   "region_lat": 26.72,
+   "region_lng": 85.92,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/33.png",
+     "maps": "https://maps.app.goo.gl/xDXd3T436xYfHHPM9"
+    }
+   ]
+  },
+  {
+   "id": "NP-034",
+   "src": [
+    "xHyX"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Nhà tròn vách đất, mái tranh quanh Birgunj",
+   "text": "Nhà tròn nhỏ vách đất sét, mái tranh, chủ yếu quanh Birgunj. !!Kiểu nhà này cũng phổ biến ngay bên kia biên giới Ấn Độ!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [
+    "IN"
+   ],
+   "region": "quanh Birgunj",
+   "region_lat": 27,
+   "region_lng": 84.87,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/34.png",
+     "maps": "https://maps.app.goo.gl/XE3Sy6rkMwH1Ayk67"
+    }
+   ]
+  },
+  {
+   "id": "NP-035",
+   "src": [
+    "aJ2N"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột điện có gắn thánh giá ở miền đông",
+   "text": "Cột điện có gắn **thánh giá** gần đỉnh cột phổ biến ở miền đông.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền đông Nepal",
+   "region_lat": 26.8,
+   "region_lng": 87.3,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/35.png",
+     "maps": "https://maps.app.goo.gl/K5xo8wwu2asGtiE78"
+    }
+   ]
+  },
+  {
+   "id": "NP-036",
+   "src": [
+    "l5Hu"
+   ],
+   "section": "vùng",
+   "topic": "cột điện",
+   "title": "Cột xà lệch, tam giác trên đỉnh ở Kathmandu",
+   "text": "Ở Kathmandu, cột điện có **xà ngang không đối xứng**, gắn thêm tam giác trên đỉnh và một thanh đỡ bên dưới.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Kathmandu",
+   "region_lat": 27.7,
+   "region_lng": 85.32,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/36.png",
+     "maps": "https://maps.app.goo.gl/eHBKW9KZr4pjfmYB7"
+    }
+   ]
+  },
+  {
+   "id": "NP-037",
+   "src": [
+    "uRkU"
+   ],
+   "section": "vùng",
+   "topic": "kiến trúc & nhà cửa",
+   "title": "Bồn nước màu vàng ở miền đông",
+   "text": "Bồn nước xanh lá và đen phổ biến khắp nước, nhưng **bồn màu vàng** chủ yếu thấy ở miền đông.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "miền đông Nepal",
+   "region_lat": 26.9,
+   "region_lng": 87.4,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/37.png",
+     "maps": "https://maps.app.goo.gl/9tMocKoYq42WPrHq8"
+    }
+   ]
+  },
+  {
+   "id": "NP-038",
+   "src": [
+    "ikN4"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe cam ở Nepalgunj, Madi, Biratnagar, Birtamod",
+   "text": "Xe Google **màu cam** xuất hiện quanh Nepalgunj (tây), Madi phía nam Bharatpur, Biratnagar và Birtamod (cực đông).",
+   "scope": "cũng gặp ở Madi, Biratnagar, Birtamod",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Nepalgunj, miền tây",
+   "region_lat": 28.05,
+   "region_lng": 81.6,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/38.png",
+     "maps": "https://maps.app.goo.gl/BnuG4TBJjqUomAbB7"
+    }
+   ]
+  },
+  {
+   "id": "NP-039",
+   "src": [
+    "cOqH"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe cam có ruy băng xanh ở Biratnagar",
+   "text": "Xe Google màu cam có **dải ruy băng xanh** trước đầu xe, chỉ thấy quanh Biratnagar.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Biratnagar",
+   "region_lat": 26.45,
+   "region_lng": 87.28,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/39.png",
+     "maps": "https://maps.app.goo.gl/HjHdaUo8vaGNsj3m9"
+    }
+   ]
+  },
+  {
+   "id": "NP-040",
+   "src": [
+    "zQR5"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe xanh dương ở Pokhara, Birgunj, Malangawa",
+   "text": "Xe Google **màu xanh dương** xuất hiện ở Pokhara (dưới nhãn Nepal), Birgunj (tây nam Kathmandu) và Malangawa gần biên giới Ấn Độ.",
+   "scope": "cũng gặp ở Birgunj, Malangawa",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Pokhara",
+   "region_lat": 28.21,
+   "region_lng": 83.99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/40.png",
+     "maps": "https://maps.app.goo.gl/YNimQQt3x62JrcHk6"
+    }
+   ]
+  },
+  {
+   "id": "NP-041",
+   "src": [
+    "Cs2W"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe xanh dương có ăng-ten riêng ở Pokhara",
+   "text": "++Nếu xe xanh dương có ăng-ten, vị trí chắc chắn là quanh Pokhara++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "region": "Pokhara",
+   "region_lat": 28.21,
+   "region_lng": 83.99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/401.png",
+     "maps": "https://maps.app.goo.gl/yTEdznu6YVkDyNZX6"
+    }
+   ]
+  },
+  {
+   "id": "NP-042",
+   "src": [
+    "gXQt"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe trắng trên nhiều tuyến quanh Kathmandu, Butwal, Itahari",
+   "text": "Xe Google **màu trắng** xuất hiện ở nhiều nơi: quanh Butwal, quốc lộ H10 đi Pokhara, quốc lộ H04 đi Kathmandu, đông bắc Birgunj, từ Janakpur đến Lahan, và quanh Itahari phía đông.",
+   "scope": "phổ biến trên nhiều tuyến khác nhau",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "quanh Butwal",
+   "region_lat": 27.7,
+   "region_lng": 83.45,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/41.png",
+     "maps": "https://maps.app.goo.gl/U6bnRG8KbGe3RQap6"
+    }
+   ]
+  },
+  {
+   "id": "NP-043",
+   "src": [
+    "Px6r"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe có cản gió đen ở Janakpur",
+   "text": "Xe có **cản gió màu đen** chỉ thấy quanh Janakpur, đông nam Kathmandu.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "region": "Janakpur",
+   "region_lat": 26.72,
+   "region_lng": 85.92,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/42.png",
+     "maps": "https://maps.app.goo.gl/D6Pyd9QxkPBaxH9dA"
+    }
+   ]
+  },
+  {
+   "id": "NP-044",
+   "src": [
+    "L6Cc"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe xám thường ở Kathmandu và Lahan",
+   "text": "Xe Google màu **xám thường** xuất hiện quanh Kathmandu và Lahan phía đông nam.",
+   "scope": "cũng gặp ở Lahan",
+   "uniqueness": "phổ biến",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Kathmandu",
+   "region_lat": 27.7,
+   "region_lng": 85.32,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/43.png",
+     "maps": "https://maps.app.goo.gl/HF1bepirYrbPXAUT9"
+    }
+   ]
+  },
+  {
+   "id": "NP-045",
+   "src": [
+    "4SYu"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe tải xám khối vuông đông Birgunj, nam Kathmandu",
+   "text": "Xe tải xám dáng **khối vuông vức** xuất hiện phía đông Birgunj và ngay phía nam Kathmandu.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "phía đông Birgunj",
+   "region_lat": 27,
+   "region_lng": 85,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/44.png",
+     "maps": "https://maps.app.goo.gl/XgrvEMeFbnUxrKFK8"
+    }
+   ]
+  },
+  {
+   "id": "NP-046",
+   "src": [
+    "mLJ5"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe xám thấy rõ đèn hậu ở nhiều nơi",
+   "text": "Xe xám **thấy rõ đèn hậu** xuất hiện quanh Pokhara, quanh Kathmandu, bắc Malangawa gần biên giới Ấn Độ, và đông Itahari.",
+   "scope": "cũng gặp quanh Kathmandu, Malangawa, Itahari",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "region": "Pokhara",
+   "region_lat": 28.21,
+   "region_lng": 83.99,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/45.png",
+     "maps": "https://maps.app.goo.gl/g64i8fVwFT7p4oxy5"
+    }
+   ]
+  },
+  {
+   "id": "NP-047",
+   "src": [
+    "Y0PQ"
+   ],
+   "section": "vùng",
+   "topic": "camera & xe Google",
+   "title": "Xe đỏ có ăng-ten dài ở Kathmandu, Janakpur",
+   "text": "Xe Google màu đỏ, thường có **ăng-ten dài**, xuất hiện ở Kathmandu và phía bắc Janakpur.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "region": "Kathmandu",
+   "region_lat": 27.7,
+   "region_lng": 85.32,
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/46.png",
+     "maps": "https://maps.app.goo.gl/Xoxqqst9Dp36uAWw9"
+    }
+   ]
+  },
+  {
+   "id": "NP-048",
+   "src": [
+    "evPB"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Bụi đỗ quyên hoa đỏ ở núi cao bắc Siddhicharan",
+   "text": "Một số đường phía bắc Siddhicharan, miền đông, đi qua đồi cao có nhiều **bụi đỗ quyên xanh đậm**, hoa đỏ khó thấy rõ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/47.png",
+     "maps": "https://maps.app.goo.gl/hgM4ns1N2HiLHuFW9"
+    }
+   ]
+  },
+  {
+   "id": "NP-049",
+   "src": [
+    "vYvI"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng linh sam Himalaya đông duy nhất, đông bắc Kathmandu",
+   "text": "++Đoạn đường sương mù, u ám này đi qua khu rừng tự nhiên duy nhất toàn cây linh sam Himalaya đông++, nhận ra qua các cây cao sẫm màu quanh đường, ở tây bắc Bhimeshwor, phía đông Kathmandu.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/48.png",
+     "maps": "https://maps.app.goo.gl/eMbveUojAgAz3vE39"
+    }
+   ]
+  },
+  {
+   "id": "NP-050",
+   "src": [
+    "8fCe"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đường đất vàng cam cạnh cây sồi cao",
+   "text": "Đường đất màu vàng cam đi giữa cảnh quan cao với **cây sồi vùng cao**, nằm đông bắc Phungling, cực đông bắc Nepal.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/49.png",
+     "maps": "https://maps.app.goo.gl/P8bbSc6ruJBNRUGF6"
+    }
+   ]
+  },
+  {
+   "id": "NP-051",
+   "src": [
+    "cvRP"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đường mòn thấy núi tuyết tây bắc, bắc Khaptad",
+   "text": "Đường mòn trong thung lũng hướng tây bắc, nhận ra qua **núi phủ tuyết** ở hướng tây bắc, nằm phía bắc vườn quốc gia Khaptad, miền tây.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/50.png",
+     "maps": "https://maps.app.goo.gl/Qbamxsuj4icA8DFH7"
+    }
+   ]
+  },
+  {
+   "id": "NP-052",
+   "src": [
+    "cqVV"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "camera & xe Google",
+   "title": "Ảnh chụp bằng ba lô camera chỉ ở đông bắc",
+   "text": "Ảnh chụp bằng **ba lô camera** ở Nepal chỉ có ở vùng đông bắc, khu vực tây nam đỉnh Everest.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 4,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_2coverage.png",
+     "maps": "/images/nepal/np_2coverage.png"
+    }
+   ]
+  },
+  {
+   "id": "NP-053",
+   "src": [
+    "tzvh"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng cây xanh ở phần nam vùng ảnh",
+   "text": "**Rừng cây xanh** thấy ở phần phía nam của vùng ảnh ba lô camera của Nepal.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_2forest.png",
+     "maps": "https://goo.gl/maps/9vfo8WEyocrwFKW56"
+    }
+   ]
+  },
+  {
+   "id": "NP-054",
+   "src": [
+    "5sld"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "địa hình & màu đất",
+   "title": "Đường mòn núi trọc ở phần bắc vùng ảnh",
+   "text": "**Đường mòn núi trọc** thấy ở phần phía bắc của vùng ảnh ba lô camera.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_2barrenmountains.png",
+     "maps": "https://goo.gl/maps/ZF5fSsqU6JZ5ywFk9"
+    }
+   ]
+  },
+  {
+   "id": "NP-055",
+   "src": [
+    "oEN0"
+   ],
+   "section": "phủ sóng đặc biệt",
+   "topic": "cảnh quan & thực vật",
+   "title": "Nắng quanh Namche Bazar, đường sát mép rừng",
+   "text": "Phần lớn ảnh gần Namche Bazar là **trời nắng**, đường mòn đi sát mép rừng nên thường thấy đỉnh hoặc ngay trên rừng cây, cùng núi trọc hoặc núi tuyết ở một hướng nào đó.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_forestlinenearnamchebazar.png",
+     "maps": "https://goo.gl/maps/2Wr74N91hiVmZGNw6"
+    }
+   ]
+  },
+  {
+   "id": "NP-056",
+   "src": [
+    "KIyv"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Namche Bazar - khu dân cư lớn nhất",
+   "text": "Namche Bazar là khu định cư **lớn và đông đúc nhất** trên tuyến ảnh ba lô camera.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 4,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_namchebazar.png",
+     "maps": "https://goo.gl/maps/SAgi2e46wTXK9EAH6"
+    }
+   ]
+  },
+  {
+   "id": "NP-057",
+   "src": [
+    "m56H"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Lukla - điểm cực nam tuyến ảnh, rất tối",
+   "text": "Điểm cực nam của vùng ảnh ba lô camera là thị trấn Lukla, nhận ra qua phố hẹp với nhà khá lớn, kết hợp **ảnh rất tối**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_lukla.png",
+     "maps": "https://goo.gl/maps/NKg8MNMt5L2qTQMAA"
+    }
+   ]
+  },
+  {
+   "id": "NP-058",
+   "src": [
+    "ansC"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Khumjung - núi lởm chởm, mái nhà xanh lá",
+   "text": "Làng Khumjung, ngay phía bắc Namche Bazar, nhận ra qua **núi lởm chởm** phía trên làng; hầu hết nhà đều có **mái xanh lá**. !!Có một nhãn Khumjung khác ở xa hơn về phía bắc, không phải làng này!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_khumjung.png",
+     "maps": "https://goo.gl/maps/s1xTGhTwUgKi5Q4E9"
+    }
+   ]
+  },
+  {
+   "id": "NP-059",
+   "src": [
+    "h60b"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Pangboche - khu định cư khá lớn, ảnh sáng",
+   "text": "Pangboche là khu định cư khá lớn với ảnh khá sáng, quanh cảnh chủ yếu là **núi có rừng** gần đó và núi cao hơn ở xa.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_pangboche.png",
+     "maps": "https://goo.gl/maps/qUazKZ328Cs8CEz49"
+    }
+   ]
+  },
+  {
+   "id": "NP-060",
+   "src": [
+    "FSi3"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Phorste - thưa nhà, núi lớn dễ nhận, cây khô",
+   "text": "Phorste là khu định cư thưa thớt, có **một ngọn núi lớn dễ nhận** ở gần, xung quanh làng có nhiều cây trông như đã chết.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_phorste.png",
+     "maps": "https://goo.gl/maps/DKb8tcDEqDXu3BMb8"
+    }
+   ]
+  },
+  {
+   "id": "NP-061",
+   "src": [
+    "15gH"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thung lũng rừng tối, âm u ở điểm cực nam",
+   "text": "Quanh điểm cực nam của vùng ảnh ba lô camera, ảnh **tối và u ám** bên trong thung lũng có rừng.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_forestdarkovercast.png",
+     "maps": "https://goo.gl/maps/YPYHpBg9XQq9X3vt9"
+    }
+   ]
+  },
+  {
+   "id": "NP-062",
+   "src": [
+    "13Id"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Cùng thung lũng rừng nhưng sáng hơn, bắc Phakding",
+   "text": "Phía bắc Phakding vẫn là thung lũng rừng u ám nói trên nhưng ảnh ở đây **sáng hơn hẳn**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_forestbrightovercast.png",
+     "maps": "https://goo.gl/maps/QQWRuNgYsfRodesC6"
+    }
+   ]
+  },
+  {
+   "id": "NP-063",
+   "src": [
+    "LKPy"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đoạn Monjo - Namche Bazar nắng đẹp",
+   "text": "Đoạn từ Monjo lên Namche Bazar vẫn trong cùng thung lũng nhưng ảnh chủ yếu **nắng đẹp**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_forestclear.png",
+     "maps": "https://goo.gl/maps/uMvURN13Gp1KezaF6"
+    }
+   ]
+  },
+  {
+   "id": "NP-064",
+   "src": [
+    "lNEk"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng Thamu hướng tây bắc - đông nam",
+   "text": "Thung lũng ở Thamu nhận ra qua sườn núi có rừng kết hợp với **hướng thung lũng** chạy tây bắc - đông nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_thamuvalley.png",
+     "maps": "https://goo.gl/maps/cFHsryriG78Zggdt6"
+    }
+   ]
+  },
+  {
+   "id": "NP-065",
+   "src": [
+    "Ipk5"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Dãy núi tuyết sáng chói cạnh làng Thame",
+   "text": "Cạnh làng Thame có thể thấy dãy núi phủ tuyết, **sáng chói** rất rõ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_thamemountain.png",
+     "maps": "https://goo.gl/maps/eD6jwkiKLKpW4MK47"
+    }
+   ]
+  },
+  {
+   "id": "NP-066",
+   "src": [
+    "QPNM"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Thung lũng sông xanh nhạt đông bắc Namche",
+   "text": "Đông bắc Namche Bazar có **thung lũng sông xanh nhạt**, mây che phủ hết các núi xung quanh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_semigreenrivervalley.png",
+     "maps": "https://goo.gl/maps/UoaE3kVHV4biFUna9"
+    }
+   ]
+  },
+  {
+   "id": "NP-067",
+   "src": [
+    "Dg6E"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Núi Tobuche phủ chăn mây, bắc Phorste",
+   "text": "Đoạn phía bắc Phorste cho thấy núi Tobuche bị **phủ kín một lớp mây** như tấm chăn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_tabochecloudy.png",
+     "maps": "https://goo.gl/maps/1cuEKevteRjsejB18"
+    }
+   ]
+  },
+  {
+   "id": "NP-068",
+   "src": [
+    "6zi1"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Mây lốm đốm nhỏ, xa hơn về phía bắc",
+   "text": "Xa hơn về phía bắc, lớp mây liền thay bằng **các đám mây nhỏ lốm đốm** trông như khói bốc lên.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_tabochesmokeclouds.png",
+     "maps": "https://goo.gl/maps/ovkqXzQTNCSKsjNu9"
+    }
+   ]
+  },
+  {
+   "id": "NP-069",
+   "src": [
+    "j2HS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đỉnh Tobuche quang mây, xa hơn nữa về bắc",
+   "text": "Đi xa hơn nữa về phía bắc, mây tan hết, thấy được **toàn cảnh rõ nét** đỉnh Tobuche.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_tabochenw.png",
+     "maps": "https://goo.gl/maps/PTwF4WDav41nTYhP7"
+    }
+   ]
+  },
+  {
+   "id": "NP-070",
+   "src": [
+    "cwQB"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Hồ nhỏ đóng băng cạnh Gokyo",
+   "text": "Qua khỏi Tobuche là một **hồ nhỏ phủ băng**, ngay cạnh Gokyo, phía sau là núi lởm chởm.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_gokyolake.png",
+     "maps": "https://goo.gl/maps/EhxYUxAtrKyZqiew9"
+    }
+   ]
+  },
+  {
+   "id": "NP-071",
+   "src": [
+    "jtSd"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Đất trọc, đường mòn hướng bắc-tây bắc sau hồ băng",
+   "text": "Qua khỏi hồ băng là vùng đất **trọc cằn**, đường mòn đi theo hướng **bắc-tây bắc**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_gokyolaketrail.png",
+     "maps": "https://goo.gl/maps/QCH8wGWKGLT62M6p7"
+    }
+   ]
+  },
+  {
+   "id": "NP-072",
+   "src": [
+    "p93Y"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng băng hà khô, đá xám sáng, đông Gokyo",
+   "text": "Phía đông Gokyo là **thung lũng băng hà đã khô cạn**, toàn đá xám sáng trải dài tầm mắt. !!Ít gặp hơn, thung lũng này cũng thấy được từ đường mòn phía bắc Gokyo!!.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_gokyoglacialvalley.png",
+     "maps": "https://goo.gl/maps/sCLhAywQU1bCxrX87"
+    }
+   ]
+  },
+  {
+   "id": "NP-073",
+   "src": [
+    "VYWX"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Sườn đá đỏ sát đường sau thung lũng băng hà",
+   "text": "Qua khỏi thung lũng băng hà là sườn núi đá **hơi đỏ, gồ ghề**, nằm ngay sát đường mòn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 2,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_redruggedrockymountainside.png",
+     "maps": "https://goo.gl/maps/KPpiHqKtXwuLAzbo9"
+    }
+   ]
+  },
+  {
+   "id": "NP-074",
+   "src": [
+    "hHGC"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng hình chữ U, dốc lên rõ rệt",
+   "text": "Qua khỏi sườn núi đá đỏ là một **thung lũng hình chữ U**, đường mòn dốc lên rõ rệt.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_u-shapedvalley.png",
+     "maps": "https://goo.gl/maps/6YVj61Qn5hs4iuqQ6"
+    }
+   ]
+  },
+  {
+   "id": "NP-075",
+   "src": [
+    "fB1L"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Dãy núi nhọn phía trên thung lũng chữ U",
+   "text": "Phía trên thung lũng chữ U là một **dãy núi nhọn**, tuy có mây quanh đỉnh nhưng phần lớn vẫn thấy rõ.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_mountaineastofcholaphedi.png",
+     "maps": "https://goo.gl/maps/Bowp5b53RfTVxKsD7"
+    }
+   ]
+  },
+  {
+   "id": "NP-076",
+   "src": [
+    "E2q2"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Sông băng - mảng tuyết lớn nhất trong vùng ảnh",
+   "text": "++Qua khỏi dãy núi nhọn là một sông băng, mảng đất phủ tuyết lớn nhất trong toàn bộ vùng có ảnh của Nepal++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 3,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_cholapass.png",
+     "maps": "https://goo.gl/maps/Q5re48674nUFCnHF6"
+    }
+   ]
+  },
+  {
+   "id": "NP-077",
+   "src": [
+    "8v2z"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Mây rải rác bất thường phía đông sông băng",
+   "text": "Khu vực phía đông sông băng có nhiều **đám mây bất thường** rải rác khắp trời, che một phần các đỉnh núi.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_irregularclouds.png",
+     "maps": "https://goo.gl/maps/JHv4WKCGFWkgLPPw8"
+    }
+   ]
+  },
+  {
+   "id": "NP-078",
+   "src": [
+    "oMsb"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Toàn cảnh Tobuche từ phía đông",
+   "text": "Đi tiếp trên đường mòn sẽ thấy được **toàn cảnh Tobuche từ phía đông**; núi càng về hướng tây càng bị mây che nhiều hơn.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_tabocheeastclouds.png",
+     "maps": "https://goo.gl/maps/spdNoJy7Mza1yvAR7"
+    }
+   ]
+  },
+  {
+   "id": "NP-079",
+   "src": [
+    "K8df"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Thung lũng sông rộng ở độ cao lớn",
+   "text": "Gần cuối chặng tới Everest là một **thung lũng sông rộng ở độ cao lớn**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_beautifulvalleyno1700.png",
+     "maps": "https://goo.gl/maps/SCdJgCEFrrvMkN9i8"
+    }
+   ]
+  },
+  {
+   "id": "NP-080",
+   "src": [
+    "L7uv"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Đường mòn âm u, cao hơn hẳn đáy thung lũng",
+   "text": "Hơi lệch về phía đông Namche Bazar là một đoạn đường mòn rất âm u men theo sườn núi, vẫn còn ít cây, và **cao hơn hẳn đáy thung lũng** so với các đoạn âm u có cây khác.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_overcastmountainsidetrail.png",
+     "maps": "https://goo.gl/maps/TFv82ibiPmy4rCf19"
+    }
+   ]
+  },
+  {
+   "id": "NP-081",
+   "src": [
+    "zxhL"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "cảnh quan & thực vật",
+   "title": "Rừng âm u, đất sáng cát ở phía đông Deboche",
+   "text": "Phía đông điểm có tên Deboche trên bản đồ là đoạn rừng rất **âm u**; đất ở đây khá sáng và có cát, giúp phân biệt với đường mòn phía nam.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_eastofdeboche.png",
+     "maps": "https://goo.gl/maps/b4enHp2Q6HPbJeCLA"
+    }
+   ]
+  },
+  {
+   "id": "NP-082",
+   "src": [
+    "UiDS"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Núi rất lớn, nắng hơi mờ mù",
+   "text": "Đoạn đường mòn giữa Pangboche và Dingboche nhận ra qua **núi rất lớn** kết hợp ánh nắng hơi **mờ mù**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_hazysun.png",
+     "maps": "https://goo.gl/maps/HYKHY1GFrxVBukzU8"
+    }
+   ]
+  },
+  {
+   "id": "NP-083",
+   "src": [
+    "Zjaj"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "mặt trời & khí hậu",
+   "title": "Mây thấp phủ kín thung lũng cao, bắc Dingboche",
+   "text": "Phía bắc Dingboche là một thung lũng ở độ cao lớn, có **mây rất thấp** che kín bầu trời và phần lớn núi xung quanh.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_intheclouds.png",
+     "maps": "https://goo.gl/maps/EsMMmKtthqVTkFps5"
+    }
+   ]
+  },
+  {
+   "id": "NP-084",
+   "src": [
+    "fClz"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa hình & màu đất",
+   "title": "Cảnh trọc hoàn toàn, hướng bắc-đông bắc",
+   "text": "Gần tới Everest, cảnh quan **trọc hoàn toàn**, đường mòn đi theo hướng **bắc-đông bắc**.",
+   "scope": "",
+   "uniqueness": "hiếm",
+   "weight": 1,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_everesttrail.png",
+     "maps": "https://goo.gl/maps/bdBxkXAkyhRmDNUH9"
+    }
+   ]
+  },
+  {
+   "id": "NP-085",
+   "src": [
+    "TvYi"
+   ],
+   "section": "điểm nổi bật",
+   "topic": "địa danh",
+   "title": "Đỉnh Everest - điểm cuối tuyến ảnh",
+   "text": "++Điểm cuối cùng của tuyến ảnh ba lô camera ở Nepal là nơi nhìn thấy đỉnh Everest, ngọn núi cao nhất thế giới++.",
+   "scope": "",
+   "uniqueness": "độc nhất",
+   "weight": 5,
+   "level": 5,
+   "confusable": [],
+   "images": [
+    {
+     "url": "https://www.plonkit.net/images/nepal/np_everestfoot.png",
+     "maps": "https://goo.gl/maps/DvY5eT5Y2x7jHM9e7"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "src": "3tUD",
+   "reason": "ảnh tổng hợp"
+  },
+  {
+   "src": "VUae",
+   "reason": "ý đã đưa vào summary (ghi chú la bàn không đáng tin trên ảnh trekker)"
+  },
+  {
+   "src": "vzfL",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "z5WG",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "aofk",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "IBoI",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "CUbf",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "eZpq",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "s1Uz",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "Spwv",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "YL9H",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "VTr2",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "QoOa",
+   "reason": "dấu phân cách"
+  },
+  {
+   "src": "EaJ5",
+   "reason": "dấu phân cách"
+  }
+ ]
+}
