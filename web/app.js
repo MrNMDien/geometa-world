@@ -4,7 +4,7 @@ const SL2 = '/' + '/';
 // call(fn, ...args) nam trong api.js (Supabase + giao trinh JSON)
 
 const $ = id => document.getElementById(id);
-const S = { user: '', boot: null, tab: 'path', L: null, review: null, lookup: { q: '', cont: '' }, cp: null, level: null, mapsLoaded: null };
+const S = { user: '', boot: null, tab: 'path', L: null, review: null, lookup: { q: '', cont: '' }, cp: null, level: null, mapsLoaded: null, F: null };
 
 // ---------- tien ich ----------
 function toast(msg, ms) {
@@ -187,6 +187,7 @@ function switchTab(name) {
   if (name === 'review') loadReview();
   if (name === 'lookup') { S.cp = null; renderLookup(); }
   if (name === 'rank') loadRank();
+  if (name === 'flag') openFlag();
   window.scrollTo(0, 0);
 }
 function showView(id) {
@@ -917,6 +918,119 @@ function boDauClient(s) {
     .split(dChar).join('d').split(DChar).join('D').toLowerCase();
 }
 
+// ---------- doan co ----------
+// Man 10 cau: 1 la co + 4 ten nuoc, 30 giay/cau, tra loi xong hien meo; het man co bang tong ket.
+// Du lieu: web/flags.json qua call('makeFlagQuestion') — khong can Supabase, khong luu diem.
+const FLAG_N = 10, FLAG_SEC = 30;
+function flagStopTimer() { if (S.F && S.F.timer) { clearInterval(S.F.timer); S.F.timer = null; } }
+function openFlag() {
+  if (!S.F) return flagStart();
+  if (S.F.done) return renderFlagDone();
+  if (S.F.q) { renderFlagQ(); if (S.F.answered) flagMarks(); }
+}
+// Man moi: giu danh sach nuoc vua hoi de man sau khac man truoc
+function flagStart() {
+  flagStopTimer();
+  S.F = { recent: (S.F && S.F.recent) || [], i: 0, right: 0, log: [], q: null, answered: false, done: false, timer: null };
+  flagNext();
+}
+async function flagNext() {
+  const F = S.F;
+  flagStopTimer();
+  if (F.i >= FLAG_N) { F.done = true; return renderFlagDone(); }
+  $('view-flag').innerHTML = '<div class="loading">Đang lấy lá cờ…</div>';
+  try {
+    const q = await call('makeFlagQuestion', F.recent);
+    // tai xong anh roi moi bam gio: mang cham khong an vao 30 giay (toi da cho 6 giay)
+    await new Promise(res => { const im = new Image(); im.onload = im.onerror = res; im.src = q.img; setTimeout(res, 6000); });
+    if (S.F !== F) return;                              // nguoi choi da bam man moi trong luc cho
+    Object.assign(F, { q, i: F.i + 1, answered: false, picked: null, deadline: Date.now() + FLAG_SEC * 1000 });
+    F.recent = F.recent.concat(q.ans).slice(-60);
+    renderFlagQ();
+    F.timer = setInterval(flagTick, 200);
+  } catch (e) {
+    $('view-flag').innerHTML = '<div class="loading">Không tải được câu hỏi: ' + escapeHtml(e.message) +
+      ' <button class="btn" onclick="flagNext()">Thử lại</button></div>';
+  }
+}
+function flagTick() {
+  const F = S.F, left = F.deadline - Date.now(), bar = $('flagBar');
+  if (bar) {
+    bar.style.width = Math.max(0, left / (FLAG_SEC * 1000) * 100) + '%';
+    bar.parentNode.classList.toggle('low', left < FLAG_SEC * 250);
+    $('flagClock').textContent = Math.max(0, Math.ceil(left / 1000)) + 's';
+  }
+  if (left <= 0) flagAnswer(-1);
+}
+function renderFlagQ() {
+  const F = S.F, q = F.q, segs = [];
+  for (let j = 0; j < FLAG_N; j++) segs.push(`<i class="${j < F.i - 1 || (j === F.i - 1 && F.answered) ? 'sd' : j === F.i - 1 ? 'sc' : ''}"></i>`);
+  const left = Math.max(0, F.deadline - Date.now());
+  $('view-flag').innerHTML = `
+    <div class="ls-top">
+      <button class="btn icon" onclick="flagStart()" aria-label="Chơi màn mới" title="Chơi màn mới">${ico('redo')}</button>
+      <div class="ls-title">Đoán cờ · màn ${FLAG_N} câu</div>
+      <div class="ls-step num">Câu ${F.i} / ${FLAG_N}</div>
+      <div class="segs" aria-hidden="true">${segs.join('')}</div>
+    </div>
+    <div class="quiz">
+      <div class="flag-stage"><img src="${escapeHtml(q.img)}" alt="Lá cờ cần đoán"></div>
+      <div class="ask"><div id="askT">${telop('NƯỚC NÀO?', 't-yellow tilt')}</div>
+        <div class="flag-clock" aria-label="Thời gian còn lại">
+          <div class="flag-bar${left < FLAG_SEC * 250 ? ' low' : ''}"><i id="flagBar" style="width:${left / (FLAG_SEC * 10)}%"></i></div>
+          <span class="num" id="flagClock">${Math.ceil(left / 1000)}s</span>
+        </div>
+        <div class="opts" id="opts">${q.opts.map((o, n) => `
+          <button class="opt" data-n="${n}" onclick="flagAnswer(${n})"><span class="k num">${n + 1}</span><span>${escapeHtml(o.name)}</span></button>`).join('')}</div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </div>`;
+}
+// n = -1 la het gio
+function flagAnswer(n) {
+  const F = S.F, q = F && F.q;
+  if (!q || F.answered) return;
+  F.answered = true; F.picked = n;
+  flagStopTimer();
+  const ok = n >= 0 && q.opts[n].code === q.ans;
+  if (ok) F.right++;
+  F.log.push({ code: q.ans, name: q.name, tip: q.tip, img: q.img, ok, timeout: n < 0 });
+  flagMarks();
+}
+function flagMarks() {
+  const F = S.F, q = F.q, last = F.log[F.log.length - 1];
+  markOpts(q.opts.map(o => o.code), q.ans, F.picked);
+  const seg = document.querySelector('#view-flag .segs .sc');
+  if (seg) seg.className = 'sd';
+  $('askT').innerHTML = last.ok ? telop('CHUẨN!', 't-green tilt snap')
+    : telop(last.timeout ? 'HẾT GIỜ!' : 'TRƯỢT RỒI!', 't-gray tilt snap');
+  const end = F.i >= FLAG_N;
+  $('verdict').innerHTML = `
+    <div class="why">${last.ok ? '' : `Đáp án: <b>${escapeHtml(q.name)}</b>. `}<b>Mẹo:</b> ${escapeHtml(q.tip)}</div>
+    <div><button class="btn primary big" id="nextBtn" onclick="flagNext()">${end ? 'Xem kết quả' : 'Câu tiếp'} ${ico('right')}</button></div>`;
+  $('nextBtn').focus({ preventScroll: true });
+}
+function renderFlagDone() {
+  const F = S.F, pct = Math.round(F.right / FLAG_N * 100);
+  const [say, stage, line] = pct >= 80 ? ['ĐỈNH!', 's-green', 'Mắt nhìn cờ chuẩn rồi.']
+    : pct >= 50 ? ['ỔN ÁP!', 's-blue', 'Cờ sai nằm đầu danh sách — đọc mẹo rồi chơi màn mới.']
+    : ['HỌC LẠI NHÉ!', 's-purple', 'Đọc mẹo các cờ sai bên dưới rồi thử màn mới.'];
+  const cells = F.log.slice().sort((a, b) => a.ok - b.ok).map(x => `
+    <div class="flag-cell ${x.ok ? 'ok' : 'no'}">
+      <img src="${escapeHtml(x.img)}" alt="Cờ ${escapeHtml(x.name)}" loading="lazy">
+      <b>${ico(x.ok ? 'check' : 'x')}${escapeHtml(x.name)}${x.timeout ? ' · hết giờ' : ''}</b>
+      ${x.ok ? '' : `<p>${escapeHtml(x.tip)}</p>`}
+    </div>`).join('');
+  $('view-flag').innerHTML = `
+    <section class="stage result ${stage}">
+      ${telop(say, 't-yellow tilt snap')}
+      <div class="score-line"><span class="sticker num">${ico('check')} ${F.right}/${FLAG_N} cờ đúng</span></div>
+      <p>${line}</p>
+      <div class="flag-sum">${cells}</div>
+      <button class="btn primary big" onclick="flagStart()">Màn mới ${ico('right')}</button>
+    </section>`;
+}
+
 // ---------- phim tat ----------
 document.addEventListener('keydown', e => {
   if (e.target.closest('input, textarea, select') || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -935,6 +1049,8 @@ document.addEventListener('keydown', e => {
   } else if (S.tab === 'review' && S.review && S.review.data.cards[S.review.i]) {
     if (!S.review.flipped && (key === ' ' || key === 'Enter')) { e.preventDefault(); flipReview(); }
     else if (S.review.flipped && /^[1-3]$/.test(key)) rateReview(['chưa', 'lơ mơ', 'thuộc'][+key - 1]);
+  } else if (S.tab === 'flag' && S.F && S.F.q && !S.F.answered && !S.F.done) {
+    if (/^[1-4]$/.test(key)) flagAnswer(+key - 1);
   } else if (S.tab === 'lookup' && S.cp && S.cp.card != null) {
     const n = S.cp.groups[S.cp.sec].length;
     if (key === 'ArrowRight' && S.cp.card < n - 1) { S.cp.card++; renderCountry(); }

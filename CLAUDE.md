@@ -32,6 +32,14 @@ Còn ngỏ: sao lưu `content/` + `plonkit-raw/` (chỉ có ở ổ D máy nhà)
    User mở Apps Script editor → chạy **`setupV2`** (dựng 4 sheet mới + cấp quyền) → Deploy → Manage deployments → sửa deployment đang dùng → version mới nhất.
 5. ~~Google Maps API key~~ — user đã huỷ (xem trên). Không có key thì bước Street View tự ẩn.
 
+## Bản web (Vercel + Supabase) — bản đang dùng thật (08/10/2026)
+
+- Thư mục `web/` (Vercel tự cập nhật khi push `main`, Root Directory = `web`). Giáo trình là file tĩnh `web/data/*.json` (sinh bởi `tools/build-data.cjs` — lệnh này **xoá sạch `*.json` trong `web/data`** mỗi lần chạy). Tiến độ người học ở Supabase, chỉ qua các hàm RPC trong `supabase/schema.sql`.
+- **Supabase gói miễn phí tự DỪNG project sau 7 ngày không ai dùng** → địa chỉ `…supabase.co` biến mất, web báo "Failed to fetch" (dính 08/10, user vào supabase.com bấm Restore, ~1 phút là sống). Đã chống 2 lớp: (1) `getBoot` (web/api.js) bắt lỗi Supabase → vẫn mở giáo trình, toast "kết quả chưa được lưu" (`dbDown`); (2) job GitHub `.github/workflows/supabase-keepalive.yml` 3 ngày/lần đọc bảng xếp hạng (chỉ đọc) — job đỏ = Supabase đã dừng, GitHub gửi mail → vào Restore.
+- **Đoán cờ** (tab thứ 5, 08/10): màn 10 câu, 1 lá cờ + 4 tên nước, 30 giây/câu (bấm giờ SAU khi ảnh cờ tải xong, tối đa chờ 6s), trả lời xong hiện mẹo; hết màn có tổng kết (cờ sai lên đầu kèm mẹo). Dữ liệu `web/flags.json` (199 nước: `c` mã · `n` tên · `r` châu lục · `t` mẹo + `lookalike` cặp cờ dễ nhầm) — để NGOÀI `web/data` vì build-data xoá thư mục đó. Sửa mẹo = sửa thẳng file này. Tên nước theo tên giáo trình (UAE, Vương quốc Anh, Ukraina…). Câu hỏi ra ở `makeFlagQuestion` (web/api.js): đáp án nhiễu = cờ dễ nhầm → cùng châu lục → còn lại; nhớ 60 nước vừa hỏi (màn sau khác màn trước). Không cần Supabase, KHÔNG lưu điểm. Nút đáp án KHÔNG kèm hình cờ (`optButtons` của bài học có cờ → lộ đáp án, nên tab cờ tự vẽ nút). Ảnh flagcdn.com `w640`. Bản Apps Script CHƯA có tab này. Bản cũ làm trên Apps Script v1: `C:\Claude\GeoGeussr\Flags.gs` (máy công ty, không nối git).
+- Thanh trên cùng: 5 tab + tên người học cần ~1130px → `@media (max-width: 1140px)` cho tab xuống hàng riêng (trước đây chỉ ở ≤640px nên màn 641–930px đã tràn ngang từ trước).
+- Kiểm trước khi push web: `node tools/check-web-boot.cjs` (web mở được khi Supabase chết) · `node tools/check-web-flags.cjs` (dữ liệu cờ + 400 câu đúng luật + ưu tiên cờ dễ nhầm; mutation 5/5). Chạy thử: `node tools/web-dev.cjs` (ghi Supabase THẬT — thử không ghi thì chép `web/` ra chỗ khác và đổi `supabaseUrl` trong config.js).
+
 ## Nguồn dữ liệu — quy tắc đã chốt với user
 
 - `robots.txt` của plonkit.net **chặn mọi crawler + chặn đích danh ClaudeBot**, `ai-train=no, use=reference`. → **Claude KHÔNG tự fetch plonkit.net** (không curl, không browser tool). User đã tự lưu tay 138 trang (Ctrl+S) vào `plonkit-raw/`. Cần trang mới → nhờ user lưu (checklist: `tools/plonkit-checklist.html`).

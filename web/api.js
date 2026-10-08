@@ -86,6 +86,40 @@
     return null;
   }
 
+  // ---------- che do Doan co (file tinh web/flags.json, KHONG can Supabase) ----------
+  // De ngoai web/data vi tools/build-data.cjs xoa sach *.json trong web/data moi lan dung giao trinh.
+  let flagsP = null;
+  function flagData() {
+    if (!flagsP) flagsP = fetch('flags.json').then(r => {
+      if (!r.ok) throw new Error('Không tải được dữ liệu cờ (' + r.status + ')');
+      return r.json();
+    }).catch(e => { flagsP = null; throw e; });
+    return flagsP;
+  }
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // 1 la co + 4 ten nuoc. recent = ma vua hoi (client giu) -> khong lap trong vai man lien tiep.
+  // Dap an nhieu: co DE NHAM truoc -> cung chau luc -> con lai.
+  function flagQuestion(d, recent) {
+    const rows = d.flags, by = {};
+    rows.forEach(f => { by[f.c] = f; });
+    const skip = new Set(recent || []);
+    let pool = rows.filter(f => !skip.has(f.c));
+    if (pool.length < 4) pool = rows;
+    const a = pool[Math.floor(Math.random() * pool.length)];
+    const seen = new Set([a.c]), picked = [];
+    const take = list => shuffle(list).forEach(c => {
+      if (picked.length < 3 && by[c] && !seen.has(c)) { seen.add(c); picked.push(c); }
+    });
+    take(d.lookalike.filter(p => p[0] === a.c || p[1] === a.c).map(p => p[0] === a.c ? p[1] : p[0]));
+    take(rows.filter(f => f.r === a.r).map(f => f.c));
+    take(rows.map(f => f.c));
+    return {
+      ans: a.c, name: a.n, region: a.r, tip: a.t,
+      img: 'https://flagcdn.com/w640/' + a.c.toLowerCase() + '.png',
+      opts: shuffle([a.c].concat(picked)).map(c => ({ code: c, name: by[c].n }))
+    };
+  }
+
   // ---------- cac "ham may chu" ma app.js goi ----------
   const API = {
     async getBoot(user) {
@@ -156,6 +190,7 @@
       return rpc('rate_card', { p_user: user, p_card: cardId, p_result: result, p_seconds: Math.round(seconds || 0) });
     },
     getLeaderboard(user) { return rpc('get_leaderboard', { p_user: user || '' }); },
+    async makeFlagQuestion(recent) { return flagQuestion(await flagData(), recent); },
     // Street View can Google Maps API key — ban web chua bat
     async getSvTest() { return { items: [], error: 'Chưa bật Street View.' }; },
     async getMapsScriptUrl() { return ''; }
