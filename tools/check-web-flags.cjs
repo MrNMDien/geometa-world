@@ -51,6 +51,42 @@ vm.runInNewContext(fs.readFileSync(path.join(WEB, 'api.js'), 'utf8'), { window, 
   if (!hoiTD) fail('khong hoi Chad lan nao trong nhom 4 nuoc');
   else if (coRO !== hoiTD) fail('Chad khong keo Romania lam dap an nhieu (' + coRO + '/' + hoiTD + ')');
 
-  console.log(bad ? bad + ' LOI' : 'OK - ' + data.flags.length + ' co, 400 cau dung luat, uu tien co de nham');
+  // 3) NHAP TAY (ten tren nut + ten goi khac a): gom ten nhan duoc cua du 199 nuoc (boc cau ngau nhien toi khi gap het)
+  const acc = {};
+  for (let i = 0; i < 6000 && Object.keys(acc).length < all.length; i++) {
+    const q = await window.call('makeFlagQuestion', []);
+    acc[q.ans] = q.accept;
+  }
+  if (Object.keys(acc).length < all.length) fail('khong gom du ten nhan duoc cua moi nuoc');
+  const norm = window.flagNorm;
+  const nhan = (c, txt) => (acc[c] || []).includes(norm(txt));
+  // ten tren nut luon nhan: co dau, khong dau, hoa thuong, thua khoang trang
+  const boDau = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u0111\u0110]/g, 'd');
+  data.flags.forEach(f => {
+    [f.n, boDau(f.n), f.n.toUpperCase(), '  ' + f.n.split(' ').join('   ') + ' '].forEach(t => {
+      if (!nhan(f.c, t)) fail('khong nhan ten cua chinh no: ' + f.c + ' "' + t + '"');
+    });
+  });
+  // cach goi quen mieng phai nhan
+  const PHAI = { US: ['my', 'USA', 'hoa ky', 'United States'], GB: ['anh', 'UK', 'England', 'United Kingdom'], VN: ['viet nam', 'vietnam', 'Việt  Nam'],
+    CI: ['bo bien nga', 'Ivory Coast'], MM: ['mien dien', 'Burma', 'myanmar'], VC: ['St. Vincent & Grenadines', 'saint vincent'],
+    SB: ['solomon', 'quan dao solomon'], KR: ['nam han', 'south korea', 'hanquoc'], CH: ['thuy si', 'Thuỵ Sĩ', 'thụy sỹ'], DO: ['cong hoa dominica', 'Dominican Republic'],
+    DM: ['dominica'], CD: ['DR Congo', 'chdc congo'], CG: ['congo'], AE: ['uae', 'các tiểu vương quốc ả rập thống nhất', 'United Arab Emirates'], CZ: ['sec', 'czech republic', 'czechia'],
+    TR: ['tho nhi ky', 'turkey'], BA: ['bosnia', 'Bosnia & Herzegovina', 'bosnia and herzegovina'],
+    GM: ['The Gambia'], KN: ['st kitts', 'St. Kitts and Nevis'], NZ: ['newzealand', 'new zealand'],
+    MK: ['North Macedonia', 'macedonia'] };
+  Object.keys(PHAI).forEach(c => PHAI[c].forEach(t => { if (acc[c] && !nhan(c, t)) fail('khong nhan "' + t + '" cho ' + c); }));
+  // tuyet doi KHONG duoc nhan nham sang nuoc khac
+  const CAM = [['IR', 'iraq'], ['IQ', 'iran'], ['NE', 'nigeria'], ['NG', 'niger'], ['DM', 'cong hoa dominica'], ['DO', 'dominica'],
+    ['ML', 'malawi'], ['MW', 'mali'], ['GN', 'guinea bissau'], ['GW', 'guinea'], ['GQ', 'guinea'], ['AT', 'australia'], ['AU', 'austria'],
+    ['SK', 'slovenia'], ['SI', 'slovakia'], ['CD', 'congo'], ['SD', 'nam sudan'], ['SS', 'sudan'], ['KP', 'han quoc'], ['KR', 'trieu tien'],
+    ['IN', 'indonesia'], ['ID', 'an do'], ['CO', 'costa rica'], ['PE', 'paraguay'], ['TD', 'romania'], ['RO', 'chad']];
+  CAM.forEach(([c, t]) => { if (t && nhan(c, t)) fail('NHAN NHAM "' + t + '" cho ' + c); });
+  // khong ten nao nhan cho 2 nuoc; o trong khong khop gi
+  const chu = {};
+  Object.keys(acc).forEach(c => acc[c].forEach(k => { if (chu[k] && chu[k] !== c) fail('ten "' + k + '" nhan cho ca ' + chu[k] + ' lan ' + c); chu[k] = c; }));
+  if (Object.values(acc).some(a => a.includes(norm('')) || a.includes(norm('   ')))) fail('o trong lai khop 1 nuoc');
+
+  console.log(bad ? bad + ' LOI' : 'OK - ' + data.flags.length + ' co, 400 cau dung luat, uu tien co de nham, nhap tay: ' + Object.keys(chu).length + ' ten nhan duoc, 0 nhan nham');
   process.exit(bad ? 1 : 0);
 })();

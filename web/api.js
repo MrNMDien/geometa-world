@@ -96,6 +96,27 @@
     }).catch(e => { flagsP = null; throw e; });
     return flagsP;
   }
+  // ---- che do NHAP TAY: cham ten nuoc go vao ----
+  // So sau khi bo dau + chu thuong + bo dau cau/khoang trang ("Viet Nam" = "vietnam" = "Việt Nam"),
+  // "St." = "Saint", bo tu noi (va/and/the/of) va "quan dao/islands" (Solomon = Quần đảo Solomon).
+  // KHONG bo "cong hoa": Dominica (DM) != Cong hoa Dominica (DO).
+  const NAME_STOP = new Set(['va', 'and', 'the', 'of', 'quan', 'dao', 'islands', 'island']);
+  function normName(s) {
+    return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u0111\u0110]/g, 'd')
+      .toLowerCase().replace(/&/g, ' va ').replace(/\bst\b\.?/g, 'saint')
+      .split(/[^a-z0-9]+/).filter(w => w && !NAME_STOP.has(w)).join('');
+  }
+  // Ten nhan duoc cho moi nuoc = ten tren nut (n) + ten goi khac (a) trong flags.json.
+  // Khong ten nao duoc trung giua 2 nuoc — tools/check-web-flags.cjs chan tu du lieu.
+  let acceptMap = null;
+  function acceptOf(d) {
+    if (!acceptMap) {
+      acceptMap = {};
+      d.flags.forEach(f => { acceptMap[f.c] = [...new Set([f.n].concat(f.a || []).map(normName).filter(Boolean))]; });
+    }
+    return acceptMap;
+  }
+  window.flagNorm = normName;
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // 1 la co + 4 ten nuoc. recent = ma vua hoi (client giu) -> khong lap trong vai man lien tiep.
   // Dap an nhieu: co DE NHAM truoc -> cung chau luc -> con lai.
@@ -114,7 +135,7 @@
     take(rows.filter(f => f.r === a.r).map(f => f.c));
     take(rows.map(f => f.c));
     return {
-      ans: a.c, name: a.n, region: a.r, tip: a.t,
+      ans: a.c, name: a.n, region: a.r, tip: a.t, accept: acceptOf(d)[a.c],
       img: 'https://flagcdn.com/w640/' + a.c.toLowerCase() + '.png',
       opts: shuffle([a.c].concat(picked)).map(c => ({ code: c, name: by[c].n }))
     };

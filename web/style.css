@@ -438,6 +438,16 @@
   .flag-cell b .ico { flex: none; width: 18px; height: 18px; }
   .flag-cell.ok b .ico { color: var(--green); }
   .flag-cell.no b .ico { color: var(--red); }
+  .flag-modes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -6px 0 20px; }
+  .flag-modes .hint { color: var(--mute); font-size: 13px; font-weight: 600; margin-left: 4px; }
+  .flag-type { display: flex; gap: 10px; margin-top: 22px; }
+  .flag-type input { flex: 1; min-width: 0; height: 60px; padding: 0 20px; border: 3px solid var(--ink); border-radius: 99px; font-size: 19px; font-weight: 700; color: var(--text); background: var(--paper); box-shadow: var(--shadow-sm); }
+  .flag-type input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .flag-type.ok input { background: var(--green); color: #fff; }
+  .flag-type.no input { background: var(--red); color: #fff; }
+  .flag-type input:disabled { opacity: 1; -webkit-text-fill-color: currentColor; }
+  .flag-type-hint { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; color: var(--mute); font-size: 14px; font-weight: 600; }
+  .result .flag-cell p.typed { color: var(--red); font-weight: 700; }
   .result .flag-cell p { margin: 6px 0 0; font-size: 13px; font-weight: 500; line-height: 1.45; color: var(--ink-2); max-width: none; }
 
   /* ---------- man hep ---------- */
@@ -471,6 +481,9 @@
     .burst b { font-size: 24px; }
     .cap { margin: -.55em 10px 0; }
     .opts { grid-template-columns: 1fr; }
+    .flag-type { flex-direction: column; }
+    .flag-type input { flex: none; }   /* xep doc: flex:1 an mat chieu cao 60px */
+    .flag-type-hint { flex-wrap: wrap; }
     .rate { grid-template-columns: 1fr; }
     .confuse li { grid-template-columns: 1fr; }
     .ls-nav .hint { display: none; }
