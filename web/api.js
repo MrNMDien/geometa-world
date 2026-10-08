@@ -89,7 +89,11 @@
   // ---------- cac "ham may chu" ma app.js goi ----------
   const API = {
     async getBoot(user) {
-      const [idx, st] = await Promise.all([index(), user ? rpc('get_user_state', { p_user: user }) : null]);
+      // Giao trinh la file tinh, KHONG phu thuoc Supabase: Supabase loi (goi mien phi tu dung sau 7 ngay
+      // khong dung) thi van mo duoc bai, chi bao chua luu duoc tien do (dbDown). Truoc day Promise.all
+      // de 1 loi Supabase lam trang ca trang ("Failed to fetch", 08/10/2026).
+      let dbDown = '';
+      const [idx, st] = await Promise.all([index(), user ? rpc('get_user_state', { p_user: user }).catch(e => { dbDown = e.message || String(e); return null; }) : null]);
       const countries = {};
       Object.keys(idx.countries).forEach(c => {
         const x = idx.countries[c];
@@ -99,7 +103,7 @@
       return {
         version: idx.version, levels: idx.levels, countries,
         results: (st && st.results) || {}, dueCount: (st && st.dueCount) || 0,
-        streak: (st && st.streak) || { days: 0, today: false }, hasMaps: false
+        streak: (st && st.streak) || { days: 0, today: false }, hasMaps: false, dbDown
       };
     },
     async getLesson(id) {

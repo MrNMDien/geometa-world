@@ -7,11 +7,11 @@ const $ = id => document.getElementById(id);
 const S = { user: '', boot: null, tab: 'path', L: null, review: null, lookup: { q: '', cont: '' }, cp: null, level: null, mapsLoaded: null };
 
 // ---------- tien ich ----------
-function toast(msg) {
+function toast(msg, ms) {
   const t = document.createElement('div');
   t.className = 'toast'; t.textContent = msg;
   document.body.appendChild(t);
-  setTimeout(() => t.remove(), 2600);
+  setTimeout(() => t.remove(), ms || 2600);
 }
 function escapeHtml(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -203,6 +203,7 @@ async function loadBoot() {
     indexLessons();
     setDue(S.boot.dueCount);
     switchTab(S.tab === 'lesson' ? 'path' : S.tab);
+    if (S.boot.dbDown) toast('Máy chủ lưu tiến độ đang không trả lời — vẫn học được, nhưng kết quả chưa được lưu.', 8000);
   } catch (e) {
     $('view-path').innerHTML = '<div class="loading">Không tải được dữ liệu: ' + escapeHtml(e.message) + '</div>';
   }

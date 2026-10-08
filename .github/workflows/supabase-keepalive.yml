@@ -1,0 +1,27 @@
+# Giu Supabase khong bi tam dung.
+# Goi mien phi cua Supabase tu dung project sau 7 ngay khong co ai dung -> web bao "Failed to fetch"
+# (dinh 08/10/2026, phai vao supabase.com bam Restore). Job nay doc bang xep hang 3 ngay/lan
+# (ham chi doc, khong ghi gi) de project luon co hoat dong.
+# Neu goi hong (project da bi dung) -> job do -> GitHub gui mail bao, vao supabase.com bam Restore.
+name: Giu Supabase thuc
+
+on:
+  schedule:
+    - cron: '0 1 */3 * *'   # 8h sang gio VN, 3 ngay mot lan
+  workflow_dispatch:        # bam chay tay o tab Actions
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Goi Supabase
+        env:
+          # Key "publishable" - cong khai, da nam san trong web/config.js
+          URL: https://qaczvgyhkbtcqrbxqckn.supabase.co
+          KEY: sb_publishable_QCw018HBrVp-t__MHiEBYA_aV6DSLib
+        run: |
+          code=$(curl -s -m 30 -o /dev/null -w "%{http_code}" -X POST "$URL/rest/v1/rpc/get_leaderboard" \
+            -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+            -d '{"p_user":""}')
+          echo "Supabase tra loi HTTP $code"
+          test "$code" = "200"
