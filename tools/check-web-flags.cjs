@@ -12,7 +12,7 @@ data.flags.forEach(f => {
   if (!/^[A-Z]{2}$/.test(f.c)) fail('ma sai: ' + f.c);
   if (seen.has(f.c)) fail('ma trung: ' + f.c);
   seen.add(f.c);
-  if (!f.n || !f.r || !String(f.t || '').trim()) fail('thieu ten/chau luc/meo: ' + f.c);
+  if (!f.n || !f.e || !f.r || !String(f.t || '').trim()) fail('thieu ten Viet/ten Anh/chau luc/meo: ' + f.c);
 });
 if (new Set(data.flags.map(f => f.n)).size !== data.flags.length) fail('2 nuoc trung ten (4 dap an se trung chu)');
 
@@ -51,6 +51,19 @@ vm.runInNewContext(fs.readFileSync(path.join(WEB, 'api.js'), 'utf8'), { window, 
   if (!hoiTD) fail('khong hoi Chad lan nao trong nhom 4 nuoc');
   else if (coRO !== hoiTD) fail('Chad khong keo Romania lam dap an nhieu (' + coRO + '/' + hoiTD + ')');
 
+  // TEN HIEN TREN WEB: "Spain (Tây Ban Nha)"; 2 ten nhu nhau thi chi hien 1
+  const L = window.countryLabel;
+  [['Spain', 'Tây Ban Nha', 'Spain (Tây Ban Nha)'], ['Canada', 'Canada', 'Canada'],
+   ['Solomon Islands', 'Quần đảo Solomon', 'Solomon Islands'], ['São Tomé and Príncipe', 'São Tomé và Príncipe', 'São Tomé and Príncipe'],
+   ['Dominican Republic', 'Cộng hòa Dominica', 'Dominican Republic (Cộng hòa Dominica)'], ['', 'Gruzia', 'Gruzia'], ['Peru', 'Peru', 'Peru']
+  ].forEach(([e, v, mong]) => { const ra = L(e, v); if (ra !== mong) fail('ten hien sai: "' + ra + '" (can "' + mong + '")'); });
+  // Doan co: ten dap an + 4 nut deu theo mau chung
+  const byC = {}; data.flags.forEach(f => { byC[f.c] = f; });
+  for (let i = 0; i < 100; i++) {
+    const q = await window.call('makeFlagQuestion', []);
+    if (q.name !== L(byC[q.ans].e, byC[q.ans].n) || q.opts.some(o => o.name !== L(byC[o.code].e, byC[o.code].n))) { fail('Doan co hien ten sai mau: ' + q.name); break; }
+  }
+
   // 3) NHAP TAY (ten tren nut + ten goi khac a): gom ten nhan duoc cua du 199 nuoc (boc cau ngau nhien toi khi gap het)
   const acc = {};
   for (let i = 0; i < 6000 && Object.keys(acc).length < all.length; i++) {
@@ -63,12 +76,12 @@ vm.runInNewContext(fs.readFileSync(path.join(WEB, 'api.js'), 'utf8'), { window, 
   // ten tren nut luon nhan: co dau, khong dau, hoa thuong, thua khoang trang
   const boDau = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u0111\u0110]/g, 'd');
   data.flags.forEach(f => {
-    [f.n, boDau(f.n), f.n.toUpperCase(), '  ' + f.n.split(' ').join('   ') + ' '].forEach(t => {
+    [f.n, boDau(f.n), f.n.toUpperCase(), '  ' + f.n.split(' ').join('   ') + ' ', f.e, f.e.toLowerCase()].forEach(t => {
       if (!nhan(f.c, t)) fail('khong nhan ten cua chinh no: ' + f.c + ' "' + t + '"');
     });
   });
   // cach goi quen mieng phai nhan
-  const PHAI = { US: ['my', 'USA', 'hoa ky', 'United States'], GB: ['anh', 'UK', 'England', 'United Kingdom'], VN: ['viet nam', 'vietnam', 'Việt  Nam'],
+  const PHAI = { ES: ['spain', 'tay ban nha'], DE: ['germany', 'duc'], US: ['my', 'USA', 'hoa ky', 'United States'], GB: ['anh', 'UK', 'England', 'United Kingdom'], VN: ['viet nam', 'vietnam', 'Việt  Nam'],
     CI: ['bo bien nga', 'Ivory Coast'], MM: ['mien dien', 'Burma', 'myanmar'], VC: ['St. Vincent & Grenadines', 'saint vincent'],
     SB: ['solomon', 'quan dao solomon'], KR: ['nam han', 'south korea', 'hanquoc'], CH: ['thuy si', 'Thuỵ Sĩ', 'thụy sỹ'], DO: ['cong hoa dominica', 'Dominican Republic'],
     DM: ['dominica'], CD: ['DR Congo', 'chdc congo'], CG: ['congo'], AE: ['uae', 'các tiểu vương quốc ả rập thống nhất', 'United Arab Emirates'], CZ: ['sec', 'czech republic', 'czechia'],

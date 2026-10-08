@@ -33,7 +33,19 @@ function store(key, val) {
 // Vai nuoc khong co Street View van duoc nhac trong the de nham -> ten du phong
 const NAME_FALLBACK = { PY: 'Paraguay', PS: 'Palestine', GE: 'Gruzia', SA: 'Ả Rập Xê Út' };
 function country(code) { return (S.boot && S.boot.countries[code]) || { code, name_vi: NAME_FALLBACK[code] || code }; }
-function cname(code) { return country(code).name_vi; }
+function clabel(c) { return !c ? '' : String(c.code || '').startsWith('XX') ? c.name_vi : window.countryLabel(c.name_en, c.name_vi || c.code); }
+function cname(code) { return clabel(country(code)); }
+// Tieu de bai/chuong co ten nuoc ("Kazakhstan · Mông Cổ · Belarus", chuong "Nhật Bản"): chi doi doan
+// TRUNG NGUYEN VAN 1 ten nuoc — de khong doi nham "Nam Phi châu" (vung) thanh Nam Phi (nuoc).
+let VI2CODE = null;
+function tlabel(t) {
+  if (!S.boot) return t;
+  if (!VI2CODE) {
+    VI2CODE = {};
+    Object.values(S.boot.countries).forEach(c => { if (!String(c.code).startsWith('XX')) VI2CODE[c.name_vi] = c.code; });
+  }
+  return String(t).split(' · ').map(x => VI2CODE[x] ? cname(VI2CODE[x]) : x).join(' · ');
+}
 
 // Telop: chu "phu de" vien day. data-t dung cho lop vien (CSS ::before/::after).
 function telop(text, cls, attrs) {
@@ -241,7 +253,7 @@ function renderPath() {
   } else {
     const w = S.where[next.id];
     say = telop(done ? 'HỌC TIẾP!' : 'BẮT ĐẦU NÀO!', 't-yellow tilt snap');
-    what = escapeHtml(next.title) + `<small>Cấp ${w.lv.level} · ${escapeHtml(w.u.title)} · ${next.cards.length} thẻ</small>`;
+    what = escapeHtml(tlabel(next.title)) + `<small>Cấp ${w.lv.level} · ${escapeHtml(tlabel(w.u.title))} · ${next.cards.length} thẻ</small>`;
     act = `<button class="btn primary big" onclick="openLesson('${next.id}')">${ico('play')} Học bài này</button>`;
     if (due) alt = `<button class="alt" onclick="switchTab('review')">hoặc ôn ${due} thẻ</button>`;
   }
@@ -299,14 +311,14 @@ function levelDetail(level, next) {
       <p class="ld-desc">${escapeHtml(lv.desc)}</p>
       ${lv.units.map(u => `
         <div class="unit">
-          <h4>${escapeHtml(u.title)}</h4>
+          <h4>${escapeHtml(tlabel(u.title))}</h4>
           <div class="lessons">${u.lessons.map(l => {
             const res = r[l.id], isNext = next && next.id === l.id;
             const flags = (l.countries || []).slice(0, 6).map(c => flagHtml(c)).join('');
             return `
               <button class="lesson ${isNext ? 'next' : ''}" onclick="openLesson('${l.id}')">
                 <span class="mark ${res ? 'ok' : isNext ? 'at' : ''}">${res ? ico('check') : isNext ? ico('play') : ''}</span>
-                <span><span class="t">${escapeHtml(l.title)}</span>${flags ? `<span class="flags">${flags}</span>` : ''}</span>
+                <span><span class="t">${escapeHtml(tlabel(l.title))}</span>${flags ? `<span class="flags">${flags}</span>` : ''}</span>
                 ${res ? `<span class="pct num ${res.pct < 60 ? 'low' : ''}">${res.pct}%</span>` : `<span class="muted num" style="font-size:13px">${l.cards.length} thẻ</span>`}
               </button>`;
           }).join('')}</div>
@@ -337,7 +349,7 @@ function lessonTop(label) {
   return `
     <div class="ls-top">
       <button class="btn icon" onclick="switchTab('path')" aria-label="Về lộ trình">${ico('left')}</button>
-      <div class="ls-title">${escapeHtml(L.data.lesson.title)}</div>
+      <div class="ls-title">${escapeHtml(tlabel(L.data.lesson.title))}</div>
       <div class="ls-step num">${label}</div>
       <div class="segs" aria-hidden="true">${segs.join('')}</div>
     </div>`;
@@ -380,7 +392,7 @@ function profileView(c) {
         ${(c.summary_images || []).length ? `<div class="thumbs">${c.summary_images.map(u => `<button onclick="zoomImg('${escapeHtml(u)}')" aria-label="Phóng to ảnh"><img src="${escapeHtml(u)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
       </div>
       <div class="clue">
-        <div class="name-row">${flagHtml(c.code, 'flag-lg')}${telop(c.name_vi || c.code, 't-yellow')}</div>
+        <div class="name-row">${flagHtml(c.code, 'flag-lg')}${telop(clabel(c) || c.code, 't-yellow')}</div>
         ${c.location_vi ? `<div class="clue-text">${fmt(c.location_vi)}</div>` : ''}
         ${c.summary ? `<h3 class="sub-h">Nhận ra thế nào?</h3><div class="clue-text">${fmt(c.summary)}</div>` : ''}
         ${rows.length ? `<dl class="facts">${rows.map(x => `<dt>${x[0]}</dt><dd>${escapeHtml(x[1])}</dd>`).join('')}</dl>` : ''}
@@ -421,7 +433,7 @@ function cardView(k, countries) {
       <div class="clue ${first ? '' : 'map-host'}">
         ${first ? '' : `<div>${telop(k.title, tone + ' ' + size)}</div>`}
         <div class="clue-text">${fmt(k.text)}</div>
-        <div class="who"><span class="chip chip-c">${flagHtml(k.code)}${escapeHtml(c.name_vi)}</span>${k.region ? `<span class="chip">${ico('pin')}${escapeHtml(k.region)}</span>` : ''}<span class="chip">${escapeHtml(k.topic)}</span>${first ? (k.uniqueness === 'hiếm' ? uniqChip : '') : uniqChip}</div>
+        <div class="who"><span class="chip chip-c">${flagHtml(k.code)}${escapeHtml(clabel(c))}</span>${k.region ? `<span class="chip">${ico('pin')}${escapeHtml(k.region)}</span>` : ''}<span class="chip">${escapeHtml(k.topic)}</span>${first ? (k.uniqueness === 'hiếm' ? uniqChip : '') : uniqChip}</div>
         ${k.scope ? `<div class="clue-scope">${escapeHtml(k.scope)}</div>` : ''}
         ${first ? '' : `${mapBtn}<div class="map-slot"></div>`}
       </div>
@@ -478,17 +490,17 @@ function factQuestion(type, used) {
   if (type === 'drive') {
     const L = P.filter(c => c.qf.d === 'L'), R = P.filter(c => c.qf.d === 'R');
     return Math.random() < 0.6
-      ? oneOf(L, R, 'Nước nào dưới đây **lái xe bên trái**?', a => `${a.name_vi} lái bên trái; ba nước còn lại lái bên phải.`)
-      : oneOf(R, L, 'Nước nào dưới đây **lái xe bên phải**?', a => `${a.name_vi} lái bên phải; ba nước còn lại lái bên trái.`);
+      ? oneOf(L, R, 'Nước nào dưới đây **lái xe bên trái**?', a => `${cname(a.code)} lái bên trái; ba nước còn lại lái bên phải.`)
+      : oneOf(R, L, 'Nước nào dưới đây **lái xe bên phải**?', a => `${cname(a.code)} lái bên phải; ba nước còn lại lái bên trái.`);
   }
   if (type === 'hemi') return oneOf(P.filter(c => c.qf.h === 'S'), P.filter(c => c.qf.h === 'N'),
-    'Nước nào dưới đây nằm ở **Nam bán cầu**?', a => `${a.name_vi} ở Nam bán cầu: mặt trời buổi trưa nằm về phía **bắc**. Ba nước còn lại ở Bắc bán cầu.`);
+    'Nước nào dưới đây nằm ở **Nam bán cầu**?', a => `${cname(a.code)} ở Nam bán cầu: mặt trời buổi trưa nằm về phía **bắc**. Ba nước còn lại ở Bắc bán cầu.`);
   if (type === 'script') {
     const fams = [...new Set(P.flatMap(c => c.qf.s.filter(s => s !== 'Latin')))];
     if (!fams.length) return null;
     const f = pick(fams);
     return oneOf(P.filter(c => c.qf.s.includes(f)), P.filter(c => c.qf.s.length && c.qf.s.every(s => s === 'Latin')),
-      `Nước nào dưới đây dùng **chữ ${f}**?`, a => `${a.name_vi} dùng chữ ${f}; ba nước còn lại dùng chữ Latin.`);
+      `Nước nào dưới đây dùng **chữ ${f}**?`, a => `${cname(a.code)} dùng chữ ${f}; ba nước còn lại dùng chữ Latin.`);
   }
   if (type === 'tld' || type === 'phone') {
     const key = type === 'tld' ? 't' : 'p';
@@ -500,8 +512,8 @@ function factQuestion(type, used) {
     const near = others.filter(c => c.continent === a.continent), far = others.filter(c => c.continent !== a.continent);
     const opts = shuffle([a.code, ...near.concat(far).slice(0, 3).map(c => c.code)]);
     return type === 'tld'
-      ? { ans: a.code, opts, ask: `Tên miền **${v}** trên bảng hiệu là của nước nào?`, k: { id: '', title: '', text: `${v} là tên miền của ${a.name_vi}.` } }
-      : { ans: a.code, opts, ask: `Số điện thoại bắt đầu bằng **${v}** là của nước nào?`, k: { id: '', title: '', text: `${v} là mã điện thoại của ${a.name_vi}.` } };
+      ? { ans: a.code, opts, ask: `Tên miền **${v}** trên bảng hiệu là của nước nào?`, k: { id: '', title: '', text: `${v} là tên miền của ${cname(a.code)}.` } }
+      : { ans: a.code, opts, ask: `Số điện thoại bắt đầu bằng **${v}** là của nước nào?`, k: { id: '', title: '', text: `${v} là mã điện thoại của ${cname(a.code)}.` } };
   }
   return null;
 }
@@ -803,12 +815,12 @@ function lookupList() {
     .filter(c => !c.code.startsWith('XX'))
     .filter(c => !S.lookup.cont || c.continent === S.lookup.cont)
     .filter(c => !q || boDauClient(c.name_vi + ' ' + c.name_en + ' ' + (c.subregion || '')).indexOf(q) !== -1)
-    .sort((a, b) => a.name_vi.localeCompare(b.name_vi, 'vi'));
+    .sort((a, b) => clabel(a).localeCompare(clabel(b), 'vi'));
   $('lookupList').innerHTML = list.length ? `
     <p class="count-note num">${list.length} nước và vùng lãnh thổ</p>
     <div class="countries">${list.map(c => `
       <button class="ctry" onclick="openCountry('${c.code}')">${flagHtml(c.code)}
-        <span><b>${escapeHtml(c.name_vi)}</b><small class="num">${c.cards || 0} thẻ</small></span>
+        <span><b>${escapeHtml(clabel(c))}</b><small class="num">${c.cards || 0} thẻ</small></span>
       </button>`).join('')}</div>`
     : `<p class="count-note">Không thấy nước nào khớp “${escapeHtml(S.lookup.q)}”.</p>`;
 }
@@ -836,7 +848,7 @@ function renderCountry() {
     box.innerHTML = `
       <div class="ls-top">
         <button class="btn icon" onclick="S.cp.card=null;renderCountry()" aria-label="Về danh sách thẻ">${ico('left')}</button>
-        <div class="ls-title">${escapeHtml(c.name_vi)} · ${escapeHtml(SEC_NAME[P.sec] || P.sec)}</div>
+        <div class="ls-title">${escapeHtml(clabel(c))} · ${escapeHtml(SEC_NAME[P.sec] || P.sec)}</div>
         <div class="ls-step num">${P.card + 1} / ${list.length}</div>
       </div>
       ${cardView(k, ctx)}

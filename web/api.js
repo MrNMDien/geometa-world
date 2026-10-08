@@ -112,11 +112,18 @@
   function acceptOf(d) {
     if (!acceptMap) {
       acceptMap = {};
-      d.flags.forEach(f => { acceptMap[f.c] = [...new Set([f.n].concat(f.a || []).map(normName).filter(Boolean))]; });
+      d.flags.forEach(f => { acceptMap[f.c] = [...new Set([f.n, f.e].concat(f.a || []).map(normName).filter(Boolean))]; });
     }
     return acceptMap;
   }
   window.flagNorm = normName;
+  // Ten nuoc hien tren TOAN web: "Spain (Tây Ban Nha)". Hai ten nhu nhau (Canada, Peru, Solomon Islands =
+  // Quần đảo Solomon...) thi chi hien 1. Thieu ten tieng Anh thi hien tieng Viet.
+  function countryLabel(en, vi) {
+    if (!en || !vi) return vi || en || '';
+    return normName(en) === normName(vi) ? en : en + ' (' + vi + ')';
+  }
+  window.countryLabel = countryLabel;
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // 1 la co + 4 ten nuoc. recent = ma vua hoi (client giu) -> khong lap trong vai man lien tiep.
   // Dap an nhieu: co DE NHAM truoc -> cung chau luc -> con lai.
@@ -135,9 +142,9 @@
     take(rows.filter(f => f.r === a.r).map(f => f.c));
     take(rows.map(f => f.c));
     return {
-      ans: a.c, name: a.n, region: a.r, tip: a.t, accept: acceptOf(d)[a.c],
+      ans: a.c, name: countryLabel(a.e, a.n), region: a.r, tip: a.t, accept: acceptOf(d)[a.c],
       img: 'https://flagcdn.com/w640/' + a.c.toLowerCase() + '.png',
-      opts: shuffle([a.c].concat(picked)).map(c => ({ code: c, name: by[c].n }))
+      opts: shuffle([a.c].concat(picked)).map(c => ({ code: c, name: countryLabel(by[c].e, by[c].n) }))
     };
   }
 
